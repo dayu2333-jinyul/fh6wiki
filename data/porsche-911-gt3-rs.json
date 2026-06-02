@@ -1,0 +1,812 @@
+{
+  "slug": "porsche-911-gt3-rs",
+  "name": {
+    "en": "Porsche 911 GT3 RS",
+    "zh": "保时捷 911 GT3 RS",
+    "ja": "ポルシェ 911 GT3 RS",
+    "ko": "포르쉐 911 GT3 RS",
+    "de": "Porsche 911 GT3 RS",
+    "es": "Porsche 911 GT3 RS",
+    "fr": "Porsche 911 GT3RS",
+    "pt": "Porsche 911 GT3 RS"
+  },
+  "description": {
+    "en": "The most extreme naturally aspirated 911 ever — 518 hp, 8,800 rpm redline, and a DRS rear wing from Porsche's GT3 racing program.",
+    "zh": "有史以来最极致的自然吸气 911 — 518 马力、8,800 rpm 红线，以及来自保时捷 GT3 赛车计划的 DRS 尾翼。",
+    "ja": "これまでで最も極端な自然吸気 911 — 518 馬力、8,800 rpm のレッドライン、ポルシェの GT3 レーシング プログラムによる DRS リア ウイング。",
+    "ko": "518마력, 8,800rpm 레드라인, 포르쉐 GT3 레이싱 프로그램의 DRS 리어 윙 등 역사상 가장 극단적인 자연 흡기 911입니다.",
+    "de": "Der extremste 911 mit Saugmotor aller Zeiten – 518 PS, 8.800 U/min und ein DRS-Heckflügel aus dem GT3-Rennprogramm von Porsche.",
+    "es": "El 911 de aspiración natural más extremo de todos los tiempos: 518 hp, línea roja de 8.800 rpm y un alerón trasero DRS del programa de carreras GT3 de Porsche.",
+    "fr": "La 911 atmosphérique la plus extrême jamais conçue : 518 ch, une ligne rouge de 8 800 tr/min et un aileron arrière DRS issu du programme de course GT3 de Porsche.",
+    "pt": "O 911 naturalmente aspirado mais extremo de todos os tempos – 518 cv, 8.800 rpm redline e uma asa traseira DRS do programa de corrida GT3 da Porsche."
+  },
+  "class": "S1",
+  "drivetrain": "RWD",
+  "power": "518 hp",
+  "year": "2024",
+  "weight": "1,450 kg",
+  "engine": {
+    "en": "4.0L Flat-6",
+    "zh": "4.0L平六缸",
+    "ja": "4.0L フラット6",
+    "ko": "4.0L 플랫-6",
+    "de": "4,0 l Flat-6",
+    "es": "4.0L Plano-6",
+    "fr": "4,0 L plat-6",
+    "pt": "4.0L Plano-6"
+  },
+  "image": "porsche-911-gt3-rs.jpg",
+  "brand": "Porsche",
+  "speed": "8.2",
+  "handling": "9.5",
+  "acceleration": "8.5",
+  "launch": "8.0",
+  "braking": "9.2",
+  "offroad": "2.5",
+  "pi": "870",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "8.2",
+      "notes": {
+        "en": "Strong top end but aero drag limits top speed",
+        "zh": "强劲的顶端，但空气阻力限制了最高速度",
+        "ja": "トップエンドは強力だが、空気抵抗によりトップスピードが制限される",
+        "ko": "상단 끝은 강력하지만 에어로 드래그는 최고 속도를 제한합니다",
+        "de": "Starkes oberes Ende, aber der Luftwiderstand begrenzt die Höchstgeschwindigkeit",
+        "es": "Extremo superior fuerte, pero la resistencia aerodinámica limita la velocidad máxima.",
+        "fr": "Haut de gamme solide, mais la traînée aérodynamique limite la vitesse de pointe",
+        "pt": "Extremidade superior forte, mas o arrasto aerodinâmico limita a velocidade máxima"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "9.5",
+      "notes": {
+        "en": "Rear-engine traction + active aero = grip for days",
+        "zh": "后置发动机牵引力 + 主动空气动力学 = 数天的抓地力",
+        "ja": "リアエンジンのトラクション + アクティブエアロ = 数日間持続するグリップ力",
+        "ko": "후방 엔진 견인력 + 액티브 에어로 = 며칠간 접지력",
+        "de": "Heckmotor-Traktion + aktive Aerodynamik = tagelanger Grip",
+        "es": "Tracción del motor trasero + aerodinámica activa = agarre durante días",
+        "fr": "Traction du moteur arrière + aérodynamique active = adhérence pendant des jours",
+        "pt": "Tração do motor traseiro + aerodinâmica ativa = aderência por dias"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "8.5",
+      "notes": {
+        "en": "NA flat-6 builds power to 9,000 rpm — thrilling delivery",
+        "zh": "NA Flat-6 的功率可达 9,000 rpm — 令人兴奋的交付",
+        "ja": "NA フラット 6 は 9,000 rpm までパワーを高め、スリリングなデリバリーを実現",
+        "ko": "NA flat-6은 9,000rpm까지 출력을 높입니다. 스릴 넘치는 전달",
+        "de": "NA Flat-6 baut Leistung auf 9.000 U/min auf – aufregende Leistung",
+        "es": "NA flat-6 aumenta la potencia a 9.000 rpm: entrega emocionante",
+        "fr": "Le NA flat-6 développe la puissance jusqu'à 9 000 tr/min – une livraison passionnante",
+        "pt": "NA flat-6 aumenta a potência até 9.000 rpm – entrega emocionante"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "8.0",
+      "notes": {
+        "en": "Rear-engine weight over drive wheels aids standing starts",
+        "zh": "后置发动机重量超过驱动轮有助于站立启动",
+        "ja": "駆動輪よりも後部エンジンの重量が大きいため、スタンディングスタートが容易になります。",
+        "ko": "구동 휠 위의 후방 엔진 무게로 서 있는 출발에 도움",
+        "de": "Das Gewicht des Heckmotors über den Antriebsrädern erleichtert das Starten aus dem Stand",
+        "es": "El peso del motor trasero sobre las ruedas motrices facilita el arranque desde parado",
+        "fr": "Le poids du moteur arrière sur les roues motrices facilite les démarrages arrêtés",
+        "pt": "O peso do motor traseiro sobre as rodas motrizes ajuda na partida em pé"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "9.2",
+      "notes": {
+        "en": "PCCB carbon ceramics — some of the best brakes in any class",
+        "zh": "PCCB 碳陶瓷——任何级别中最好的制动器之一",
+        "ja": "PCCB カーボン セラミック — あらゆるクラスで最高のブレーキの一部",
+        "ko": "PCCB 탄소 세라믹 — 모든 클래스 최고의 브레이크",
+        "de": "PCCB-Carbonkeramik – einige der besten Bremsen aller Klassen",
+        "es": "Cerámica de carbono PCCB: algunos de los mejores frenos de cualquier clase",
+        "fr": "Céramique de carbone PCCB – certains des meilleurs freins de toutes les catégories",
+        "pt": "Cerâmica de carbono PCCB – alguns dos melhores freios de qualquer classe"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "2.5",
+      "notes": {
+        "en": "Safari 911 this is not",
+        "zh": "Safari 911 这不是",
+        "ja": "Safari 911はそうではありません",
+        "ko": "사파리 911은 아니다",
+        "de": "Safari 911 das ist nicht",
+        "es": "Safari 911 esto no es",
+        "fr": "Safari 911, ce n'est pas le cas",
+        "pt": "Safari 911 isso não é"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "870",
+      "notes": {
+        "en": "High S1, borderline S2",
+        "zh": "高 S1，临界 S2",
+        "ja": "S1 が高く、S2 が境界線にある",
+        "ko": "높은 S1, 경계선 S2",
+        "de": "Hoch S1, grenzwertig S2",
+        "es": "Alto S1, límite S2",
+        "fr": "Élevé S1, limite S2",
+        "pt": "S1 alto, S2 limítrofe"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "NA 4.0L flat-6 revs to 9,000 rpm with a motorsport wail",
+      "zh": "NA 4.0L 水平对置 6 转至 9,000 rpm，带赛车运动",
+      "ja": "NA 4.0L フラット 6 がモータースポーツの叫び声とともに 9,000 rpm まで回転",
+      "ko": "NA 4.0L 플랫-6 회전수에서 9,000rpm까지 모터스포츠 신호음",
+      "de": "NA 4.0L Flat-6-Motor dreht auf 9.000 U/min mit einem Motorsportgeheul",
+      "es": "NA 4.0L plano, 6 revoluciones a 9,000 rpm con un gemido de automovilismo",
+      "fr": "NA 4,0 L à plat - 6 tours à 9 000 tr/min avec un gémissement de sport automobile",
+      "pt": "NA 4.0L flat-6 rotações até 9.000 rpm com um lamento de automobilismo"
+    },
+    {
+      "en": "DRS wing reduces drag on straights — active aero in S1 class",
+      "zh": "DRS 机翼可减少直道阻力 — S1 级别的主动空气动力学",
+      "ja": "DRS ウイングがストレートでの抵抗を軽減 — S1 クラスのアクティブエアロ",
+      "ko": "DRS 윙은 직선로의 항력을 줄여줍니다 — S1 클래스의 액티브 에어로",
+      "de": "DRS-Flügel reduziert den Luftwiderstand auf Geraden – aktive Aerodynamik in der S1-Klasse",
+      "es": "El ala DRS reduce la resistencia en las rectas: aerodinámica activa en la clase S1",
+      "fr": "L'aile DRS réduit la traînée en ligne droite – aérodynamique active en classe S1",
+      "pt": "Asa DRS reduz o arrasto nas retas – aerodinâmica ativa na classe S1"
+    },
+    {
+      "en": "Rear-engine layout provides incredible corner-exit traction",
+      "zh": "后置发动机布局提供令人难以置信的弯道出口牵引力",
+      "ja": "リアエンジンレイアウトによりコーナー出口での驚異的なトラクションを実現",
+      "ko": "후방 엔진 레이아웃은 놀라운 코너 출구 견인력을 제공합니다",
+      "de": "Die Anordnung des Heckmotors sorgt für unglaubliche Traktion am Kurvenausgang",
+      "es": "La disposición del motor trasero proporciona una tracción increíble al salir de las curvas.",
+      "fr": "La disposition du moteur arrière offre une incroyable traction en sortie de virage",
+      "pt": "O layout do motor traseiro oferece incrível tração nas saídas de curva"
+    },
+    {
+      "en": "PCCB brakes are among the best in the game — late braking is easy",
+      "zh": "PCCB 制动器是业内最好的制动器之一 — 后期制动很容易",
+      "ja": "PCCB ブレーキはゲーム内で最高のブレーキの 1 つです - 遅いブレーキングが簡単です",
+      "ko": "PCCB 브레이크는 게임에서 최고 중 하나입니다. 늦은 제동이 쉽습니다",
+      "de": "PCCB-Bremsen gehören zu den besten im Spiel – spätes Bremsen ist einfach",
+      "es": "Los frenos PCCB se encuentran entre los mejores del mercado: frenar tarde es fácil",
+      "fr": "Les freins PCCB sont parmi les meilleurs du jeu : un freinage tardif est facile",
+      "pt": "Os freios PCCB estão entre os melhores do jogo – a frenagem tardia é fácil"
+    },
+    {
+      "en": "Precision tool for technical circuits — rewards clean driving lines",
+      "zh": "技术电路的精密工具——奖励干净的驾驶线路",
+      "ja": "テクニカルサーキット用の精密ツール - クリーンなドライビングラインを実現",
+      "ko": "기술 회로를 위한 정밀 도구 - 깨끗한 구동 라인을 보상합니다",
+      "de": "Präzisionswerkzeug für technische Strecken – belohnt saubere Fahrlinien",
+      "es": "Herramienta de precisión para circuitos técnicos: premia las líneas de conducción limpias",
+      "fr": "Outil de précision pour les circuits techniques — récompense les lignes de conduite propres",
+      "pt": "Ferramenta de precisão para circuitos técnicos — recompensa linhas de direção limpas"
+    }
+  ],
+  "cons": [
+    {
+      "en": "RWD — lift-off oversteer is real and unforgiving",
+      "zh": "RWD — 起飞过度转向是真实且不可原谅的",
+      "ja": "RWD — リフトオフオーバーステアは現実的で容赦のないものです",
+      "ko": "RWD — 이륙 오버스티어는 현실적이고 용서할 수 없습니다",
+      "de": "RWD – Übersteuern beim Abheben ist real und unversöhnlich",
+      "es": "RWD: el sobreviraje en el despegue es real e implacable",
+      "fr": "RWD – le survirage au décollage est réel et impitoyable",
+      "pt": "RWD – a sobreviragem na decolagem é real e implacável"
+    },
+    {
+      "en": "Stiff ride on anything that isn't smooth asphalt",
+      "zh": "在不光滑的沥青路面上行驶时会很困难",
+      "ja": "滑らかでないアスファルトでは硬い乗り心地",
+      "ko": "매끄러운 아스팔트가 아닌 곳에서는 딱딱한 승차감",
+      "de": "Steifes Fahrverhalten auf allem, was nicht glatter Asphalt ist",
+      "es": "Conducción rígida sobre cualquier cosa que no sea asfalto liso.",
+      "fr": "Conduite rigide sur tout ce qui n'est pas de l'asphalte lisse",
+      "pt": "Passeio rígido em qualquer coisa que não seja asfalto liso"
+    },
+    {
+      "en": "Lower top speed than turbocharged S1 competitors",
+      "zh": "最高速度低于涡轮增压 S1 竞争对手",
+      "ja": "ターボチャージャーを搭載した S1 競合他社よりも最高速度が低い",
+      "ko": "터보차저 S1 경쟁사보다 낮은 최고 속도",
+      "de": "Niedrigere Höchstgeschwindigkeit als S1-Konkurrenten mit Turbolader",
+      "es": "Velocidad máxima más baja que la de los competidores del S1 turboalimentado",
+      "fr": "Vitesse de pointe inférieure à celle des concurrents S1 turbocompressés",
+      "pt": "Velocidade máxima mais baixa do que os concorrentes S1 turboalimentados"
+    },
+    {
+      "en": "Requires smooth, precise inputs — punishes aggressive driving",
+      "zh": "需要平稳、精确的输入——惩罚激进的驾驶",
+      "ja": "スムーズで正確な入力が必要 - 攻撃的な運転を罰する",
+      "ko": "부드럽고 정확한 입력이 필요하므로 공격적인 운전을 처벌합니다",
+      "de": "Erfordert sanfte, präzise Eingaben – bestraft aggressives Fahren",
+      "es": "Requiere entradas suaves y precisas: castiga la conducción agresiva",
+      "fr": "Nécessite des entrées douces et précises – punit la conduite agressive",
+      "pt": "Requer entradas suaves e precisas – pune a condução agressiva"
+    },
+    {
+      "en": "Expensive — high Autoshow price relative to S1 peers",
+      "zh": "昂贵——相对于 S1 同行而言，车展价格较高",
+      "ja": "高価 - S1 ピアと比較して Autoshow の価格が高い",
+      "ko": "비싸다 - S1 동료에 비해 높은 Autoshow 가격",
+      "de": "Teuer – hoher Autoshow-Preis im Vergleich zu S1-Konkurrenten",
+      "es": "Caro: alto precio de Autoshow en comparación con sus pares del S1",
+      "fr": "Cher – prix Autoshow élevé par rapport aux pairs S1",
+      "pt": "Caro – alto preço do Autoshow em relação aos pares S1"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Buy for <strong>300,000 CR</strong>. Available from the start.",
+        "zh": "以 <strong>300,000 CR</strong> 的价格购买。从一开始就可用。",
+        "ja": "<strong>300,000 CR</strong>で購入します。最初からご利用いただけます。",
+        "ko": "<strong>300,000 CR</strong>에 구매하세요. 처음부터 사용 가능합니다.",
+        "de": "Kaufen Sie für <strong>300.000 CR</strong>. Von Anfang an verfügbar.",
+        "es": "Cómpralo por <strong>300.000 CR</strong>. Disponible desde el principio.",
+        "fr": "Achetez pour <strong>300 000 CR</strong>. Disponible dès le départ.",
+        "pt": "Compre por <strong>300.000 CR</strong>. Disponível desde o início."
+      }
+    },
+    {
+      "title": {
+        "en": "Seasonal",
+        "zh": "季节性",
+        "ja": "季節限定",
+        "ko": "계절별",
+        "de": "Saisonal",
+        "es": "Estacional",
+        "fr": "Saisonnier",
+        "pt": "Sazonal"
+      },
+      "body": {
+        "en": "Featured in Porsche Festival Playlist championship events.",
+        "zh": "出现在 Porsche Festival Playlist 锦标赛赛事中。",
+        "ja": "ポルシェ フェスティバル プレイリスト チャンピオンシップ イベントで紹介されました。",
+        "ko": "포르쉐 페스티벌 플레이리스트 챔피언십 이벤트에 소개되었습니다.",
+        "de": "Wird in Meisterschaftsveranstaltungen der Porsche Festival Playlist vorgestellt.",
+        "es": "Destacado en los eventos del campeonato Porsche Festival Playlist.",
+        "fr": "Présenté dans les événements du championnat Porsche Festival Playlist.",
+        "pt": "Apresentado em eventos do campeonato Porsche Festival Playlist."
+      }
+    },
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Rare Super Wheelspin drop — ~1% chance.",
+        "zh": "罕见的超级车轮旋转掉落 — ~1% 几率。",
+        "ja": "レアなスーパー ホイールスピン ドロップ — ~1% の確率。",
+        "ko": "희귀한 슈퍼 휠스핀 드롭 — ~1% 확률.",
+        "de": "Seltener Super Wheelspin-Drop – ~1 % Chance.",
+        "es": "Caída rara de Super Wheelspin: ~ 1% de probabilidad.",
+        "fr": "Chute rare de Super Wheelspin – ~ 1% de chance.",
+        "pt": "Queda rara de Super Wheelspin – ~1% de chance."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing (S1)",
+        "zh": "公路赛车（S1）",
+        "ja": "ロードレース(S1)",
+        "ko": "로드 레이싱(S1)",
+        "de": "Straßenrennen (S1)",
+        "es": "Carreras en carretera (T1)",
+        "fr": "Course sur route (S1)",
+        "pt": "Corrida de estrada (S1)"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Arguably the reference point for S1 circuit racing",
+        "zh": "可以说是 S1 赛道赛车的参考点",
+        "ja": "間違いなくS1サーキットレースの基準点",
+        "ko": "아마도 S1 서킷 레이싱의 기준점",
+        "de": "Wohl der Bezugspunkt für S1-Rundstreckenrennen",
+        "es": "Posiblemente el punto de referencia para las carreras en circuito S1.",
+        "fr": "Sans doute le point de référence pour les courses sur circuit S1",
+        "pt": "Provavelmente o ponto de referência para corridas de circuito S1"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Rear-engine grip + DRS = incredible speed zones",
+        "zh": "后置发动机抓地力 + DRS = 令人难以置信的速度区",
+        "ja": "リアエンジングリップ + DRS = 驚異的なスピードゾーン",
+        "ko": "후방 엔진 그립 + DRS = 놀라운 속도 영역",
+        "de": "Heckmotor-Grip + DRS = unglaubliche Geschwindigkeitszonen",
+        "es": "Agarre del motor trasero + DRS = zonas de velocidad increíbles",
+        "fr": "Adhérence du moteur arrière + DRS = zones de vitesse incroyables",
+        "pt": "Aderência do motor traseiro + DRS = zonas de velocidade incríveis"
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene (S1)",
+        "zh": "街景（S1）",
+        "ja": "ストリートシーン(S1)",
+        "ko": "거리 풍경(S1)",
+        "de": "Straßenszene (S1)",
+        "es": "Escena callejera (T1)",
+        "fr": "Scène de rue (S1)",
+        "pt": "Cena de rua (S1)"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "RWD demands care but the chassis is so communicative",
+        "zh": "后轮驱动需要小心，但底盘却如此沟通",
+        "ja": "RWD は注意が必要ですが、シャシーは非常にコミュニケーション力があります",
+        "ko": "RWD는 주의가 필요하지만 섀시는 의사소통이 매우 뛰어납니다",
+        "de": "Der Hinterradantrieb erfordert Sorgfalt, aber das Fahrwerk ist so kommunikativ",
+        "es": "RWD exige cuidado pero el chasis es muy comunicativo",
+        "fr": "RWD demande du soin mais le châssis est tellement communicatif",
+        "pt": "RWD exige cuidado, mas o chassi é tão comunicativo"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Aero drag limits straight-line speed",
+        "zh": "空气阻力限制直线速度",
+        "ja": "エアロドラッグにより直線速度が制限される",
+        "ko": "에어로 드래그는 직선 속도를 제한합니다",
+        "de": "Der Luftwiderstand begrenzt die Geradeausgeschwindigkeit",
+        "es": "La resistencia aerodinámica limita la velocidad en línea recta",
+        "fr": "La traînée aérodynamique limite la vitesse en ligne droite",
+        "pt": "O arrasto aerodinâmico limita a velocidade em linha reta"
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "C-Tier",
+        "zh": "C级",
+        "ja": "C層",
+        "ko": "C 계층",
+        "de": "C-Stufe",
+        "es": "Nivel C",
+        "fr": "Niveau C",
+        "pt": "Nível C"
+      },
+      "notes": {
+        "en": "It CAN drift, but it's built for grip",
+        "zh": "它可以漂移，但它是为抓地力而设计的",
+        "ja": "ドリフトも可能ですが、グリップ力を重視して作られています",
+        "ko": "드리프트할 수 있지만 그립을 위해 제작되었습니다",
+        "de": "Es KANN driften, ist aber auf Grip ausgelegt",
+        "es": "PUEDE derrapar, pero está diseñado para tener agarre",
+        "fr": "Il PEUT dériver, mais il est conçu pour l'adhérence",
+        "pt": "PODE derivar, mas foi construído para aderência"
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Track suspension and dirt are incompatible",
+        "zh": "履带悬架和污垢是不相容的",
+        "ja": "トラックサスペンションとダートは相性が悪い",
+        "ko": "트랙 서스펜션과 먼지는 호환되지 않습니다",
+        "de": "Kettenaufhängung und Schmutz sind nicht kompatibel",
+        "es": "La suspensión de la vía y la suciedad son incompatibles.",
+        "fr": "La suspension de la chenille et la saleté sont incompatibles",
+        "pt": "Suspensão da pista e sujeira são incompatíveis"
+      }
+    }
+  ],
+  "relatedGuides": [],
+  "mapLocations": [],
+  "history": [
+    {
+      "en": "The 992-generation Porsche 911 GT3 RS, launched in 2022, is the most extreme road-legal 911 ever built. Its 4.0L naturally aspirated flat-six produces 518 hp and revs to 8,800 rpm — with individual throttle bodies for instant response. The defining feature is the rear wing: a swan-neck mounted, hydraulically adjustable DRS unit lifted directly from Porsche's 911 GT3 R race car. The front suspension uses double wishbones — a first for a production 911 — borrowed from the 911 RSR Le Mans winner. Porsche claims 860 kg of downforce at 285 km/h, and the car weighs just 1,450 kg. In FH6, the GT3 RS is the S1 circuit racing benchmark. The steering feel is so detailed you can count the pebbles on the apex, and the DRS system gives you a strategic element on long straights — deploy it at the right moment and you'll gain crucial tenths on every lap.",
+      "zh": "2022 年推出的第 992 代保时捷 911 GT3 RS 是有史以来最极端的公路合法 911。其 4.0 升自然吸气水平对置六缸发动机可产生 518 马力的功率和高达 8,800 转/分的转速，并配有独立节气门体以实现即时响应。其决定性特征是尾翼：直接从保时捷 911 GT3 R 赛车上安装的鹅颈式液压调节 DRS 装置。前悬架采用双叉骨，这是量产版 911 的首创，借鉴自 911 RSR 勒芒冠军。保时捷声称在 285 公里/小时的速度下可提供 860 公斤的下压力，而汽车重量仅为 1,450 公斤。在FH6中，GT3 RS是S1赛道赛车的基准。转向感觉如此细致，您可以数出顶点上的卵石，而 DRS 系统为您在长直道上提供了战略元素 - 在正确的时刻部署它，您将在每一圈中获得至关重要的十分之一。",
+      "ja": "2022 年に発売された 992 世代のポルシェ 911 GT3 RS は、これまでに製造された中で最も極端な公道走行可能な 911 です。 4.0L 自然吸気フラット 6 エンジンは、518 馬力を発生し、8,800 rpm まで回転します。個別のスロットル ボディにより瞬時の応答が可能です。決定的な特徴はリアウイングです。ポルシェの 911 GT3 R レースカーから直接持ち上げられた、スワンネックに取り付けられた油圧調整可能な DRS ユニットです。フロントサスペンションには、911 RSR ル・マン勝者から借用した、量産型 911 としては初のダブルウィッシュボーンが採用されています。ポルシェは時速285kmで860kgのダウンフォースを発揮すると主張しているが、車重はわずか1,450kgだ。 FH6 では、GT3 RS が S1 サーキットレースのベンチマークとなります。ステアリングの感触は頂点の小石を数えることができるほど繊細で、DRS システムは長いストレートで戦略的な要素を提供します。適切なタイミングでそれを展開すれば、各ラップで重要なコンマ 1 秒を獲得できます。",
+      "ko": "2022년 출시된 992세대 포르쉐 911 GT3 RS는 지금까지 제작된 911 중 가장 극단적인 도로 주행이 가능한 모델이다. 4.0L 자연 흡기 플랫 6 엔진은 518마력을 생산하고 최대 8,800rpm의 회전수를 제공하며 즉각적인 반응을 위한 개별 스로틀 바디를 갖추고 있습니다. 가장 큰 특징은 리어 윙입니다. 백조 모양으로 장착되고 유압식으로 조절 가능한 DRS 장치는 Porsche의 911 GT3 R 경주용 자동차에서 직접 들어올려집니다. 프론트 서스펜션은 911 RSR 르망 우승자에게서 빌린 더블 위시본(생산 911 최초로)을 사용합니다. 포르쉐는 시속 285km에서 860kg의 다운포스를 발휘하며, 차량 무게는 1,450kg에 불과합니다. FH6에서 GT3 RS는 S1 서킷 레이싱 벤치마크입니다. 스티어링 느낌은 너무 세밀해서 정점에 있는 자갈을 셀 수 있을 만큼 세밀하며, DRS 시스템은 긴 직선에서 전략적인 요소를 제공합니다. 적절한 순간에 배치하면 모든 랩에서 결정적인 10분의 1을 얻을 수 있습니다.",
+      "de": "Der Porsche 911 GT3 RS der Generation 992, der 2022 auf den Markt kam, ist der extremste straßenzugelassene 911, der jemals gebaut wurde. Sein 4,0-Liter-Boxermotor mit Saugmotor leistet 518 PS und dreht auf 8.800 U/min – mit einzelnen Drosselklappen für sofortiges Ansprechen. Das prägende Merkmal ist der Heckflügel: eine auf einem Schwanenhals montierte, hydraulisch verstellbare DRS-Einheit, die direkt vom Porsche-Rennwagen 911 GT3 R übernommen wurde. Die Vorderradaufhängung verwendet Doppelquerlenker – eine Premiere für einen Serien-911 –, die vom 911 RSR Le Mans-Sieger übernommen wurden. Porsche gibt bei 285 km/h einen Abtrieb von 860 kg an, das Auto wiegt lediglich 1.450 kg. Im FH6 ist der GT3 RS der Maßstab für den S1-Rundstreckenrennsport. Das Lenkgefühl ist so detailliert, dass Sie die Kieselsteine ​​am Scheitelpunkt zählen können, und das DRS-System gibt Ihnen auf langen Geraden ein strategisches Element – ​​setzen Sie es im richtigen Moment ein und Sie gewinnen in jeder Runde entscheidende Zehntel.",
+      "es": "El Porsche 911 GT3 RS de la generación 992, lanzado en 2022, es el 911 homologado para carretera más extremo jamás construido. Su motor de seis cilindros y aspiración natural de 4.0 L produce 518 hp y acelera a 8,800 rpm, con cuerpos de acelerador individuales para una respuesta instantánea. La característica definitoria es el alerón trasero: una unidad DRS ajustable hidráulicamente y montada en forma de cuello de cisne, levantada directamente del auto de carreras 911 GT3 R de Porsche. La suspensión delantera utiliza dobles horquillas, una novedad en un 911 de producción, tomadas del 911 RSR ganador de Le Mans. Porsche afirma tener una carga aerodinámica de 860 kg a 285 km/h y el coche pesa sólo 1.450 kg. En FH6, el GT3 RS es el referente de carreras en circuito S1. La sensación de la dirección es tan detallada que puedes contar los guijarros en el vértice, y el sistema DRS te brinda un elemento estratégico en rectas largas: utilízalo en el momento adecuado y obtendrás décimas cruciales en cada vuelta.",
+      "fr": "La Porsche 911 GT3 RS de génération 992, lancée en 2022, est la 911 la plus extrême homologuée pour la route jamais construite. Son six cylindres à plat atmosphérique de 4,0 L produit 518 ch et tourne à 8 800 tr/min – avec des corps de papillon individuels pour une réponse instantanée. La caractéristique déterminante est l'aileron arrière : une unité DRS montée en col de cygne et réglable hydrauliquement, directement issue de la voiture de course 911 GT3 R de Porsche. La suspension avant utilise des doubles triangulations — une première pour une 911 de série — empruntées à la 911 RSR gagnante du Mans. Porsche revendique 860 kg d'appui à 285 km/h et la voiture ne pèse que 1 450 kg. En FH6, la GT3 RS est la référence des courses sur circuit S1. La sensation de direction est si détaillée que vous pouvez compter les cailloux sur le sommet, et le système DRS vous offre un élément stratégique sur les longues lignes droites : déployez-le au bon moment et vous gagnerez des dixièmes cruciaux à chaque tour.",
+      "pt": "O Porsche 911 GT3 RS da geração 992, lançado em 2022, é o 911 mais extremo legalizado para estradas já construído. Seu motor de seis cilindros 4.0L naturalmente aspirado produz 518 cv e gira até 8.800 rpm – com aceleradores individuais para resposta instantânea. A característica definidora é a asa traseira: uma unidade DRS montada em pescoço de cisne e hidraulicamente ajustável, retirada diretamente do carro de corrida 911 GT3 R da Porsche. A suspensão dianteira utiliza braços duplos – uma novidade num 911 de produção – emprestados do vencedor do 911 RSR Le Mans. A Porsche afirma ter 860 kg de downforce a 285 km/h, e o carro pesa apenas 1.450 kg. No FH6, o GT3 RS é a referência em corridas de circuito S1. A sensação de direção é tão detalhada que você pode contar as pedras no ápice, e o sistema DRS oferece um elemento estratégico em longas retas – use-o no momento certo e você ganhará décimos cruciais em cada volta."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "The Porsche 911 GT3 RS rewards preparation above all else. You can't improvise a fast lap in this car the way you can in an AWD competitor. Each corner demands a plan: where you'll brake, where you'll turn in, when you'll get back to power. Execute that plan cleanly and the lap time comes. Deviate by even a few meters on the braking point and you're either wide and slow or sideways and slower. FH6's rewind feature is your coach here — nail a corner, rewind to the entry, and try it five different ways to find what the chassis wants. Once muscle memory takes over, the car becomes an instrument for carving lap times rather than an opponent you're wrestling.",
+      "zh": "保时捷 911 GT3 RS 奖励准备工作高于一切。你无法像在全轮驱动竞争对手中那样，在这辆车上即兴跑出快圈。每个弯道都需要一个计划：在哪里刹车、在哪里转弯、何时恢复动力。干净利落地执行该计划，单圈时间就会到来。在制动点上即使偏离几米，你要么车宽且速度慢，要么侧向且速度慢。 FH6 的倒带功能是您的教练 - 钉住一个角落，倒带到入口，并尝试五种不同的方式来找到底盘想要的东西。一旦肌肉记忆占据主导地位，汽车就成为了赢得单圈时间的工具，而不是你正在摔跤的对手。",
+      "ja": "ポルシェ 911 GT3 RS は、何よりも準備を大切にします。この車では、AWD の競合他社のように即興で速いラップを刻むことはできません。各コーナーでは、どこでブレーキをかけるか、どこでターンインするか、いつパワーを取り戻すかなどの計画が必要です。その計画をきれいに実行すれば、ラップタイムが生まれます。ブレーキングポイントで数メートルでも逸れると、幅が広くて遅いか、横に寄って遅くなるかのどちらかです。 FH6 の巻き戻し機能は、ここでのコーチです。コーナーを曲がり、エントリーまで巻き戻し、シャーシが求めるものを見つけるために 5 つの異なる方法を試してください。筋肉の記憶が引き継がれると、車は格闘する相手ではなく、ラップタイムを刻むための道具になります。",
+      "ko": "포르쉐 911 GT3 RS는 무엇보다도 준비에 대한 보상을 제공합니다. AWD 경쟁사에서 할 수 있는 방식으로 이 차에서는 즉흥적으로 빠른 랩을 할 수 없습니다. 코너마다 계획이 필요합니다. 브레이크를 밟을 곳, 방향을 바꿀 곳, 다시 힘을 얻을 때. 그 계획을 깔끔하게 실행하면 랩타임이 온다. 제동 지점에서 몇 미터만 벗어나도 폭이 넓고 느리거나 옆으로 느려집니다. FH6의 되감기 기능은 여기에서 여러분의 코치입니다. 코너를 통과하고, 입구로 되감고, 섀시가 원하는 것을 찾기 위한 5가지 다른 방법을 시도해보세요. 일단 근육 기억이 장악되면 자동차는 당신이 씨름하는 상대가 아니라 랩 타임을 기록하는 도구가 됩니다.",
+      "de": "Der Porsche 911 GT3 RS belohnt vor allem die Vorbereitung. In diesem Auto kann man eine schnelle Runde nicht so improvisieren wie in einem AWD-Konkurrenten. Jede Kurve erfordert einen Plan: wo Sie bremsen, wo Sie einlenken und wann Sie wieder an die Macht kommen. Führen Sie diesen Plan sauber aus und die Rundenzeit kommt. Wenn Sie am Bremspunkt nur um ein paar Meter abweichen, sind Sie entweder breit und langsam oder seitwärts und langsamer. Die Rückspulfunktion des FH6 ist hier Ihr Coach: Finden Sie eine Kurve, spulen Sie zum Eingang zurück und probieren Sie fünf verschiedene Möglichkeiten aus, um herauszufinden, was das Chassis will. Sobald das Muskelgedächtnis die Oberhand gewinnt, wird das Auto zu einem Instrument zum Erzielen von Rundenzeiten und nicht mehr zu einem Gegner, mit dem man ringt.",
+      "es": "El Porsche 911 GT3 RS premia por encima de todo la preparación. No puedes improvisar una vuelta rápida en este auto de la misma manera que lo haces en un competidor AWD. Cada curva exige un plan: dónde frenarás, dónde girarás, cuándo volverás a la potencia. Ejecute ese plan limpiamente y llegará el tiempo de vuelta. Si te desvías aunque sea unos pocos metros en el punto de frenado, te irás ancho y lento o de lado y más lento. La función de rebobinado del FH6 es tu entrenador aquí: clava una esquina, rebobina hasta la entrada y pruébalo de cinco maneras diferentes para encontrar lo que quiere el chasis. Una vez que la memoria muscular toma el control, el auto se convierte en un instrumento para marcar tiempos de vuelta en lugar de un oponente con el que estás luchando.",
+      "fr": "La Porsche 911 GT3 RS récompense avant tout la préparation. Vous ne pouvez pas improviser un tour rapide dans cette voiture comme vous le pouvez dans une concurrente à traction intégrale. Chaque virage exige un plan : où vous freinerez, où vous tournerez, quand vous reviendrez au pouvoir. Exécutez ce plan proprement et le temps au tour arrive. Déviez même de quelques mètres au point de freinage et vous êtes soit large et lent, soit latéralement et plus lent. La fonction de rembobinage du FH6 est votre coach ici : fixez un virage, revenez en arrière jusqu'à l'entrée et essayez cinq manières différentes pour trouver ce que veut le châssis. Une fois que la mémoire musculaire prend le dessus, la voiture devient un instrument pour réaliser des temps au tour plutôt qu'un adversaire contre lequel vous luttez.",
+      "pt": "O Porsche 911 GT3 RS recompensa a preparação acima de tudo. Você não pode improvisar uma volta rápida neste carro da mesma forma que em um concorrente AWD. Cada curva exige um plano: onde você vai frear, onde vai virar, quando vai voltar à potência. Execute esse plano de forma limpa e o tempo da volta chegará. Desvie-se mesmo alguns metros no ponto de frenagem e você estará largo e lento ou lateralmente e mais lento. O recurso de retrocesso do FH6 é o seu treinador aqui - acerte uma curva, retroceda até a entrada e experimente cinco maneiras diferentes de encontrar o que o chassi deseja. Uma vez que a memória muscular assume o controle, o carro se torna um instrumento para registrar tempos de volta, em vez de um oponente contra o qual você está lutando."
+    },
+    {
+      "en": "No one buys a Porsche 911 GT3 RS for dirt racing. But FH6's Cross Country series will put you on mixed surfaces whether you like it or not. When the pavement ends, drive it like a rally car: brake early on the loose stuff, turn in with a Scandinavian flick, and use the throttle to rotate. The rear will slide more than you expect on gravel — that's good, use it. As soon as you're back on asphalt, the grip returns instantly. Don't let the transition catch you out. Many crashes happen not in the dirt but in the first corner after it, when the driver forgets the car has rear grip again and under-drives the corner.",
+      "zh": "没有人会为了泥土赛车而购买保时捷 911 GT3 RS。但无论您喜欢与否，FH6 的越野系列都会让您体验混合路面。当人行道结束时，像拉力赛车一样驾驶它：在松散的东西上尽早刹车，以斯堪的纳维亚式的轻弹转向，然后使用油门旋转。后部在碎石路上的滑动会比你想象的要大——这很好，用它吧。一旦您回到沥青路面，抓地力就会立即恢复。不要让转变让你陷入困境。许多碰撞事故不是发生在泥土中，而是发生在之后的第一个弯道中，当时驾驶员忘记了汽车再次具有后抓地力并在弯道中驱动不足。",
+      "ja": "ダートレースのためにポルシェ 911 GT3 RS を買う人はいません。しかし、FH6 の Cross Country シリーズでは、好むと好まざるにかかわらず、さまざまな路面を走ることになります。舗装路が終わったら、ラリーカーのように運転してください。緩んでいる路面で早めにブレーキをかけ、スカンジナビアンフリックでターンインし、スロットルを使って回転します。グラベルの上ではリアが予想以上に滑ります。それは良いことです。使ってください。アスファルトに戻るとすぐにグリップが戻ります。移行に巻き込まれないようにしてください。クラッシュの多くはダートではなく、ダートの後の最初のコーナーで起こり、ドライバーが車が再びリアグリップを持つことを忘れてコーナーをアンダードライブしてしまいます。",
+      "ko": "더트 레이싱을 위해 포르쉐 911 GT3 RS를 구매하는 사람은 없습니다. 그러나 FH6의 Cross Country 시리즈는 당신이 원하든 원하지 않든 혼합된 표면에 당신을 데려갈 것입니다. 포장도로가 끝나면 랠리카처럼 운전하세요. 느슨한 도로에서는 일찍 브레이크를 밟고, 스칸디나비아식 방향으로 회전하고, 스로틀을 사용하여 회전하세요. 후면은 자갈길에서 예상보다 더 많이 미끄러집니다. 좋습니다. 사용하세요. 아스팔트로 돌아오자마자 그립이 즉시 돌아옵니다. 전환이 당신을 붙잡도록 두지 마십시오. 많은 충돌 사고는 흙길에서 발생하는 것이 아니라 그 후 첫 번째 코너에서 발생합니다. 운전자가 차량에 다시 후방 그립이 있다는 사실을 잊어버리고 코너를 덜 주행하는 경우입니다.",
+      "de": "Niemand kauft einen Porsche 911 GT3 RS für Dirt-Rennen. Aber die Cross Country-Serie des FH6 bringt Sie auf gemischte Untergründe, ob Sie wollen oder nicht. Wenn der Asphalt zu Ende ist, fahren Sie ihn wie ein Rallyeauto: Bremsen Sie früh auf losem Untergrund, lenken Sie mit einem skandinavischen Schwung ein und betätigen Sie den Gashebel, um zu drehen. Das Heck rutscht auf Schotter mehr als erwartet – das ist gut, nutzen Sie es. Sobald Sie wieder auf Asphalt sind, ist der Grip sofort wiederhergestellt. Lassen Sie sich von der Umstellung nicht überraschen. Viele Unfälle ereignen sich nicht im Dreck, sondern in der ersten Kurve danach, wenn der Fahrer vergisst, dass das Auto wieder Bodenhaftung hat, und die Kurve langsamer fährt.",
+      "es": "Nadie compra un Porsche 911 GT3 RS para carreras de tierra. Pero la serie Cross Country del FH6 te pondrá en superficies mixtas, te guste o no. Cuando termine el pavimento, condúcelo como un coche de rally: frena temprano cuando haya material suelto, gira con un movimiento escandinavo y usa el acelerador para girar. La parte trasera se deslizará más de lo esperado sobre grava; eso es bueno, úsala. En cuanto vuelves al asfalto, el agarre vuelve instantáneamente. No dejes que la transición te pille. Muchos choques no ocurren en la tierra sino en la primera curva posterior, cuando el conductor olvida que el auto tiene agarre trasero nuevamente y toma la curva a baja velocidad.",
+      "fr": "Personne n’achète une Porsche 911 GT3 RS pour des courses sur terre. Mais la série Cross Country du FH6 vous mettra sur des surfaces mixtes, que cela vous plaise ou non. Lorsque le trottoir se termine, conduisez-le comme une voiture de rallye : freinez tôt sur les objets meubles, tournez avec un coup scandinave et utilisez l'accélérateur pour tourner. L’arrière glissera plus que prévu sur le gravier – c’est bien, utilisez-le. Dès votre retour sur l'asphalte, l'adhérence revient instantanément. Ne laissez pas la transition vous surprendre. De nombreux accidents ne se produisent pas dans la terre mais dans le premier virage qui suit, lorsque le conducteur oublie que la voiture a à nouveau de l'adhérence arrière et sous-pilote le virage.",
+      "pt": "Ninguém compra um Porsche 911 GT3 RS para corridas de terra. Mas a série Cross Country do FH6 irá colocá-lo em superfícies mistas, quer você goste ou não. Quando a calçada terminar, dirija-o como um carro de rali: freie cedo nas coisas soltas, vire com um movimento escandinavo e use o acelerador para girar. A traseira deslizará mais do que você espera em cascalho – isso é bom, use-o. Assim que você volta ao asfalto, a aderência retorna instantaneamente. Não deixe a transição te surpreender. Muitas batidas acontecem não na terra, mas na primeira curva depois dela, quando o piloto esquece que o carro tem aderência traseira novamente e faz a curva de forma insuficiente."
+    },
+    {
+      "en": "Launching the Porsche 911 GT3 RS is a negotiation, not a command. Too many revs and the tires vaporize. Too few and you bog. The technique: hold revs at 3,000-3,500 rpm (varies by surface), feed the clutch progressively on green, and wait a full beat before flooring it. You'll lose the first 20 meters to the AWD cars every time. By the 100-meter mark, you'll be reeling them in. The Porsche 911 GT3 RS makes its time from 100-250 km/h, not 0-100. Build your drag tune's gearing to exploit that mid-range pull rather than chasing a launch number you'll never hit.",
+      "zh": "推出保时捷 911 GT3 RS 是一次谈判，而不是命令。转速过高，轮胎会蒸发。太少了你就会陷入困境。技术：将转速保持在 3,000-3,500 rpm（因路面而异），在果岭上逐渐踩下离合器，等待完整节拍后再踩踏。每次您都会在前 20 米内落后于 AWD 车辆。到了 100 米时，您就会将它们卷入其中。保时捷 911 GT3 RS 的时速范围是 100-250 公里/小时，而不是 0-100 公里/小时。构建你的阻力曲调的传动装置以利用中档拉力，而不是追逐你永远不会达到的发射数字。",
+      "ja": "ポルシェ 911 GT3 RS の発売は命令ではなく交渉です。回転数が多すぎるとタイヤが蒸発します。少なすぎると泥沼になってしまいます。テクニック: 回転数を 3,000 ～ 3,500 rpm (路面によって異なります) に保ち、グリーンで徐々にクラッチを動かし、床に着くまで 1 ビート待ちます。最初の20メートルは毎回AWD車に負けてしまいます。 100 メートルのマークまでに、あなたは彼らを巻き込むでしょう。ポルシェ 911 GT3 RS は、0 ～ 100 km/h ではなく、100 ～ 250 km/h の範囲でタイムを出します。決してヒットしない発射数を追いかけるのではなく、ミッドレンジのプルを活用するようにドラッグチューンのギアを構築してください。",
+      "ko": "포르쉐 911 GT3 RS의 출시는 명령이 아닌 협상이다. 회전수가 너무 많으면 타이어가 증발합니다. 너무 적으면 늪지입니다. 기술: 회전수를 3,000~3,500rpm(표면에 따라 다름)으로 유지하고 클러치를 녹색으로 점진적으로 공급한 다음 바닥에 닿기 전에 최대 비트를 기다립니다. AWD 자동차는 매번 처음 20미터를 잃게 됩니다. 100미터 지점에 이르면 질주하게 될 것입니다. Porsche 911 GT3 RS는 0-100km/h가 아닌 100-250km/h에서 시간을 보냅니다. 결코 도달하지 못할 발사 번호를 쫓기보다는 중간 범위 당김을 활용하기 위해 드래그 곡의 기어링을 구축하십시오.",
+      "de": "Die Markteinführung des Porsche 911 GT3 RS ist eine Verhandlung, kein Befehl. Bei zu hoher Drehzahl verdunsten die Reifen. Zu wenig, und man versinkt. Die Technik: Halten Sie die Drehzahl bei 3.000–3.500 U/min (variiert je nach Untergrund), betätigen Sie die Kupplung schrittweise auf Grün und warten Sie einen vollen Takt, bevor Sie durchtreten. Die ersten 20 Meter verlieren Sie jedes Mal an die Allradfahrzeuge. Bei der 100-Meter-Marke werden Sie sie eingeholt haben. Der Porsche 911 GT3 RS beschleunigt von 100 auf 250 km/h, nicht von 0 auf 100. Bauen Sie das Getriebe Ihres Drag-Tunes so auf, dass es die Anziehungskraft im mittleren Bereich ausnutzt, anstatt einer Startnummer nachzujagen, die Sie nie erreichen werden.",
+      "es": "Lanzar el Porsche 911 GT3 RS es una negociación, no una orden. Demasiadas revoluciones y los neumáticos se vaporizan. Muy pocos y te atascas. La técnica: mantener las revoluciones a 3000-3500 rpm (varía según la superficie), alimentar el embrague progresivamente en verde y esperar un latido completo antes de pisarlo. Siempre perderás los primeros 20 metros ante los coches AWD. Cuando llegues a los 100 metros, ya los estarás recuperando. El Porsche 911 GT3 RS hace su tiempo de 100 a 250 km/h, no de 0 a 100. Desarrolla el engranaje de tu melodía de arrastre para explotar ese tirón de rango medio en lugar de perseguir un número de lanzamiento que nunca alcanzarás.",
+      "fr": "Le lancement de la Porsche 911 GT3 RS est une négociation, pas une commande. Trop de régimes et les pneus se vaporisent. Trop peu et vous vous enlisez. La technique : maintenir le régime à 3 000-3 500 tr/min (varie selon la surface), alimenter progressivement l'embrayage sur le vert et attendre un battement complet avant de le mettre au sol. Vous perdrez à chaque fois les 20 premiers mètres au profit des voitures à traction intégrale. Au bout de 100 mètres, vous les rattraperez. La Porsche 911 GT3 RS réalise son chrono de 100 à 250 km/h, et non de 0 à 100. Construisez l'équipement de votre drag tune pour exploiter cette traction à mi-portée plutôt que de courir après un numéro de lancement que vous n'atteindrez jamais.",
+      "pt": "O lançamento do Porsche 911 GT3 RS é uma negociação, não uma ordem. Muitas rotações e os pneus vaporizam. Muito poucos e você fica atolado. A técnica: manter as rotações entre 3.000 e 3.500 rpm (varia de acordo com a superfície), alimentar a embreagem progressivamente no verde e esperar uma batida completa antes de acelerá-la. Você sempre perderá os primeiros 20 metros para os carros AWD. Na marca dos 100 metros, você os estará puxando. O Porsche 911 GT3 RS faz o seu tempo de 100-250 km/h, não de 0-100. Construa a engrenagem da sua música de arrasto para explorar aquela atração intermediária em vez de perseguir um número de lançamento que você nunca alcançará."
+    },
+    {
+      "en": "Handling rates at 9.5/10 for good reason. Turn-in is immediate without being darty, and mid-corner grip holds long after you think the tires should have given up.",
+      "zh": "9.5/10 的处理率是有充分理由的。入弯很快，不会急躁，在您认为轮胎应该放弃的情况下，弯道中的抓地力仍能保持很长时间。",
+      "ja": "処理率が 9.5/10 であるのには十分な理由があります。ターンインはダーティになることなく即座に行われ、タイヤが諦めたはずだと思った後もコーナー半ばのグリップは長く維持されます。",
+      "ko": "정당한 이유로 9.5/10의 요금을 처리합니다. 코너링은 무리하지 않고 즉각적이며, 타이어가 포기했어야 한다고 생각한 후에도 코너 중앙 그립이 오랫동안 유지됩니다.",
+      "de": "Die Bearbeitungsraten liegen aus gutem Grund bei 9,5/10. Das Einlenken erfolgt sofort, ohne ruckartig zu sein, und der Grip in der Kurvenmitte bleibt erhalten, lange nachdem man denkt, die Reifen hätten aufgeben sollen.",
+      "es": "Tarifas de manejo de 9,5/10 por una buena razón. El giro es inmediato sin ser rápido y el agarre en la mitad de la curva se mantiene mucho después de que crees que los neumáticos deberían haberse rendido.",
+      "fr": "Des taux de traitement à 9,5/10 pour cause. Le virage est immédiat sans être dardant, et l'adhérence à mi-virage dure longtemps après que vous pensiez que les pneus auraient dû abandonner.",
+      "pt": "Taxas de manuseio de 9,5/10 por um bom motivo. A entrada de curva é imediata, sem ser arriscada, e a aderência no meio da curva se mantém muito depois de você achar que os pneus deveriam ter desistido."
+    },
+    {
+      "en": "The brakes are a highlight — consistent, powerful, and fade-resistant even in extended 10+ lap races.",
+      "zh": "刹车是一大亮点——即使在 10 圈以上的比赛中，也能保持一致、强大且防褪色。",
+      "ja": "ブレーキはハイライトであり、10 周以上の長時間レースでも安定して強力でフェード耐性があります。",
+      "ko": "브레이크는 10회 이상의 랩 레이스에서도 일관되고 강력하며 퇴색 방지 기능이 특징입니다.",
+      "de": "Ein Highlight sind die Bremsen – gleichmäßig, kraftvoll und lichtbeständig, selbst bei längeren Rennen über 10 Runden.",
+      "es": "Los frenos son lo más destacado: consistentes, potentes y resistentes al desgaste incluso en carreras prolongadas de más de 10 vueltas.",
+      "fr": "Les freins sont un point fort : constants, puissants et résistants à l'évanouissement, même lors de courses prolongées de plus de 10 tours.",
+      "pt": "Os freios são um destaque – consistentes, potentes e resistentes ao desbotamento, mesmo em corridas prolongadas com mais de 10 voltas."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "For about 279,000 CR you can turn the Porsche 911 GT3 RS from a stock S1 car into a class leader. The key is spending in the right order. Tires. Weight. Suspension. Then power. Prioritize: Race slicks, max weight reduction, race ARBs, aero (splitter + wing), ECU remap. Budget around 279,000 CR for this baseline.",
+      "zh": "只需花费约 279,000 CR，您就可以将保时捷 911 GT3 RS 从一辆普通 S1 赛车变成同级领先者。关键是以正确的顺序支出。轮胎。重量。暂停。然后通电。优先考虑：竞赛光头胎、最大减重、竞赛 ARB、空气动力学（分流器 + 机翼）、ECU 重新映射。此基线的预算约为 279,000 CR。",
+      "ja": "約 279,000 CR で、ポルシェ 911 GT3 RS を標準の S1 車からクラス リーダーに変えることができます。重要なのは、正しい順序で支出することです。タイヤ。重さ。サスペンション。それから電源。優先順位: レース用スリックタイヤ、最大軽量化、レース用 ARB、エアロ (スプリッター + ウィング)、ECU のリマップ。このベースラインの予算は約 279,000 CR です。",
+      "ko": "약 279,000 CR의 경우 기본 S1 차량에서 포르쉐 911 GT3 RS를 클래스 리더로 바꿀 수 있습니다. 중요한 것은 올바른 순서로 지출하는 것입니다. 타이어. 무게. 보류. 그럼 힘. 우선순위: 레이스 슬릭, 최대 중량 감소, 레이스 ARB, 에어로(스플리터 + 윙), ECU 재맵핑. 이 기준에 대한 예산은 약 279,000 CR입니다.",
+      "de": "Für etwa 279.000 CR können Sie den Porsche 911 GT3 RS von einem serienmäßigen S1-Wagen in einen Klassenprimus verwandeln. Der Schlüssel liegt darin, in der richtigen Reihenfolge auszugeben. Reifen. Gewicht. Suspension. Dann Macht. Priorisieren: Rennslicks, maximale Gewichtsreduzierung, Renn-ARBs, Aero (Splitter + Wing), ECU-Neuzuordnung. Planen Sie für diese Basislinie etwa 279.000 CR ein.",
+      "es": "Por unos 279.000 CR puedes convertir el Porsche 911 GT3 RS de un S1 de serie en un líder de su clase. La clave es gastar en el orden correcto. Llantas. Peso. Suspensión. Luego poder. Priorizar: neumáticos lisos de carrera, reducción de peso máximo, ARB de carrera, aero (splitter + ala), reasignación de ECU. Presupuesta alrededor de 279.000 CR para esta línea de base.",
+      "fr": "Pour environ 279 000 CR, vous pouvez transformer la Porsche 911 GT3 RS d'une voiture S1 de série en une leader de sa catégorie. La clé est de dépenser dans le bon ordre. Pneus. Poids. Suspension. Puis le pouvoir. Prioriser : slicks de course, réduction de poids maximale, ARB de course, aéro (séparateur + aile), remappage de l'ECU. Prévoyez environ 279 000 CR pour cette référence.",
+      "pt": "Por cerca de 279.000 CR você pode transformar o Porsche 911 GT3 RS de um carro S1 padrão em um líder de classe. A chave é gastar na ordem certa. Pneus. Peso. Suspensão. Então poder. Priorizar: slicks de corrida, redução máxima de peso, ARBs de corrida, aero (divisor + asa), remapeamento de ECU. Orçamente cerca de 279.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Budget 100k CR build —</strong> Race tires (35k), race suspension (28k), weight reduction stage 2 (22k), and a used sport turbo from the auction house (15k). Skip the aero initially — the PI jump isn't worth it until you've sorted the mechanical grip. This setup gets you 85% of the way to a full build for about half the cost. Add aero and engine internals later when credits permit.",
+      "zh": "<strong>预算 100k CR 构建 -</strong> 竞赛轮胎 (35k)、竞赛悬架 (28k)、减重阶段 2 (22k) 以及来自拍卖行的二手运动涡轮增压器 (15k)。最初跳过空气动力学——在你对机械握把进行排序之前，PI跳跃是不值得的。此设置可让您以大约一半的成本完成 85% 的完整构建。稍后在积分允许的情况下添加航空和发动机内部结构。",
+      "ja": "<strong>予算 100,000 CR ビルド —</strong> レース タイヤ (35,000)、レース用サスペンション (28,000)、軽量化ステージ 2 (22,000)、オークション ハウスの中古スポーツ ターボ (15,000)。最初はエアロをスキップしてください。メカニカルグリップを調整するまでは、PI ジャンプには価値がありません。このセットアップにより、約半分のコストで完全なビルドの 85% を達成できます。クレジットが許せば後でエアロとエンジン内部を追加します。",
+      "ko": "<strong>예산 100,000 CR 빌드 —</strong> 경주용 타이어(35,000), 경주 서스펜션(28,000), 경량화 2단계(22,000) 및 경매장의 중고 스포츠 터보(15,000). 처음에는 에어로를 건너뛰십시오. PI 점프는 기계식 그립을 분류하기 전까지는 가치가 없습니다. 이 설정을 사용하면 약 절반의 비용으로 전체 빌드의 85%를 얻을 수 있습니다. 나중에 크레딧이 허용되면 에어로 및 엔진 내부를 추가하세요.",
+      "de": "<strong>Budget 100.000 CR-Bau –</strong> Rennreifen (35.000), Rennfederung (28.000), Gewichtsreduzierung Stufe 2 (22.000) und ein gebrauchter Sportturbo aus dem Auktionshaus (15.000). Überspringen Sie zunächst die Aerodynamik – der PI-Sprung lohnt sich erst, wenn Sie den mechanischen Griff geklärt haben. Mit diesem Setup erreichen Sie zu 85 % einen vollständigen Aufbau für etwa die Hälfte der Kosten. Fügen Sie später Aero- und Motoreinbauten hinzu, wenn die Kreditwürdigkeit dies zulässt.",
+      "es": "<strong>Construcción CR económica de 100 k:</strong> neumáticos de carrera (35 k), suspensión de carrera (28 k), etapa 2 de reducción de peso (22 k) y un turbo deportivo usado de la casa de subastas (15 k). Salta el aero inicialmente: el salto PI no vale la pena hasta que hayas solucionado el agarre mecánico. Esta configuración le permite recorrer el 85% del camino hacia una construcción completa por aproximadamente la mitad del costo. Agregue elementos internos aerodinámicos y del motor más adelante, cuando los créditos lo permitan.",
+      "fr": "<strong>Construction CR à petit budget de 100 000 —</strong> Pneus de course (35 000), suspension de course (28 000), étape de réduction de poids 2 (22 000) et un turbo sport d'occasion de la maison de vente aux enchères (15 000). Évitez l'aérodynamisme au départ - le saut PI n'en vaut pas la peine tant que vous n'avez pas réglé l'adhérence mécanique. Cette configuration vous permet d'atteindre 85 % du chemin vers une construction complète pour environ la moitié du coût. Ajoutez des éléments internes de l'aéro et du moteur plus tard lorsque les crédits le permettent.",
+      "pt": "<strong>Busca de construção CR de 100k —</strong> Pneus de corrida (35k), suspensão de corrida (28k), estágio 2 de redução de peso (22k) e um turbo esportivo usado da casa de leilões (15k). Ignore o aero inicialmente – o salto PI não vale a pena até que você resolva a aderência mecânica. Essa configuração permite que você complete 85% do caminho para uma construção completa por cerca de metade do custo. Adicione componentes internos aerodinâmicos e do motor mais tarde, quando os créditos permitirem."
+    },
+    {
+      "en": "Vintage racer: period-correct mods only — no engine swap, no modern aero, just suspension, tires, and light tuning. Creates a uniquely authentic driving experience that modern builds can't replicate.",
+      "zh": "老式赛车：仅限时代正确的改装 - 没有引擎更换，没有现代空气动力学，只有悬架、轮胎和灯光调整。创造现代建筑无法复制的独特、真实的驾驶体验。",
+      "ja": "ビンテージ レーサー: 当時のままの改造のみ。エンジン スワップや最新のエアロはなく、サスペンション、タイヤ、軽いチューニングのみです。現代のビルドでは再現できない、独自の本物の運転体験を生み出します。",
+      "ko": "빈티지 레이서: 기간에 맞는 모드만 사용 가능 - 엔진 교체 없음, 최신 에어로 없음, 서스펜션, 타이어 및 가벼운 튜닝만 가능합니다. 현대식 빌드에서는 재현할 수 없는 고유하고 실제적인 운전 경험을 만들어냅니다.",
+      "de": "Oldtimer-Renner: Nur zeitgemäße Mods – kein Motortausch, keine moderne Aerodynamik, nur Federung, Reifen und leichtes Tuning. Erzeugt ein einzigartig authentisches Fahrerlebnis, das moderne Konstruktionen nicht reproduzieren können.",
+      "es": "Corredor vintage: solo modificaciones de época correcta: sin cambio de motor, sin aerodinámica moderna, solo suspensión, neumáticos y ajustes ligeros. Crea una experiencia de conducción única y auténtica que las versiones modernas no pueden replicar.",
+      "fr": "Voiture de course vintage : mods d'époque uniquement – pas d'échange de moteur, pas d'aérodynamique moderne, juste une suspension, des pneus et un réglage de l'éclairage. Crée une expérience de conduite authentique et unique que les constructions modernes ne peuvent pas reproduire.",
+      "pt": "Piloto vintage: apenas mods com período correto – sem troca de motor, sem aerodinâmica moderna, apenas suspensão, pneus e ajustes de luz. Cria uma experiência de condução única e autêntica que as construções modernas não conseguem replicar."
+    },
+    {
+      "en": "Engine swap options are limited but the Racing I6T (inline-six turbo) is the dark horse. Similar weight to stock, smoother power delivery, and an exhaust note that suits the car's character better than the V8. A fully maxed Porsche 911 GT3 RS — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "发动机更换选项有限，但 Racing I6T（直列六缸涡轮增压）是黑马。重量与原车相似，动力传输更平稳，排气声浪比 V8 更适合汽车的特性。一辆满载的保时捷 911 GT3 RS——每次升级，没有预算限制——大约可以卖 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "エンジン交換のオプションは限られていますが、Racing I6T (直列6気筒ターボ) がダークホースです。純正と同様の重量、よりスムーズなパワー供給、そしてV8よりも車のキャラクターに合ったエキゾーストノート。フルマックスのポルシェ 911 GT3 RS は、すべてのアップグレード、予算制限なしで、スワップの選択とオークションハウスの運次第で、およそ 280,000 ～ 450,000 CR になります。",
+      "ko": "엔진 교체 옵션은 제한되어 있지만 Racing I6T(인라인 6 터보)는 다크호스입니다. 재고와 비슷한 무게, 더 부드러운 동력 전달, V8보다 자동차의 성격에 더 잘 어울리는 배기음. 예산 제한 없이 업그레이드할 때마다 완전히 최대화된 Porsche 911 GT3 RS는 교환 선택 및 경매장 운에 따라 대략 280,000-450,000 CR에 달합니다.",
+      "de": "Die Optionen für den Motorwechsel sind begrenzt, aber der Racing I6T (Reihensechszylinder-Turbo) ist das dunkle Pferd. Ähnliches Gewicht wie das Original, gleichmäßigere Leistungsentfaltung und ein Auspuffsound, der besser zum Charakter des Fahrzeugs passt als der V8. Ein voll ausgestatteter Porsche 911 GT3 RS – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Las opciones de cambio de motor son limitadas, pero el Racing I6T (turbo de seis cilindros en línea) es el caballo oscuro. Peso similar al original, entrega de potencia más suave y un sonido de escape que se adapta mejor al carácter del automóvil que el V8. Un Porsche 911 GT3 RS al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280.000 y 450.000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Les options d'échange de moteur sont limitées, mais le Racing I6T (six turbo en ligne) est le cheval noir. Un poids similaire à celui d'origine, une puissance délivrée plus douce et une sonorité d'échappement qui convient mieux au caractère de la voiture que le V8. Une Porsche 911 GT3 RS au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "As opções de troca de motor são limitadas, mas o Racing I6T (seis turbo em linha) é o azarão. Peso semelhante ao original, entrega de potência mais suave e uma nota de escapamento que se adapta melhor ao caráter do carro do que o V8. Um Porsche 911 GT3 RS totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "For the Mountain Pass downhill, run rear tire pressure 1.5 PSI lower than front. The extra rear contact patch helps on corner exit under power.",
+      "zh": "对于山口下坡，后轮胎压力比前轮胎压力低 1.5 PSI。额外的后接触面有助于在动力作用下从角落退出。",
+      "ja": "峠の下り坂では、後輪タイヤの空気圧を前輪よりも 1.5​​ PSI 低くしてください。追加のリアコンタクトパッチは、パワーのあるコーナー脱出に役立ちます。",
+      "ko": "Mountain Pass 내리막에서는 뒷 타이어 공기압을 앞 타이어보다 1.5 PSI 낮게 실행하십시오. 추가 후면 접촉 패치는 전원이 공급되는 동안 코너에서 나갈 때 도움이 됩니다.",
+      "de": "Für die Bergabfahrt am Mountain Pass sollte der Druck des Hinterreifens um 1,5 PSI niedriger sein als der des Vorderreifens. Die zusätzliche hintere Kontaktfläche hilft beim Kurvenausgang unter Strom.",
+      "es": "Para el descenso de Mountain Pass, utilice la presión de los neumáticos traseros 1,5 PSI menos que los delanteros. La zona de contacto trasera adicional ayuda a salir de las curvas con potencia.",
+      "fr": "Pour la descente du Mountain Pass, la pression des pneus arrière est inférieure de 1,5 PSI à celle des pneus avant. La zone de contact arrière supplémentaire facilite la sortie de virage sous tension.",
+      "pt": "Para descidas em Mountain Pass, coloque a pressão dos pneus traseiros 1,5 PSI abaixo da dianteira. A área de contato traseira extra ajuda na saída de curvas sob potência."
+    },
+    {
+      "en": "Turn off the racing line assist once you know the track. The suggested line is conservative — it brakes earlier and turns in later than the car's actual limit.",
+      "zh": "一旦您了解赛道，请关闭赛车线路辅助。建议的路线是保守的——它比汽车的实际极限更早刹车、更晚转弯。",
+      "ja": "コースがわかったらレーシングラインアシストをオフにしてください。提案されたラインは保守的で、車の実際の限界よりも早くブレーキをかけ、遅くターンインします。",
+      "ko": "트랙을 알게 되면 레이싱 라인 어시스트를 끄십시오. 제안된 라인은 보수적입니다. 즉, 차량의 실제 한계보다 더 일찍 브레이크를 밟고 나중에 회전합니다.",
+      "de": "Schalten Sie den Ideallinienassistenten aus, sobald Sie die Strecke kennen. Die vorgeschlagene Linie ist konservativ – das Fahrzeug bremst früher und lenkt später ein als die tatsächliche Grenze des Fahrzeugs.",
+      "es": "Desactiva la asistencia de línea de carrera una vez que conozcas la pista. La línea sugerida es conservadora: frena antes y gira más tarde que el límite real del automóvil.",
+      "fr": "Désactivez l'assistance de ligne de course une fois que vous connaissez la piste. La ligne suggérée est prudente : elle freine plus tôt et tourne plus tard que la limite réelle de la voiture.",
+      "pt": "Desligue o assistente de linha de corrida assim que conhecer a pista. A linha sugerida é conservadora – ele freia mais cedo e vira depois do limite real do carro."
+    },
+    {
+      "en": "This car has the chassis to handle more speed than the stock engine provides. Once you've mastered the stock setup, add 30-40 hp — the suspension can cope with the extra pace.",
+      "zh": "这辆车的底盘能够比普通发动机提供更高的速度。一旦您掌握了库存设置，就可以增加 30-40 马力——悬架可以应对额外的速度。",
+      "ja": "この車は、純正エンジンが提供するよりも高速に対応できるシャーシを備えています。純正セットアップをマスターしたら、30 ～ 40 馬力を追加します。サスペンションは追加のペースに対応できます。",
+      "ko": "이 자동차에는 기본 엔진이 제공하는 것보다 더 많은 속도를 처리할 수 있는 섀시가 있습니다. 기본 설정을 마스터한 후에는 30~40마력을 추가하세요. 서스펜션이 추가 속도를 감당할 수 있습니다.",
+      "de": "Dieses Auto verfügt über ein Fahrwerk, das höhere Geschwindigkeiten bewältigen kann, als der Serienmotor bietet. Sobald Sie das serienmäßige Setup beherrschen, fügen Sie 30–40 PS hinzu – die Federung kann das zusätzliche Tempo bewältigen.",
+      "es": "Este automóvil tiene el chasis para manejar más velocidad que la que proporciona el motor original. Una vez que haya dominado la configuración original, agregue entre 30 y 40 hp; la suspensión puede soportar el ritmo adicional.",
+      "fr": "Cette voiture a le châssis pour gérer plus de vitesse que celle fournie par le moteur d'origine. Une fois que vous maîtrisez la configuration d'origine, ajoutez 30 à 40 ch : la suspension peut supporter le rythme supplémentaire.",
+      "pt": "Este carro tem o chassi para lidar com mais velocidade do que o motor padrão oferece. Depois de dominar a configuração original, adicione 30-40 cv – a suspensão pode lidar com o ritmo extra."
+    },
+    {
+      "en": "On a wheel, set rotation to 540 degrees for this car. 900 is too lazy; 360 is too twitchy. 540 gives you the right balance of precision and response.",
+      "zh": "在车轮上，将此车的旋转设置为 540 度。 900太懒了； 360太骚了。 540 为您提供精度和响应之间的适当平衡。",
+      "ja": "この車のホイールでは、回転を 540 度に設定します。 900 では怠けすぎます。 360はピチピチすぎる。 540 は精度とレスポンスの適切なバランスを提供します。",
+      "ko": "바퀴에서 이 자동차의 회전을 540도로 설정합니다. 900은 너무 게으르다. 360은 너무 빡빡해요. 540은 정밀도와 반응성의 적절한 균형을 제공합니다.",
+      "de": "Stellen Sie an einem Rad die Drehung für dieses Auto auf 540 Grad ein. 900 ist zu faul; 360 ist zu nervös. 540 bietet Ihnen die richtige Balance aus Präzision und Reaktion.",
+      "es": "En una rueda, ajuste la rotación a 540 grados para este automóvil. 900 es demasiado vago; 360 es demasiado nervioso. 540 le ofrece el equilibrio adecuado entre precisión y respuesta.",
+      "fr": "Sur une roue, réglez la rotation à 540 degrés pour cette voiture. 900, c'est trop paresseux ; 360 est trop nerveux. 540 vous offre le bon équilibre entre précision et réponse.",
+      "pt": "Em uma roda, defina a rotação para 540 graus para este carro. 900 é muito preguiçoso; 360 é muito inquieto. 540 oferece o equilíbrio certo entre precisão e resposta."
+    },
+    {
+      "en": "Feed throttle like you're squeezing a trigger in a first-person shooter — one smooth, progressive pull rather than an on/off switch.",
+      "zh": "按下油门就像在第一人称射击游戏中扣动扳机一样——平稳、渐进的拉动而不是开/关开关。",
+      "ja": "一人称視点のシューティング ゲームでトリガーを握るのと同じようにスロットルを操作します。オン/オフ スイッチではなく、スムーズで段階的に 1 回引くだけです。",
+      "ko": "1인칭 슈팅 게임에서 방아쇠를 당기는 것처럼 스로틀을 피드하세요. 켜기/끄기 스위치가 아닌 부드럽고 점진적으로 당기는 것입니다.",
+      "de": "Geben Sie Gas, als würden Sie den Abzug in einem Ego-Shooter betätigen – ein sanfter, progressiver Zug statt eines Ein-/Ausschalters.",
+      "es": "Acelera como si estuvieras apretando un gatillo en un juego de disparos en primera persona: un tirón suave y progresivo en lugar de un interruptor de encendido/apagado.",
+      "fr": "Accélérez comme si vous appuyiez sur la gâchette dans un jeu de tir à la première personne : une traction douce et progressive plutôt qu'un interrupteur marche/arrêt.",
+      "pt": "Acelere como se estivesse apertando um gatilho em um jogo de tiro em primeira pessoa – um puxão suave e progressivo em vez de um botão liga/desliga."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Audi R8 V10 Plus",
+      "slug": "audi-r8-v10-plus",
+      "meta": "S1 · AWD · AWD rival, easier to drive fast"
+    },
+    {
+      "name": "Chevrolet Corvette Z06",
+      "slug": "chevrolet-corvette-z06",
+      "meta": "S1 · RWD · Mid-engine American alternative"
+    },
+    {
+      "name": "Ford GT",
+      "slug": "ford-gt",
+      "meta": "S1 · RWD · Another track-focused precision tool"
+    },
+    {
+      "name": "McLaren Senna",
+      "slug": "mclaren-senna",
+      "meta": "S2 · RWD · The ultimate track weapon, one class up"
+    }
+  ]
+}

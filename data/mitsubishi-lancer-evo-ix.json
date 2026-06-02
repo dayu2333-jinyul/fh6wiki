@@ -1,0 +1,855 @@
+{
+  "slug": "mitsubishi-lancer-evo-ix",
+  "name": {
+    "en": "Mitsubishi Lancer Evo IX",
+    "zh": "三菱 Lancer Evo IX",
+    "ja": "三菱 ランサーエボリューションIX",
+    "ko": "미쓰비시 랜서 에보 IX",
+    "de": "Mitsubishi Lancer Evo IX",
+    "es": "Mitsubishi Lancer Evo IX",
+    "fr": "Mitsubishi Lancer Evo IX",
+    "pt": "Mitsubishi Lancer Evo IX"
+  },
+  "description": {
+    "en": "286 hp and 1,410 kg make for an interesting power-to-weight ratio. This is the kind of car that makes you look for the long way home.",
+    "zh": "286 马力和 1,410 公斤的功率重量比非常有趣。这就是那种让你寻找远方回家的车。",
+    "ja": "286 馬力と 1,410 kg という興味深いパワーウェイトレシオが得られます。家までの長い道のりを探したくなるような車です。",
+    "ko": "286마력과 1,410kg의 무게 대비 출력 비율은 흥미로운 수준입니다. 집으로 가는 먼 길을 찾게 만드는 종류의 차입니다.",
+    "de": "286 PS und 1.410 kg sorgen für ein interessantes Leistungsgewicht. Dies ist die Art von Auto, bei dem Sie sich auf den langen Weg nach Hause freuen.",
+    "es": "286 CV y ​​1.410 kg conforman una interesante relación potencia-peso. Este es el tipo de coche que te hace buscar el camino más largo a casa.",
+    "fr": "286 ch et 1 410 kg offrent un rapport puissance/poids intéressant. C’est le genre de voiture qui vous fait chercher à faire un long chemin pour rentrer chez vous.",
+    "pt": "286 cv e 1.410 kg proporcionam uma relação potência-peso interessante. Esse é o tipo de carro que faz você procurar o caminho mais longo para casa."
+  },
+  "class": "A",
+  "drivetrain": "AWD",
+  "power": "286 hp",
+  "year": "2006",
+  "weight": "1,410 kg",
+  "engine": {
+    "en": "2.0L Turbocharged Inline-4 (4G63)",
+    "zh": "2.0L 涡轮增压直列四缸发动机 (4G63)",
+    "ja": "2.0L ターボチャージャー付き直列 4 (4G63)",
+    "ko": "2.0L 터보차저 인라인-4(4G63)",
+    "de": "2,0-Liter-Reihenvierzylinder mit Turbolader (4G63)",
+    "es": "4 en línea turboalimentado de 2.0 L (4G63)",
+    "fr": "4 cylindres en ligne turbocompressé de 2,0 L (4G63)",
+    "pt": "2.0L turboalimentado em linha-4 (4G63)"
+  },
+  "image": "mitsubishi-lancer-evo-ix.jpg",
+  "brand": "Mitsubishi",
+  "speed": "6.5",
+  "handling": "8.0",
+  "acceleration": "7.2",
+  "launch": "8.5",
+  "braking": "7.2",
+  "offroad": "7.0",
+  "pi": "710",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "6.5",
+      "notes": {
+        "en": "Monster on the straights, will walk most cars in its class",
+        "zh": "直道上的怪物，可以行驶同级别中的大多数汽车",
+        "ja": "ストレートではモンスター、このクラスのほとんどの車を歩き回ります",
+        "ko": "직선 도로의 괴물은 동급 차량 대부분을 걸을 것입니다",
+        "de": "Monster auf den Geraden, wird die meisten Autos seiner Klasse bewältigen",
+        "es": "Monster en las rectas, caminará con la mayoría de los coches de su clase",
+        "fr": "Monstre en ligne droite, marchera avec la plupart des voitures de sa catégorie",
+        "pt": "Monstro nas retas, vai andar com a maioria dos carros da sua classe"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "8.0",
+      "notes": {
+        "en": "A bit of understeer at the limit, but easily fixed with a sway bar tweak",
+        "zh": "极限时有点转向不足，但可以通过调整摇摆杆轻松修复",
+        "ja": "限界では少しアンダーステア​​ですが、スウェイバーの微調整で簡単に修正できます",
+        "ko": "한계점에서 약간의 언더스티어가 발생했지만 스웨이 바 조정으로 쉽게 고칠 수 있습니다",
+        "de": "Im Grenzbereich gibt es ein leichtes Untersteuern, das sich aber mit einer Änderung des Stabilisators leicht beheben lässt",
+        "es": "Un poco de subviraje al límite, pero se soluciona fácilmente con un ajuste en la barra estabilizadora",
+        "fr": "Un peu de sous-virage à la limite, mais facilement corrigé avec un ajustement de la barre stabilisatrice",
+        "pt": "Um pouco de subviragem no limite, mas facilmente corrigido com um ajuste na barra estabilizadora"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "7.2",
+      "notes": {
+        "en": "Turbo lag is minimal, boost comes on smooth and early in the rev range",
+        "zh": "涡轮迟滞极小，增压在转速范围内平稳且早期",
+        "ja": "ターボラグは最小限で、ブーストは回転域の早い段階でスムーズに立ち上がります。",
+        "ko": "터보 지연이 최소화되고 부스트가 회전수 범위 초기에 원활하게 발생합니다",
+        "de": "Die Turboverzögerung ist minimal, der Boost setzt sanft und früh im Drehzahlbereich ein",
+        "es": "El retraso del turbo es mínimo, el impulso se activa de manera suave y temprana en el rango de revoluciones",
+        "fr": "Le décalage du turbo est minime, le boost apparaît en douceur et dès le début de la plage de régime",
+        "pt": "O turbo lag é mínimo, o boost é suave e no início da faixa de rotação"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "8.5",
+      "notes": {
+        "en": "Sticky tires and good weight transfer make for consistently strong launches",
+        "zh": "粘性轮胎和良好的重量转移有助于持续强劲的发射",
+        "ja": "粘りのあるタイヤと優れた重量移動により、一貫して強力な蹴り出しが可能",
+        "ko": "끈끈한 타이어와 좋은 무게 이동 덕분에 지속적으로 강력한 발사가 가능합니다",
+        "de": "Haftende Reifen und gute Gewichtsverlagerung sorgen für konstant starke Starts",
+        "es": "Los neumáticos adherentes y la buena transferencia de peso hacen que los lanzamientos sean consistentemente fuertes.",
+        "fr": "Des pneus collants et un bon transfert de poids permettent des lancements toujours forts",
+        "pt": "Pneus pegajosos e boa transferência de peso proporcionam lançamentos consistentemente fortes"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "7.2",
+      "notes": {
+        "en": "Stops shorter than the numbers suggest. The aero package helps more than you'd think",
+        "zh": "停留时间比数字显示的要短。航空套件的帮助超出您的想象",
+        "ja": "数値が示すよりも停止時間が短くなります。エアロパッケージは思った以上に役立つ",
+        "ko": "숫자가 제안하는 것보다 짧게 정지합니다. 에어로 패키지는 당신이 생각하는 것보다 더 많은 도움이 됩니다",
+        "de": "Stoppt kürzer als die Zahlen vermuten lassen. Das Aero-Paket hilft mehr als man denkt",
+        "es": "Paradas más cortas de lo que sugieren los números. El paquete aero ayuda más de lo que piensas",
+        "fr": "Arrêts plus courts que ce que les chiffres suggèrent. Le package aéro aide plus que vous ne le pensez",
+        "pt": "Paradas mais curtas do que os números sugerem. O pacote aero ajuda mais do que você imagina"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "7.0",
+      "notes": {
+        "en": "It'll do it, but you won't enjoy it. The car won't either",
+        "zh": "它会做到这一点，但你不会享受它。车子也不会",
+        "ja": "それはできますが、楽しめません。車もそうはならない",
+        "ko": "그렇게 되겠지만, 당신은 그것을 즐기지 못할 것입니다. 차도 그렇지 않아",
+        "de": "Es wird zwar funktionieren, aber es wird Ihnen keinen Spaß machen. Das Auto auch nicht",
+        "es": "Lo hará, pero no lo disfrutarás. el auto tampoco",
+        "fr": "Cela le fera, mais vous ne l'apprécierez pas. La voiture non plus",
+        "pt": "Isso vai funcionar, mas você não vai gostar. O carro também não"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "710",
+      "notes": {
+        "en": "Respectable A class. Punches above its PI in the right hands",
+        "zh": "令人尊敬的A级。右手拳打在其 PI 之上",
+        "ja": "立派なAクラス。右手でPIを超えるパンチを放つ",
+        "ko": "존경스러운 A급. 오른손으로 PI보다 높은 펀치",
+        "de": "Respektable A-Klasse. Schläge über seinem PI in den rechten Händen",
+        "es": "Clase A respetable. Golpea por encima de su PI en las manos adecuadas.",
+        "fr": "Classe A respectable. Poinçons au-dessus de son PI dans les mains droites",
+        "pt": "Classe A respeitável. Socos acima do seu PI na mão direita"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Tire wear is surprisingly good. Can push hard for longer stints",
+      "zh": "轮胎磨损出奇地好。可以努力争取更长的任期",
+      "ja": "タイヤの磨耗は驚くほど良好です。より長いスティントでハードにプッシュできる",
+      "ko": "타이어 마모는 의외로 좋습니다. 더 오랫동안 강하게 밀어붙일 수 있음",
+      "de": "Der Reifenverschleiß ist überraschend gut. Kann bei längeren Einsätzen hart pushen",
+      "es": "El desgaste de los neumáticos es sorprendentemente bueno. Puede esforzarse mucho durante períodos más largos",
+      "fr": "L’usure des pneus est étonnamment bonne. Peut pousser fort pour des relais plus longs",
+      "pt": "O desgaste dos pneus é surpreendentemente bom. Pode empurrar com força por períodos mais longos"
+    },
+    {
+      "en": "Cockpit view is gorgeous and well-modeled. Immersion factor is off the charts",
+      "zh": "驾驶舱的视野很华丽，模型也很好。沉浸感超乎想象",
+      "ja": "コックピットビューはゴージャスでよくモデル化されています。没入感が桁違いです",
+      "ko": "조종석보기는 화려하고 잘 모델링되었습니다. 몰입도가 차트에서 벗어났습니다",
+      "de": "Die Cockpitansicht ist wunderschön und gut modelliert. Der Immersionsfaktor ist außergewöhnlich",
+      "es": "La vista de la cabina es preciosa y está bien modelada. El factor de inmersión está fuera de serie",
+      "fr": "La vue du cockpit est magnifique et bien modélisée. Le facteur d’immersion est hors du commun",
+      "pt": "A vista do cockpit é linda e bem modelada. O fator de imersão está fora dos gráficos"
+    },
+    {
+      "en": "Stability under braking is remarkable — the rear end stays planted",
+      "zh": "制动时的稳定性非常出色——后端保持固定状态",
+      "ja": "ブレーキング時の安定性は驚くべきものであり、リアエンドはしっかりと固定されています。",
+      "ko": "제동 시 안정성이 놀랍습니다. 뒷부분이 고정된 상태로 유지됩니다.",
+      "de": "Die Stabilität beim Bremsen ist bemerkenswert – das Heck bleibt auf dem Boden",
+      "es": "La estabilidad al frenar es notable: la parte trasera permanece plantada",
+      "fr": "La stabilité au freinage est remarquable - l'arrière reste planté",
+      "pt": "A estabilidade durante a travagem é notável – a traseira permanece plantada"
+    },
+    {
+      "en": "Sounds like motorsport. The audio team earned their paycheck on this one",
+      "zh": "听起来像赛车运动。音频团队靠这个赚到了薪水",
+      "ja": "モータースポーツっぽいですね。オーディオチームはこれで給料を稼いだ",
+      "ko": "모터스포츠 같군요. 오디오 팀은 이것으로 월급을 받았습니다",
+      "de": "Klingt nach Motorsport. Das Audio-Team hat sich damit seinen Lohn verdient",
+      "es": "Suena a deporte de motor. El equipo de audio ganó su sueldo con este",
+      "fr": "Cela ressemble à du sport automobile. L'équipe audio a gagné son salaire sur celui-ci",
+      "pt": "Parece automobilismo. A equipe de áudio ganhou seu salário com isso"
+    }
+  ],
+  "cons": [
+    {
+      "en": "A bit one-dimensional. Excels at one thing, mediocre at everything else",
+      "zh": "有点一维。在某一件事上表现出色，在其他方面表现平平",
+      "ja": "ちょっと一次元的。ある事では優れているが、他の事では凡庸",
+      "ko": "좀 1차원적이네요. 한 가지 면에서는 탁월하지만 다른 면에서는 보통 수준입니다",
+      "de": "Etwas eindimensional. In einer Sache hervorragend, in allem anderen mittelmäßig",
+      "es": "Un poco unidimensional. Destaca en una cosa, mediocre en todo lo demás.",
+      "fr": "Un peu unidimensionnel. Excelle dans une chose, médiocre dans tout le reste",
+      "pt": "Um pouco unidimensional. Excelente em uma coisa, medíocre em todo o resto"
+    },
+    {
+      "en": "Understeer on corner entry when you carry too much speed. Trail braking helps but doesn't cure it",
+      "zh": "当您速度过快时，入弯时会出现转向不足。循迹制动有帮助，但不能解决问题",
+      "ja": "スピードが出すぎるとコーナー進入時にアンダーステア​​になります。トレイルブレーキングは助けにはなりますが、治療にはなりません",
+      "ko": "속도를 너무 높이면 코너 진입 시 언더스티어를 하게 됩니다. 트레일 제동은 도움이 되지만 치료하지는 않습니다",
+      "de": "Untersteuern Sie am Kurveneingang, wenn Sie zu schnell fahren. Trail-Bremsen helfen, heilen es aber nicht",
+      "es": "Subviraje al entrar en una curva cuando llevas demasiada velocidad. El frenado en pista ayuda pero no lo cura",
+      "fr": "Sous-virez en entrée de virage lorsque vous conduisez trop de vitesse. Le freinage sur sentier aide mais ne guérit pas",
+      "pt": "Subviragem na entrada da curva quando você carrega muita velocidade. A frenagem na trilha ajuda, mas não cura"
+    },
+    {
+      "en": "Fuel consumption is rough in longer races. Plan your pit strategy accordingly",
+      "zh": "在较长距离的比赛中，燃油消耗很严重。相应地规划您的坑策略",
+      "ja": "長距離のレースでは燃費が悪くなります。それに応じてピット戦略を計画する",
+      "ko": "장거리 경주에서는 연료 소비가 심합니다. 그에 따라 구덩이 전략을 계획하세요",
+      "de": "Bei längeren Rennen ist der Kraftstoffverbrauch hoch. Planen Sie Ihre Boxenstrategie entsprechend",
+      "es": "El consumo de combustible es elevado en carreras más largas. Planifique su estrategia de boxes en consecuencia",
+      "fr": "La consommation de carburant est rude dans les courses plus longues. Planifiez votre stratégie de fosse en conséquence",
+      "pt": "O consumo de combustível é difícil em corridas mais longas. Planeje sua estratégia de pit adequadamente"
+    },
+    {
+      "en": "Stock tires are a letdown. Budget for a tire upgrade before you take it online",
+      "zh": "库存轮胎令人失望。在网上进行轮胎升级之前先做好预算",
+      "ja": "純正タイヤは残念です。オンラインでタイヤをアップグレードする前に、タイヤのアップグレードの予算を立てましょう",
+      "ko": "재고 타이어는 실망 스럽습니다. 온라인으로 구매하기 전에 타이어 업그레이드 예산을 책정하세요",
+      "de": "Serienreifen sind eine Enttäuschung. Planen Sie ein Reifen-Upgrade ein, bevor Sie es online in Anspruch nehmen",
+      "es": "Los neumáticos originales son una decepción. Haga un presupuesto para una actualización de llantas antes de ponerla en línea",
+      "fr": "Les pneus d'origine sont une déception. Budget pour une mise à niveau de pneu avant de le mettre en ligne",
+      "pt": "Os pneus originais são uma decepção. Orçamento para uma atualização de pneu antes de colocá-lo online"
+    },
+    {
+      "en": "Brake fade starts creeping in after 5-6 hard laps. Not catastrophic, but noticeable",
+      "zh": "5-6 圈后，刹车开始逐渐衰退。不是灾难性的，但引人注目",
+      "ja": "5〜6周のハードな周回を終えると、ブレーキのフェードが徐々に始まります。致命的ではありませんが、顕著です",
+      "ko": "5~6바퀴를 돌면 브레이크 페이드 현상이 서서히 나타나기 시작합니다. 치명적이지는 않지만 눈에 띄는",
+      "de": "Nach 5-6 harten Runden beginnt sich ein Bremsfading einzuschleichen. Nicht katastrophal, aber spürbar",
+      "es": "El desvanecimiento de los frenos comienza a aparecer después de 5 o 6 vueltas duras. No catastrófico, pero sí notable.",
+      "fr": "L'évanouissement des freins commence à s'installer après 5 à 6 tours difficiles. Pas catastrophique, mais perceptible",
+      "pt": "O desbotamento do freio começa a aparecer após 5-6 voltas difíceis. Não catastrófico, mas perceptível"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Autoshow listing: 28,000 CR. Not cheap, but name another car in this class at this price.",
+        "zh": "车展清单：28,000 CR。不便宜，但以这个价格命名该级别的另一辆车。",
+        "ja": "オートショー出品: 28,000 CR。安くはありませんが、この価格でこのクラスの車は他にありません。",
+        "ko": "오토쇼 목록: 28,000 CR. 저렴하지는 않지만 이 가격에 이 클래스의 다른 자동차를 지정해 보세요.",
+        "de": "Autoshow-Eintrag: 28.000 CR. Nicht billig, aber zu diesem Preis gibt es ein anderes Auto dieser Klasse.",
+        "es": "Listado de exhibición de autos: 28,000 CR. No es barato, pero mencione otro automóvil de esta clase a este precio.",
+        "fr": "Inscription au salon automatique : 28 000 CR. Pas bon marché, mais nommez une autre voiture de cette classe à ce prix.",
+        "pt": "Listagem do Autoshow: 28.000 CR. Não é barato, mas cite outro carro dessa classe por esse preço."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing",
+        "zh": "公路赛车",
+        "ja": "ロードレース",
+        "ko": "로드 레이싱",
+        "de": "Straßenrennen",
+        "es": "carreras de carretera",
+        "fr": "Course sur route",
+        "pt": "Corrida de estrada"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Strong choice. Not quite meta-defining, but you'll podium consistently with it.",
+        "zh": "强有力的选择。不完全是元定义，但你会始终如一地登上领奖台。",
+        "ja": "強い選択。完全にメタ定義的ではありませんが、これで一貫して表彰台に上がることができます。",
+        "ko": "강력한 선택. 메타를 정의하는 것은 아니지만 지속적으로 시상대에 오르게 될 것입니다.",
+        "de": "Starke Wahl. Nicht ganz meta-definierend, aber Sie werden damit regelmäßig auf dem Podium landen.",
+        "es": "Fuerte elección. No es una metadefinición, pero subirás al podio constantemente con ello.",
+        "fr": "Choix fort. Ce n'est pas tout à fait méta-définissant, mais vous monterez régulièrement sur le podium avec cela.",
+        "pt": "Escolha forte. Não é exatamente uma metadefinição, mas você subirá ao pódio de forma consistente com ela."
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene",
+        "zh": "街景",
+        "ja": "ストリートシーン",
+        "ko": "거리 풍경",
+        "de": "Straßenszene",
+        "es": "Escena callejera",
+        "fr": "Scène de rue",
+        "pt": "Cena de rua"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Does everything right. Not the flashiest pick, but it delivers lap after lap.",
+        "zh": "一切都做对了。这不是最华丽的选择，但它能跑一圈又一圈。",
+        "ja": "すべてを正しく実行します。最も派手なピックではありませんが、ラップごとにパフォーマンスを発揮します。",
+        "ko": "모든 것이 제대로 이루어집니다. 가장 화려한 선택은 아니지만 랩마다 랩을 제공합니다.",
+        "de": "Macht alles richtig. Nicht die auffälligste Wahl, aber es liefert Runde für Runde.",
+        "es": "Hace todo bien. No es la elección más llamativa, pero cumple vuelta tras vuelta.",
+        "fr": "Fait tout correctement. Ce n’est pas le choix le plus flashy, mais il livre tour après tour.",
+        "pt": "Faz tudo certo. Não é a escolha mais chamativa, mas oferece volta após volta."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Usable, not optimal. You can win with it, but you're working harder than the competition.",
+        "zh": "可用，但不是最佳的。你可以用它获胜，但你比竞争对手更努力。",
+        "ja": "使えるけど最適ではない。それで勝つことはできますが、あなたは競争相手よりも一生懸命働いています。",
+        "ko": "사용 가능하지만 최적은 아닙니다. 이를 통해 승리할 수 있지만 경쟁사보다 더 열심히 노력하고 있습니다.",
+        "de": "Brauchbar, nicht optimal. Damit kann man gewinnen, aber man arbeitet härter als die Konkurrenz.",
+        "es": "Utilizable, no óptimo. Puedes ganar con ello, pero estás trabajando más duro que la competencia.",
+        "fr": "Utilisable, pas optimal. Vous pouvez gagner avec, mais vous travaillez plus dur que la concurrence.",
+        "pt": "Utilizável, não ideal. Você pode vencer com isso, mas está trabalhando mais do que a concorrência."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "C-Tier",
+        "zh": "C级",
+        "ja": "C層",
+        "ko": "C 계층",
+        "de": "C-Stufe",
+        "es": "Nivel C",
+        "fr": "Niveau C",
+        "pt": "Nível C"
+      },
+      "notes": {
+        "en": "Can be made to work with a dedicated tune, but honestly why bother when other cars exist.",
+        "zh": "可以使用专门的曲调来工作，但老实说，当其他汽车存在时为什么还要麻烦呢。",
+        "ja": "専用チューンで対応可能ですが、正直、他車が存在するのにわざわざやる必要はありません。",
+        "ko": "전용 곡으로 작동하도록 만들 수 있지만 솔직히 다른 차가 존재하는데 왜 귀찮게 합니까?",
+        "de": "Kann mit einer speziellen Abstimmung zum Laufen gebracht werden, aber ehrlich gesagt, warum sollte man sich die Mühe machen, wenn es andere Autos gibt?",
+        "es": "Se puede hacer que funcione con una melodía dedicada, pero honestamente, ¿por qué molestarse cuando existen otros autos?",
+        "fr": "Peut être fait fonctionner avec une mélodie dédiée, mais honnêtement, pourquoi s'embêter quand d'autres voitures existent.",
+        "pt": "Pode ser feito para funcionar com uma melodia dedicada, mas honestamente, por que se preocupar quando existem outros carros."
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "C-Tier",
+        "zh": "C级",
+        "ja": "C層",
+        "ko": "C 계층",
+        "de": "C-Stufe",
+        "es": "Nivel C",
+        "fr": "Niveau C",
+        "pt": "Nível C"
+      },
+      "notes": {
+        "en": "Not its natural habitat. Bring it here for fun, not for wins.",
+        "zh": "不是它的自然栖息地。把它带到这里是为了好玩，而不是为了胜利。",
+        "ja": "自然の生息地ではありません。勝つためではなく、楽しむためにここに持ってきてください。",
+        "ko": "자연 서식지가 아닙니다. 승리를 위해서가 아니라 재미를 위해 여기로 가져오세요.",
+        "de": "Nicht sein natürlicher Lebensraum. Bringen Sie es zum Spaß hierher, nicht um zu gewinnen.",
+        "es": "No es su hábitat natural. Tráelo aquí por diversión, no para ganar.",
+        "fr": "Pas son habitat naturel. Apportez-le ici pour le plaisir, pas pour gagner.",
+        "pt": "Não é o seu habitat natural. Traga-o aqui para se divertir, não para ganhar."
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Very capable. A few setup tweaks away from being truly elite.",
+        "zh": "非常有能力。一些设置调整远离真正的精英。",
+        "ja": "非常に有能です。セットアップを少し調整するだけで、真のエリートになれます。",
+        "ko": "매우 유능합니다. 진정한 엘리트가 되기 위해서는 몇 가지 설정 조정이 필요합니다.",
+        "de": "Sehr fähig. Ein paar Setup-Verbesserungen, um wirklich elitär zu sein.",
+        "es": "Muy capaz. Unos pocos ajustes en la configuración lo alejan de ser verdaderamente de élite.",
+        "fr": "Très capable. Quelques ajustements de configuration pour être vraiment une élite.",
+        "pt": "Muito capaz. Alguns ajustes de configuração para ser verdadeiramente elite."
+      }
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": {
+        "en": "Complete FH6 Tuning Guide",
+        "zh": "完整的 FH6 调校指南",
+        "ja": "完全な FH6 チューニング ガイド",
+        "ko": "완전한 FH6 튜닝 가이드",
+        "de": "Vollständiger FH6-Tuning-Guide",
+        "es": "Guía completa de ajuste del FH6",
+        "fr": "Guide de réglage complet du FH6",
+        "pt": "Guia completo de ajuste do FH6"
+      },
+      "description": {
+        "en": "Everything you need to know about tuning in FH6",
+        "zh": "关于 FH6 调校您需要了解的一切",
+        "ja": "FH6 のチューニングについて知っておくべきことすべて",
+        "ko": "FH6 튜닝에 대해 알아야 할 모든 것",
+        "de": "Alles, was Sie über das Tuning in FH6 wissen müssen",
+        "es": "Todo lo que necesitas saber sobre la sintonización en FH6",
+        "fr": "Tout ce que vous devez savoir sur le réglage dans FH6",
+        "pt": "Tudo o que você precisa saber sobre como ajustar o FH6"
+      },
+      "url": "../guides/tuning-guide"
+    },
+    {
+      "title": {
+        "en": "PR Stunts Guide",
+        "zh": "公关特技指南",
+        "ja": "PR スタント ガイド",
+        "ko": "홍보 스턴트 가이드",
+        "de": "PR-Stunts-Leitfaden",
+        "es": "Guía de acrobacias de relaciones públicas",
+        "fr": "Guide des cascades de relations publiques",
+        "pt": "Guia de acrobacias de relações públicas"
+      },
+      "description": {
+        "en": "3-starring every Danger Sign, Speed Trap, and Speed Zone",
+        "zh": "每个危险标志、测速陷阱和测速区均为 3 星",
+        "ja": "すべての危険標識、スピードトラップ、スピードゾーンで 3 つ星",
+        "ko": "모든 위험 표지판, 과속단속 트랩, 과속 구역에서 별 3개를 획득하세요",
+        "de": "3 Sterne mit jedem Gefahrenzeichen, jeder Radarfalle und jeder Geschwindigkeitszone",
+        "es": "3 estrellas en cada señal de peligro, trampa de velocidad y zona de velocidad",
+        "fr": "3 étoiles pour chaque panneau de danger, piège rapide et zone de vitesse",
+        "pt": "3 estrelas em todos os sinais de perigo, radares e zonas de velocidade"
+      },
+      "url": "../guides/pr-stunts-guide"
+    },
+    {
+      "title": {
+        "en": "Festival Playlist Guide",
+        "zh": "节日播放列表指南",
+        "ja": "フェスティバルプレイリストガイド",
+        "ko": "페스티벌 플레이리스트 가이드",
+        "de": "Festival-Playlist-Guide",
+        "es": "Guía de listas de reproducción del festival",
+        "fr": "Guide de la liste de lecture du festival",
+        "pt": "Guia da lista de reprodução do festival"
+      },
+      "description": {
+        "en": "How seasonal events and rewards work",
+        "zh": "季节性活动和奖励如何运作",
+        "ja": "季節のイベントと報酬の仕組み",
+        "ko": "시즌 이벤트 및 보상 작동 방식",
+        "de": "So funktionieren saisonale Events und Belohnungen",
+        "es": "Cómo funcionan los eventos y recompensas de temporada",
+        "fr": "Comment fonctionnent les événements saisonniers et les récompenses",
+        "pt": "Como funcionam os eventos e recompensas sazonais"
+      },
+      "url": "../guides/festival-playlist"
+    }
+  ],
+  "mapLocations": [
+    {
+      "title": {
+        "en": "Mountain Pass",
+        "zh": "山口",
+        "ja": "峠",
+        "ko": "산길",
+        "de": "Gebirgspass",
+        "es": "Paso de montaña",
+        "fr": "Col de montagne",
+        "pt": "Passo da Montanha"
+      },
+      "description": {
+        "en": "Tight switchbacks and the best drifting roads in FH6",
+        "zh": "FH6 中的急转弯和最佳漂移道路",
+        "ja": "FH6 のタイトなスイッチバックと最高のドリフトロード",
+        "ko": "FH6의 빡빡한 지그재그와 최고의 표류 도로",
+        "de": "Enge Serpentinen und die besten Driftstraßen in FH6",
+        "es": "Curvas estrechas y las mejores carreteras para derrapar en FH6",
+        "fr": "Des lacets serrés et les meilleures routes à la dérive dans FH6",
+        "pt": "Ziguezagues apertados e as melhores estradas à deriva em FH6"
+      },
+      "url": "../map.html#mountain"
+    },
+    {
+      "title": {
+        "en": "Festival Hub",
+        "zh": "节日中心",
+        "ja": "フェスティバルハブ",
+        "ko": "페스티벌 허브",
+        "de": "Festivalzentrum",
+        "es": "Centro de festivales",
+        "fr": "Centre des festivals",
+        "pt": "Centro de Festivais"
+      },
+      "description": {
+        "en": "Central hub: garage, auction house, all customization shops",
+        "zh": "中心枢纽：车库、拍卖行、所有定制商店",
+        "ja": "中心ハブ: ガレージ、オークションハウス、すべてのカスタマイズショップ",
+        "ko": "중앙 허브: 차고, 경매장, 모든 맞춤 상점",
+        "de": "Zentraler Knotenpunkt: Garage, Auktionshaus, alle Customization-Shops",
+        "es": "Eje central: garaje, casa de subastas, todas las tiendas de personalización.",
+        "fr": "Hub central : garage, maison de vente aux enchères, toutes les boutiques de personnalisation",
+        "pt": "Hub central: garagem, casa de leilões, todas as lojas de personalização"
+      },
+      "url": "../map.html#hub"
+    }
+  ],
+  "history": [
+    {
+      "en": "The Mitsubishi Lancer Evolution IX, produced from 2005-2007, is considered by many enthusiasts to be the sweet spot of the Evolution lineage — more refined than the raw Evo VIII, more analog than the Evo X. Its 4G63 2.0L turbocharged inline-four produced 286 hp (officially capped under the gentleman's agreement) and 392 Nm, channeled through Mitsubishi's ACD (Active Center Differential) and Super AYC (Active Yaw Control) AWD system. The Evo IX was the last Evo with the 4G63 iron-block engine, beloved for its ability to handle massive boost on stock internals. Special editions included the MR (Bilstein shocks, BBS wheels, 6-speed manual) and the RS (stripped-down competition base). In FH6, the Evo IX is an A-class rally and street weapon — the AWD system lets you powerslide through corners with millimeter precision, and the aftermarket support means you can build it from B-class dirt racer to S1 time attack monster.",
+      "zh": "2005-2007 年生产的三菱 Lancer Evolution IX 被许多爱好者认为是 Evolution 血统的最佳点——比原始的 Evo VIII 更精致，比 Evo X 更相似。其 4G63 2.0L 涡轮增压直列四缸发动机可产生 286 马力（根据君子协议官方规定的上限）和 392 Nm，通过三菱的ACD（主动中心差速器）和Super AYC（主动偏航控制）全轮驱动系统。 Evo IX 是最后一款配备 4G63 铁缸发动机的 Evo，因其能够处理原厂内部的巨大增压而受到喜爱。特别版包括 MR（Bilstein 减震器、BBS 车轮、6 速手动变速箱）和 RS（精简的竞赛底座）。在 FH6 中，Evo IX 是一款 A 级拉力赛和街头武器 - AWD 系统可让您以毫米级精度动力滑行过弯，而售后支持意味着您可以将其从 B 级泥土赛车打造为 S1 时间攻击怪物。",
+      "ja": "2005年から2007年にかけて生産された三菱ランサーエボリューションIXは、多くの愛好家によってエボリューション系統のスイートスポットであると考えられており、生のエボVIIIよりも洗練され、エボXよりもアナログである。その4G63 2.0Lターボチャージャー付き直列4気筒は、三菱のACD（アクティブ）を通じて286馬力（公式には紳士協定で上限が定められている）と392Nmを発生した。センターディファレンシャル）とスーパーAYC（アクティブヨーコントロール）AWDシステムを採用。 Evo IX は、4G63 鉄ブロックエンジンを搭載した最後の Evo で、純正内部で大規模なブーストを処理できる能力で人気がありました。スペシャルエディションには、MR (ビルシュタインショック、BBS ホイール、6 速マニュアル) と RS (ストリップダウンコンペティションベース) が含まれていました。 FH6 では、Evo IX は A クラスのラリーとストリートの武器です。AWD システムにより、ミリ単位の精度でコーナーをパワースライドできます。アフターマーケット サポートにより、B クラスのダート レーサーから S1 タイムアタックのモンスターまで組み立てることができます。",
+      "ko": "2005년부터 2007년까지 생산된 Mitsubishi Lancer Evolution IX는 많은 매니아들에 의해 Evolution 계보의 가장 좋은 지점으로 간주됩니다. 원시 Evo VIII보다 더 세련되고 Evo X보다 더 아날로그적입니다. 4G63 2.0L 터보차지 인라인 4는 286hp(공식적으로 신사 계약에 따라 제한됨) 및 392Nm를 생산하며 Mitsubishi를 통해 전달됩니다. ACD(Active Center Differential) 및 Super AYC(Active Yaw Control) AWD 시스템입니다. Evo IX는 4G63 아이언 블록 엔진을 탑재한 마지막 Evo였으며 기본 내부의 엄청난 부스트를 처리하는 능력으로 사랑받았습니다. 스페셜 에디션에는 MR(빌스타인 쇼크, ​​BBS 휠, 6단 수동) 및 RS(단순한 경쟁 베이스)가 포함되었습니다. FH6에서 Evo IX는 A급 랠리 및 거리 무기입니다. AWD 시스템을 사용하면 밀리미터 단위의 정밀도로 코너를 파워슬라이드할 수 있으며, 애프터마켓 지원을 통해 B급 더트 레이서부터 S1 타임 어택 몬스터까지 제작할 수 있습니다.",
+      "de": "Der Mitsubishi Lancer Evolution IX, der von 2005 bis 2007 produziert wurde, wird von vielen Enthusiasten als der Sweet Spot der Evolution-Linie angesehen – raffinierter als der rohe Evo VIII, analoger als der Evo (Active Yaw Control) AWD-System. Der Evo IX war der letzte Evo mit dem 4G63-Eisenblockmotor, der für seine Fähigkeit bekannt ist, massiven Boost bei serienmäßigen Einbauten zu bewältigen. Zu den Sondereditionen gehörten der MR (Bilstein-Stoßdämpfer, BBS-Räder, 6-Gang-Schaltgetriebe) und der RS ​​(abgespeckte Wettbewerbsbasis). Im FH6 ist der Evo IX eine Rallye- und Straßenwaffe der A-Klasse – mit dem AWD-System können Sie millimetergenau durch Kurven gleiten, und dank der Aftermarket-Unterstützung können Sie ihn vom Dirt-Racer der B-Klasse zum S1-Zeitangriffsmonster umbauen.",
+      "es": "El Mitsubishi Lancer Evolution IX, producido entre 2005 y 2007, es considerado por muchos entusiastas como el punto óptimo del linaje Evolution: más refinado que el crudo Evo VIII, más analógico que el Evo X. Su 4G63 2.0L turboalimentado de cuatro cilindros en línea producía 286 hp (tope oficialmente bajo el acuerdo de caballeros) y 392 Nm, canalizados a través del ACD (Diferencial Central Activo) de Mitsubishi y Sistema AWD Super AYC (control activo de guiñada). El Evo IX fue el último Evo con el motor de bloque de hierro 4G63, apreciado por su capacidad para manejar un impulso masivo en los componentes internos originales. Las ediciones especiales incluyeron el MR (amortiguadores Bilstein, ruedas BBS, manual de 6 velocidades) y el RS (base de competencia simplificada). En FH6, el Evo IX es un arma callejera y de rally de clase A: el sistema AWD te permite deslizarte en las curvas con precisión milimétrica, y el soporte del mercado de accesorios significa que puedes construirlo desde un corredor de tierra de clase B hasta un monstruo de ataque contrarreloj S1.",
+      "fr": "La Mitsubishi Lancer Evolution IX, produite de 2005 à 2007, est considérée par de nombreux passionnés comme le point idéal de la lignée Evolution - plus raffinée que l'Evo VIII brute, plus analogique que l'Evo X. Son quatre cylindres en ligne turbocompressé 4G63 de 2,0 L produisait 286 ch (officiellement plafonné dans le cadre du gentleman's Agreement) et 392 Nm, canalisés via l'ACD (Active Center Differential) de Mitsubishi et Système de traction intégrale Super AYC (Active Yaw Control). L'Evo IX était le dernier Evo équipé du moteur à bloc de fer 4G63, apprécié pour sa capacité à gérer une augmentation massive des composants internes d'origine. Les éditions spéciales comprenaient la MR (amortisseurs Bilstein, roues BBS, boîte manuelle à 6 vitesses) et la RS (base de compétition allégée). Dans FH6, l'Evo IX est une arme de rallye et de rue de classe A - le système AWD vous permet de glisser dans les virages avec une précision millimétrique, et le support du marché secondaire signifie que vous pouvez le construire du dirt racer de classe B au monstre d'attaque contre la montre S1.",
+      "pt": "O Mitsubishi Lancer Evolution IX, produzido de 2005 a 2007, é considerado por muitos entusiastas como o ponto ideal da linhagem Evolution - mais refinado que o Evo VIII bruto, mais analógico que o Evo X. Seu 4G63 2.0L turboalimentado de quatro cilindros em linha produzia 286 cv (oficialmente limitado pelo acordo de cavalheiros) e 392 Nm, canalizados através do ACD (Active Center Differential) da Mitsubishi. e sistema AWD Super AYC (Controle Ativo de Yaw). O Evo IX foi o último Evo com motor de bloco de ferro 4G63, adorado por sua capacidade de lidar com um grande impulso em componentes internos originais. As edições especiais incluíram o MR (amortecedores Bilstein, rodas BBS, manual de 6 velocidades) e o RS (base de competição simplificada). No FH6, o Evo IX é uma arma de rua e de rally de classe A – o sistema AWD permite que você deslize pelas curvas com precisão milimétrica, e o suporte do mercado de reposição significa que você pode construí-lo de um piloto de sujeira de classe B a um monstro de ataque de tempo S1."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "In the dry, Mitsubishi Lancer Evo IX's AWD system hooks up early on corner exit — you can stand on the throttle a full beat before the RWD cars and just drive around the outside. Rain transforms the equation entirely. On the Forest Rally circuit during a downpour, the front axle digs into standing water and finds purchase where rear-drive cars are hydroplaning toward the barrier. You'll feel a gentle push on corner entry in fast sweepers like the Lake District esses, but a slight throttle lift shifts weight forward and the nose tucks back in. The car never snaps; it communicates through the wheel rim with a progressive lightening that says 'ease off' rather than screaming it.",
+      "zh": "在干燥的情况下，三菱 Lancer Evo IX 的 AWD 系统会在出弯时提前启动——您可以比 RWD 车辆早踩油门，然后在外侧行驶。雨彻底改变了这个方程式。在倾盆大雨期间的森林拉力赛赛道上，前轴陷入积水并在后驱动汽车向障碍物打滑时找到支撑。在像 Lake District eses 这样的快速清扫车中，您会在弯道入口处感受到轻轻的推力，但轻微的油门提升会使重量向前移动，车头会向后收起。它通过轮辋与渐进式灯光进行通信，表示“放松”而不是尖叫。",
+      "ja": "ドライ路面では、三菱ランサーエボリューション IX の AWD システムはコーナー出口の早い段階で機能します。RWD 車よりも 1 ビート前にスロットルに立ち、外側を走行するだけで済みます。雨は方程式を完全に変えます。土砂降りのフォレストラリーサーキットでは、後輪駆動車がバリアに向かってハイドロプレーニング現象を起こしているところで、フロントアクスルがたまった水に食い込み、水没してしまう。湖水地方の車両のような高速スイーパーでは、コーナー進入時に穏やかな押し心地を感じるでしょうが、スロットルをわずかに持ち上げると体重が前方に移動し、ノーズが後ろに下がります。車は決してスナップしません。ホイールのリムを介して、叫び声ではなく「楽に外せ」という段階的な照明効果が伝わります。",
+      "ko": "건조한 도로에서 Mitsubishi Lancer Evo IX의 AWD 시스템은 코너 출구에서 일찍 연결됩니다. RWD 차량보다 먼저 스로틀을 최대로 밟고 바깥쪽으로 운전할 수 있습니다. Rain은 방정식을 완전히 변형시킵니다. 폭우가 쏟아지는 포레스트 랠리 서킷에서 앞차축은 고인 물 속으로 파고들어 뒷바퀴굴림 차량이 장벽을 향해 수막현상을 일으키고 있는 곳을 찾습니다. 레이크 디스트릭트처럼 빠른 스위퍼를 타고 코너에 진입할 때 부드럽게 밀리는 느낌이 들지만, 스로틀을 살짝 들어올리면 무게가 앞으로 이동하고 노즈가 뒤로 들어가게 됩니다. 차는 절대로 찰칵 소리가 나지 않습니다. 비명을 지르는 대신 '꺼져'라고 말하는 점진적인 조명으로 휠 림을 통해 통신합니다.",
+      "de": "Im Trockenen schaltet sich das AWD-System des Mitsubishi Lancer Evo IX schon früh am Kurvenausgang ein – Sie können eine ganze Weile vor den Fahrzeugen mit Hinterradantrieb auf dem Gaspedal stehen und einfach außen herumfahren. Regen verändert die Gleichung völlig. Auf der Forest Rally-Strecke gräbt sich die Vorderachse während eines Regengusses in stehendes Wasser ein und findet dort Halt, wo Autos mit Heckantrieb Aquaplaning in Richtung der Barriere machen. Bei schnellen Kehrfahrzeugen wie den Lake District Esses spüren Sie beim Einfahren in die Kurve einen sanften Druck, aber ein leichter Gasanstieg verlagert das Gewicht nach vorne und die Nase zieht sich wieder ein. Das Auto bricht nie ein; Es kommuniziert durch die Felge mit einer progressiven Aufhellung, die „Ease Off“ sagt, anstatt es zu schreien.",
+      "es": "En seco, el sistema AWD del Mitsubishi Lancer Evo IX se activa temprano al salir de la curva: puedes pisar el acelerador a fondo antes que los autos RWD y simplemente conducir por el exterior. La lluvia transforma la ecuación por completo. En el circuito del Forest Rally, durante un aguacero, el eje delantero se hunde en el agua estancada y encuentra apoyo donde los autos con tracción trasera se deslizan hacia la barrera. Sentirás un suave empujón al entrar en las curvas en curvas rápidas como las esses de Lake District, pero un ligero impulso del acelerador desplaza el peso hacia adelante y el morro se pliega hacia atrás. El auto nunca se rompe; se comunica a través de la llanta de la rueda con un aligeramiento progresivo que dice \"afloja\" en lugar de gritarlo.",
+      "fr": "Sur le sec, le système AWD de la Mitsubishi Lancer Evo IX s'active dès la sortie d'un virage : vous pouvez rester sur l'accélérateur un battement complet avant les voitures RWD et simplement contourner l'extérieur. La pluie transforme complètement l’équation. Sur le circuit Forest Rally, lors d'une averse, l'essieu avant s'enfonce dans l'eau stagnante et trouve un appui là où les voitures à propulsion arrière font de l'aquaplanage en direction de la barrière. Vous ressentirez une légère poussée à l'entrée du virage dans les balayeuses rapides comme les esses de Lake District, mais une légère levée de l'accélérateur déplace le poids vers l'avant et le nez se rentre. La voiture ne casse jamais ; il communique à travers la jante avec un éclaircissement progressif qui dit « calmez-vous » plutôt que de le crier.",
+      "pt": "No seco, o sistema AWD do Mitsubishi Lancer Evo IX é acionado cedo na saída da curva - você pode pisar no acelerador um pouco antes dos carros RWD e simplesmente dirigir pelo lado de fora. A chuva transforma totalmente a equação. No circuito Forest Rally, durante uma chuva torrencial, o eixo dianteiro afunda em água parada e encontra apoio onde os carros com tração traseira estão aquaplanando em direção à barreira. Você sentirá um leve empurrão na entrada da curva em varredores rápidos como os de Lake District, mas uma leve aceleração desloca o peso para a frente e o nariz se dobra para trás. ele se comunica através do aro da roda com uma iluminação progressiva que diz “acalmar” em vez de gritar."
+    },
+    {
+      "en": "The Mitsubishi Lancer Evo IX's steering is honest, not chatty. It tells you what you need to know — when the front tires are approaching their limit — without the constant stream of surface detail that some RWD cars transmit. On a controller, the impulse triggers activate progressively; a light buzz means 'approaching limit,' full vibration means 'you're already understeering, fix it.' On a wheel, dial the rotation to 540 degrees. The factory 900-degree setting makes the car feel lazy on turn-in because the steering ratio was designed for real-world speeds, not FH6's arcade-leaning physics. Once you find the right wheel setting, the car's communication improves dramatically.",
+      "zh": "三菱 Lancer Evo IX 的转向诚实，不啰嗦。当前轮胎接近极限时，它会告诉您需要了解的信息，而无需像某些后轮驱动汽车那样不断传输表面细节。在控制器上，脉冲触发器逐渐激活；轻微的嗡嗡声意味着“接近极限”，完全振动意味着“您已经转向不足，请修复它。”在轮子上，将旋转旋转至 540 度。出厂时的 900 度设置让汽车在转弯时感觉懒惰，因为转向比是针对现实世界的速度而设计的，而不是 FH6 街机风格的物理特性。一旦找到正确的车轮设置，汽车的通讯能力就会显着改善。",
+      "ja": "三菱ランサーエボリューションIXのステアリングは正直で、おしゃべりではありません。一部の RWD 車のように表面の詳細情報が絶え間なく送信されることなく、フロント タイヤが限界に近づいたとき、何を知るべきかを教えてくれます。コントローラーでは、インパルス トリガーが段階的にアクティブになります。軽いブザー音は「限界に近づいている」ことを意味し、完全な振動は「すでにアンダーステア​​になっているので修正してください」ことを意味します。ホイールの場合は、回転を 540 度にダイヤルします。工場出荷時の 900 度設定では、ステアリング比が FH6 のアーケード寄りの物理学ではなく、現実世界の速度に合わせて設計されているため、ターンイン時に車が怠惰に感じられます。適切なホイール設定を見つけると、車のコミュニケーションが劇的に改善されます。",
+      "ko": "Mitsubishi Lancer Evo IX의 스티어링은 수다스럽지 않고 정직합니다. 일부 RWD 차량이 전송하는 지속적인 표면 세부 정보 없이도 앞 타이어가 한계에 도달했을 때 알아야 할 사항을 알려줍니다. 컨트롤러에서 임펄스 트리거는 점진적으로 활성화됩니다. 가벼운 윙윙거리는 소리는 '한계에 접근함'을 의미하고, 완전한 진동은 '이미 언더스티어링이 발생하고 있으니 고쳐주세요'를 의미합니다. 휠에서 회전을 540도로 다이얼합니다. 공장 900도 설정은 조향 비율이 FH6의 아케이드 성향의 물리학이 아닌 실제 속도에 맞게 설계되었기 때문에 회전 시 자동차가 게으른 느낌을 줍니다. 올바른 휠 설정을 찾으면 자동차의 통신이 극적으로 향상됩니다.",
+      "de": "Die Lenkung des Mitsubishi Lancer Evo IX ist ehrlich, nicht geschwätzig. Es sagt Ihnen, was Sie wissen müssen – wenn die Vorderreifen an ihre Grenzen stoßen – ohne den ständigen Strom von Oberflächendetails, den manche Fahrzeuge mit Hinterradantrieb übertragen. Bei einem Controller werden die Impulsauslöser nach und nach aktiviert; Ein leichtes Summen bedeutet „naht der Grenze“, volle Vibration bedeutet „Sie untersteuern bereits, beheben Sie das Problem.“ Stellen Sie bei einem Rad die Drehung auf 540 Grad ein. Durch die werkseitige 900-Grad-Einstellung fühlt sich das Auto beim Einlenken träge an, da die Lenkübersetzung auf reale Geschwindigkeiten ausgelegt ist und nicht auf die Arcade-Physik des FH6. Sobald Sie die richtige Radeinstellung gefunden haben, verbessert sich die Kommunikation im Auto erheblich.",
+      "es": "La dirección del Mitsubishi Lancer Evo IX es honesta, nada habladora. Le dice lo que necesita saber (cuando los neumáticos delanteros se acercan a su límite) sin el flujo constante de detalles de la superficie que transmiten algunos autos RWD. En un controlador, los disparadores de impulso se activan progresivamente; un ligero zumbido significa \"acercándose al límite\", una vibración completa significa \"ya estás subvirando, arréglalo\". En una rueda, marque la rotación a 540 grados. La configuración de fábrica de 900 grados hace que el auto se sienta flojo al girar porque la relación de dirección fue diseñada para velocidades del mundo real, no para la física arcade del FH6. Una vez que encuentre la configuración correcta de las ruedas, la comunicación del automóvil mejora dramáticamente.",
+      "fr": "La direction de la Mitsubishi Lancer Evo IX est honnête, pas bavarde. Il vous indique ce que vous devez savoir – lorsque les pneus avant approchent de leur limite – sans le flux constant de détails de surface que transmettent certaines voitures à propulsion. Sur un contrôleur, les déclencheurs impulsionnels s'activent progressivement ; un léger bourdonnement signifie « approche de la limite », une vibration complète signifie « vous êtes déjà en sous-virage, réparez-le ». Sur une roue, composez la rotation à 540 degrés. Le réglage d'usine à 900 degrés rend la voiture paresseuse au virage, car le rapport de direction a été conçu pour des vitesses réelles, et non pour la physique de type arcade du FH6. Une fois que vous avez trouvé le bon réglage des roues, la communication de la voiture s'améliore considérablement.",
+      "pt": "A direção do Mitsubishi Lancer Evo IX é honesta, não tagarela. Ele informa o que você precisa saber – quando os pneus dianteiros estão se aproximando do limite – sem o fluxo constante de detalhes da superfície que alguns carros RWD transmitem. Num controlador, os gatilhos de impulso são ativados progressivamente; um leve zumbido significa 'aproximando-se do limite', vibração total significa 'você já está subviragem, conserte-o'. Em uma roda, ajuste a rotação para 540 graus. A configuração de fábrica de 900 graus faz com que o carro pareça preguiçoso na curva porque a relação de direção foi projetada para velocidades do mundo real, e não para a física inclinada ao arcade do FH6. Depois de encontrar a configuração correta das rodas, a comunicação do carro melhora drasticamente."
+    },
+    {
+      "en": "The Mitsubishi Lancer Evo IX disguises its weight well in steady-state cornering, but the illusion breaks in rapid transitions. Through the Forest Rally's chicane section, you feel the mass resisting the direction change — there's a half-beat delay between steering input and chassis response. Smooth things out with your hands; jerking the wheel only makes it worse. Once the suspension takes a set, grip levels are genuinely impressive for the class. The limit arrives not as a sharp breakaway but as a gradual, four-wheel drift that's easy to catch. On worn tires (below 40% wear), the understeer becomes more pronounced — the front end washes wide mid-corner and requires patience to gather back up. Pit for fresh rubber before the handling degrades too far.",
+      "zh": "三菱 Lancer Evo IX 在稳态转弯时很好地掩盖了其重量，但这种错觉在快速过渡时就会破裂。通过森林拉力赛的减速弯部分，您会感觉到质量阻碍方向改变——转向输入和底盘响应之间存在半拍延迟。用手把东西弄平；猛拉方向盘只会让情况变得更糟。一旦悬架设置完毕，抓地力水平对于同级车来说确实令人印象深刻。极限并不是突然的突破，而是渐进的四轮漂移，很容易抓住。在磨损的轮胎上（磨损率低于 40%），转向不足会变得更加明显 - 前端在弯道中冲得很宽，需要耐心才能恢复正常。在处理性能下降太多之前，将新鲜橡胶挖入坑中。",
+      "ja": "三菱ランサーエボリューションIXは、定常状態のコーナリングではその重量をうまく隠していますが、急速なトランジションではその錯覚が壊れます。フォレスト ラリーのシケイン セクションでは、方向転換に抵抗する質量を感じます。ステアリング入力とシャーシの応答の間には、半拍の遅れがあります。手で滑らかにしてください。ホイールをぎくしゃくさせると状況が悪化するだけです。サスペンションが調整されると、グリップレベルはこのクラスとしては真に印象的になります。限界は急激な離脱としてではなく、追いつきやすい緩やかな四輪ドリフトとして到達します。摩耗したタイヤ (摩耗度 40% 未満) では、アンダーステア​​がより顕著になります。フロントエンドがコーナー中央で大きく流れ、元に戻すには忍耐が必要になります。取り扱いが悪化する前に、新しいゴムを交換してください。",
+      "ko": "Mitsubishi Lancer Evo IX는 안정된 코너링에서 무게를 잘 위장하지만, 빠른 전환에서는 환상이 깨집니다. Forest Rally의 시케인 섹션을 통과하면 방향 변경에 저항하는 질량이 느껴집니다. 스티어링 입력과 섀시 반응 사이에 반 비트 지연이 있습니다. 손으로 물건을 부드럽게 만드세요. 바퀴를 갑자기 움직이면 상황이 더 악화될 뿐입니다. 서스펜션이 설정되면 그립 수준이 동급에서 정말 인상적입니다. 한계는 급격한 이탈이 아니라 잡기 쉬운 점진적인 4륜 드리프트로 다가온다. 마모된 타이어(마모율 40% 미만)에서는 언더스티어가 더욱 뚜렷해집니다. 프런트 엔드가 코너 중앙을 넓게 덮고 다시 일어나려면 인내심이 필요합니다. 핸들링이 너무 저하되기 전에 새 고무를 구하십시오.",
+      "de": "Der Mitsubishi Lancer Evo IX verbirgt sein Gewicht bei konstanter Kurvenfahrt gut, doch bei schnellen Übergängen bricht die Illusion. Im Schikanenabschnitt der Forest Rally spürt man, wie die Masse sich der Richtungsänderung widersetzt – zwischen der Lenkeingabe und der Reaktion des Fahrwerks kommt es zu einer Verzögerung von einer halben Herzfrequenz. Glätten Sie die Dinge mit Ihren Händen; Wenn man am Rad ruckelt, wird es nur noch schlimmer. Sobald die Federung eingestellt ist, sind die Grip-Werte für diese Klasse wirklich beeindruckend. Die Grenze stellt sich nicht als scharfes Ausbrechen ein, sondern als allmähliches Allraddrift, das leicht zu fangen ist. Bei abgenutzten Reifen (weniger als 40 % Abnutzung) wird das Untersteuern stärker ausgeprägt – die Frontpartie wird in der Mitte der Kurve weit ausgewaschen und erfordert Geduld, um sich wieder zu sammeln. Holen Sie sich frisches Gummi, bevor sich das Fahrverhalten zu sehr verschlechtert.",
+      "es": "El Mitsubishi Lancer Evo IX disimula bien su peso en las curvas constantes, pero la ilusión se rompe en las transiciones rápidas. A lo largo de la sección de chicane del Forest Rally, sientes que la masa se resiste al cambio de dirección: hay un retraso de medio tiempo entre la acción de la dirección y la respuesta del chasis. Suaviza las cosas con las manos; Dar un tirón al volante sólo empeora las cosas. Una vez que la suspensión se ajusta, los niveles de agarre son realmente impresionantes para la clase. El límite llega no como una escapada brusca sino como un derrape gradual en las cuatro ruedas que es fácil de captar. Con neumáticos gastados (menos del 40% de desgaste), el subviraje se vuelve más pronunciado: la parte delantera se lava en la mitad de la curva y requiere paciencia para recuperarse. Foso para caucho nuevo antes de que el manejo se degrade demasiado.",
+      "fr": "La Mitsubishi Lancer Evo IX dissimule bien son poids dans les virages en régime permanent, mais l'illusion se brise dans les transitions rapides. Dans la section chicane du Forest Rally, vous sentez la masse résister au changement de direction – il y a un demi-temps de retard entre l'action de la direction et la réponse du châssis. Lissez les choses avec vos mains ; secouer le volant ne fait qu'empirer les choses. Une fois que la suspension prend un certain réglage, les niveaux d’adhérence sont véritablement impressionnants pour la catégorie. La limite n'arrive pas sous la forme d'une échappée brutale mais sous la forme d'une dérive progressive des quatre roues, facile à rattraper. Sur des pneus usés (inférieurs à 40 % d'usure), le sous-virage devient plus prononcé : l'avant s'efface largement au milieu du virage et nécessite de la patience pour se relever. Fosse pour le caoutchouc frais avant que la manipulation ne se dégrade trop.",
+      "pt": "O Mitsubishi Lancer Evo IX disfarça bem seu peso nas curvas em estado estacionário, mas a ilusão se desfaz nas transições rápidas. Através da seção de chicanes do Forest Rally, você sente a massa resistindo à mudança de direção – há um atraso de meio tempo entre a ação da direção e a resposta do chassi. Alise as coisas com as mãos; sacudir o volante só piora a situação. Depois que a suspensão é ajustada, os níveis de aderência são genuinamente impressionantes para a classe. O limite chega não como uma ruptura brusca, mas como uma derrapagem gradual nas quatro rodas que é fácil de detectar. Em pneus gastos (abaixo de 40% de desgaste), a subviragem torna-se mais pronunciada – a extremidade dianteira fica mais larga no meio da curva e requer paciência para se recompor. Faça um poço para obter borracha nova antes que o manuseio se degrade muito."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Don't drop a V12 into the Mitsubishi Lancer Evo IX on day one. The smart money goes into suspension, tires, and weight reduction first. Once the car can handle the stock power, then you add more. Prioritize: Race tires, full weight reduction, race suspension, anti-roll bars, sport turbo. Budget around 158,000 CR for this baseline.",
+      "zh": "不要在第一天就将 V12 发动机扔进三菱 Lancer Evo IX。聪明的钱首先投入到悬架、轮胎和减重上。一旦汽车可以处理库存功率，您就可以添加更多功率。优先考虑：赛车轮胎、全面减重、赛车悬架、防倾杆、运动涡轮增压。此基准的预算约为 158,000 CR。",
+      "ja": "初日から三菱ランサーエボIXにV12を投入しないでください。賢明な資金は、まずサスペンション、タイヤ、軽量化に注ぎ込まれます。車がストックパワーを処理できるようになったら、さらにパワーを追加します。優先順位: レース用タイヤ、完全な軽量化、レース用サスペンション、アンチロールバー、スポーツターボ。このベースラインの予算は約 158,000 CR です。",
+      "ko": "첫날부터 V12를 Mitsubishi Lancer Evo IX에 떨어뜨리지 마십시오. 현명한 돈은 서스펜션, 타이어, 경량화에 먼저 들어갑니다. 자동차가 재고 전력을 처리할 수 있게 되면 더 많은 전력을 추가할 수 있습니다. 우선순위: 경주용 타이어, 완전 중량 감소, 경주 서스펜션, 안티롤 바, 스포츠 터보. 이 기준에 대해 약 158,000 CR의 예산을 책정합니다.",
+      "de": "Lassen Sie nicht gleich am ersten Tag einen V12-Motor in den Mitsubishi Lancer Evo IX einsteigen. Das kluge Geld fließt zunächst in Federung, Reifen und Gewichtsreduzierung. Sobald das Auto mit der Serienleistung zurechtkommt, fügst du mehr hinzu. Priorisieren: Rennreifen, volle Gewichtsreduzierung, Rennfahrwerk, Stabilisatoren, Sportturbo. Planen Sie für diese Basislinie etwa 158.000 CR ein.",
+      "es": "No coloques un V12 en el Mitsubishi Lancer Evo IX el primer día. El dinero inteligente se destina primero a la suspensión, los neumáticos y la reducción de peso. Una vez que el automóvil puede soportar la potencia original, agrega más. Priorizar: neumáticos de carrera, reducción total de peso, suspensión de carrera, barras estabilizadoras, turbo deportivo. Presupuesta alrededor de 158.000 CR para esta línea de base.",
+      "fr": "Ne déposez pas un V12 dans la Mitsubishi Lancer Evo IX dès le premier jour. L’argent intelligent va d’abord à la suspension, aux pneus et à la réduction de poids. Une fois que la voiture peut gérer la puissance d’origine, vous en ajoutez davantage. Prioriser : Pneus de course, réduction totale du poids, suspension de course, barres anti-roulis, turbo sport. Prévoyez environ 158 000 CR pour cette référence.",
+      "pt": "Não coloque um V12 no Mitsubishi Lancer Evo IX no primeiro dia. O dinheiro inteligente vai primeiro para suspensão, pneus e redução de peso. Assim que o carro aguentar a potência padrão, você adiciona mais. Priorizar: pneus de corrida, redução total de peso, suspensão de corrida, barras estabilizadoras, turbo esportivo. Orçamente cerca de 158.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Circuit build —</strong> Race tires, race suspension dropped to minimum ride height, anti-roll bars 2 clicks stiffer rear than front for rotation, full weight reduction, race differential. Add a splitter and wing for downforce — the PI cost is almost always justified by the cornering gain. With bolt-on engine work (intake, exhaust, cams, turbo if applicable), PI lands around 765. Budget roughly 180,000-280,000 CR total.",
+      "zh": "<strong>赛道构造 -</strong> 赛车轮胎、降至最低行驶高度的赛车悬架、后侧防滚杆比前侧更硬 2 格以进行旋转、完全减重、赛车差速器。添加分流器和翼子板以获得下压力——PI 成本几乎总是通过转弯增益来证明是合理的。使用螺栓固定式发动机工作（进气、排气、凸轮、涡轮，如果适用），PI 约为 765。预算总计约为 180,000-280,000 CR。",
+      "ja": "<strong>サーキット構築 —</strong> レース用タイヤ、レース用サスペンションを最低車高まで下げ、アンチロール バーは回転のためにフロントよりリアを 2 クリック硬く、完全な軽量化、レース用ディファレンシャル。ダウンフォースを得るためにスプリッターとウィングを追加します。PI コストはほとんどの場合、コーナリングゲインによって正当化されます。ボルトオンのエンジン作業 (吸気、排気、カム、該当する場合はターボ) で、PI は約 765 に着陸します。予算は合計でおよそ 180,000 ～ 280,000 CR です。",
+      "ko": "<strong>서킷 빌드 —</strong> 레이스 타이어, 최소 승차 높이로 떨어진 레이스 서스펜션, 회전을 위해 앞쪽보다 뒤쪽이 2클릭 더 단단한 앤티롤 바, 전체 중량 감소, 레이스 차동장치. 다운포스를 위한 스플리터와 윙을 추가하세요. PI 비용은 거의 항상 코너링 이득으로 정당화됩니다. 볼트 온 엔진 작업(흡기, 배기, 캠, 터보(해당되는 경우))을 통해 PI는 약 765에 도달합니다. 총 예산은 대략 180,000-280,000 CR입니다.",
+      "de": "<strong>Schaltungsaufbau –</strong> Rennreifen, Rennfederung auf minimale Fahrhöhe abgesenkt, Stabilisatoren hinten 2 Klicks steifer als vorne für Rotation, vollständige Gewichtsreduzierung, Renndifferenzial. Fügen Sie einen Splitter und einen Flügel für den Abtrieb hinzu – die PI-Kosten werden fast immer durch den Kurvengewinn gerechtfertigt. Mit angeschraubten Motorkomponenten (Einlass, Auslass, Nockenwellen, Turbo, falls zutreffend) liegt der PI bei etwa 765. Das Budget beträgt insgesamt etwa 180.000 bis 280.000 CR.",
+      "es": "<strong>Construcción del circuito:</strong> neumáticos de carrera, suspensión de carrera rebajada a la altura mínima de manejo, barras estabilizadoras traseras 2 clics más rígidas que las delanteras para rotación, reducción total de peso, diferencial de carrera. Agregue un divisor y un ala para la carga aerodinámica: el costo de PI casi siempre se justifica por la ganancia en las curvas. Con el trabajo del motor atornillado (admisión, escape, levas, turbo si corresponde), PI aterriza alrededor de 765. Presupuesto aproximadamente 180,000-280,000 CR en total.",
+      "fr": "<strong>Construction de circuit —</strong> Pneus de course, suspension de course abaissée à la hauteur de caisse minimale, barres anti-roulis 2 clics plus rigides à l'arrière qu'à l'avant pour la rotation, réduction totale du poids, différentiel de course. Ajoutez un séparateur et une aile pour l'appui – le coût PI est presque toujours justifié par le gain en virage. Avec un moteur boulonné (admission, échappement, cames, turbo le cas échéant), le PI atterrit autour de 765. Budget d'environ 180 000 à 280 000 CR au total.",
+      "pt": "<strong>Construção do circuito —</strong> Pneus de corrida, suspensão de corrida rebaixada até a altura mínima de condução, barras estabilizadoras traseiras 2 cliques mais rígidas do que dianteiras para rotação, redução total de peso, diferencial de corrida. Adicione um divisor e asa para downforce – o custo do PI é quase sempre justificado pelo ganho nas curvas. Com o trabalho do motor aparafusado (admissão, escapamento, cames, turbo, se aplicável), o PI chega a cerca de 765. Orçamento de aproximadamente 180.000-280.000 CR no total."
+    },
+    {
+      "en": "Winter warrior: snow tires, raised suspension, and softened anti-roll bars. FH6's winter season transforms the map, and this build handles blizzard conditions on the Mountain Pass without breaking traction.",
+      "zh": "冬季战士：雪地轮胎、升高的悬架和软化的防倾杆。 FH6 的冬季改变了地图，该构建可以应对山口的暴风雪条件，而不会破坏牵引力。",
+      "ja": "冬の戦士: スノー タイヤ、高めのサスペンション、ソフト化されたアンチロール バー。 FH6 の冬季はマップを一変させますが、このビルドはトラクションを損なうことなく峠の吹雪状況に対処します。",
+      "ko": "겨울 전사: 스노우 타이어, 높아진 서스펜션, 부드러워진 앤티롤 바. FH6의 겨울 시즌은 지도를 변화시키며, 이 빌드는 견인력을 깨지 않고 Mountain Pass의 눈보라 상황을 처리합니다.",
+      "de": "Winterkrieger: Winterreifen, erhöhte Federung und weichere Stabilisatoren. Die Wintersaison des FH6 verändert die Karte und dieser Build bewältigt Schneesturmbedingungen auf dem Mountain Pass, ohne die Traktion zu beeinträchtigen.",
+      "es": "Guerrero del invierno: neumáticos para nieve, suspensión elevada y barras estabilizadoras suavizadas. La temporada de invierno del FH6 transforma el mapa, y esta versión soporta condiciones de tormenta de nieve en Mountain Pass sin perder la tracción.",
+      "fr": "Guerrier de l'hiver : pneus neige, suspension surélevée et barres anti-roulis adoucies. La saison hivernale du FH6 transforme la carte, et cette version gère les conditions de blizzard sur le col de montagne sans rompre la traction.",
+      "pt": "Guerreiro do inverno: pneus de neve, suspensão elevada e barras estabilizadoras suavizadas. A temporada de inverno do FH6 transforma o mapa, e esta construção lida com condições de nevasca no Mountain Pass sem perder a tração."
+    },
+    {
+      "en": "The Racing V12 swap is tempting — huge power, incredible sound — but the added weight over the front axle creates understeer you can't tune out. Best reserved for highway and speed zone builds where cornering isn't the priority. A fully maxed Mitsubishi Lancer Evo IX — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "Racing V12 改装很诱人——巨大的动力、令人难以置信的声音——但前轴上增加的重量会造成你无法忽视的转向不足。最适合用于不优先考虑转弯的高速公路和速度区建筑。一台完全满载的三菱 Lancer Evo IX——每次升级，没有预算限制——运行大约 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "Racing V12 スワップは、巨大なパワー、信じられないほどのサウンドで魅力的ですが、フロントアクスルに追加された重量により、調整できないアンダーステア​​が発生します。コーナリングが優先されない高速道路やスピードゾーンのビルドに最適です。フルマックスの三菱ランサー エボ IX は、すべてのアップグレード、予算制限なしで、スワップの選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR で動作します。",
+      "ko": "Racing V12 교체는 엄청난 파워, 놀라운 사운드로 유혹적이지만 프론트 액슬에 추가된 무게로 인해 무시할 수 없는 언더스티어가 발생합니다. 코너링이 우선순위가 아닌 고속도로 및 속도 구역 구축에 가장 적합합니다. 최대치의 Mitsubishi Lancer Evo IX(모든 업그레이드, 예산 제한 없음)는 스왑 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Der Racing-V12-Tausch ist verlockend – enorme Leistung, unglaublicher Sound – aber das zusätzliche Gewicht über der Vorderachse erzeugt ein Untersteuern, das man nicht ausschalten kann. Am besten für Autobahnen und Geschwindigkeitszonen geeignet, bei denen Kurvenfahrten nicht im Vordergrund stehen. Ein vollständig ausgelasteter Mitsubishi Lancer Evo IX – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "El cambio Racing V12 es tentador (potencia enorme, sonido increíble), pero el peso adicional sobre el eje delantero crea un subviraje que no puedes ignorar. Es mejor reservarlo para construcciones de autopistas y zonas de velocidad donde tomar curvas no es la prioridad. Un Mitsubishi Lancer Evo IX al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280 000 y 450 000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "L'échange Racing V12 est tentant – puissance énorme, son incroyable – mais le poids supplémentaire sur l'essieu avant crée un sous-virage que vous ne pouvez pas ignorer. Idéalement réservé aux constructions d’autoroutes et de zones de vitesse où les virages ne sont pas la priorité. Une Mitsubishi Lancer Evo IX au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "A troca do Racing V12 é tentadora – enorme potência, som incrível – mas o peso adicional sobre o eixo dianteiro cria uma subviragem que você não consegue ignorar. Melhor reservado para construções em rodovias e zonas de velocidade onde as curvas não são a prioridade. Um Mitsubishi Lancer Evo IX totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR, dependendo das opções de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "Manual with clutch for drag builds; standard manual for circuit racing. The race automatic (tuned to hold gears in manual mode) is a viable third option.",
+      "zh": "带离合器的手动变速箱，用于阻力构建；赛道赛车的标准手册。比赛自动变速箱（调整为在手动模式下保持齿轮）是可行的第三种选择。",
+      "ja": "ドラッグビルド用のクラッチ付きマニュアル。サーキット走行用のスタンダードマニュアル。レースオートマチック（マニュアルモードでギアを保持するように調整されている）は、実行可能な3番目のオプションです。",
+      "ko": "드래그 빌드용 클러치가 포함된 수동; 서킷 레이싱의 표준 매뉴얼. 레이스 자동(수동 모드에서 기어를 유지하도록 조정됨)은 실행 가능한 세 번째 옵션입니다.",
+      "de": "Manuell mit Kupplung für Drag-Builds; Standardhandbuch für Rundstreckenrennen. Die Rennautomatik (die darauf abgestimmt ist, die Gänge im manuellen Modus zu halten) ist eine praktikable dritte Option.",
+      "es": "Manual con embrague para construcciones de arrastre; Manual estándar para carreras de circuito. La carrera automática (ajustada para mantener las marchas en modo manual) es una tercera opción viable.",
+      "fr": "Manuel avec embrayage pour les constructions drag ; manuel standard pour les courses sur circuit. La course automatique (réglée pour maintenir les vitesses en mode manuel) est une troisième option viable.",
+      "pt": "Manual com embreagem para construções de arrasto; manual padrão para corridas de circuito. A corrida automática (ajustada para manter as marchas no modo manual) é uma terceira opção viável."
+    },
+    {
+      "en": "Stay on asphalt. FH6 has plenty of dirt connectors between roads, but this car's off-road rating means you'll lose more time in the dirt than you'd save with the shortcut.",
+      "zh": "留在沥青上。 FH6 在道路之间有大量泥土连接器，但这款车的越野等级意味着您在泥土中浪费的时间比通过捷径节省的时间还要多。",
+      "ja": "アスファルトの上にいてください。 FH6 には道路間にダートコネクターがたくさんありますが、この車のオフロード性能は、ショートカットで節約できるよりもダートでの時間を失うことを意味します。",
+      "ko": "아스팔트 위에 서세요. FH6에는 도로 사이에 더트 커넥터가 많이 있지만 이 차량의 오프로드 등급은 지름길로 절약하는 것보다 더트에서 더 많은 시간을 낭비하게 된다는 것을 의미합니다.",
+      "de": "Bleiben Sie auf Asphalt. Der FH6 verfügt über viele unbefestigte Verbindungen zwischen den Straßen, aber die Geländetauglichkeit dieses Autos bedeutet, dass Sie im Dreck mehr Zeit verlieren, als Sie mit der Abkürzung sparen würden.",
+      "es": "Manténgase sobre el asfalto. El FH6 tiene muchos conectores de tierra entre las carreteras, pero la calificación todoterreno de este auto significa que perderás más tiempo en la tierra del que ahorrarías con el atajo.",
+      "fr": "Restez sur l'asphalte. Le FH6 dispose de nombreux connecteurs de terre entre les routes, mais la cote tout-terrain de cette voiture signifie que vous perdrez plus de temps dans la terre que vous n'en gagneriez avec le raccourci.",
+      "pt": "Fique no asfalto. O FH6 tem muitos conectores de terra entre as estradas, mas a classificação off-road deste carro significa que você perderá mais tempo na terra do que economizaria com o atalho."
+    },
+    {
+      "en": "Set the differential to 65% rear bias for a more playful character. The tail will step out under power like a RWD car but the front axle pulls you straight.",
+      "zh": "将差速器设置为 65% 后偏置，以获得更有趣的角色。尾部会像后轮驱动汽车一样在动力作用下伸出，但前轴将您拉直。",
+      "ja": "より遊び心のあるキャラクターを表現するには、ディファレンシャルをリアバイアス 65% に設定します。 RWD車のようにパワーがかかるとテールが飛び出しますが、フロントアクスルが真っ直ぐに引っ張ります。",
+      "ko": "보다 재미있는 캐릭터를 위해 차동 장치를 65% 후방 바이어스로 설정하십시오. 꼬리는 RWD 자동차처럼 힘을 받아 앞으로 나오지만 앞 차축이 직선으로 끌어당깁니다.",
+      "de": "Stellen Sie das Differenzial auf 65 % Hinterradvorspannung ein, um einen verspielteren Charakter zu erzielen. Das Heck fährt unter Krafteinwirkung aus wie bei einem Auto mit Hinterradantrieb, aber die Vorderachse zieht Sie geradeaus.",
+      "es": "Establezca el diferencial en un 65 % de polarización trasera para obtener un carácter más divertido. La cola saldrá con potencia como un automóvil con tracción trasera, pero el eje delantero lo mantendrá recto.",
+      "fr": "Réglez le différentiel sur une polarisation arrière de 65 % pour un caractère plus ludique. La queue sortira sous la puissance comme une voiture RWD, mais l'essieu avant vous tire droit.",
+      "pt": "Defina o diferencial para 65% de inclinação traseira para um personagem mais divertido. A cauda sairá com força como um carro RWD, mas o eixo dianteiro o puxa em linha reta."
+    },
+    {
+      "en": "Turn off the racing line assist once you know the track. The suggested line is conservative — it brakes earlier and turns in later than the car's actual limit.",
+      "zh": "一旦您了解赛道，请关闭赛车线路辅助。建议的路线是保守的——它比汽车的实际极限更早刹车、更晚转弯。",
+      "ja": "コースがわかったらレーシングラインアシストをオフにしてください。提案されたラインは保守的で、車の実際の限界よりも早くブレーキをかけ、遅くターンインします。",
+      "ko": "트랙을 알게 되면 레이싱 라인 어시스트를 끄십시오. 제안된 라인은 보수적입니다. 즉, 차량의 실제 한계보다 더 일찍 브레이크를 밟고 나중에 회전합니다.",
+      "de": "Schalten Sie den Ideallinienassistenten aus, sobald Sie die Strecke kennen. Die vorgeschlagene Linie ist konservativ – das Fahrzeug bremst früher und lenkt später ein als die tatsächliche Grenze des Fahrzeugs.",
+      "es": "Desactiva la asistencia de línea de carrera una vez que conozcas la pista. La línea sugerida es conservadora: frena antes y gira más tarde que el límite real del automóvil.",
+      "fr": "Désactivez l'assistance de ligne de course une fois que vous connaissez la piste. La ligne suggérée est prudente : elle freine plus tôt et tourne plus tard que la limite réelle de la voiture.",
+      "pt": "Desligue o assistente de linha de corrida assim que conhecer a pista. A linha sugerida é conservadora – ele freia mais cedo e vira depois do limite real do carro."
+    },
+    {
+      "en": "Warm your tires for two full laps before pushing. FH6's tire model is aggressive — cold rubber has significantly less grip than optimal-temperature rubber.",
+      "zh": "推动之前，先将轮胎预热两整圈。 FH6 的轮胎模型具有侵略性——冷橡胶的抓地力明显低于最佳温度橡胶。",
+      "ja": "プッシュする前に、2 周かけてタイヤを温めてください。 FH6 のタイヤ モデルはアグレッシブです。低温のゴムは最適温度のゴムに比べてグリップ力が大幅に低下します。",
+      "ko": "밀기 전에 두 바퀴 정도 타이어를 예열하세요. FH6의 타이어 모델은 공격적입니다. 차가운 고무는 최적 온도 고무보다 그립력이 훨씬 낮습니다.",
+      "de": "Wärmen Sie Ihre Reifen zwei volle Runden lang auf, bevor Sie schieben. Das Reifenmodell des FH6 ist aggressiv – Kaltgummi hat deutlich weniger Grip als Gummi mit optimaler Temperatur.",
+      "es": "Calienta tus neumáticos durante dos vueltas completas antes de empujar. El modelo de neumático del FH6 es agresivo: el caucho frío tiene significativamente menos agarre que el caucho a temperatura óptima.",
+      "fr": "Faites chauffer vos pneus pendant deux tours complets avant de pousser. Le modèle de pneu du FH6 est agressif : le caoutchouc froid a beaucoup moins d'adhérence que le caoutchouc à température optimale.",
+      "pt": "Aqueça os pneus por duas voltas completas antes de acelerar. O modelo de pneu do FH6 é agressivo – a borracha fria tem significativamente menos aderência do que a borracha com temperatura ideal."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Nissan GT-R R34",
+      "slug": "nissan-gt-r-r34",
+      "meta": "A · AWD · 330 hp"
+    },
+    {
+      "name": "Ford Bronco Raptor",
+      "slug": "ford-bronco-raptor",
+      "meta": "A · AWD · 418 hp"
+    },
+    {
+      "name": "Toyota Supra MK4",
+      "slug": "toyota-supra-mk4",
+      "meta": "A · RWD · 320 hp"
+    },
+    {
+      "name": "Ford F-150 Raptor R",
+      "slug": "ford-f-150-raptor-r",
+      "meta": "A · AWD · 700 hp"
+    }
+  ]
+}

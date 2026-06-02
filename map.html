@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en" data-page="map">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the interactive Forza Horizon 6 (FH6) map with 119 markers. Find every speed zone, drift zone, barn find, fast travel board, player house, and race track. Filter by type and region.">
+  <title>Forza Horizon 6 Interactive Map — Speed Zones, Drift Zones &amp; All Collectible Locations</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" as="style" href="css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+<link rel="preload" as="style" href="css/style.css">
+  <link rel="preload" as="script" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    #fh6map { height: 520px; border-radius: 8px; border: 1px solid #2a2a3a; margin: 20px 0 12px; z-index: 1; }
+    .map-controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+    .map-controls input[type=text] { background: #1a1a2a; border: 1px solid #2a2a3a; color: #e0e0e0; padding: 7px 12px; border-radius: 5px; font-size: 14px; width: 220px; outline: none; }
+    .map-controls input[type=text]:focus { border-color: #ff6b35; }
+    .map-controls input[type=text]::placeholder { color: #666; }
+    .map-filter { padding: 6px 12px; border-radius: 5px; border: 1px solid #2a2a3a; background: #1a1a2a; color: #888; cursor: pointer; font-size: 13px; font-weight: 500; transition: all .15s; white-space: nowrap; }
+    .map-filter:hover, .map-filter.active { color: #fff; }
+    .map-filter.active { border-color: #ff6b35; background: #2a1a10; }
+    .map-filter.ft-danger.active { border-color: #e74c3c; background: #2a1010; }
+    .map-filter.ft-trap.active { border-color: #f39c12; background: #2a1a08; }
+    .map-filter.ft-zone.active { border-color: #2ecc71; background: #0a1a0f; }
+    .map-filter.ft-drift.active { border-color: #9b59b6; background: #1a0a1f; }
+    .map-filter.ft-barn.active { border-color: #c0843a; background: #1a100a; }
+    .map-filter.ft-xp.active { border-color: #f1c40f; background: #1a1a08; }
+    .map-filter.ft-ftboard.active { border-color: #9b59b6; background: #1a0a1f; }
+    .map-filter.ft-house.active { border-color: #e67e22; background: #1a1008; }
+    .map-filter.ft-track.active { border-color: #3498db; background: #08101a; }
+    .checklist-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 8px; margin: 16px 0; }
+    .checklist-item { display: flex; align-items: center; gap: 10px; background: #1a1a2a; border: 1px solid #2a2a3a; border-radius: 6px; padding: 10px 14px; cursor: pointer; transition: all .15s; user-select: none; }
+    .checklist-item:hover { border-color: #3a3a4a; }
+    .checklist-item.done { opacity: 0.45; text-decoration: line-through; }
+    .checklist-item .cl-check { width: 20px; height: 20px; border: 2px solid #444; border-radius: 4px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 12px; color: transparent; transition: all .15s; }
+    .checklist-item.done .cl-check { background: #2ecc71; border-color: #2ecc71; color: #fff; }
+    .checklist-item .cl-label { color: #ccc; font-size: 14px; }
+    .checklist-item .cl-type { color: #666; font-size: 11px; margin-left: auto; }
+    .checklist-progress { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+    .checklist-progress .cl-bar { flex: 1; height: 6px; background: #2a2a3a; border-radius: 3px; overflow: hidden; }
+    .checklist-progress .cl-bar-fill { height: 100%; background: #2ecc71; border-radius: 3px; transition: width .3s; }
+    .checklist-progress .cl-stats { color: #888; font-size: 13px; white-space: nowrap; }
+    .marker-count { color: #666; font-size: 13px; margin-left: 4px; }
+    .leaflet-popup-content { color: #ddd; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 8px 12px; line-height: 1.5; min-width: 200px; }
+    .leaflet-popup-content strong { color: #ff6b35; font-size: 15px; display: block; margin-bottom: 2px; }
+    .leaflet-popup-content .pop-type { color: #888; font-size: 11px; margin-bottom: 4px; }
+    .leaflet-popup-content .pop-target { color: #ccc; font-size: 13px; }
+    .leaflet-popup-content a { color: #ff6b35; font-size: 13px; display: inline-block; margin-top: 6px; }
+    .leaflet-popup-content-wrapper { background: #1a1a2a; border: 1px solid #2a2a3a; border-radius: 6px; }
+    .leaflet-popup-tip { background: #1a1a2a; }
+    .leaflet-container { background: #0f0f1a; }
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Forza Horizon 6 Interactive Map","url":"https://fh6wiki.com/map","description":"Interactive Forza Horizon 6 (FH6) map with 119 locations. Find speed zones, drift zones, barn finds, fast travel boards, and player houses.","applicationCategory":"GameApplication","operatingSystem":"All"}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many speed zones are in Forza Horizon 6?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There are 6 Speed Zones in Forza Horizon 6, each requiring a specific average speed to complete. Our interactive map shows all 6 locations with their speed targets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where are all the barn finds in FH6?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "FH6 barn finds are scattered across the map. Our interactive map shows all barn find locations — click any marker on the map to see the exact spot."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I find fast travel boards in FH6?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There are 50 fast travel boards across all 6 regions of the FH6 map. Smashing them reduces fast travel cost. Use the interactive map filter to show only fast travel board locations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What collectibles are on the FH6 map?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The FH6 map includes speed zones, speed traps, danger signs, drift zones, barn finds, XP boards, fast travel boards, and player houses. Use the checklist on our interactive map to track your completion progress."
+        }
+      }
+    ]
+  }
+  </script>
+  <meta property="og:title" content="Forza Horizon 6 Interactive Map — Speed Zones, Drift Zones &amp; All Collectible Locations">
+  <meta property="og:description" content="Explore the interactive FH6 map with 119 markers. Find every speed zone, drift zone, barn find, fast travel board, and player house.">
+  <meta property="og:image" content="https://fh6wiki.com/images/map-overview.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/map">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Forza Horizon 6 Interactive Map — Speed Zones, Drift Zones &amp; All Collectible Locations">
+  <meta name="twitter:description" content="Explore the interactive FH6 map with 119 markers. Find every speed zone, drift zone, barn find, fast travel board, and player house.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/map-overview.jpg">
+  <link rel="canonical" href="https://fh6wiki.com/map">
+<script defer src="js/analytics.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+    <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
+    <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
+    <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
+    <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
+    <a href="compare-cars" data-nav="compare" data-i18n="nav_compare">Compare Cars</a>
+    <a href="download" data-nav="download" data-i18n="nav_download">Download</a>
+    <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
+    <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
+    <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
+    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+    <div class="lang-switcher">
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
+        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+      </button>
+      <div class="lang-dropdown" id="langDropdown">
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="section-banner map">
+  <h1 data-i18n="map_hero_title">FH6 Map — Complete Region Guide</h1>
+  <p data-i18n="map_hero_desc">The largest map in Forza Horizon history. Every region, festival site, barn find, and collectible location explored.</p>
+</section>
+
+<div class="content">
+  <div class="breadcrumb"><a href="/" data-i18n="breadcrumb_home">Home</a> &rsaquo; <span data-i18n="map_breadcrumb">Map</span></div>
+
+  <h2 data-i18n="map_interactive_heading">Interactive Map</h2>
+  <p data-i18n="map_interactive_desc">Click markers for details. Filter by category to find what you need — Danger Signs, Speed Traps, Speed Zones, Drift Zones, Barn Finds, and XP Boards.</p>
+
+  <div class="map-controls glass-card reveal">
+    <input type="text" id="mapSearch" placeholder="Search locations..." oninput="filterMarkers()" data-i18n-aria="map_search_placeholder">
+    <button class="map-filter active" data-filter="all" onclick="setFilter('all',this)">All</button>
+    <button class="map-filter ft-danger" data-filter="danger" onclick="setFilter('danger',this)">Danger Signs</button>
+    <button class="map-filter ft-trap" data-filter="trap" onclick="setFilter('trap',this)">Speed Traps</button>
+    <button class="map-filter ft-zone" data-filter="zone" onclick="setFilter('zone',this)">Speed Zones</button>
+    <button class="map-filter ft-drift" data-filter="drift" onclick="setFilter('drift',this)">Drift Zones</button>
+    <button class="map-filter ft-barn" data-filter="barn" onclick="setFilter('barn',this)">Barn Finds</button>
+    <button class="map-filter ft-xp" data-filter="xp" onclick="setFilter('xp',this)">XP Boards</button>
+    <button class="map-filter ft-ftboard" data-filter="ftboard" onclick="setFilter('ftboard',this)">Fast Travel</button>
+    <button class="map-filter ft-house" data-filter="house" onclick="setFilter('house',this)">Houses</button>
+    <button class="map-filter ft-track" data-filter="track" onclick="setFilter('track',this)">Tracks</button>
+    <span class="marker-count" id="markerCount">119 markers</span>
+  </div>
+  <div id="fh6map" class="reveal"></div>
+
+  <div class="checklist-progress reveal">
+    <div class="cl-bar"><div class="cl-bar-fill" id="clBarFill" style="width:0%"></div></div>
+    <span class="cl-stats" id="clStats">0 / 119 completed</span>
+    <button onclick="resetChecklist()" style="background:none;border:1px solid #2a2a3a;color:#888;padding:4px 10px;border-radius:4px;cursor:pointer;font-size:12px;">Reset</button>
+  </div>
+  <div class="checklist-grid reveal" id="checklistGrid"></div>
+
+  <h2 data-i18n="map_regions_heading">Map Regions</h2>
+
+  <div class="region-grid reveal">
+
+    <div class="region-card">
+      <div class="region-img coastal"><img src="images/coastal.jpg" alt="Coastal Highway" loading="lazy" decoding="async" width="2048" height="1152"></div>
+      <div class="region-body">
+        <h3 data-i18n="map_region_coastal">Coastal Highway</h3>
+        <p data-i18n="map_region_coastal_desc">Sweeping ocean views and long straights for top-speed runs. Hidden beach access roads throughout.</p>
+        <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_coastal_feat_list">Speed Traps, Drift Zones, Beach Rally</span></p>
+      </div>
+    </div>
+
+    <div class="region-card">
+      <div class="region-img mountain"><picture>
+          <source srcset="images/mountain.webp" type="image/webp">
+          <img src="images/mountain.jpg" alt="Mountain Pass" loading="lazy" decoding="async" width="2560" height="1440" >
+        </picture></div>
+      <div class="region-body">
+        <h3 data-i18n="map_region_mountain">Mountain Pass</h3>
+        <p data-i18n="map_region_mountain_desc">Tight switchbacks through alpine terrain. The best drifting roads in FH6 with dramatic elevation changes.</p>
+        <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_mountain_feat_list">Danger Signs, Trailblazer, Mountain Climbs</span></p>
+      </div>
+    </div>
+
+    <div class="region-card">
+      <div class="region-img urban"><picture>
+          <source srcset="images/urban.webp" type="image/webp">
+          <img src="images/urban.jpg" alt="Urban District" loading="lazy" decoding="async" width="1350" height="759" >
+        </picture></div>
+      <div class="region-body">
+        <h3 data-i18n="map_region_urban">Urban District</h3>
+        <p data-i18n="map_region_urban_desc">Dense city grid with narrow streets, parking garages, and rooftop circuits. Street racing paradise.</p>
+        <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_urban_feat_list">Street Races, Speed Zones, Parking Spots</span></p>
+      </div>
+    </div>
+
+    <div class="region-card">
+      <div class="region-img desert"><picture>
+          <source srcset="images/desert.webp" type="image/webp">
+          <img src="images/desert.jpg" alt="Desert Basin" loading="lazy" decoding="async" width="3840" height="2160" >
+        </picture></div>
+      <div class="region-body">
+        <h3 data-i18n="map_region_desert">Desert Basin</h3>
+        <p data-i18n="map_region_desert_desc">Expansive dunes, dry riverbeds, and abandoned industrial sites. The most challenging off-road events.</p>
+        <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_desert_feat_list">Cross Country, Barn Finds, Danger Signs</span></p>
+      </div>
+    </div>
+
+    <div class="region-card">
+      <div class="region-img forest"><img src="images/forest.jpg" alt="Forest & Lakes" loading="lazy" decoding="async" width="3840" height="2160"></div>
+      <div class="region-body">
+        <h3 data-i18n="map_region_forest">Forest & Lakes</h3>
+        <p data-i18n="map_region_forest_desc">Dense woodland with winding dirt trails and lakefront roads. A rally enthusiast&rsquo;s dream.</p>
+        <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_forest_feat_list">Dirt Racing, Speed Traps, Collectibles</span></p>
+      </div>
+    </div>
+
+    <div class="region-card">
+      <div class="region-img hub"><picture>
+          <source srcset="images/hub.webp" type="image/webp">
+          <img src="images/hub.jpg" alt="Festival Hub" loading="lazy" decoding="async" width="3840" height="2160" >
+        </picture></div>
+      <div class="region-body">
+        <h3 data-i18n="map_region_hub">Festival Hub</h3>
+        <p data-i18n="map_region_hub_desc">The central hub: main festival stage, garage, auction house, and all customization shops.</p>
+        <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_hub_feat_list">Festival Site, Horizon Garage</span></p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="map-overview-container reveal" style="margin: 40px 0;">
+    <h2>FH6 Full Map Overview</h2>
+    <p>The complete Forza Horizon 6 map showing all six regions — Coastal Highway, Mountain Pass, Urban District, Desert Basin, Forest &amp; Lakes, and Festival Hub. Use the interactive map above to filter specific locations.</p>
+    <picture>
+      <source srcset="images/map-overview.webp" type="image/webp">
+      <img src="images/map-overview.jpg" alt="Forza Horizon 6 Full Map Overview — All Six Regions" loading="lazy" decoding="async" width="3840" height="2160" style="width:100%;height:auto;border-radius:8px;border:1px solid #2a2a3a;">
+    </picture>
+  </div>
+
+  <h2 data-i18n="map_barn_heading">Barn Find Locations</h2>
+  <table>
+    <tr><th data-i18n="map_barn_th_num">#</th><th data-i18n="map_barn_th_car">Car</th><th data-i18n="map_barn_th_region">Region</th><th data-i18n="map_barn_th_hint">Hint</th></tr>
+    <tr><td>1</td><td>Ferrari 250 GTO</td><td data-i18n="map_region_forest">Forest & Lakes</td><td data-i18n="map_barn1_hint">Near the old lumber mill, hidden behind trees</td></tr>
+    <tr><td>2</td><td>Jaguar XJ220</td><td data-i18n="map_region_desert">Desert Basin</td><td data-i18n="map_barn2_hint">Inside an abandoned aircraft hangar</td></tr>
+    <tr><td>3</td><td>Porsche 959</td><td data-i18n="map_region_mountain">Mountain Pass</td><td data-i18n="map_barn3_hint">Rustic barn near the ski resort ruins</td></tr>
+    <tr><td>4</td><td>Toyota 2000GT</td><td data-i18n="map_region_coastal">Coastal Highway</td><td data-i18n="map_barn4_hint">Old fishing village, under a collapsed dock</td></tr>
+    <tr><td>5</td><td>Lamborghini Miura</td><td data-i18n="map_region_urban">Urban District</td><td data-i18n="map_barn5_hint">Underground parking garage, level B3</td></tr>
+  </table>
+
+  <h2 data-i18n="map_size_heading">FH6 Map Size Comparison</h2>
+  <table>
+    <tr><th data-i18n="map_size_th_game">Game</th><th data-i18n="map_size_th_area">Map Size (sq mi)</th><th data-i18n="map_size_th_roads">Roads (miles)</th></tr>
+    <tr><td>Forza Horizon 6</td><td>~78</td><td>~540</td></tr>
+    <tr><td>Forza Horizon 5</td><td>~55</td><td>~380</td></tr>
+    <tr><td>Forza Horizon 4</td><td>~52</td><td>~330</td></tr>
+    <tr><td>Forza Horizon 3</td><td>~48</td><td>~290</td></tr>
+  </table>
+
+  <h2 data-i18n="map_stunts_heading">PR Stunt Locations</h2>
+  <p data-i18n="map_stunts_desc">FH6 features four types of PR stunts spread across all six regions. Completing them earns accolades, XP, and unlocks fast travel discounts.</p>
+
+  <h3 data-i18n="map_danger_heading">Danger Signs (Jump Distance)</h3>
+  <table>
+    <tr><th data-i18n="map_stunt_th_num">#</th><th data-i18n="map_stunt_th_name">Name</th><th data-i18n="map_stunt_th_region">Region</th><th data-i18n="map_stunt_th_target">Target (3★)</th><th>Guide</th></tr>
+    <tr><td>1</td><td>Coastal Cliff Jump</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>350m</td><td><a href="locations/danger-sign-coastal-cliff">Full Guide</a></td></tr>
+    <tr><td>2</td><td>Volcano Launch</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>500m</td><td><a href="locations/danger-sign-volcano-launch">Full Guide</a></td></tr>
+    <tr><td>3</td><td>Rooftop Leap</td><td data-i18n="map_region_urban">Urban District</td><td>280m</td><td><a href="locations/danger-sign-rooftop-leap">Full Guide</a></td></tr>
+    <tr><td>4</td><td>Dune Blaster</td><td data-i18n="map_region_desert">Desert Basin</td><td>400m</td><td><a href="locations/danger-sign-dune-blaster">Full Guide</a></td></tr>
+    <tr><td>5</td><td>Forest Canopy Jump</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>320m</td><td><a href="locations/danger-sign-forest-canopy">Full Guide</a></td></tr>
+    <tr><td>6</td><td>Canyon Gap</td><td data-i18n="map_region_desert">Desert Basin</td><td>450m</td><td><a href="locations/danger-sign-canyon-gap">Full Guide</a></td></tr>
+    <tr><td>7</td><td>City Rooftop Drop</td><td data-i18n="map_region_urban">Urban District</td><td>250m</td><td><a href="locations/danger-sign-city-rooftop-drop">Full Guide</a></td></tr>
+    <tr><td>8</td><td>Alpine Leap</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>380m</td><td><a href="locations/danger-sign-alpine-leap">Full Guide</a></td></tr>
+  </table>
+
+  <h3 data-i18n="map_speedtrap_heading">Speed Traps (Point Speed)</h3>
+  <table>
+    <tr><th data-i18n="map_stunt_th_num">#</th><th data-i18n="map_stunt_th_name">Name</th><th data-i18n="map_stunt_th_region">Region</th><th data-i18n="map_stunt_th_target">Target (3★)</th><th>Guide</th></tr>
+    <tr><td>1</td><td>Coastal Highway Trap</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>220 mph</td><td><a href="locations/speed-trap-coastal-highway">Full Guide</a></td></tr>
+    <tr><td>2</td><td>Mountain Pass Trap</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>180 mph</td><td><a href="locations/speed-trap-mountain-pass">Full Guide</a></td></tr>
+    <tr><td>3</td><td>Downtown Speed Trap</td><td data-i18n="map_region_urban">Urban District</td><td>160 mph</td><td><a href="locations/speed-trap-downtown">Full Guide</a></td></tr>
+    <tr><td>4</td><td>Desert Straight</td><td data-i18n="map_region_desert">Desert Basin</td><td>250 mph</td><td><a href="locations/speed-trap-desert-straight">Full Guide</a></td></tr>
+    <tr><td>5</td><td>Forest Run Trap</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>200 mph</td><td><a href="locations/speed-trap-forest-run">Full Guide</a></td></tr>
+    <tr><td>6</td><td>Festival Gate</td><td data-i18n="map_region_hub">Festival Hub</td><td>140 mph</td><td><a href="locations/speed-trap-festival-gate">Full Guide</a></td></tr>
+    <tr><td>7</td><td>Beachfront Radar</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>210 mph</td><td><a href="locations/speed-trap-beachfront-radar">Full Guide</a></td></tr>
+    <tr><td>8</td><td>Bridge Approach</td><td data-i18n="map_region_urban">Urban District</td><td>190 mph</td><td><a href="locations/speed-trap-bridge-approach">Full Guide</a></td></tr>
+  </table>
+
+  <h3 data-i18n="map_speedzone_heading">Speed Zones (Average Speed)</h3>
+  <table>
+    <tr><th data-i18n="map_stunt_th_num">#</th><th data-i18n="map_stunt_th_name">Name</th><th data-i18n="map_stunt_th_region">Region</th><th data-i18n="map_stunt_th_target">Target (3★)</th><th>Guide</th></tr>
+    <tr><td>1</td><td>Coastal Sweep</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>150 mph</td><td><a href="locations/speed-zone-coastal-sweep">Full Guide</a></td></tr>
+    <tr><td>2</td><td>Mountain Descent</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>130 mph</td><td><a href="locations/speed-zone-mountain-descent">Full Guide</a></td></tr>
+    <tr><td>3</td><td>City Circuit</td><td data-i18n="map_region_urban">Urban District</td><td>120 mph</td><td><a href="locations/speed-zone-city-circuit">Full Guide</a></td></tr>
+    <tr><td>4</td><td>Dune Twist</td><td data-i18n="map_region_desert">Desert Basin</td><td>140 mph</td><td><a href="locations/speed-zone-dune-twist">Full Guide</a></td></tr>
+    <tr><td>5</td><td>Forest Trail</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>125 mph</td><td><a href="locations/speed-zone-forest-trail">Full Guide</a></td></tr>
+    <tr><td>6</td><td>Lakeside Sprint</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>135 mph</td><td><a href="locations/speed-zone-lakeside-sprint">Full Guide</a></td></tr>
+  </table>
+
+  <h3 data-i18n="map_drift_heading">Drift Zones (Drift Score)</h3>
+  <table>
+    <tr><th data-i18n="map_stunt_th_num">#</th><th data-i18n="map_stunt_th_name">Name</th><th data-i18n="map_stunt_th_region">Region</th><th data-i18n="map_stunt_th_target">Target (3★)</th><th>Guide</th></tr>
+    <tr><td>1</td><td>Mountain Hairpin</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>120,000</td><td><a href="locations/drift-zone-mountain-hairpin">Full Guide</a></td></tr>
+    <tr><td>2</td><td>Coastal Drift</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>95,000</td><td><a href="locations/drift-zone-coastal-drift">Full Guide</a></td></tr>
+    <tr><td>3</td><td>Industrial Drift Zone</td><td data-i18n="map_region_urban">Urban District</td><td>100,000</td><td><a href="locations/drift-zone-industrial-drift">Full Guide</a></td></tr>
+    <tr><td>4</td><td>Desert Slide</td><td data-i18n="map_region_desert">Desert Basin</td><td>110,000</td><td><a href="locations/drift-zone-desert-slide">Full Guide</a></td></tr>
+    <tr><td>5</td><td>Forest Drift Trail</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>90,000</td><td><a href="locations/drift-zone-forest-trail">Full Guide</a></td></tr>
+  </table>
+
+  <h2 data-i18n="map_tracks_heading">Race Tracks</h2>
+  <table>
+    <tr><th data-i18n="map_tracks_th_name">Track</th><th data-i18n="map_tracks_th_region">Region</th><th data-i18n="map_tracks_th_type">Type</th><th data-i18n="map_tracks_th_length">Length</th><th>Guide</th></tr>
+    <tr><td>Coastal Highway Circuit</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>Road Racing</td><td>8.3 km</td><td><a href="locations/track-coastal-highway">Full Guide</a></td></tr>
+    <tr><td>Mountain Pass Ascent</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>Road Racing</td><td>6.5 km</td><td><a href="locations/track-mountain-pass">Full Guide</a></td></tr>
+    <tr><td>Urban Street Circuit</td><td data-i18n="map_region_urban">Urban District</td><td>Street Scene</td><td>5.2 km</td><td><a href="locations/track-urban-street">Full Guide</a></td></tr>
+    <tr><td>Desert Rally Cross</td><td data-i18n="map_region_desert">Desert Basin</td><td>Dirt Racing</td><td>7.8 km</td><td><a href="locations/track-desert-rally">Full Guide</a></td></tr>
+    <tr><td>Forest Rally Stage</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>Dirt Racing</td><td>9.1 km</td><td><a href="locations/track-forest-rally">Full Guide</a></td></tr>
+    <tr><td>Highway Drag Strip</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>Drag Racing</td><td>2.0 km</td><td><a href="locations/track-highway-drag">Full Guide</a></td></tr>
+    <tr><td>Mountain Downhill Run</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>Road Racing</td><td>5.8 km</td><td><a href="locations/track-mountain-downhill">Full Guide</a></td></tr>
+    <tr><td>Airfield Sprint</td><td data-i18n="map_region_desert">Desert Basin</td><td>Road Racing</td><td>3.4 km</td><td><a href="locations/track-airfield-sprint">Full Guide</a></td></tr>
+    <tr><td>Cross Country Loop</td><td data-i18n="map_region_desert">Desert Basin</td><td>Cross Country</td><td>12.5 km</td><td><a href="locations/track-cross-country">Full Guide</a></td></tr>
+    <tr><td>Lake District Circuit</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>Road Racing</td><td>6.7 km</td><td><a href="locations/track-lake-district">Full Guide</a></td></tr>
+  </table>
+
+  <h2 data-i18n="map_collectibles_heading">Collectibles</h2>
+
+  <h3 data-i18n="map_boards_heading">XP Boards & Fast Travel Boards</h3>
+  <p data-i18n-html="map_boards_desc">Two types of boards are scattered across the map. <strong>XP boards</strong> (gold) give 5,000 XP each. <strong>Fast Travel boards</strong> (purple) reduce fast travel cost by 200 credits each. Smash all 50 fast travel boards and fast travel becomes free.</p>
+  <table>
+    <tr><th data-i18n="map_boards_th_region">Region</th><th data-i18n="map_boards_th_xp">XP Boards</th><th data-i18n="map_boards_th_ft">Fast Travel Boards</th><th data-i18n="map_boards_th_total">Total</th></tr>
+    <tr><td data-i18n="map_region_coastal">Coastal Highway</td><td>18</td><td>10</td><td>28</td></tr>
+    <tr><td data-i18n="map_region_mountain">Mountain Pass</td><td>15</td><td>8</td><td>23</td></tr>
+    <tr><td data-i18n="map_region_urban">Urban District</td><td>12</td><td>7</td><td>19</td></tr>
+    <tr><td data-i18n="map_region_desert">Desert Basin</td><td>14</td><td>9</td><td>23</td></tr>
+    <tr><td data-i18n="map_region_forest">Forest & Lakes</td><td>16</td><td>10</td><td>26</td></tr>
+    <tr><td data-i18n="map_region_hub">Festival Hub</td><td>5</td><td>6</td><td>11</td></tr>
+    <tr><th data-i18n="map_boards_th_total">Total</th><th>80</th><th>50</th><th>130</th></tr>
+  </table>
+
+  <h2 data-i18n="map_houses_heading">Player Houses</h2>
+  <p data-i18n="map_houses_desc">Purchasable houses across the map provide gameplay bonuses beyond just being spawn points. Some offer daily wheelspins, skill point multipliers, or fast travel perks.</p>
+  <table>
+    <tr><th data-i18n="map_houses_th_house">House</th><th data-i18n="map_houses_th_region">Region</th><th data-i18n="map_houses_th_cost">Cost (CR)</th><th data-i18n="map_houses_th_bonus">Bonus</th></tr>
+    <tr><td data-i18n="map_house1_name">Beachfront Bungalow</td><td data-i18n="map_region_coastal">Coastal Highway</td><td>750,000</td><td data-i18n="map_house1_bonus">Fast travel anywhere</td></tr>
+    <tr><td data-i18n="map_house2_name">Mountain Lodge</td><td data-i18n="map_region_mountain">Mountain Pass</td><td>200,000</td><td data-i18n="map_house2_bonus">Skill Song bonus</td></tr>
+    <tr><td data-i18n="map_house3_name">City Penthouse</td><td data-i18n="map_region_urban">Urban District</td><td>1,500,000</td><td data-i18n="map_house3_bonus">Daily wheelspin</td></tr>
+    <tr><td data-i18n="map_house4_name">Desert Ranch</td><td data-i18n="map_region_desert">Desert Basin</td><td>350,000</td><td data-i18n="map_house4_bonus">2x skill points</td></tr>
+    <tr><td data-i18n="map_house5_name">Lake House</td><td data-i18n="map_region_forest">Forest & Lakes</td><td>500,000</td><td data-i18n="map_house5_bonus">XP boost (1hr daily)</td></tr>
+    <tr><td data-i18n="map_house6_name">Horizon Mansion</td><td data-i18n="map_region_hub">Festival Hub</td><td>5,000,000</td><td data-i18n="map_house6_bonus">10 super wheelspins + daily wheelspin</td></tr>
+  </table>
+
+<div class="map-static-directory">
+<h2 data-i18n="map_static_heading">Complete Location Directory</h2>
+<p data-i18n="map_static_desc">All 53 map locations organized by category. Use Ctrl+F to search. This directory ensures all location data is accessible to search engines and screen readers.</p>
+<h3 id="static-danger" data-i18n="map_static_danger">Danger Signs (8)</h3>
+<table>
+<tr><th>#</th><th>Name</th><th>Coordinates</th>
+<th>Jump Distance</th>
+<th>Guide</th></tr>
+<tr>
+<td>1</td>
+<td>Coastal Cliff Jump</td>
+<td>23.5, -110.2</td>
+<td>350m</td>
+<td><a href="locations/danger-sign-coastal-cliff">Full Guide</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Volcano Launch</td>
+<td>25.0, -111.5</td>
+<td>500m</td>
+<td><a href="locations/danger-sign-volcano-launch">Full Guide</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Rooftop Leap</td>
+<td>26.2, -110.8</td>
+<td>280m</td>
+<td><a href="locations/danger-sign-rooftop-leap">Full Guide</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Dune Blaster</td>
+<td>24.8, -112.0</td>
+<td>400m</td>
+<td><a href="locations/danger-sign-dune-blaster">Full Guide</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Forest Canopy Jump</td>
+<td>25.5, -110.5</td>
+<td>320m</td>
+<td><a href="locations/danger-sign-forest-canopy">Full Guide</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Canyon Gap</td>
+<td>24.3, -112.5</td>
+<td>450m</td>
+<td><a href="locations/danger-sign-canyon-gap">Full Guide</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>City Rooftop Drop</td>
+<td>26.5, -110.9</td>
+<td>250m</td>
+<td><a href="locations/danger-sign-city-rooftop-drop">Full Guide</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Alpine Leap</td>
+<td>25.2, -111.3</td>
+<td>380m</td>
+<td><a href="locations/danger-sign-alpine-leap">Full Guide</a></td>
+</tr>
+</table>
+<h3 id="static-trap" data-i18n="map_static_trap">Speed Traps (8)</h3>
+<table>
+<tr><th>#</th><th>Name</th><th>Coordinates</th>
+<th>Point Speed</th>
+<th>Guide</th></tr>
+<tr>
+<td>1</td>
+<td>Coastal Highway Trap</td>
+<td>23.6, -110.0</td>
+<td>220 mph</td>
+<td><a href="locations/speed-trap-coastal-highway">Full Guide</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mountain Pass Trap</td>
+<td>25.1, -111.2</td>
+<td>180 mph</td>
+<td><a href="locations/speed-trap-mountain-pass">Full Guide</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Downtown Speed Trap</td>
+<td>26.3, -110.7</td>
+<td>160 mph</td>
+<td><a href="locations/speed-trap-downtown">Full Guide</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Desert Straight</td>
+<td>24.5, -112.2</td>
+<td>250 mph</td>
+<td><a href="locations/speed-trap-desert-straight">Full Guide</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Forest Run Trap</td>
+<td>25.6, -110.3</td>
+<td>200 mph</td>
+<td><a href="locations/speed-trap-forest-run">Full Guide</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Festival Gate</td>
+<td>25.8, -111.0</td>
+<td>140 mph</td>
+<td><a href="locations/speed-trap-festival-gate">Full Guide</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Beachfront Radar</td>
+<td>23.3, -110.4</td>
+<td>210 mph</td>
+<td><a href="locations/speed-trap-beachfront-radar">Full Guide</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Bridge Approach</td>
+<td>26.0, -111.1</td>
+<td>190 mph</td>
+<td><a href="locations/speed-trap-bridge-approach">Full Guide</a></td>
+</tr>
+</table>
+<h3 id="static-zone" data-i18n="map_static_zone">Speed Zones (6)</h3>
+<table>
+<tr><th>#</th><th>Name</th><th>Coordinates</th>
+<th>Average Speed</th>
+<th>Guide</th></tr>
+<tr>
+<td>1</td>
+<td>Coastal Sweep</td>
+<td>23.4, -110.3</td>
+<td>150 mph</td>
+<td><a href="locations/speed-zone-coastal-sweep">Full Guide</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mountain Descent</td>
+<td>24.9, -111.4</td>
+<td>130 mph</td>
+<td><a href="locations/speed-zone-mountain-descent">Full Guide</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>City Circuit</td>
+<td>26.4, -110.6</td>
+<td>120 mph</td>
+<td><a href="locations/speed-zone-city-circuit">Full Guide</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Dune Twist</td>
+<td>24.6, -112.1</td>
+<td>140 mph</td>
+<td><a href="locations/speed-zone-dune-twist">Full Guide</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Forest Trail</td>
+<td>25.4, -110.6</td>
+<td>125 mph</td>
+<td><a href="locations/speed-zone-forest-trail">Full Guide</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Lakeside Sprint</td>
+<td>25.7, -110.2</td>
+<td>135 mph</td>
+<td><a href="locations/speed-zone-lakeside-sprint">Full Guide</a></td>
+</tr>
+</table>
+<h3 id="static-drift" data-i18n="map_static_drift">Drift Zones (5)</h3>
+<table>
+<tr><th>#</th><th>Name</th><th>Coordinates</th>
+<th>Drift Score</th>
+<th>Guide</th></tr>
+<tr>
+<td>1</td>
+<td>Mountain Hairpin</td>
+<td>25.0, -111.6</td>
+<td>120,000</td>
+<td><a href="locations/drift-zone-mountain-hairpin">Full Guide</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Coastal Drift</td>
+<td>23.7, -110.1</td>
+<td>95,000</td>
+<td><a href="locations/drift-zone-coastal-drift">Full Guide</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Industrial Drift Zone</td>
+<td>26.1, -110.5</td>
+<td>100,000</td>
+<td><a href="locations/drift-zone-industrial-drift">Full Guide</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Desert Slide</td>
+<td>24.4, -112.3</td>
+<td>110,000</td>
+<td><a href="locations/drift-zone-desert-slide">Full Guide</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Forest Drift Trail</td>
+<td>25.3, -110.4</td>
+<td>90,000</td>
+<td><a href="locations/drift-zone-forest-trail">Full Guide</a></td>
+</tr>
+</table>
+<h3 id="static-barn" data-i18n="map_static_barn">Barn Finds (5)</h3>
+<table>
+<tr><th>#</th><th>Name</th><th>Coordinates</th>
+<th>Reward Car</th>
+<th>Guide</th></tr>
+<tr>
+<td>1</td>
+<td>Ferrari 250 GTO</td>
+<td>25.5, -110.7</td>
+<td>Barn Find #1</td>
+<td><a href="guides#barn">Full Guide</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Jaguar XJ220</td>
+<td>24.8, -112.4</td>
+<td>Barn Find #2</td>
+<td><a href="guides#barn">Full Guide</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Porsche 959</td>
+<td>25.2, -111.1</td>
+<td>Barn Find #3</td>
+<td><a href="guides#barn">Full Guide</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Toyota 2000GT</td>
+<td>23.2, -110.5</td>
+<td>Barn Find #4</td>
+<td><a href="guides#barn">Full Guide</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Lamborghini Miura</td>
+<td>26.3, -110.9</td>
+<td>Barn Find #5</td>
+<td><a href="guides#barn">Full Guide</a></td>
+</tr>
+</table>
+<h3 id="static-xp" data-i18n="map_static_xp">XP Boards (15)</h3>
+<table>
+<tr><th>#</th><th>Name</th><th>Coordinates</th>
+<th>XP Reward</th>
+<th>Guide</th></tr>
+<tr>
+<td>1</td>
+<td>Coastal Bluff XP Board</td>
+<td>23.4, -110.1</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>East Beach XP Board</td>
+<td>23.8, -109.8</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Seaside Cliff XP Board</td>
+<td>24.0, -110.6</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mountain Ridge XP Board</td>
+<td>25.1, -111.6</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Summit Pass XP Board</td>
+<td>25.0, -110.9</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Downtown Rooftop XP Board</td>
+<td>26.2, -110.3</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>City Harbor XP Board</td>
+<td>26.4, -111.0</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Dune Edge XP Board</td>
+<td>24.7, -111.8</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Canyon Rim XP Board</td>
+<td>24.2, -112.6</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Forest Clearing XP Board</td>
+<td>25.4, -110.0</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Festival Gate XP Board</td>
+<td>25.9, -110.8</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Alpine Trail XP Board</td>
+<td>25.8, -111.3</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td>Lighthouse Point XP Board</td>
+<td>23.5, -110.9</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td>Riverside XP Board</td>
+<td>26.0, -110.4</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Oasis XP Board</td>
+<td>24.9, -112.0</td>
+<td>+5,000 XP</td>
+<td><a href="map#collectibles">Full Guide</a></td>
+</tr>
+</table>
+</div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#ff6b35">Wiki</span></h3>
+      <p data-i18n="footer_tagline">Your complete Forza Horizon 6 guide, database, and tools hub. Faster answers, cleaner layouts, fewer dead ends.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_guides_heading">Guides</h4>
+      <a href="beginner-guide" data-i18n="nav_beginner_guide">Beginner Guide</a>
+      <a href="guides" data-i18n="footer_guides_complete">Complete Guides</a>
+      <a href="guides#tierlist" data-i18n="footer_guides_best_cars">Best Cars by Class</a>
+      <a href="guides#money" data-i18n="footer_guides_money">Money Farming</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_db_heading">Database</h4>
+      <a href="cars" data-i18n="nav_car_list">Car List</a>
+      <a href="map" data-i18n="footer_db_map">Map & Locations</a>
+      <a href="compare-cars">Compare Cars</a>
+  <a href="compare" data-i18n="footer_db_compare">FH5 vs FH6</a>
+      <a href="requirements" data-i18n="nav_requirements">Requirements</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_explore_heading">Explore</h4>
+      <a href="tools" data-i18n="nav_tools">Tools</a>
+      <a href="download" data-i18n="nav_download">Download</a>
+      <a href="faq" data-i18n="nav_faq">FAQ</a>
+      <a href="contact" data-i18n="footer_explore_contact">Contact</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
+  </div>
+</footer>
+
+<script defer src="js/i18n.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+// ── Marker data ──
+var MARKERS = [
+  // Danger Signs
+  {name:"Coastal Cliff Jump",type:"danger",lat:23.5,lng:-110.2,target:"350m",guide:"locations/danger-sign-coastal-cliff.html"},
+  {name:"Volcano Launch",type:"danger",lat:25.0,lng:-111.5,target:"500m",guide:"locations/danger-sign-volcano-launch.html"},
+  {name:"Rooftop Leap",type:"danger",lat:26.2,lng:-110.8,target:"280m",guide:"locations/danger-sign-rooftop-leap.html"},
+  {name:"Dune Blaster",type:"danger",lat:24.8,lng:-112.0,target:"400m",guide:"locations/danger-sign-dune-blaster.html"},
+  {name:"Forest Canopy Jump",type:"danger",lat:25.5,lng:-110.5,target:"320m",guide:"locations/danger-sign-forest-canopy.html"},
+  {name:"Canyon Gap",type:"danger",lat:24.3,lng:-112.5,target:"450m",guide:"locations/danger-sign-canyon-gap.html"},
+  {name:"City Rooftop Drop",type:"danger",lat:26.5,lng:-110.9,target:"250m",guide:"locations/danger-sign-city-rooftop-drop.html"},
+  {name:"Alpine Leap",type:"danger",lat:25.2,lng:-111.3,target:"380m",guide:"locations/danger-sign-alpine-leap.html"},
+  // Speed Traps
+  {name:"Coastal Highway Trap",type:"trap",lat:23.6,lng:-110.0,target:"220 mph",guide:"locations/speed-trap-coastal-highway.html"},
+  {name:"Mountain Pass Trap",type:"trap",lat:25.1,lng:-111.2,target:"180 mph",guide:"locations/speed-trap-mountain-pass.html"},
+  {name:"Downtown Speed Trap",type:"trap",lat:26.3,lng:-110.7,target:"160 mph",guide:"locations/speed-trap-downtown.html"},
+  {name:"Desert Straight",type:"trap",lat:24.5,lng:-112.2,target:"250 mph",guide:"locations/speed-trap-desert-straight.html"},
+  {name:"Forest Run Trap",type:"trap",lat:25.6,lng:-110.3,target:"200 mph",guide:"locations/speed-trap-forest-run.html"},
+  {name:"Festival Gate",type:"trap",lat:25.8,lng:-111.0,target:"140 mph",guide:"locations/speed-trap-festival-gate.html"},
+  {name:"Beachfront Radar",type:"trap",lat:23.3,lng:-110.4,target:"210 mph",guide:"locations/speed-trap-beachfront-radar.html"},
+  {name:"Bridge Approach",type:"trap",lat:26.0,lng:-111.1,target:"190 mph",guide:"locations/speed-trap-bridge-approach.html"},
+  // Speed Zones
+  {name:"Coastal Sweep",type:"zone",lat:23.4,lng:-110.3,target:"150 mph",guide:"locations/speed-zone-coastal-sweep.html"},
+  {name:"Mountain Descent",type:"zone",lat:24.9,lng:-111.4,target:"130 mph",guide:"locations/speed-zone-mountain-descent.html"},
+  {name:"City Circuit",type:"zone",lat:26.4,lng:-110.6,target:"120 mph",guide:"locations/speed-zone-city-circuit.html"},
+  {name:"Dune Twist",type:"zone",lat:24.6,lng:-112.1,target:"140 mph",guide:"locations/speed-zone-dune-twist.html"},
+  {name:"Forest Trail",type:"zone",lat:25.4,lng:-110.6,target:"125 mph",guide:"locations/speed-zone-forest-trail.html"},
+  {name:"Lakeside Sprint",type:"zone",lat:25.7,lng:-110.2,target:"135 mph",guide:"locations/speed-zone-lakeside-sprint.html"},
+  // Drift Zones
+  {name:"Mountain Hairpin",type:"drift",lat:25.0,lng:-111.6,target:"120,000",guide:"locations/drift-zone-mountain-hairpin.html"},
+  {name:"Coastal Drift",type:"drift",lat:23.7,lng:-110.1,target:"95,000",guide:"locations/drift-zone-coastal-drift.html"},
+  {name:"Industrial Drift Zone",type:"drift",lat:26.1,lng:-110.5,target:"100,000",guide:"locations/drift-zone-industrial-drift.html"},
+  {name:"Desert Slide",type:"drift",lat:24.4,lng:-112.3,target:"110,000",guide:"locations/drift-zone-desert-slide.html"},
+  {name:"Forest Drift Trail",type:"drift",lat:25.3,lng:-110.4,target:"90,000",guide:"locations/drift-zone-forest-trail.html"},
+  // Barn Finds
+  {name:"Ferrari 250 GTO",type:"barn",lat:25.5,lng:-110.7,target:"Barn Find #1",guide:"guides.html#barn"},
+  {name:"Jaguar XJ220",type:"barn",lat:24.8,lng:-112.4,target:"Barn Find #2",guide:"guides.html#barn"},
+  {name:"Porsche 959",type:"barn",lat:25.2,lng:-111.1,target:"Barn Find #3",guide:"guides.html#barn"},
+  {name:"Toyota 2000GT",type:"barn",lat:23.2,lng:-110.5,target:"Barn Find #4",guide:"guides.html#barn"},
+  {name:"Lamborghini Miura",type:"barn",lat:26.3,lng:-110.9,target:"Barn Find #5",guide:"guides.html#barn"},
+  // XP Boards (sample locations)
+  {name:"Coastal Bluff XP Board",type:"xp",lat:23.4,lng:-110.1,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"East Beach XP Board",type:"xp",lat:23.8,lng:-109.8,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Seaside Cliff XP Board",type:"xp",lat:24.0,lng:-110.6,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Mountain Ridge XP Board",type:"xp",lat:25.1,lng:-111.6,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Summit Pass XP Board",type:"xp",lat:25.0,lng:-110.9,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Downtown Rooftop XP Board",type:"xp",lat:26.2,lng:-110.3,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"City Harbor XP Board",type:"xp",lat:26.4,lng:-111.0,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Dune Edge XP Board",type:"xp",lat:24.7,lng:-111.8,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Canyon Rim XP Board",type:"xp",lat:24.2,lng:-112.6,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Forest Clearing XP Board",type:"xp",lat:25.4,lng:-110.0,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Festival Gate XP Board",type:"xp",lat:25.9,lng:-110.8,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Alpine Trail XP Board",type:"xp",lat:25.8,lng:-111.3,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Lighthouse Point XP Board",type:"xp",lat:23.5,lng:-110.9,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Riverside XP Board",type:"xp",lat:26.0,lng:-110.4,target:"+5,000 XP",guide:"map.html#collectibles"},
+  {name:"Oasis XP Board",type:"xp",lat:24.9,lng:-112.0,target:"+5,000 XP",guide:"map.html#collectibles"},
+  // Fast Travel Boards (50 — distributed across regions)
+  {name:"Coastal Bluff FT Board",type:"ftboard",lat:23.3,lng:-110.0,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Seaside Vista FT Board",type:"ftboard",lat:23.5,lng:-110.3,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Beach Access FT Board",type:"ftboard",lat:23.7,lng:-109.9,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Highway Rest Stop FT",type:"ftboard",lat:23.9,lng:-110.5,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Lighthouse FT Board",type:"ftboard",lat:23.2,lng:-110.8,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Coastal Cave FT Board",type:"ftboard",lat:23.6,lng:-110.7,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"South Pier FT Board",type:"ftboard",lat:23.1,lng:-110.2,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Cliff Lookout FT Board",type:"ftboard",lat:23.8,lng:-110.9,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Tide Pool FT Board",type:"ftboard",lat:23.4,lng:-110.6,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Marina FT Board",type:"ftboard",lat:23.0,lng:-110.4,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Mountain Base FT Board",type:"ftboard",lat:24.9,lng:-111.3,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Alpine Pass FT Board",type:"ftboard",lat:25.1,lng:-111.5,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Summit Lookout FT",type:"ftboard",lat:25.3,lng:-111.7,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Mountain Tunnel FT",type:"ftboard",lat:25.0,lng:-111.1,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Ski Lodge FT Board",type:"ftboard",lat:25.2,lng:-111.4,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Avalanche Zone FT",type:"ftboard",lat:24.8,lng:-111.6,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Glacier View FT Board",type:"ftboard",lat:25.4,lng:-111.8,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Timberline FT Board",type:"ftboard",lat:25.1,lng:-111.0,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Downtown Rooftop FT",type:"ftboard",lat:26.2,lng:-110.6,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"City Harbor FT Board",type:"ftboard",lat:26.5,lng:-111.1,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Parking Garage FT",type:"ftboard",lat:26.1,lng:-110.4,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Industrial Zone FT",type:"ftboard",lat:26.0,lng:-111.2,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Subway Station FT",type:"ftboard",lat:26.4,lng:-110.8,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Stadium FT Board",type:"ftboard",lat:26.3,lng:-110.9,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Bridge Underside FT",type:"ftboard",lat:26.2,lng:-111.0,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Dune Ridge FT Board",type:"ftboard",lat:24.6,lng:-112.2,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Oasis Canyon FT Board",type:"ftboard",lat:24.9,lng:-112.5,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Abandoned Hangar FT",type:"ftboard",lat:24.4,lng:-112.0,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Desert Outpost FT",type:"ftboard",lat:24.7,lng:-111.9,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Sandstorm Shelter FT",type:"ftboard",lat:24.3,lng:-112.4,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Dry Riverbed FT",type:"ftboard",lat:24.5,lng:-112.3,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Cactus Valley FT",type:"ftboard",lat:24.8,lng:-112.1,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Mesa Top FT Board",type:"ftboard",lat:24.2,lng:-112.7,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Ghost Town FT Board",type:"ftboard",lat:24.1,lng:-112.3,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Forest Entrance FT",type:"ftboard",lat:25.3,lng:-110.1,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Lake Shore FT Board",type:"ftboard",lat:25.6,lng:-110.5,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Lumber Mill FT Board",type:"ftboard",lat:25.5,lng:-110.8,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Waterfall Trail FT",type:"ftboard",lat:25.7,lng:-110.3,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Campground FT Board",type:"ftboard",lat:25.4,lng:-110.4,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Old Bridge FT Board",type:"ftboard",lat:25.2,lng:-110.7,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Hidden Cove FT Board",type:"ftboard",lat:25.8,lng:-110.1,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Ranger Station FT",type:"ftboard",lat:25.5,lng:-110.9,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Fishing Dock FT",type:"ftboard",lat:25.9,lng:-110.4,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Swamp Trail FT Board",type:"ftboard",lat:25.6,lng:-110.2,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Festival Gate FT Board",type:"ftboard",lat:25.9,lng:-110.9,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Main Stage FT Board",type:"ftboard",lat:25.8,lng:-111.0,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Garage FT Board",type:"ftboard",lat:26.0,lng:-110.8,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Auction House FT",type:"ftboard",lat:25.7,lng:-111.1,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"Backstage FT Board",type:"ftboard",lat:25.9,lng:-111.2,target:"-200 CR",guide:"map.html#collectibles"},
+  {name:"VIP Lounge FT Board",type:"ftboard",lat:26.1,lng:-110.7,target:"-200 CR",guide:"map.html#collectibles"},
+  // Player Houses (6)
+  {name:"Beachfront Bungalow",type:"house",lat:23.6,lng:-110.1,target:"750,000 CR — Fast travel anywhere",guide:"map.html#houses"},
+  {name:"Mountain Lodge",type:"house",lat:25.0,lng:-111.2,target:"200,000 CR — Skill Song bonus",guide:"map.html#houses"},
+  {name:"City Penthouse",type:"house",lat:26.3,lng:-110.7,target:"1,500,000 CR — Daily wheelspin",guide:"map.html#houses"},
+  {name:"Desert Ranch",type:"house",lat:24.6,lng:-112.1,target:"350,000 CR — 2x skill points",guide:"map.html#houses"},
+  {name:"Lake House",type:"house",lat:25.7,lng:-110.3,target:"500,000 CR — XP boost (1hr daily)",guide:"map.html#houses"},
+  {name:"Horizon Mansion",type:"house",lat:25.8,lng:-110.9,target:"5,000,000 CR — 10 super wheelspins",guide:"map.html#houses"},
+  // Race Track Start Points (10)
+  {name:"Coastal Highway Circuit",type:"track",lat:23.5,lng:-110.0,target:"Road Racing — 8.3 km",guide:"locations/track-coastal-highway.html"},
+  {name:"Mountain Pass Ascent",type:"track",lat:25.0,lng:-111.3,target:"Road Racing — 6.5 km",guide:"locations/track-mountain-pass.html"},
+  {name:"Urban Street Circuit",type:"track",lat:26.2,lng:-110.6,target:"Street Scene — 5.2 km",guide:"locations/track-urban-street.html"},
+  {name:"Desert Rally Cross",type:"track",lat:24.5,lng:-112.2,target:"Dirt Racing — 7.8 km",guide:"locations/track-desert-rally.html"},
+  {name:"Forest Rally Stage",type:"track",lat:25.4,lng:-110.5,target:"Dirt Racing — 9.1 km",guide:"locations/track-forest-rally.html"},
+  {name:"Highway Drag Strip",type:"track",lat:23.4,lng:-110.2,target:"Drag Racing — 2.0 km",guide:"locations/track-highway-drag.html"},
+  {name:"Mountain Downhill Run",type:"track",lat:25.1,lng:-111.5,target:"Road Racing — 5.8 km",guide:"locations/track-mountain-downhill.html"},
+  {name:"Airfield Sprint",type:"track",lat:24.3,lng:-112.0,target:"Road Racing — 3.4 km",guide:"locations/track-airfield-sprint.html"},
+  {name:"Cross Country Loop",type:"track",lat:24.7,lng:-112.4,target:"Cross Country — 12.5 km",guide:"locations/track-cross-country.html"},
+  {name:"Lake District Circuit",type:"track",lat:25.6,lng:-110.4,target:"Road Racing — 6.7 km",guide:"locations/track-lake-district.html"}
+];
+
+// ── Icon styles ──
+var ICONS = {
+  danger: L.divIcon({className:'', html:'<div style="width:22px;height:22px;background:#e74c3c;border:2px solid #fff;border-radius:50%;box-shadow:0 0 6px rgba(231,76,60,.6)"></div>', iconSize:[22,22], iconAnchor:[11,11]}),
+  trap: L.divIcon({className:'', html:'<div style="width:20px;height:20px;background:#f39c12;border:2px solid #fff;transform:rotate(45deg);box-shadow:0 0 6px rgba(243,156,18,.6)"></div>', iconSize:[20,20], iconAnchor:[10,10]}),
+  zone: L.divIcon({className:'', html:'<div style="width:22px;height:22px;background:#2ecc71;border:2px solid #fff;border-radius:50%;box-shadow:0 0 6px rgba(46,204,113,.6)"></div>', iconSize:[22,22], iconAnchor:[11,11]}),
+  drift: L.divIcon({className:'', html:'<div style="width:18px;height:18px;background:#9b59b6;border:2px solid #fff;transform:rotate(45deg);box-shadow:0 0 6px rgba(155,89,182,.6)"></div>', iconSize:[18,18], iconAnchor:[9,9]}),
+  barn: L.divIcon({className:'', html:'<div style="width:20px;height:20px;background:#c0843a;border:2px solid #fff;transform:rotate(45deg);box-shadow:0 0 6px rgba(192,132,58,.6)"></div>', iconSize:[20,20], iconAnchor:[10,10]}),
+  xp: L.divIcon({className:'', html:'<div style="width:14px;height:14px;background:#f1c40f;border:2px solid #fff;border-radius:50%;box-shadow:0 0 5px rgba(241,196,15,.7)"></div>', iconSize:[14,14], iconAnchor:[7,7]}),
+  ftboard: L.divIcon({className:'', html:'<div style="width:16px;height:16px;background:#9b59b6;border:2px solid #fff;border-radius:50%;box-shadow:0 0 5px rgba(155,89,182,.7)"></div>', iconSize:[16,16], iconAnchor:[8,8]}),
+  house: L.divIcon({className:'', html:'<div style="width:20px;height:20px;background:#e67e22;border:2px solid #fff;clip-path:polygon(50% 0%,0% 38%,0% 100%,100% 100%,100% 38%);box-shadow:0 0 6px rgba(230,126,34,.6)"></div>', iconSize:[20,20], iconAnchor:[10,13]}),
+  track: L.divIcon({className:'', html:'<div style="width:18px;height:18px;background:#3498db;border:2px solid #fff;border-radius:3px;box-shadow:0 0 6px rgba(52,152,219,.6)"></div>', iconSize:[18,18], iconAnchor:[9,9]})
+};
+
+var TYPE_LABELS = {danger:'Danger Sign',trap:'Speed Trap',zone:'Speed Zone',drift:'Drift Zone',barn:'Barn Find',xp:'XP Board',ftboard:'Fast Travel Board',house:'Player House',track:'Race Track'};
+
+// ── Init map ──
+var map = L.map('fh6map', {attributionControl:false}).setView([25.0,-111.0], 10);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+  maxZoom: 15, minZoom: 9,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>'
+}).addTo(map);
+
+var mapBounds = [[23.0,-113.0],[27.0,-109.5]];
+L.imageOverlay('images/map-overview.webp', mapBounds, {opacity:0.85}).addTo(map);
+map.fitBounds(mapBounds);
+	map.setMaxBounds([[22.5,-113.8],[27.5,-109.0]]);
+	map.setMinZoom(9);
+	map.setMaxZoom(14);
+
+var markerLayer = L.featureGroup().addTo(map);
+
+MARKERS.forEach(function(m){
+  var icon = ICONS[m.type] || ICONS.xp;
+  var mk = L.marker([m.lat,m.lng],{icon:icon});
+  mk.bindPopup(
+    '<strong>'+m.name+'</strong>' +
+    '<div class="pop-type">'+TYPE_LABELS[m.type]+'</div>' +
+    '<div class="pop-target">Target: '+m.target+'</div>' +
+    '<a href="'+m.guide+'">View Guide &rarr;</a>'
+  );
+  mk._mtype = m.type;
+  mk._mname = m.name;
+  markerLayer.addLayer(mk);
+});
+
+// ── Filter ──
+var currentFilter = 'all';
+
+function setFilter(type, btn){
+  currentFilter = type;
+  var buttons = document.querySelectorAll('.map-filter');
+  for(var i=0;i<buttons.length;i++) buttons[i].classList.remove('active');
+  btn.classList.add('active');
+  filterMarkers();
+}
+
+function filterMarkers(){
+  var query = (document.getElementById('mapSearch').value || '').toLowerCase();
+  var count = 0;
+  markerLayer.eachLayer(function(mk){
+    var matchType = currentFilter === 'all' || mk._mtype === currentFilter;
+    var matchSearch = !query || mk._mname.toLowerCase().indexOf(query) !== -1;
+    var visible = matchType && matchSearch;
+    if(visible){
+      mk.addTo(map);
+      count++;
+    } else {
+      map.removeLayer(mk);
+    }
+  });
+  document.getElementById('markerCount').textContent = count + ' markers';
+}
+
+// ── Checklist ──
+function buildChecklist() {
+  var grid = document.getElementById('checklistGrid');
+  var saved = JSON.parse(localStorage.getItem('fh6map_checklist') || '{}');
+  var html = '';
+  MARKERS.forEach(function(m, i) {
+    var id = 'cl-' + i;
+    var done = saved[id];
+    html += '<div class="checklist-item' + (done ? ' done' : '') + '" onclick="toggleCheck(\'' + id + '\')" data-id="' + id + '">';
+    html += '<div class="cl-check">' + (done ? '✓' : '') + '</div>';
+    html += '<span class="cl-label">' + m.name + '</span>';
+    html += '<span class="cl-type">' + TYPE_LABELS[m.type] + '</span>';
+    html += '</div>';
+  });
+  grid.innerHTML = html;
+  updateChecklistStats();
+}
+
+function toggleCheck(id) {
+  var saved = JSON.parse(localStorage.getItem('fh6map_checklist') || '{}');
+  saved[id] = !saved[id];
+  localStorage.setItem('fh6map_checklist', JSON.stringify(saved));
+  var el = document.querySelector('[data-id="' + id + '"]');
+  if (el) {
+    el.classList.toggle('done', saved[id]);
+    el.querySelector('.cl-check').textContent = saved[id] ? '✓' : '';
+  }
+  updateChecklistStats();
+}
+
+function updateChecklistStats() {
+  var saved = JSON.parse(localStorage.getItem('fh6map_checklist') || '{}');
+  var total = MARKERS.length;
+  var done = Object.values(saved).filter(function(v) { return v; }).length;
+  document.getElementById('clBarFill').style.width = total ? (done / total * 100) + '%' : '0%';
+  document.getElementById('clStats').textContent = done + ' / ' + total + ' completed';
+}
+
+function resetChecklist() {
+  if (confirm('Reset all checklist progress?')) {
+    localStorage.removeItem('fh6map_checklist');
+    buildChecklist();
+  }
+}
+
+buildChecklist();
+
+</script>
+
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script defer src="js/ui.js?v=2"></script>
+<button class="fab-search" aria-label="Quick search">🔍</button>
+</body>
+</html>

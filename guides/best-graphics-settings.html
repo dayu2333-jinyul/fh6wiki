@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6 PC graphics settings guide. See which settings impact FPS most, recommended settings for 60fps/120fps/144fps targets, ray tracing options, and DLSS/FSR configuration.">
+<title>FH6 Best Graphics Settings: Performance vs Quality | FH6 Wiki</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+
+
+  <meta property="og:title" content="FH6 Best Graphics Settings: Performance vs Quality | FH6 Wiki">
+  <meta property="og:description" content="FH6 PC graphics settings guide. See which settings impact FPS most, recommended settings for 60fps/120fps/144fps targets, ray tracing options, and DLSS/FSR configuration.">
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/guides/best-graphics-settings">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FH6 Wiki">
+
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+<link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Best Graphics Settings: Performance vs Quality | FH6 Wiki">
+  <meta name="twitter:description" content="FH6 PC graphics settings guide. See which settings impact FPS most, recommended settings for 60fps/120fps/144fps targets.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/best-graphics-settings">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+
+<script defer src="../js/analytics.js"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <a href="/cars">Car List</a>
+  <a href="/guides">Guides</a>
+  <a href="/map">Map</a>
+  <a href="/compare">Compare</a>
+  <a href="/requirements">Requirements</a>
+</nav>
+<div class="content">
+<h1>FH6 Best Graphics Settings: Performance vs Quality</h1>
+<p style="color:#86868b;margin-bottom:24px;">Published: May 15, 2026 · 7 min read</p>
+
+<h2>FH6 on PC: A New Era of Visuals</h2>
+<p>Forza Horizon 6 on PC uses the ForzaTech engine with significant upgrades over FH5 — improved ray tracing, larger draw distances, and more detailed vegetation and terrain tessellation. The game supports DirectX 12 Ultimate and takes advantage of mesh shaders and variable rate shading on compatible GPUs. This guide covers every graphics setting, explains what it does, and provides optimized configurations for different performance targets.</p>
+
+<h2>System Requirements</h2>
+<table>
+<tr><th>Tier</th><th>GPU</th><th>CPU</th><th>RAM</th><th>Target</th></tr>
+<tr><td>Minimum</td><td>GTX 1060 / RX 580</td><td>Ryzen 3 1200 / i5-4460</td><td>8 GB</td><td>1080p 30fps Low</td></tr>
+<tr><td>Recommended</td><td>RTX 2060 / RX 6600</td><td>Ryzen 5 3600 / i5-10400</td><td>16 GB</td><td>1080p 60fps High</td></tr>
+<tr><td>High</td><td>RTX 3070 / RX 6800</td><td>Ryzen 5 5600X / i5-12600K</td><td>16 GB</td><td>1440p 60fps Ultra</td></tr>
+<tr><td>Ultra</td><td>RTX 4080 / RX 7900 XT</td><td>Ryzen 7 7800X3D / i7-13700K</td><td>32 GB</td><td>4K 60fps Extreme</td></tr>
+<tr><td>Enthusiast</td><td>RTX 5090 / RX 9070 XT</td><td>Ryzen 9 9950X3D / i9-14900K</td><td>32 GB</td><td>4K 120fps Extreme + RT</td></tr>
+</table>
+
+<h2>Settings Breakdown</h2>
+
+<h3>Resolution & Display</h3>
+<ul>
+<li><strong>Resolution:</strong> Native resolution for your monitor. For 4K displays, 1440p render resolution with DLSS/FSR Quality looks nearly as good as native 4K and performs significantly better.</li>
+<li><strong>Refresh Rate:</strong> Set to your monitor's maximum refresh rate. If you cannot maintain that FPS, enable VRR (G-Sync / FreeSync) instead of V-Sync.</li>
+<li><strong>V-Sync:</strong> Off recommended. Use G-Sync/FreeSync with an FPS cap 3 frames below your monitor's refresh rate for the smoothest experience without tearing.</li>
+<li><strong>Fullscreen vs Borderless:</strong> Fullscreen offers slightly better performance (2-3% FPS gain). Borderless is more convenient for alt-tabbing. Choose based on your preference.</li>
+</ul>
+
+<h3>Preset Quality Level</h3>
+<p>FH6 offers presets from Low to Extreme. The presets are sensible starting points, but manual tuning can extract 15-25% more FPS with minimal visual loss. The presets control all settings below as a bundle.</p>
+
+<h3>Individual Settings: Performance Impact Rating</h3>
+<p>Settings marked with ★★★ have the highest performance impact. Settings with ★ have minimal impact.</p>
+
+<table>
+<tr><th>Setting</th><th>Low</th><th>Medium</th><th>High</th><th>Ultra</th><th>Extreme</th><th>FPS Impact</th></tr>
+<tr><td>Shadow Quality</td><td>768p shadow map</td><td>1024p</td><td>1536p</td><td>2048p</td><td>3072p</td><td>★★ Medium</td></tr>
+<tr><td>Geometry Quality</td><td>0.5x LOD</td><td>0.75x</td><td>1.0x</td><td>1.5x</td><td>2.0x</td><td>★ Low</td></tr>
+<tr><td>Texture Quality</td><td>512px</td><td>1024px</td><td>2048px</td><td>4096px</td><td>8192px</td><td>★ Low (VRAM dependent)</td></tr>
+<tr><td>World Detail</td><td>0.5x density</td><td>0.7x</td><td>0.85x</td><td>1.0x</td><td>1.2x</td><td>★★ Medium</td></tr>
+<tr><td>SSR Quality</td><td>Off</td><td>Low res</td><td>Medium</td><td>High res</td><td>High res + Hybrid</td><td>★★ Medium</td></tr>
+<tr><td>Ray Tracing Quality</td><td>Off</td><td>Low</td><td>Medium</td><td>High</td><td>Extreme</td><td>★★★ High</td></tr>
+<tr><td>MSAA</td><td>Off</td><td>2x</td><td>4x</td><td>4x</td><td>8x</td><td>★★★ High</td></tr>
+<tr><td>AO Quality</td><td>Off</td><td>SSAO Low</td><td>SSAO High</td><td>HBAO+</td><td>RT AO</td><td>★★ Medium</td></tr>
+<tr><td>Particle Quality</td><td>Low</td><td>Low</td><td>Medium</td><td>High</td><td>High</td><td>★ Low</td></tr>
+<tr><td>Vegetation Quality</td><td>0.5x density</td><td>0.7x</td><td>0.85x</td><td>1.0x</td><td>1.5x</td><td>★★ Medium</td></tr>
+<tr><td>Terrain Tessellation</td><td>Off</td><td>Near only</td><td>Near + mid</td><td>Full</td><td>Full + extra</td><td>★★ Medium</td></tr>
+<tr><td>Dynamic Optimization</td><td>Off</td><td>On (subtle)</td><td>On</td><td>On (aggressive)</td><td>On</td><td>★ Low (quality adjuster)</td></tr>
+</table>
+
+<h2>Optimized Settings by Target</h2>
+
+<h3>60 FPS Target (Balanced Quality)</h3>
+<p>Achievable on: RTX 2060 / RX 6600 at 1080p, RTX 3070 at 1440p, RTX 4080 at 4K</p>
+<ul>
+<li><strong>Preset:</strong> Start at High, then adjust individual settings</li>
+<li><strong>Shadow Quality:</strong> High (Ultra adds minimal visual gain for 10% FPS cost)</li>
+<li><strong>Ray Tracing:</strong> Off (costs ~25% FPS for reflections that are barely noticeable while driving fast)</li>
+<li><strong>MSAA:</strong> 2x or Off (use DLSS/FSR instead for anti-aliasing)</li>
+<li><strong>SSR:</strong> High (good balance of quality and performance)</li>
+<li><strong>World Detail:</strong> High</li>
+<li><strong>Vegetation:</strong> High</li>
+<li><strong>Texture Quality:</strong> Ultra or Extreme (limited VRAM impact, big visual gain)</li>
+<li><strong>Ambient Occlusion:</strong> HBAO+ or SSAO High</li>
+<li><strong>Upscaling:</strong> DLSS Quality (NVIDIA) / FSR Quality (AMD) / XeSS Quality (Intel)</li>
+</ul>
+
+<h3>120 FPS Target (Competitive / High Refresh)</h3>
+<p>Achievable on: RTX 3070+ at 1080p, RTX 4080+ at 1440p, RTX 5090 at 4K</p>
+<ul>
+<li><strong>Preset:</strong> Start at Medium, then raise specific settings</li>
+<li><strong>Shadow Quality:</strong> Medium (low looks flat, high costs 15% FPS)</li>
+<li><strong>Ray Tracing:</strong> Off (mandatory for 120fps on current hardware)</li>
+<li><strong>MSAA:</strong> Off (upscaling handles anti-aliasing)</li>
+<li><strong>SSR:</strong> Medium</li>
+<li><strong>World Detail:</strong> Medium</li>
+<li><strong>Vegetation:</strong> Medium</li>
+<li><strong>Texture Quality:</strong> High (Ultra if you have 10+ GB VRAM)</li>
+<li><strong>Ambient Occlusion:</strong> SSAO High</li>
+<li><strong>Upscaling:</strong> DLSS Balanced (NVIDIA) / FSR Balanced (AMD) / XeSS Balanced (Intel)</li>
+<li><strong>Dynamic Optimization:</strong> On (target 120fps) — this will automatically adjust settings if the scene gets heavy</li>
+</ul>
+
+<h3>144+ FPS Target (Maximum Performance)</h3>
+<p>Achievable on: RTX 4080+ at 1080p, RTX 5090 at 1440p. 4K 144fps requires RTX 5090 with aggressive upscaling.</p>
+<ul>
+<li><strong>Preset:</strong> Low, then raise specific settings</li>
+<li><strong>Shadow Quality:</strong> Low (or Medium at 1080p)</li>
+<li><strong>Ray Tracing:</strong> Off</li>
+<li><strong>MSAA:</strong> Off</li>
+<li><strong>SSR:</strong> Low or Off</li>
+<li><strong>World Detail:</strong> Low or Medium</li>
+<li><strong>Vegetation:</strong> Low</li>
+<li><strong>Texture Quality:</strong> High (prevents texture pop-in without VRAM pressure)</li>
+<li><strong>Ambient Occlusion:</strong> SSAO Low or Off</li>
+<li><strong>Upscaling:</strong> DLSS Performance (NVIDIA) / FSR Performance (AMD)</li>
+<li><strong>Resolution Scale:</strong> Consider dropping to 1080p from 1440p for maximum frame rate</li>
+</ul>
+
+<h2>Ray Tracing: Worth It?</h2>
+<p>FH6 uses ray tracing for two features: car reflections in ForzaVista mode and during races, and ambient occlusion. The ray-traced reflections in ForzaVista are stunning — paint finishes look genuinely realistic, and you can see the environment reflected in the bodywork. However, during actual gameplay at speed, RT reflections are barely noticeable. The ~20-30% FPS cost is not worth it for most players.</p>
+<p><strong>Recommendation:</strong> Enable RT only in ForzaVista/Photo Mode (the game lets you set RT separately for gameplay vs ForzaVista). For racing, keep RT off. If you have an RTX 4080 or better, you can enable RT reflections at "Low" during gameplay without dropping below 60fps at 1440p.</p>
+
+<h2>DLSS / FSR / XeSS: Which to Use</h2>
+<table>
+<tr><th>Technology</th><th>Compatible Hardware</th><th>Quality Mode</th><th>Performance Mode</th><th>Best For</th></tr>
+<tr><td>DLSS 4 (NVIDIA)</td><td>RTX 20/30/40/50 series</td><td>Near-native quality + 30% perf gain</td><td>Good quality + 60% perf gain</td><td>All NVIDIA GPUs. Best image quality.</td></tr>
+<tr><td>FSR 4 (AMD)</td><td>RX 7000/9000 series</td><td>Good quality + 25% perf gain</td><td>Acceptable quality + 55% perf gain</td><td>AMD GPUs. Good alternative to DLSS.</td></tr>
+<tr><td>XeSS (Intel)</td><td>Arc A5/A7+ and all GPUs</td><td>Good quality + 20% perf gain</td><td>Moderate quality + 50% perf gain</td><td>Intel Arc and older NVIDIA GPUs</td></tr>
+</table>
+<p>DLSS Quality mode at 1440p produces an image that looks native 4K to most viewers. This is the single best performance-to-quality ratio setting in the game. If you have an RTX GPU, enable DLSS immediately — there is almost no downside.</p>
+
+<h2>VRAM Considerations</h2>
+<p>Texture Quality is the main VRAM consumer. Here is the approximate VRAM usage at each setting at 1440p:</p>
+<ul>
+<li><strong>Low:</strong> 3-4 GB</li>
+<li><strong>Medium:</strong> 4-5 GB</li>
+<li><strong>High:</strong> 5-7 GB</li>
+<li><strong>Ultra:</strong> 7-9 GB</li>
+<li><strong>Extreme:</strong> 10-12 GB</li>
+</ul>
+<p>If you exceed your GPU's VRAM, you will experience stuttering and texture pop-in. The game will drop textures to the next tier automatically, but the transition is noticeable. On 8 GB cards (RTX 3070, RX 6600), use High or Ultra textures. On 12+ GB cards (RTX 4080, RX 6800+), Extreme is safe.</p>
+
+<h2>Benchmarking Your Settings</h2>
+<p>FH6 includes a built-in benchmark tool in the Video Settings menu. Run it after changing settings — it simulates a 60-second drive through the most demanding area of the map and reports average, minimum, and 1% low FPS. Always check your 1% low FPS, not just the average. If your 1% low is below 50, you will feel stuttering even if the average is 80+.</p>
+
+<p style="margin-top:32px;"><a href="/guides" style="color:#0071e3;">← Back to All Guides</a></p>
+</div>
+
+</footer>
+</body>
+</html>

@@ -1,0 +1,770 @@
+{
+  "slug": "toyota-sprinter-trueno-gt-apex",
+  "name": {
+    "en": "Toyota Sprinter Trueno GT Apex",
+    "zh": "丰田 Sprinter Trueno GT Apex",
+    "ja": "トヨタ スプリンター トレノ GT アペックス",
+    "ko": "토요타 스프린터 Trueno GT Apex",
+    "de": "Toyota Sprinter Trueno GT Apex",
+    "es": "Toyota Sprinter Trueno GT Apex",
+    "fr": "Toyota Sprinter Trueno GT Apex",
+    "pt": "Toyota Sprinter Trueno GT Apex"
+  },
+  "description": {
+    "en": "The AE86 that launched a thousand drift careers — Initial D's hero car, a lightweight RWD Corolla with a high-revving 4A-GE that teaches you everything about car control.",
+    "zh": "开启了一千次漂移生涯的 AE86 — 头文字 D 的英雄赛车，一款轻量级 RWD 卡罗拉，配备高转速 4A-GE，教您有关汽车控制的一切。",
+    "ja": "1000のドリフトキャリアをスタートさせたAE86――頭文字Dのヒーローカー、車のコントロールのすべてを教えてくれる高回転型4A-GEを搭載した軽量RWDカローラ。",
+    "ko": "천 번의 드리프트 경력을 쌓은 AE86 — 이니셜 D의 영웅 자동차, 자동차 제어에 대한 모든 것을 가르쳐주는 고회전 4A-GE를 갖춘 경량 RWD 코롤라입니다.",
+    "de": "Der AE86, der tausende Driftkarrieren startete – das Heldenauto von Initial D, ein leichter Corolla mit Heckantrieb und einem hochdrehenden 4A-GE, der Ihnen alles über die Fahrzeugbeherrschung beibringt.",
+    "es": "El AE86 que lanzó mil carreras de derrape: el auto héroe de Initial D, un Corolla RWD liviano con un 4A-GE de altas revoluciones que te enseña todo sobre el control del auto.",
+    "fr": "L'AE86 qui a lancé mille carrières de drift — la voiture héroïque d'Initial D, une Corolla RWD légère avec un 4A-GE à haut régime qui vous apprend tout sur le contrôle de la voiture.",
+    "pt": "O AE86 que lançou mil carreiras de drift - o carro herói da Initial D, um Corolla RWD leve com um 4A-GE de alta rotação que ensina tudo sobre controle de carro."
+  },
+  "class": "C",
+  "drivetrain": "RWD",
+  "power": "128 hp",
+  "year": "1985",
+  "weight": "940 kg",
+  "engine": {
+    "en": "1.6L I4",
+    "zh": "1.6升四缸发动机",
+    "ja": "1.6L I4",
+    "ko": "1.6L I4",
+    "de": "1,6L I4",
+    "es": "1.6L I4",
+    "fr": "1,6 L I4",
+    "pt": "1.6L I4"
+  },
+  "image": "toyota-sprinter-trueno-gt-apex.jpg",
+  "brand": "Toyota",
+  "speed": "4.0",
+  "handling": "7.0",
+  "acceleration": "4.5",
+  "launch": "4.0",
+  "braking": "5.0",
+  "offroad": "5.0",
+  "pi": "450",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "4.0",
+      "notes": {
+        "en": "128 hp won't win any drag races — that's not the point",
+        "zh": "128 马力不会赢得任何直线加速赛——这不是重点",
+        "ja": "128馬力ではドラッグレースには勝てない ― それは重要ではない",
+        "ko": "128마력은 드래그 레이스에서 이길 수 없습니다. 그게 요점이 아닙니다",
+        "de": "128 PS werden keine Drag-Rennen gewinnen – darum geht es nicht",
+        "es": "128 CV no ganarán ninguna carrera de aceleración: ese no es el punto",
+        "fr": "128 ch ne gagneront aucune course de dragsters – ce n'est pas la question",
+        "pt": "128 cv não vencerão nenhuma corrida de arrancada – esse não é o ponto"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "7.0",
+      "notes": {
+        "en": "940 kg, RWD, 50:50 balance — go-kart agility",
+        "zh": "940 公斤，后轮驱动，50:50 平衡 — 卡丁车般的敏捷性",
+        "ja": "940 kg、RWD、50:50 バランス - ゴーカートの敏捷性",
+        "ko": "940kg, RWD, 50:50 밸런스 — 고카트 민첩성",
+        "de": "940 kg, Hinterradantrieb, 50:50 Balance – Go-Kart-Agilität",
+        "es": "940 kg, tracción trasera, equilibrio 50:50: agilidad de kart",
+        "fr": "940 kg, RWD, équilibre 50:50 — agilité du karting",
+        "pt": "940 kg, tração traseira, equilíbrio 50:50 – agilidade no kart"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "4.5",
+      "notes": {
+        "en": "4A-GE needs revs — keep it above 5,000 rpm",
+        "zh": "4A-GE 需要转速 — 保持在 5,000 rpm 以上",
+        "ja": "4A-GE には回転数が必要です - 5,000 rpm 以上を維持してください",
+        "ko": "4A-GE에는 회전수가 필요합니다. 5,000rpm 이상을 유지하세요",
+        "de": "4A-GE braucht Drehzahlen – halten Sie sie über 5.000 U/min",
+        "es": "4A-GE necesita revoluciones: manténgalas por encima de 5000 rpm",
+        "fr": "Le 4A-GE a besoin de régimes – maintenez-le au-dessus de 5 000 tr/min",
+        "pt": "4A-GE precisa de rotações – mantenha-o acima de 5.000 rpm"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "4.0",
+      "notes": {
+        "en": "No power, no traction issues — just floor it",
+        "zh": "没有动力，没有牵引力问题——只需踩踏即可",
+        "ja": "パワーもトラクションの問題もなく、床に置くだけです",
+        "ko": "힘도 없고 견인력 문제도 없습니다. 그냥 바닥에 눕히세요",
+        "de": "Keine Leistung, keine Traktionsprobleme – einfach auf den Boden treten",
+        "es": "Sin potencia, sin problemas de tracción, solo pise el piso",
+        "fr": "Pas de puissance, pas de problèmes de traction – il suffit de le mettre au sol",
+        "pt": "Sem potência, sem problemas de tração – basta pisar fundo"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "5.0",
+      "notes": {
+        "en": "Vintage disc/drum setup — upgrade immediately",
+        "zh": "老式光盘/鼓设置 - 立即升级",
+        "ja": "ビンテージ ディスク/ドラムのセットアップ – すぐにアップグレード",
+        "ko": "빈티지 디스크/드럼 설정 — 즉시 업그레이드",
+        "de": "Vintage-Disc-/Drum-Setup – sofort upgraden",
+        "es": "Configuración de disco/batería antigua: actualice inmediatamente",
+        "fr": "Configuration disque/batterie vintage : mise à niveau immédiate",
+        "pt": "Configuração de disco/bateria vintage – atualize imediatamente"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "5.0",
+      "notes": {
+        "en": "Light enough to be fun on gravel with the right tires",
+        "zh": "足够轻，配备合适的轮胎，可以在砾石路上享受乐趣",
+        "ja": "適切なタイヤを装着すればグラベルでも楽しめるほど軽い",
+        "ko": "적절한 타이어를 사용하면 자갈길에서도 재미있을 만큼 가볍습니다",
+        "de": "Leicht genug, um mit den richtigen Reifen Spaß auf Schotter zu machen",
+        "es": "Lo suficientemente ligero para ser divertido sobre grava con los neumáticos adecuados",
+        "fr": "Assez léger pour être amusant sur le gravier avec les bons pneus",
+        "pt": "Leve o suficiente para ser divertido em cascalho com os pneus certos"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "450",
+      "notes": {
+        "en": "Low C class, massive upgrade headroom to A/S1",
+        "zh": "低C级，A/S1升级空间巨大",
+        "ja": "低 C クラス、A/S1 への大幅なアップグレードヘッドルーム",
+        "ko": "낮은 C 클래스, A/S1로의 대규모 업그레이드 여유",
+        "de": "Niedrige C-Klasse, enormer Upgrade-Kopfraum auf A/S1",
+        "es": "Clase C baja, enorme margen de actualización a A/S1",
+        "fr": "Classe C basse, marge de mise à niveau massive vers A/S1",
+        "pt": "Classe C baixa, grande espaço para atualização para A/S1"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Initial D icon — one of the most beloved cars in car culture history",
+      "zh": "头文字D图标——汽车文化史上最受欢迎的汽车之一",
+      "ja": "頭文字 D のアイコン — 自動車文化の歴史の中で最も愛されている車の 1 つ",
+      "ko": "이니셜 D 아이콘 — 자동차 문화 역사상 가장 사랑받는 자동차 중 하나",
+      "de": "Initial D-Symbol – eines der beliebtesten Autos in der Geschichte der Autokultur",
+      "es": "Ícono D inicial: uno de los autos más queridos en la historia de la cultura automovilística",
+      "fr": "Icône initiale D : l'une des voitures les plus appréciées de l'histoire de la culture automobile",
+      "pt": "Ícone inicial D – um dos carros mais queridos da história da cultura automobilística"
+    },
+    {
+      "en": "Only 940 kg — one of the lightest cars in FH6, telepathic response",
+      "zh": "仅940公斤——FH6中最轻的车之一，心灵感应",
+      "ja": "わずか 940 kg — FH6 の中で最も軽い車の 1 つ、テレパシー応答",
+      "ko": "무게는 940kg에 불과합니다. FH6에서 가장 가벼운 자동차 중 하나이며 텔레파시 반응",
+      "de": "Nur 940 kg – eines der leichtesten Autos in FH6, telepathische Reaktion",
+      "es": "Sólo 940 kg: uno de los coches más ligeros del FH6, respuesta telepática",
+      "fr": "Seulement 940 kg — l'une des voitures les plus légères du FH6, réponse télépathique",
+      "pt": "Apenas 940 kg — um dos carros mais leves do FH6, resposta telepática"
+    },
+    {
+      "en": "4A-GE engine revs to 7,800 rpm and sounds glorious doing it",
+      "zh": "4A-GE 发动机转速达到 7,800 rpm，听起来很光荣",
+      "ja": "4A-GE エンジンは 7,800 rpm まで回転し、素晴らしいサウンドを響かせます。",
+      "ko": "4A-GE 엔진은 7,800rpm까지 회전하며 멋진 소리를 냅니다",
+      "de": "Der 4A-GE-Motor dreht auf 7.800 U/min und klingt dabei herrlich",
+      "es": "El motor 4A-GE acelera a 7800 rpm y suena glorioso al hacerlo",
+      "fr": "Le moteur 4A-GE tourne à 7 800 tr/min et sonne à merveille.",
+      "pt": "O motor 4A-GE atinge 7.800 rpm e parece glorioso fazendo isso"
+    },
+    {
+      "en": "The ultimate driver's training car — no aids, no power, all skill",
+      "zh": "终极驾驶员训练车——无辅助、无动力、全技能",
+      "ja": "究極のドライバートレーニングカー — 補助装置なし、動力なし、すべてのスキルが必要",
+      "ko": "최고의 운전자 훈련 차량 — 보조 장치, 동력 없음, 모든 기술",
+      "de": "Das ultimative Fahrtrainingsauto – keine Hilfsmittel, keine Leistung, alles Können",
+      "es": "El mejor coche de entrenamiento para conductores: sin ayudas, sin potencia, todo habilidad",
+      "fr": "La voiture de formation ultime pour les conducteurs : aucune aide, aucune puissance, toutes les compétences",
+      "pt": "O melhor carro de treinamento para motoristas – sem ajudas, sem potência, com toda habilidade"
+    },
+    {
+      "en": "Enormous upgrade potential — engine swap to 2JZ, 3S-GTE, or 20V 4A-GE",
+      "zh": "巨大的升级潜力 - 发动机更换为 2JZ、3S-GTE 或 20V 4A-GE",
+      "ja": "大きなアップグレードの可能性 - エンジンを 2JZ、3S-GTE、または 20V 4A-GE に交換",
+      "ko": "엄청난 업그레이드 가능성 - 엔진을 2JZ, 3S-GTE 또는 20V 4A-GE로 교체",
+      "de": "Enormes Upgrade-Potenzial – Motorwechsel auf 2JZ, 3S-GTE oder 20V 4A-GE",
+      "es": "Enorme potencial de actualización: cambio de motor a 2JZ, 3S-GTE o 20V 4A-GE",
+      "fr": "Énorme potentiel de mise à niveau : remplacement du moteur par un 2JZ, un 3S-GTE ou un 20V 4A-GE",
+      "pt": "Enorme potencial de atualização – troca de motor para 2JZ, 3S-GTE ou 20V 4A-GE"
+    }
+  ],
+  "cons": [
+    {
+      "en": "128 hp in stock form — you will be passed. A lot.",
+      "zh": "库存形式 128 马力 — 您将被超越。很多。",
+      "ja": "ストック形式で 128 馬力 - あなたは合格します。たくさん。",
+      "ko": "128마력의 재고 상태 — 합격할 것입니다. 많이.",
+      "de": "128 PS im Serienzustand – Sie werden überholt. Eine Menge.",
+      "es": "128 hp en stock: lo aprobarán. Mucho.",
+      "fr": "128 ch en stock – vous serez dépassé. Beaucoup.",
+      "pt": "128 cv em estoque – você será aprovado. Bastante."
+    },
+    {
+      "en": "Vintage drum brakes in the rear — upgrade before racing anyone",
+      "zh": "后部老式鼓式制动器 — 在与任何人比赛之前升级",
+      "ja": "リアにはビンテージのドラムブレーキ - 誰かとレースする前にアップグレードしてください",
+      "ko": "후면의 빈티지 드럼 브레이크 - 경주하기 전에 업그레이드",
+      "de": "Vintage-Trommelbremsen hinten – rüsten Sie auf, bevor Sie mit jemandem Rennen fahren",
+      "es": "Frenos de tambor antiguos en la parte trasera: actualízalos antes de competir con alguien",
+      "fr": "Freins à tambour vintage à l'arrière – améliorez-les avant de courir contre quelqu'un",
+      "pt": "Freios a tambor vintage na traseira – atualize antes de competir com qualquer um"
+    },
+    {
+      "en": "No power steering — heavy steering at low speeds",
+      "zh": "无动力转向——低速时转向沉重",
+      "ja": "パワーステアリングなし – 低速ではステアリングが重くなります",
+      "ko": "파워 스티어링 없음 - 저속에서 무거운 스티어링",
+      "de": "Keine Servolenkung – schwere Lenkung bei niedrigen Geschwindigkeiten",
+      "es": "Sin dirección asistida: dirección pesada a bajas velocidades",
+      "fr": "Pas de direction assistée – direction lourde à basse vitesse",
+      "pt": "Sem direção hidráulica – direção pesada em baixas velocidades"
+    },
+    {
+      "en": "Narrow vintage tires offer minimal grip by modern standards",
+      "zh": "按照现代标准，狭窄的老式轮胎提供最小的抓地力",
+      "ja": "幅の狭いヴィンテージタイヤは、現代の基準では最小限のグリップしか提供しません",
+      "ko": "좁은 빈티지 타이어는 현대 표준에 따라 최소한의 접지력을 제공합니다",
+      "de": "Schmale Vintage-Reifen bieten nach modernen Maßstäben minimalen Grip",
+      "es": "Los neumáticos antiguos estrechos ofrecen un agarre mínimo según los estándares modernos",
+      "fr": "Les pneus vintage étroits offrent une adhérence minimale par rapport aux normes modernes",
+      "pt": "Pneus vintage estreitos oferecem aderência mínima para os padrões modernos"
+    },
+    {
+      "en": "Torsion beam rear suspension limits ultimate handling potential",
+      "zh": "扭力梁后悬架限制了最终操控潜力",
+      "ja": "トーションビームリアサスペンションは究極のハンドリングの可能性を制限します",
+      "ko": "토션 빔 리어 서스펜션은 궁극적인 핸들링 가능성을 제한합니다",
+      "de": "Torsionsbalken-Hinterradaufhängung schränkt das ultimative Handling-Potenzial ein",
+      "es": "La suspensión trasera con barra de torsión limita el máximo potencial de manejo",
+      "fr": "La suspension arrière à poutre de torsion limite le potentiel de maniabilité ultime",
+      "pt": "A suspensão traseira com barra de torção limita o potencial de manobrabilidade"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Buy for <strong>20,000 CR</strong>. Available from the start — the best early-game driver's car.",
+        "zh": "以 <strong>20,000 CR</strong> 的价格购买。从一开始就可用——最好的游戏早期驾驶者的汽车。",
+        "ja": "<strong>20,000 CR</strong> で購入します。最初から利用可能 — 初期ゲームに最適なドライバーズカー。",
+        "ko": "<strong>20,000 CR</strong>에 구매하세요. 처음부터 사용할 수 있는 최고의 게임 초반 운전자용 차량입니다.",
+        "de": "Kaufen Sie für <strong>20.000 CR</strong>. Von Anfang an verfügbar – das beste Auto für frühe Spiele.",
+        "es": "Cómpralo por <strong>20.000 CR</strong>. Disponible desde el principio: el mejor coche para conductores al principio del juego.",
+        "fr": "Achetez pour <strong>20 000 CR</strong>. Disponible dès le départ : la meilleure voiture de pilote en début de partie.",
+        "pt": "Compre por <strong>20.000 CR</strong>. Disponível desde o início – o melhor carro para pilotos do início do jogo."
+      }
+    },
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Very common drop. You'll own five by accident.",
+        "zh": "很常见的掉落。一不小心你就会拥有五个。",
+        "ja": "非常に一般的なドロップです。偶然に5つ所有することになります。",
+        "ko": "매우 일반적인 드랍입니다. 당신은 우연히 5개를 갖게 될 것입니다.",
+        "de": "Sehr häufiger Tropfen. Du wirst zufällig fünf besitzen.",
+        "es": "Caída muy común. Tendrás cinco por accidente.",
+        "fr": "Chute très courante. Vous en posséderez cinq par accident.",
+        "pt": "Queda muito comum. Você terá cinco por acidente."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Light RWD with LSD upgrade = drift machine",
+        "zh": "带 LSD 升级的轻型 RWD = 漂移机",
+        "ja": "LSDアップグレードを施した軽量RWD＝ドリフトマシン",
+        "ko": "LSD 업그레이드를 통한 경량 RWD = 드리프트 머신",
+        "de": "Leichter Hinterradantrieb mit LSD-Upgrade = Driftmaschine",
+        "es": "Light RWD con actualización LSD = máquina de deriva",
+        "fr": "Light RWD avec mise à niveau LSD = machine à dérive",
+        "pt": "Light RWD com atualização LSD = máquina de drift"
+      }
+    },
+    {
+      "type": {
+        "en": "Touge / Mountain Roads",
+        "zh": "土路/山路",
+        "ja": "峠・山道",
+        "ko": "토게 / 산길",
+        "de": "Touge / Bergstraßen",
+        "es": "Touge / Carreteras de montaña",
+        "fr": "Touge / Routes de Montagne",
+        "pt": "Touge / Estradas de montanha"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Its natural habitat — tight downhill corners",
+        "zh": "它的自然栖息地——狭窄的下坡角落",
+        "ja": "自然の生息地 – 急な下り坂のコーナー",
+        "ko": "자연 서식지 — 좁은 내리막길",
+        "de": "Sein natürlicher Lebensraum – enge Abfahrtskurven",
+        "es": "Su hábitat natural: curvas cerradas cuesta abajo",
+        "fr": "Son habitat naturel — des virages serrés en descente",
+        "pt": "Seu habitat natural – curvas estreitas em declive"
+      }
+    },
+    {
+      "type": {
+        "en": "Road Racing (C/B)",
+        "zh": "公路赛车（C/B）",
+        "ja": "ロードレース(C/B)",
+        "ko": "로드 레이싱(C/B)",
+        "de": "Straßenrennen (C/B)",
+        "es": "Carreras en carretera (C/B)",
+        "fr": "Course sur route (C/B)",
+        "pt": "Corridas de Estrada (C/B)"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Competitive in low classes with the right tune",
+        "zh": "适当调整，在低级别比赛中具有竞争力",
+        "ja": "適切なチューニングで下位クラスでも競争力を発揮",
+        "ko": "올바른 조정으로 낮은 클래스에서 경쟁",
+        "de": "Wettbewerbsfähig in niedrigen Klassen mit der richtigen Abstimmung",
+        "es": "Competitivo en clases bajas con la sintonía adecuada",
+        "fr": "Compétitif dans les classes inférieures avec la bonne mélodie",
+        "pt": "Competitivo em classes baixas com a sintonia certa"
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Light enough to be genuinely fun on loose surfaces",
+        "zh": "足够轻，可以在松软的表面上真正有趣",
+        "ja": "軽いので緩い路面でも本当に楽しめる",
+        "ko": "느슨한 표면에서도 정말 재미있을 만큼 가볍습니다",
+        "de": "Leicht genug, um auf losem Untergrund richtig Spaß zu machen",
+        "es": "Lo suficientemente ligero como para ser realmente divertido en superficies sueltas.",
+        "fr": "Assez léger pour être vraiment amusant sur des surfaces meubles",
+        "pt": "Leve o suficiente para ser genuinamente divertido em superfícies soltas"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "128 hp. What did you expect?",
+        "zh": "128马力。你期待什么？",
+        "ja": "128馬力。何を期待していましたか？",
+        "ko": "128마력. 무엇을 기대했나요?",
+        "de": "128 PS. Was hast du erwartet?",
+        "es": "128 CV. ¿Qué esperabas?",
+        "fr": "128 ch. À quoi vous attendiez-vous ?",
+        "pt": "128 cv. O que você esperava?"
+      }
+    },
+    {
+      "type": {
+        "en": "Drag Racing",
+        "zh": "直线加速赛",
+        "ja": "ドラッグレース",
+        "ko": "드래그 레이싱",
+        "de": "Drag Racing",
+        "es": "carreras de resistencia",
+        "fr": "Courses de dragsters",
+        "pt": "Corrida de arrancada"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "You're not serious, right?",
+        "zh": "你不是认真的吧？",
+        "ja": "本気じゃないですよね？",
+        "ko": "진지한 건 아니지, 그렇지?",
+        "de": "Das meinst du doch nicht ernst, oder?",
+        "es": "No lo dices en serio, ¿verdad?",
+        "fr": "Vous n'êtes pas sérieux, n'est-ce pas ?",
+        "pt": "Você não está falando sério, certo?"
+      }
+    }
+  ],
+  "relatedGuides": [],
+  "mapLocations": [],
+  "history": [
+    {
+      "en": "The Toyota Sprinter Trueno GT-APEX (AE86), produced from 1983-1987, is the car that launched a thousand drift careers. Its 1.6L naturally aspirated 4A-GEU inline-four produced just 128 hp from the factory, but the AE86's genius was never about power — it was about balance, lightness (under 950 kg), and the fact that it was one of the last front-engine, RWD Corolla-platform cars before Toyota switched everything to FWD. The 'Initial D' anime and manga series immortalized the AE86 as protagonist Takumi Fujiwara's tofu-delivery weapon, spawning a global cult following. The 4A-GE engine's 7,800 rpm redline and individual throttle bodies gave it an addictive high-RPM character. In FH6, the AE86 is a D-class icon that punches far above its spec sheet. With the right build — ITBs, a high-compression head, and lightweight wheels — it becomes a momentum-driving masterclass. It teaches you to carry speed through corners because you literally cannot power out of them. Every clean drift in an AE86 feels earned.",
+      "zh": "1983 年至 1987 年生产的丰田 Sprinter Trueno GT-APEX (AE86) 是一款开启了一千次漂移生涯的汽车。它的 1.6 升自然吸气 4A-GEU 直列四缸发动机在出厂时仅产生 128 马力，但 AE86 的天才从来不在于动力，而在于平衡、轻便（低于 950 公斤），而且事实上，它是丰田将一切转向前轮驱动之前最后一款前置发动机、后轮驱动 Corolla 平台汽车之一。 《头文字 D》动漫和漫画系列让 AE86 成为主角藤原拓海的豆腐送武器，在全球范围内产生了狂热的追随者。 4A-GE 发动机的 7,800 rpm 红线和独立节气门体赋予其令人上瘾的高转速特性。在 FH6 中，AE86 是 D 级的标志，其性能远远超出其规格表。凭借正确的构造——ITB、高压缩头和轻质车轮——它成为动力驱动大师级。它教你在弯道中保持速度，因为你实际上无法摆脱弯道。 AE86 中的每一次干净的漂移都让人感觉值得。",
+      "ja": "トヨタ スプリンター トレノ GT-APEX (AE86) は、1983 年から 1987 年まで生産され、1,000 回のドリフト キャリアをスタートさせた車です。その 1.6L 自然吸気 4A-GEU 直列 4 気筒は、工場出荷時の出力はわずか 128 馬力でしたが、AE86 の天才性は決してパワーではなく、バランス、軽さ (950 kg 以下)、そしてトヨタがすべてを FWD に切り替える前の最後のフロントエンジン RWD カローラ プラットフォーム車の 1 台であったという事実でした。アニメと漫画の「頭文字 D」シリーズは、AE86 を主人公の藤原拓海の豆腐配達用武器として不滅の存在とし、世界的なカルト的人気を生み出しました。 4A-GE エンジンの 7,800 rpm レッドラインと個別のスロットル ボディは、中毒性のある高 RPM キャラクターを与えました。 FH6 では、AE86 はスペックシートをはるかに上回る D クラスのアイコンです。 ITB、高圧縮ヘッド、軽量ホイールなど、適切な構造を備えていれば、勢いを生み出すマスタークラスになります。文字通りコーナーからパワーを出すことができないため、コーナーをスピードを維持することを教えてくれます。 AE86 のクリーンなドリフトはすべて、得られたもののように感じられます。",
+      "ko": "1983년부터 1987년까지 생산된 Toyota Sprinter Trueno GT-APEX(AE86)는 수천 번의 드리프트 경력을 시작한 자동차입니다. 1.6L 자연 흡기 4A-GEU 인라인 4는 공장에서 단 128마력을 생산했지만 AE86의 천재성은 결코 힘에 관한 것이 아닙니다. 그것은 균형, 가벼움(950kg 미만), 그리고 Toyota가 모든 것을 FWD로 전환하기 전 마지막 프론트 엔진 RWD Corolla 플랫폼 자동차 중 하나라는 사실에 관한 것입니다. '이니셜 D' 애니메이션 및 만화 시리즈는 AE86을 주인공 후지와라 타쿠미의 두부 배달 무기로 불멸화시켰으며 전 세계적인 컬트 추종자를 낳았습니다. 4A-GE 엔진의 7,800rpm 레드라인과 개별 스로틀 바디는 중독성 있는 고RPM 특성을 선사했습니다. FH6에서 AE86은 사양표를 훨씬 뛰어넘는 D급 아이콘입니다. 올바른 빌드(ITB, 고압축 헤드, 경량 휠)를 사용하면 추진력이 뛰어난 마스터클래스가 됩니다. 말 그대로 코너에서 힘을 뺄 수 없기 때문에 코너를 통과하면서 속도를 높이는 방법을 가르쳐줍니다. AE86의 모든 깨끗한 드리프트는 얻은 느낌입니다.",
+      "de": "Der von 1983 bis 1987 produzierte Toyota Sprinter Trueno GT-APEX (AE86) ist das Auto, mit dem tausende Drift-Karrieren begonnen haben. Sein 1,6-Liter-4A-GEU-Reihenvierzylinder mit Saugmotor leistete ab Werk nur 128 PS, aber bei der Genialität des AE86 ging es nie um Leistung – es ging um Ausgewogenheit, Leichtigkeit (unter 950 kg) und die Tatsache, dass es sich um eines der letzten Corolla-Plattformautos mit Frontmotor und Heckantrieb handelte, bevor Toyota alles auf Frontantrieb umstellte. Die Anime- und Manga-Serie „Initial D“ verewigte den AE86 als Tofu-Lieferwaffe des Protagonisten Takumi Fujiwara und brachte eine weltweite Kult-Anhängerschaft hervor. Die Drehzahlgrenze von 7.800 U/min und die einzelnen Drosselklappen des 4A-GE-Motors verliehen ihm einen süchtig machenden Charakter bei hohen Drehzahlen. In FH6 ist der AE86 eine Ikone der D-Klasse, die weit über ihrem Datenblatt liegt. Mit dem richtigen Aufbau – ITBs, einem hochkomprimierten Kopf und leichten Rädern – wird es zu einer Meisterklasse für dynamisches Fahren. Es lehrt Sie, die Geschwindigkeit durch Kurven zu halten, weil Sie aus ihnen buchstäblich nicht herauskommen können. Jeder saubere Drift in einem AE86 fühlt sich verdient an.",
+      "es": "El Toyota Sprinter Trueno GT-APEX (AE86), producido entre 1983 y 1987, es el coche que inició mil carreras de drift. Su 1.6L de aspiración natural 4A-GEU de cuatro cilindros en línea producía solo 128 hp de fábrica, pero la genialidad del AE86 nunca tuvo que ver con la potencia: tuvo que ver con el equilibrio, la ligereza (menos de 950 kg) y el hecho de que fue uno de los últimos autos con plataforma Corolla RWD y motor delantero antes de que Toyota cambiara todo a FWD. La serie de anime y manga 'Initial D' inmortalizó al AE86 como el arma de reparto de tofu del protagonista Takumi Fujiwara, generando un culto mundial de seguidores. La línea roja de 7.800 rpm del motor 4A-GE y los cuerpos de aceleración individuales le dieron un carácter adictivo de altas RPM. En FH6, el AE86 es un ícono de clase D que supera con creces su hoja de especificaciones. Con la construcción adecuada (ITB, un cabezal de alta compresión y ruedas livianas), se convierte en una clase magistral para impulsar el impulso. Te enseña a llevar velocidad en las curvas porque literalmente no puedes salir de ellas. Cada derrape limpio en un AE86 se siente merecido.",
+      "fr": "La Toyota Sprinter Trueno GT-APEX (AE86), produite de 1983 à 1987, est la voiture qui a lancé mille carrières de drift. Son quatre cylindres en ligne 4A-GEU atmosphérique de 1,6 L produisait seulement 128 ch en usine, mais le génie de l'AE86 n'a jamais été une question de puissance - c'était une question d'équilibre, de légèreté (moins de 950 kg) et le fait qu'elle était l'une des dernières voitures à plate-forme Corolla RWD à moteur avant avant que Toyota ne passe tout à la traction avant. La série d'anime et de manga « Initial D » a immortalisé l'AE86 en tant qu'arme de livraison de tofu du protagoniste Takumi Fujiwara, engendrant ainsi un culte mondial. La ligne rouge de 7 800 tr/min et les corps de papillon individuels du moteur 4A-GE lui confèrent un caractère addictif à haut régime. Dans le FH6, l’AE86 est une icône de classe D qui dépasse largement sa fiche technique. Avec la bonne construction – ITB, une tête à haute compression et des roues légères – cela devient une classe de maître dynamique. Il vous apprend à conserver votre vitesse dans les virages, car vous ne pouvez littéralement pas en sortir. Chaque dérive nette dans un AE86 semble méritée.",
+      "pt": "O Toyota Sprinter Trueno GT-APEX (AE86), produzido de 1983 a 1987, é o carro que lançou mil carreiras de drift. Seu 1.6L 4A-GEU de quatro cilindros em linha naturalmente aspirado produzia apenas 128 cv de fábrica, mas a genialidade do AE86 nunca foi uma questão de potência - foi uma questão de equilíbrio, leveza (menos de 950 kg) e o fato de ser um dos últimos carros com motor dianteiro e plataforma RWD Corolla antes da Toyota mudar tudo para FWD. A série de anime e mangá 'Initial D' imortalizou o AE86 como a arma de entrega de tofu do protagonista Takumi Fujiwara, gerando um culto global de seguidores. O redline de 7.800 rpm do motor 4A-GE e os corpos de aceleração individuais deram-lhe um caráter viciante de alta rotação. No FH6, o AE86 é um ícone da classe D que vai muito além de sua folha de especificações. Com a construção certa – ITBs, uma cabeça de alta compressão e rodas leves – torna-se uma aula magistral para impulsionar o impulso. Ele ensina você a ter velocidade nas curvas porque você literalmente não consegue sair delas. Cada desvio limpo em um AE86 parece merecido."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "The Toyota Sprinter Trueno GT Apex rewards preparation above all else. You can't improvise a fast lap in this car the way you can in an AWD competitor. Each corner demands a plan: where you'll brake, where you'll turn in, when you'll get back to power. Execute that plan cleanly and the lap time comes. Deviate by even a few meters on the braking point and you're either wide and slow or sideways and slower. FH6's rewind feature is your coach here — nail a corner, rewind to the entry, and try it five different ways to find what the chassis wants. Once muscle memory takes over, the car becomes an instrument for carving lap times rather than an opponent you're wrestling.",
+      "zh": "丰田 Sprinter Trueno GT Apex 奖励准备工作高于一切。你无法像在全轮驱动竞争对手中那样，在这辆车上即兴跑出快圈。每个弯道都需要一个计划：在哪里刹车、在哪里转弯、何时恢复动力。干净利落地执行该计划，单圈时间就会到来。在制动点上即使偏离几米，你要么车宽且速度慢，要么侧向且速度慢。 FH6 的倒带功能是您的教练 - 钉住一个角落，倒带到入口，并尝试五种不同的方式来找到底盘想要的东西。一旦肌肉记忆占据主导地位，汽车就成为了赢得单圈时间的工具，而不是你正在摔跤的对手。",
+      "ja": "トヨタ スプリンター トレノ GT アペックスは、何よりも準備を大切にします。この車では、AWD の競合他社のように即興で速いラップを刻むことはできません。各コーナーでは、どこでブレーキをかけるか、どこでターンインするか、いつパワーを取り戻すかなどの計画が必要です。その計画をきれいに実行すれば、ラップタイムが生まれます。ブレーキングポイントで数メートルでも逸れると、幅が広くて遅いか、横に寄って遅くなるかのどちらかです。 FH6 の巻き戻し機能は、ここでのコーチです。コーナーを曲がり、エントリーまで巻き戻し、シャーシが求めるものを見つけるために 5 つの異なる方法を試してください。筋肉の記憶が引き継がれると、車は格闘する相手ではなく、ラップタイムを刻むための道具になります。",
+      "ko": "Toyota Sprinter Trueno GT Apex는 무엇보다도 준비에 대한 보상을 제공합니다. AWD 경쟁사에서 할 수 있는 방식으로 이 차에서는 즉흥적으로 빠른 랩을 할 수 없습니다. 코너마다 계획이 필요합니다. 브레이크를 밟을 곳, 방향을 바꿀 곳, 다시 힘을 얻을 때. 그 계획을 깔끔하게 실행하면 랩타임이 온다. 제동 지점에서 몇 미터만 벗어나도 폭이 넓고 느리거나 옆으로 느려집니다. FH6의 되감기 기능은 여기에서 여러분의 코치입니다. 코너를 통과하고, 입구로 되감고, 섀시가 원하는 것을 찾기 위한 5가지 다른 방법을 시도해보세요. 일단 근육 기억이 장악되면 자동차는 당신이 씨름하는 상대가 아니라 랩 타임을 기록하는 도구가 됩니다.",
+      "de": "Der Toyota Sprinter Trueno GT Apex belohnt vor allem die Vorbereitung. In diesem Auto kann man eine schnelle Runde nicht so improvisieren wie in einem AWD-Konkurrenten. Jede Kurve erfordert einen Plan: wo Sie bremsen, wo Sie einlenken und wann Sie wieder an die Macht kommen. Führen Sie diesen Plan sauber aus und die Rundenzeit kommt. Wenn Sie am Bremspunkt nur um ein paar Meter abweichen, sind Sie entweder breit und langsam oder seitwärts und langsamer. Die Rückspulfunktion des FH6 ist hier Ihr Coach: Finden Sie eine Kurve, spulen Sie zum Eingang zurück und probieren Sie fünf verschiedene Möglichkeiten aus, um herauszufinden, was das Chassis will. Sobald das Muskelgedächtnis die Oberhand gewinnt, wird das Auto zu einem Instrument zum Erzielen von Rundenzeiten und nicht mehr zu einem Gegner, mit dem man ringt.",
+      "es": "La Toyota Sprinter Trueno GT Apex premia la preparación por encima de todo. No puedes improvisar una vuelta rápida en este auto de la misma manera que lo haces en un competidor AWD. Cada curva exige un plan: dónde frenarás, dónde girarás, cuándo volverás a la potencia. Ejecute ese plan limpiamente y llegará el tiempo de vuelta. Si te desvías aunque sea unos pocos metros en el punto de frenado, te irás ancho y lento o de lado y más lento. La función de rebobinado del FH6 es tu entrenador aquí: clava una esquina, rebobina hasta la entrada y pruébalo de cinco maneras diferentes para encontrar lo que quiere el chasis. Una vez que la memoria muscular toma el control, el auto se convierte en un instrumento para marcar tiempos de vuelta en lugar de un oponente con el que estás luchando.",
+      "fr": "Le Toyota Sprinter Trueno GT Apex récompense avant tout la préparation. Vous ne pouvez pas improviser un tour rapide dans cette voiture comme vous le pouvez dans une concurrente à traction intégrale. Chaque virage exige un plan : où vous freinerez, où vous tournerez, quand vous reviendrez au pouvoir. Exécutez ce plan proprement et le temps au tour arrive. Déviez même de quelques mètres au point de freinage et vous êtes soit large et lent, soit latéralement et plus lent. La fonction de rembobinage du FH6 est votre coach ici : fixez un virage, revenez en arrière jusqu'à l'entrée et essayez cinq manières différentes pour trouver ce que veut le châssis. Une fois que la mémoire musculaire prend le dessus, la voiture devient un instrument pour réaliser des temps au tour plutôt qu'un adversaire contre lequel vous luttez.",
+      "pt": "O Toyota Sprinter Trueno GT Apex recompensa a preparação acima de tudo. Você não pode improvisar uma volta rápida neste carro da mesma forma que em um concorrente AWD. Cada curva exige um plano: onde você vai frear, onde vai virar, quando vai voltar à potência. Execute esse plano de forma limpa e o tempo da volta chegará. Desvie-se mesmo alguns metros no ponto de frenagem e você estará largo e lento ou lateralmente e mais lento. O recurso de retrocesso do FH6 é o seu treinador aqui - acerte uma curva, retroceda até a entrada e experimente cinco maneiras diferentes de encontrar o que o chassi deseja. Uma vez que a memória muscular assume o controle, o carro se torna um instrumento para registrar tempos de volta, em vez de um oponente contra o qual você está lutando."
+    },
+    {
+      "en": "You need to drive the Toyota Sprinter Trueno GT Apex with your fingertips, not your palms. Every input from steering angle to throttle position matters. The chassis is communicative to the point of feeling telepathic once you're dialed in, but it's also unforgiving — there's no AWD safety net, no stability control crutch (if you turn it off), and no torque vectoring wizardry to clean up your mistakes. On the Urban Street track at night, with rain slicking the pavement, the car becomes a tightrope walk. Too much entry speed understeers you into the curb. Too much throttle on exit loops you into a lamppost. But when you get a clean lap — when every braking point, every turn-in, every throttle application aligns — it feels like the car is an extension of your nervous system. Few cars in FH6 deliver that.",
+      "zh": "您需要用指尖而不是手掌来驾驶丰田 Sprinter Trueno GT Apex。从转向角度到油门位置的每个输入都很重要。底盘的交流能力很强，一旦你拨通电源，就会有心灵感应的感觉，但它也是无情的——没有全轮驱动安全网，没有稳定性控制拐杖（如果你把它关掉的话），也没有扭矩矢量魔法来纠正你的错误。夜晚，在城市街道的轨道上，雨水打湿了人行道，汽车就像在走钢丝。进入速度过快会导致您转向路边不足。出口处油门太大会使您陷入路灯柱中。但当你干净利落地完成一圈时——每个刹车点、每次入弯、每次油门应用都协调一致时——感觉汽车就是你神经系统的延伸。 FH6 中很少有汽车能做到这一点。",
+      "ja": "トヨタ スプリンター トレノ GT アペックスは、手のひらではなく指先で運転する必要があります。ステアリング角度からスロットル位置までのあらゆる入力が重要です。シャシーは、一度ダイヤルインするとテレパシーのように感じられるほどコミュニケーション能力に優れていますが、同時に容赦のないものでもあります。AWDのセーフティネットも、スタビリティコントロールの松葉杖（オフにしている場合）も、間違いを修正するためのトルクベクタリングウィザードリーもありません。夜のアーバンストリートのコースでは、雨が舗道を滑り、車は綱渡りのような状況になる。進入速度が速すぎるとアンダーステア​​になって縁石に突っ込んでしまいます。出口でスロットルを上げすぎると街灯に突っ込んでしまいます。しかし、きれいなラップを達成すると、すべてのブレーキング ポイント、すべてのターンイン、すべてのスロットル アプリケーションが揃ったとき、車が神経系の延長であるように感じられます。 FH6 でそれを実現できる車はほとんどありません。",
+      "ko": "손바닥이 아닌 손끝으로 토요타 스프린터 트루노 GT 에이펙스를 운전해야 합니다. 조향 각도부터 스로틀 위치까지 모든 입력이 중요합니다. 섀시는 일단 전화를 걸면 텔레파시를 느낄 정도로 의사소통이 가능하지만, AWD 안전망도 없고, 안정성 제어 버팀목도 없고(끄는 경우), 실수를 정리할 토크 벡터링 마법도 없습니다. 비가 내리는 밤의 Urban Street 트랙에서 자동차는 줄타기를 하는 것처럼 변합니다. 진입 속도가 너무 높으면 연석으로 진입할 때 언더스티어가 발생합니다. 출구에서 스로틀을 너무 많이 사용하면 가로등 기둥에 걸리게 됩니다. 그러나 모든 제동 지점, 모든 회전, 모든 스로틀 적용이 정렬될 때 깔끔한 랩을 얻을 때 자동차가 신경계의 확장인 것처럼 느껴집니다. FH6의 자동차 중 이를 제공하는 자동차는 거의 없습니다.",
+      "de": "Sie müssen den Toyota Sprinter Trueno GT Apex mit den Fingerspitzen und nicht mit den Handflächen steuern. Jede Eingabe vom Lenkwinkel bis zur Drosselklappenstellung ist wichtig. Das Fahrwerk ist so kommunikativ, dass es sich telepathisch anfühlt, sobald man sich einwählt, aber es ist auch gnadenlos – es gibt kein AWD-Sicherheitsnetz, keine Stabilitätskontrollkrücke (wenn man sie ausschaltet) und keine Torque-Vectoring-Zauberei, um Fehler auszumerzen. Nachts auf der Urban Street-Strecke, wenn der Regen den Asphalt rutscht, wird das Auto zu einer Gratwanderung. Eine zu hohe Anfahrgeschwindigkeit führt dazu, dass Sie untersteuernd in die Bordsteinkante geraten. Zu viel Gas beim Ausfahren bringt Sie in einen Laternenpfahl. Aber wenn Sie eine saubere Runde fahren – wenn jeder Bremspunkt, jedes Einlenken, jede Gaspedalbetätigung aufeinander abgestimmt ist – fühlt es sich an, als wäre das Auto eine Erweiterung Ihres Nervensystems. Nur wenige Autos im FH6 bieten das.",
+      "es": "Debes conducir el Toyota Sprinter Trueno GT Apex con la punta de los dedos, no con las palmas. Cada entrada, desde el ángulo de dirección hasta la posición del acelerador, es importante. El chasis es comunicativo hasta el punto de sentirse telepático una vez que estás conectado, pero también es implacable: no hay red de seguridad AWD, ni muleta de control de estabilidad (si la apagas) ni magia de vectorización de torque para corregir tus errores. En la pista de Urban Street de noche, con la lluvia resbalando el pavimento, el coche se convierte en un paseo por la cuerda floja. Demasiada velocidad de entrada te subvira hacia la acera. Demasiado acelerador en la salida te hace caer en una farola. Pero cuando logras una vuelta limpia (cuando cada punto de frenado, cada curva, cada aplicación del acelerador se alinea), sientes que el auto es una extensión de tu sistema nervioso. Pocos coches del FH6 ofrecen eso.",
+      "fr": "Vous devez conduire le Toyota Sprinter Trueno GT Apex du bout des doigts, pas de vos paumes. Chaque entrée, de l’angle de braquage à la position du papillon, compte. Le châssis est communicatif au point de se sentir télépathique une fois que vous êtes connecté, mais il est également impitoyable : il n'y a pas de filet de sécurité AWD, pas de béquille de contrôle de stabilité (si vous l'éteignez) et pas de magie de vecteur de couple pour nettoyer vos erreurs. Sur la piste d'Urban Street la nuit, avec la pluie glissant sur le trottoir, la voiture devient un funambule. Une vitesse d'entrée trop élevée vous sous-vire dans le trottoir. Trop d'accélérateur à la sortie vous entraîne dans un lampadaire. Mais lorsque vous obtenez un tour propre – lorsque chaque point de freinage, chaque virage, chaque application de l’accélérateur s’aligne – vous avez l’impression que la voiture est une extension de votre système nerveux. Peu de voitures du FH6 offrent cela.",
+      "pt": "Você precisa dirigir o Toyota Sprinter Trueno GT Apex com as pontas dos dedos, não com as palmas das mãos. Cada entrada, desde o ângulo de direção até a posição do acelerador, é importante. O chassi é comunicativo a ponto de parecer telepático quando você liga, mas também é implacável - não há rede de segurança AWD, muleta de controle de estabilidade (se você desligá-la) e nenhuma magia de vetorização de torque para limpar seus erros. Na pista da Urban Street à noite, com a chuva escorregando no asfalto, o carro vira uma corda bamba. Muita velocidade de entrada faz você cair no meio-fio. Muita aceleração na saída leva você a um poste de luz. Mas quando você consegue uma volta limpa – quando cada ponto de frenagem, cada curva, cada aplicação do acelerador se alinham – parece que o carro é uma extensão do seu sistema nervoso. Poucos carros no FH6 oferecem isso."
+    },
+    {
+      "en": "Top-end pace is not the Toyota Sprinter Trueno GT Apex's game. On long straights, maintain momentum from corner exit rather than hoping to outrun anyone on pure power.",
+      "zh": "高端速度并不是丰田 Sprinter Trueno GT Apex 的拿手好戏。在长直道上，从弯道出口保持动力，而不是希望仅靠纯粹的力量超越任何人。",
+      "ja": "トップエンドのペースはトヨタ スプリンター トレノ GT エイペックスのゲームではありません。長いストレートでは、純粋なパワーで誰かを追い越そうとするのではなく、コーナー出口からの勢いを維持してください。",
+      "ko": "최고 속도는 Toyota Sprinter Trueno GT Apex의 게임이 아닙니다. 긴 직선 코스에서는 순수한 힘으로 누군가를 앞지르기를 바라기보다는 코너 출구에서 추진력을 유지하십시오.",
+      "de": "Spitzentempo ist nicht das Ding des Toyota Sprinter Trueno GT Apex. Behalten Sie auf langen Geraden den Schwung vom Kurvenausgang an bei, anstatt zu hoffen, dass Sie mit purer Leistung irgendjemandem entkommen können.",
+      "es": "El ritmo de gama alta no es el juego del Toyota Sprinter Trueno GT Apex. En rectas largas, mantenga el impulso desde la salida de la curva en lugar de esperar dejar atrás a alguien con pura potencia.",
+      "fr": "Le rythme haut de gamme n’est pas le jeu du Toyota Sprinter Trueno GT Apex. Sur les longues lignes droites, maintenez votre élan dès la sortie d’un virage plutôt que d’espérer distancer quiconque grâce à la puissance pure.",
+      "pt": "O ritmo de ponta não é o jogo do Toyota Sprinter Trueno GT Apex. Em retas longas, mantenha o ímpeto desde a saída da curva, em vez de esperar ultrapassar alguém com força pura."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Your first 100,000 CR in the Toyota Sprinter Trueno GT Apex should go to: Race brakes and sport tires before power — no point being fast if you can't stop or turn. That foundation alone transforms the car from stock understeerer (or oversteerer, depending on layout) into a genuinely competitive C build. Prioritize: Race brakes and sport tires before power — no point being fast if you can't stop or turn. Budget around 82,000 CR for this baseline.",
+      "zh": "您在丰田 Sprinter Trueno GT Apex 中的第一个 100,000 CR 应该用于：在动力之前使用竞赛刹车和运动轮胎 - 如果您无法停车或转弯，那么快就没有意义了。仅此基础就可以将汽车从转向不足（或转向过度，取决于布局）转变为真正具有竞争力的 C 型车型。优先考虑：比赛刹车和运动轮胎优先于动力——如果你不能停车或转弯，那么快就没有意义了。此基准的预算约为 82,000 CR。",
+      "ja": "トヨタ スプリンター トレノ GT アペックスでの最初の 100,000 CR は次のとおりです: パワーの前にレース ブレーキとスポーツ タイヤを使用してください。停止または方向転換できない場合は、速くても意味がありません。この基盤だけで、車は純正のアンダーステア​​ラー (レイアウトによってはオーバーステアラー) から真に競争力のある C ビルドに変わります。優先事項: パワーを発揮する前にレースブレーキとスポーツタイヤを使用します。停止または方向転換できない場合は、速くても意味がありません。このベースラインの予算は約 82,000 CR です。",
+      "ko": "Toyota Sprinter Trueno GT Apex의 첫 번째 100,000 CR은 다음과 같습니다. 전원을 공급하기 전에 레이스 브레이크와 스포츠 타이어를 사용하세요. 정지하거나 방향을 바꿀 수 없다면 아무리 빨라도 소용이 없습니다. 그 기반만으로도 자동차는 기본 언더스티어(또는 레이아웃에 따라 오버스티어)에서 진정으로 경쟁력 있는 C 빌드로 변모합니다. 우선순위: 동력을 공급하기 전에 브레이크와 스포츠 타이어를 경주하세요. 정지하거나 방향을 바꿀 수 없다면 아무리 빨라도 소용이 없습니다. 이 기준에 대해 약 82,000 CR의 예산을 책정합니다.",
+      "de": "Ihre ersten 100.000 CR im Toyota Sprinter Trueno GT Apex sollten an folgende Ziele gehen: Rennbremsen und Sportreifen vor Leistung – es hat keinen Sinn, schnell zu sein, wenn Sie nicht anhalten oder wenden können. Allein diese Grundlage verwandelt das Auto vom serienmäßigen Untersteuerer (oder Übersteuerer, je nach Layout) in einen wirklich konkurrenzfähigen C-Motor. Priorisieren: Rennbremsen und Sportreifen vor Leistung – es hat keinen Sinn, schnell zu sein, wenn man nicht anhalten oder wenden kann. Planen Sie für diese Basislinie etwa 82.000 CR ein.",
+      "es": "Tus primeros 100,000 CR en el Toyota Sprinter Trueno GT Apex deberían destinarse a: Frenos de carrera y neumáticos deportivos antes que potencia; no tiene sentido ser rápido si no puedes detenerte o girar. Esa base por sí sola transforma el automóvil de un subvirador original (o sobrevirador, según el diseño) a una construcción C genuinamente competitiva. Priorice: haga carrera con los frenos y los neumáticos deportivos antes que con la potencia; no tiene sentido ser rápido si no puede detenerse ni girar. Presupuesta alrededor de 82.000 CR para esta línea de base.",
+      "fr": "Vos premiers 100 000 CR dans le Toyota Sprinter Trueno GT Apex devraient être destinés à : Freins de course et pneus sport avant la puissance – inutile d'être rapide si vous ne pouvez pas vous arrêter ou tourner. Cette base à elle seule transforme la voiture du sous-virage d'origine (ou du survirage, selon la configuration) en une version C véritablement compétitive. Donnez la priorité : faites la course avec les freins et les pneus sport avant la puissance ; cela ne sert à rien d'être rapide si vous ne pouvez pas vous arrêter ou tourner. Prévoyez environ 82 000 CR pour cette référence.",
+      "pt": "Seus primeiros 100.000 CR no Toyota Sprinter Trueno GT Apex devem ir para: Freios de corrida e pneus esportivos antes da potência - não adianta ser rápido se você não consegue parar ou virar. Essa base por si só transforma o carro de subviragem padrão (ou sobreviragem, dependendo do layout) em uma construção C genuinamente competitiva. Priorize: Freios de corrida e pneus esportivos antes da potência – não adianta ser rápido se você não consegue parar ou virar. Orçamente cerca de 82.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Budget 100k CR build —</strong> Sport tires (35k), race suspension (28k), weight reduction stage 2 (22k), and a used sport turbo from the auction house (15k). Skip the aero initially — the PI jump isn't worth it until you've sorted the mechanical grip. This setup gets you 85% of the way to a full build for about half the cost. Add aero and engine internals later when credits permit.",
+      "zh": "<strong>预算 100k CR 构建 -</strong> 运动轮胎 (35k)、比赛悬架 (28k)、减重阶段 2 (22k) 和拍卖行的二手运动涡轮增压器 (15k)。最初跳过空气动力学——在你对机械握把进行排序之前，PI跳跃是不值得的。此设置可让您以大约一半的成本完成 85% 的完整构建。稍后在积分允许的情况下添加航空和发动机内部结构。",
+      "ja": "<strong>予算 100,000 CR ビルド —</strong> スポーツ タイヤ (35,000)、レース用サスペンション (28,000)、軽量化ステージ 2 (22,000)、オークションハウスの中古スポーツ ターボ (15,000)。最初はエアロをスキップしてください。メカニカルグリップを調整するまでは、PI ジャンプには価値がありません。このセットアップにより、約半分のコストで完全なビルドの 85% を達成できます。クレジットが許せば後でエアロとエンジン内部を追加します。",
+      "ko": "<strong>예산 100,000 CR 빌드 —</strong> 스포츠 타이어(35,000), 레이스 서스펜션(28,000), 경량화 2단계(22,000) 및 경매장의 중고 스포츠 터보(15,000). 처음에는 에어로를 건너뛰십시오. PI 점프는 기계식 그립을 분류하기 전까지는 가치가 없습니다. 이 설정을 사용하면 약 절반의 비용으로 전체 빌드의 85%를 얻을 수 있습니다. 나중에 크레딧이 허용되면 에어로 및 엔진 내부를 추가하세요.",
+      "de": "<strong>Budget 100.000 CR-Bau –</strong> Sportreifen (35.000), Rennfahrwerk (28.000), Gewichtsreduzierung Stufe 2 (22.000) und ein gebrauchter Sportturbo aus dem Auktionshaus (15.000). Überspringen Sie zunächst die Aerodynamik – der PI-Sprung lohnt sich erst, wenn Sie den mechanischen Griff geklärt haben. Mit diesem Setup erreichen Sie zu 85 % einen vollständigen Aufbau für etwa die Hälfte der Kosten. Fügen Sie später Aero- und Motoreinbauten hinzu, wenn die Kreditwürdigkeit dies zulässt.",
+      "es": "<strong>Construcción CR económica de 100 k:</strong> neumáticos deportivos (35 k), suspensión de carrera (28 k), etapa 2 de reducción de peso (22 k) y un turbo deportivo usado de la casa de subastas (15 k). Salta el aero inicialmente: el salto PI no vale la pena hasta que hayas solucionado el agarre mecánico. Esta configuración le permite recorrer el 85% del camino hacia una construcción completa por aproximadamente la mitad del costo. Agregue elementos internos aerodinámicos y del motor más adelante, cuando los créditos lo permitan.",
+      "fr": "<strong>Construction CR à petit budget de 100 000 —</strong> Pneus sport (35 000), suspension de course (28 000), étape de réduction de poids 2 (22 000) et un turbo sport d'occasion de la maison de vente aux enchères (15 000). Évitez l'aérodynamisme au départ - le saut PI n'en vaut pas la peine tant que vous n'avez pas réglé l'adhérence mécanique. Cette configuration vous permet d'atteindre 85 % du chemin vers une construction complète pour environ la moitié du coût. Ajoutez des éléments internes de l'aéro et du moteur plus tard lorsque les crédits le permettent.",
+      "pt": "<strong>Busca de construção CR de 100k -</strong> Pneus esportivos (35k), suspensão de corrida (28k), estágio 2 de redução de peso (22k) e um turbo esportivo usado da casa de leilões (15k). Ignore o aero inicialmente – o salto PI não vale a pena até que você resolva a aderência mecânica. Essa configuração permite que você complete 85% do caminho para uma construção completa por cerca de metade do custo. Adicione componentes internos aerodinâmicos e do motor mais tarde, quando os créditos permitirem."
+    },
+    {
+      "en": "Drift build: drift suspension, drift tires, welded differential, and full angle kit. The RWD layout gives you the steering lock and throttle control to hold long, smoky drifts through FH6's mountain hairpins.",
+      "zh": "漂移构造：漂移悬架、漂移轮胎、焊接差速器和全角度套件。 RWD 布局为您提供了转向锁和油门控制，可让您在 FH6 的山地发夹弯中保持长时间、烟雾缭绕的漂移。",
+      "ja": "ドリフトビルド: ドリフトサスペンション、ドリフトタイヤ、溶接ディファレンシャル、フルアングルキット。 RWD レイアウトにより、ステアリング ロックとスロットル コントロールが可能になり、FH6 の山間のヘアピンを通る煙のような長いドリフトを維持できます。",
+      "ko": "드리프트 빌드: 드리프트 서스펜션, 드리프트 타이어, 용접된 차동 장치 및 풀 앵글 키트. RWD 레이아웃은 스티어링 잠금 장치와 스로틀 제어 기능을 제공하여 FH6의 산 머리핀을 통과하는 길고 연기가 자욱한 드리프트를 유지합니다.",
+      "de": "Drift-Aufbau: Drift-Federung, Drift-Reifen, geschweißtes Differential und Vollwinkel-Kit. Das RWD-Layout bietet Ihnen den Lenkeinschlag und die Gassteuerung, um lange, rauchige Drifts durch die Berghaarnadeln des FH6 zu meistern.",
+      "es": "Construcción para derrapes: suspensión para derrapes, neumáticos para derrapes, diferencial soldado y kit de ángulo completo. El diseño RWD te brinda el bloqueo de la dirección y el control del acelerador para realizar derrapes largos y llenos de humo a través de las curvas cerradas de montaña del FH6.",
+      "fr": "Construction Drift : suspension Drift, pneus Drift, différentiel soudé et kit d'angle complet. La configuration RWD vous offre le verrouillage de la direction et la commande des gaz pour effectuer de longues dérives enfumées à travers les épingles à cheveux de montagne du FH6.",
+      "pt": "Construção de drift: suspensão de drift, pneus de drift, diferencial soldado e kit de ângulo total. O layout RWD oferece trava de direção e controle do acelerador para segurar desvios longos e esfumaçados nas curvas montanhosas do FH6."
+    },
+    {
+      "en": "Engine swap options are limited but the Racing I6T (inline-six turbo) is the dark horse. Similar weight to stock, smoother power delivery, and an exhaust note that suits the car's character better than the V8. A fully maxed Toyota Sprinter Trueno GT Apex — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "发动机更换选项有限，但 Racing I6T（直列六缸涡轮增压）是黑马。重量与原车相似，动力传输更平稳，排气声浪比 V8 更适合汽车的特性。一辆完全满载的丰田 Sprinter Trueno GT Apex——每次升级，没有预算限制——运行大约 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "エンジン交換のオプションは限られていますが、Racing I6T (直列6気筒ターボ) がダークホースです。純正と同様の重量、よりスムーズなパワー供給、そしてV8よりも車のキャラクターに合ったエキゾーストノート。フルマックスのトヨタ スプリンター トレノ GT アペックス - すべてのアップグレード、予算制限なし - 交換の選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR で値上がりします。",
+      "ko": "엔진 교체 옵션은 제한되어 있지만 Racing I6T(인라인 6 터보)는 다크호스입니다. 재고와 비슷한 무게, 더 부드러운 동력 전달, V8보다 자동차의 성격에 더 잘 어울리는 배기음. 최대치의 Toyota Sprinter Trueno GT Apex(모든 업그레이드, 예산 제한 없음)는 교환 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Die Optionen für den Motorwechsel sind begrenzt, aber der Racing I6T (Reihensechszylinder-Turbo) ist das dunkle Pferd. Ähnliches Gewicht wie das Original, gleichmäßigere Leistungsentfaltung und ein Auspuffsound, der besser zum Charakter des Fahrzeugs passt als der V8. Ein voll ausgestatteter Toyota Sprinter Trueno GT Apex – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Las opciones de cambio de motor son limitadas, pero el Racing I6T (turbo de seis cilindros en línea) es el caballo oscuro. Peso similar al original, entrega de potencia más suave y un sonido de escape que se adapta mejor al carácter del automóvil que el V8. Una Toyota Sprinter Trueno GT Apex al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280 000 y 450 000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Les options d'échange de moteur sont limitées, mais le Racing I6T (six turbo en ligne) est le cheval noir. Un poids similaire à celui d'origine, une puissance délivrée plus douce et une sonorité d'échappement qui convient mieux au caractère de la voiture que le V8. Un Toyota Sprinter Trueno GT Apex au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "As opções de troca de motor são limitadas, mas o Racing I6T (seis turbo em linha) é o azarão. Peso semelhante ao original, entrega de potência mais suave e uma nota de escapamento que se adapta melhor ao caráter do carro do que o V8. Um Toyota Sprinter Trueno GT Apex totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "For the Mountain Pass downhill, run rear tire pressure 1.5 PSI lower than front. The extra rear contact patch helps on corner exit under power.",
+      "zh": "对于山口下坡，后轮胎压力比前轮胎压力低 1.5 PSI。额外的后接触面有助于在动力作用下从角落退出。",
+      "ja": "峠の下り坂では、後輪タイヤの空気圧を前輪よりも 1.5​​ PSI 低くしてください。追加のリアコンタクトパッチは、パワーのあるコーナー脱出に役立ちます。",
+      "ko": "Mountain Pass 내리막에서는 뒷 타이어 공기압을 앞 타이어보다 1.5 PSI 낮게 실행하십시오. 추가 후면 접촉 패치는 전원이 공급되는 동안 코너에서 나갈 때 도움이 됩니다.",
+      "de": "Für die Bergabfahrt am Mountain Pass sollte der Druck des Hinterreifens um 1,5 PSI niedriger sein als der des Vorderreifens. Die zusätzliche hintere Kontaktfläche hilft beim Kurvenausgang unter Strom.",
+      "es": "Para el descenso de Mountain Pass, utilice la presión de los neumáticos traseros 1,5 PSI menos que los delanteros. La zona de contacto trasera adicional ayuda a salir de las curvas con potencia.",
+      "fr": "Pour la descente du Mountain Pass, la pression des pneus arrière est inférieure de 1,5 PSI à celle des pneus avant. La zone de contact arrière supplémentaire facilite la sortie de virage sous tension.",
+      "pt": "Para descidas em Mountain Pass, coloque a pressão dos pneus traseiros 1,5 PSI abaixo da dianteira. A área de contato traseira extra ajuda na saída de curvas sob potência."
+    },
+    {
+      "en": "Warm your tires for two full laps before pushing. FH6's tire model is aggressive — cold rubber has significantly less grip than optimal-temperature rubber.",
+      "zh": "推动之前，先将轮胎预热两整圈。 FH6 的轮胎模型具有侵略性——冷橡胶的抓地力明显低于最佳温度橡胶。",
+      "ja": "プッシュする前に、2 周かけてタイヤを温めてください。 FH6 のタイヤ モデルはアグレッシブです。低温のゴムは最適温度のゴムに比べてグリップ力が大幅に低下します。",
+      "ko": "밀기 전에 두 바퀴 정도 타이어를 예열하세요. FH6의 타이어 모델은 공격적입니다. 차가운 고무는 최적 온도 고무보다 그립력이 훨씬 낮습니다.",
+      "de": "Wärmen Sie Ihre Reifen zwei volle Runden lang auf, bevor Sie schieben. Das Reifenmodell des FH6 ist aggressiv – Kaltgummi hat deutlich weniger Grip als Gummi mit optimaler Temperatur.",
+      "es": "Calienta tus neumáticos durante dos vueltas completas antes de empujar. El modelo de neumático del FH6 es agresivo: el caucho frío tiene significativamente menos agarre que el caucho a temperatura óptima.",
+      "fr": "Faites chauffer vos pneus pendant deux tours complets avant de pousser. Le modèle de pneu du FH6 est agressif : le caoutchouc froid a beaucoup moins d'adhérence que le caoutchouc à température optimale.",
+      "pt": "Aqueça os pneus por duas voltas completas antes de acelerar. O modelo de pneu do FH6 é agressivo – a borracha fria tem significativamente menos aderência do que a borracha com temperatura ideal."
+    },
+    {
+      "en": "Turn off the racing line assist once you know the track. The suggested line is conservative — it brakes earlier and turns in later than the car's actual limit.",
+      "zh": "一旦您了解赛道，请关闭赛车线路辅助。建议的路线是保守的——它比汽车的实际极限更早刹车、更晚转弯。",
+      "ja": "コースがわかったらレーシングラインアシストをオフにしてください。提案されたラインは保守的で、車の実際の限界よりも早くブレーキをかけ、遅くターンインします。",
+      "ko": "트랙을 알게 되면 레이싱 라인 어시스트를 끄십시오. 제안된 라인은 보수적입니다. 즉, 차량의 실제 한계보다 더 일찍 브레이크를 밟고 나중에 회전합니다.",
+      "de": "Schalten Sie den Ideallinienassistenten aus, sobald Sie die Strecke kennen. Die vorgeschlagene Linie ist konservativ – das Fahrzeug bremst früher und lenkt später ein als die tatsächliche Grenze des Fahrzeugs.",
+      "es": "Desactiva la asistencia de línea de carrera una vez que conozcas la pista. La línea sugerida es conservadora: frena antes y gira más tarde que el límite real del automóvil.",
+      "fr": "Désactivez l'assistance de ligne de course une fois que vous connaissez la piste. La ligne suggérée est prudente : elle freine plus tôt et tourne plus tard que la limite réelle de la voiture.",
+      "pt": "Desligue o assistente de linha de corrida assim que conhecer a pista. A linha sugerida é conservadora – ele freia mais cedo e vira depois do limite real do carro."
+    },
+    {
+      "en": "The car rewards smooth hands. Jerky steering inputs upset the rear; think 'guide' rather than 'turn' and you'll go faster with less drama.",
+      "zh": "汽车奖励光滑的双手。转向输入不稳定会扰乱后部；考虑“引导”而不是“转弯”，你会走得更快，而且不会那么戏剧化。",
+      "ja": "車は滑らかな手に報います。ぎくしゃくしたステアリング入力がリアを混乱させます。 「方向転換」ではなく「ガイド」と考えれば、ドラマを少なくしてより速く進むことができます。",
+      "ko": "차는 부드러운 손에 보답합니다. 변덕스러운 스티어링 입력이 후면을 뒤흔들었습니다. '회전'보다는 '안내'를 생각하면 적은 드라마로도 더 빠르게 갈 수 있습니다.",
+      "de": "Das Auto belohnt geschmeidige Hände. Ruckartige Lenkeingaben bringen das Heck durcheinander; Denken Sie eher an „Führen“ als an „Umdrehen“, und Sie werden schneller und mit weniger Drama vorankommen.",
+      "es": "El coche premia las manos suaves. Los movimientos bruscos de la dirección alteraban la parte trasera; piense en \"guiar\" en lugar de \"girar\" e irá más rápido con menos dramatismo.",
+      "fr": "La voiture récompense les mains douces. Des commandes de direction saccadées ont bouleversé l'arrière ; pensez à « guider » plutôt qu'à « tourner » et vous irez plus vite avec moins de drames.",
+      "pt": "O carro recompensa mãos suaves. Entradas de direção bruscas perturbaram a traseira; pense em 'guiar' em vez de 'virar' e você irá mais rápido com menos drama."
+    },
+    {
+      "en": "Stay on asphalt. FH6 has plenty of dirt connectors between roads, but this car's off-road rating means you'll lose more time in the dirt than you'd save with the shortcut.",
+      "zh": "留在沥青上。 FH6 在道路之间有大量泥土连接器，但这款车的越野等级意味着您在泥土中浪费的时间比通过捷径节省的时间还要多。",
+      "ja": "アスファルトの上にいてください。 FH6 には道路間にダートコネクターがたくさんありますが、この車のオフロード性能は、ショートカットで節約できるよりもダートでの時間を失うことを意味します。",
+      "ko": "아스팔트 위에 서세요. FH6에는 도로 사이에 더트 커넥터가 많이 있지만 이 차량의 오프로드 등급은 지름길로 절약하는 것보다 더트에서 더 많은 시간을 낭비하게 된다는 것을 의미합니다.",
+      "de": "Bleiben Sie auf Asphalt. Der FH6 verfügt über viele unbefestigte Verbindungen zwischen den Straßen, aber die Geländetauglichkeit dieses Autos bedeutet, dass Sie im Dreck mehr Zeit verlieren, als Sie mit der Abkürzung sparen würden.",
+      "es": "Manténgase sobre el asfalto. El FH6 tiene muchos conectores de tierra entre las carreteras, pero la calificación todoterreno de este auto significa que perderás más tiempo en la tierra del que ahorrarías con el atajo.",
+      "fr": "Restez sur l'asphalte. Le FH6 dispose de nombreux connecteurs de terre entre les routes, mais la cote tout-terrain de cette voiture signifie que vous perdrez plus de temps dans la terre que vous n'en gagneriez avec le raccourci.",
+      "pt": "Fique no asfalto. O FH6 tem muitos conectores de terra entre as estradas, mas a classificação off-road deste carro significa que você perderá mais tempo na terra do que economizaria com o atalho."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Toyota GR Supra",
+      "slug": "toyota-gr-supra",
+      "meta": "A · RWD · The modern Toyota sports car evolution"
+    },
+    {
+      "name": "Nissan Skyline GT-R V-Spec II",
+      "slug": "nissan-skyline-gtr-v-spec-ii",
+      "meta": "A · AWD · 90s JDM legend, opposite philosophy"
+    },
+    {
+      "name": "Subaru Impreza 22B STI",
+      "slug": "subaru-impreza-22b-sti",
+      "meta": "B · AWD · Rally rival from the same era"
+    },
+    {
+      "name": "BMW M3 GTR",
+      "slug": "bmw-m3-gtr",
+      "meta": "S1 · RWD · Another gaming icon, very different power level"
+    }
+  ]
+}

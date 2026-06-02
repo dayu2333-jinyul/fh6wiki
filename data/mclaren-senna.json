@@ -1,0 +1,790 @@
+{
+  "slug": "mclaren-senna",
+  "name": {
+    "en": "McLaren Senna",
+    "zh": "迈凯轮塞纳",
+    "ja": "マクラーレン・セナ",
+    "ko": "맥라렌 세나",
+    "de": "McLaren Senna",
+    "es": "McLaren Senna",
+    "fr": "McLaren Senna",
+    "pt": "McLaren Senna"
+  },
+  "description": {
+    "en": "No compromise, no hybrid, no apologies — 789 hp of twin-turbo V8 fury wrapped in the most aggressive aero package ever fitted to a road car.",
+    "zh": "不妥协、不混合动力、不道歉——789马力的双涡轮增压V8狂怒发动机包裹在公路车有史以来最激进的空气动力套件中。",
+    "ja": "妥協も、ハイブリッドも、謝罪もありません。789 馬力のツインターボ V8 エンジンが、これまでロードカーに装備された中で最もアグレッシブなエアロ パッケージに包まれています。",
+    "ko": "타협도, 하이브리드도, 사과도 없습니다. 로드카에 장착된 가장 공격적인 에어로 패키지에 789마력의 트윈 터보 V8 Fury가 담겨 있습니다.",
+    "de": "Keine Kompromisse, kein Hybrid, keine Entschuldigungen – 789 PS Twin-Turbo-V8-Wut, verpackt in das aggressivste Aero-Paket, das jemals in einem Straßenauto verbaut wurde.",
+    "es": "Sin concesiones, sin híbridos, sin disculpas: 789 hp de furia V8 biturbo envueltos en el paquete aerodinámico más agresivo jamás instalado en un automóvil de calle.",
+    "fr": "Pas de compromis, pas d'hybride, pas d'excuses - 789 ch de fureur V8 biturbo enveloppé dans l'ensemble aérodynamique le plus agressif jamais installé sur une voiture de route.",
+    "pt": "Sem concessões, sem híbrido, sem desculpas – 789 cv de fúria V8 biturbo envoltos no pacote aerodinâmico mais agressivo já instalado em um carro de estrada."
+  },
+  "class": "S2",
+  "drivetrain": "RWD",
+  "power": "789 hp",
+  "year": "2024",
+  "weight": "1,198 kg",
+  "engine": {
+    "en": "4.0L Twin-Turbo V8",
+    "zh": "4.0L 双涡轮增压 V8",
+    "ja": "4.0L ツインターボ V8",
+    "ko": "4.0L 트윈 터보 V8",
+    "de": "4,0 l Twin-Turbo-V8",
+    "es": "V8 biturbo de 4.0L",
+    "fr": "V8 biturbo de 4,0 L",
+    "pt": "4.0L Twin-Turbo V8"
+  },
+  "image": "mclaren-senna.jpg",
+  "brand": "McLaren",
+  "speed": "8.8",
+  "handling": "9.8",
+  "acceleration": "9.2",
+  "launch": "8.5",
+  "braking": "9.5",
+  "offroad": "1.5",
+  "pi": "945",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "8.8",
+      "notes": {
+        "en": "Aero creates drag — top speed sacrificed for downforce",
+        "zh": "空气动力学产生阻力——为了下压力而牺牲了最高速度",
+        "ja": "エアロが抵抗を生み出す - ダウンフォースのためにトップスピードが犠牲になる",
+        "ko": "Aero가 항력을 생성합니다. 다운포스를 위해 최고 속도가 희생되었습니다",
+        "de": "Aero erzeugt Luftwiderstand – Höchstgeschwindigkeit wird dem Abtrieb geopfert",
+        "es": "Aero crea resistencia: se sacrifica la velocidad máxima por la carga aerodinámica",
+        "fr": "Aero crée de la traînée – la vitesse de pointe sacrifiée à l'appui",
+        "pt": "Aero cria arrasto – velocidade máxima sacrificada pela força descendente"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "9.8",
+      "notes": {
+        "en": "1,198 kg + 800 kg downforce = race car cornering",
+        "zh": "1,198 公斤 + 800 公斤下压力 = 赛车过弯",
+        "ja": "1,198 kg + 800 kg ダウンフォース = レースカーのコーナリング",
+        "ko": "1,198kg + 800kg 다운포스 = 경주용 자동차 코너링",
+        "de": "1.198 kg + 800 kg Abtrieb = Kurvenfahrt des Rennwagens",
+        "es": "1.198 kg + 800 kg de carga aerodinámica = curvas de coche de carreras",
+        "fr": "1 198 kg + 800 kg d'appui = virage en voiture de course",
+        "pt": "1.198 kg + 800 kg de downforce = curvas de carro de corrida"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "9.2",
+      "notes": {
+        "en": "Light weight + twin-turbo torque = devastating",
+        "zh": "轻量化+双涡轮扭矩=毁灭性的",
+        "ja": "軽量 + ツインターボトルク = 驚異的",
+        "ko": "가벼운 무게 + 트윈 터보 토크 = 파괴적",
+        "de": "Geringes Gewicht + Twin-Turbo-Drehmoment = verheerend",
+        "es": "Peso ligero + par motor biturbo = devastador",
+        "fr": "Poids léger + couple biturbo = dévastateur",
+        "pt": "Peso leve + torque biturbo = devastador"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "8.5",
+      "notes": {
+        "en": "RWD, but mid-engine weight distribution helps",
+        "zh": "后轮驱动，但中置发动机重量分布有帮助",
+        "ja": "RWDですが、ミッドシップの重量配分が役立ちます",
+        "ko": "RWD이지만 중간 엔진 중량 분배가 도움이 됨",
+        "de": "Hinterradantrieb, aber die Gewichtsverteilung im Mittelmotor hilft",
+        "es": "RWD, pero la distribución del peso del motor central ayuda",
+        "fr": "RWD, mais la répartition du poids au milieu du moteur aide",
+        "pt": "RWD, mas a distribuição de peso do motor central ajuda"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "9.5",
+      "notes": {
+        "en": "Generates 100m of braking per second — monstrous",
+        "zh": "每秒产生 100m 的制动——可怕",
+        "ja": "毎秒 100 メートルのブレーキを発生させる - 驚異的な速度",
+        "ko": "초당 100m의 제동을 생성합니다 — 엄청난",
+        "de": "Erzeugt 100 m Bremsung pro Sekunde – monströs",
+        "es": "Genera 100 m de frenado por segundo: monstruoso",
+        "fr": "Génère 100 m de freinage par seconde – monstrueux",
+        "pt": "Gera 100 m de frenagem por segundo – monstruoso"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "1.5",
+      "notes": {
+        "en": "A Senna on dirt is automotive sacrilege",
+        "zh": "塞纳在泥土上是对汽车的亵渎",
+        "ja": "ダートでのセナは自動車冒涜だ",
+        "ko": "흙 위의 세나는 자동차 신성모독이다",
+        "de": "Ein Senna auf Dreck ist ein Sakrileg der Automobilindustrie",
+        "es": "Un Senna sobre tierra es un sacrilegio automovilístico",
+        "fr": "Un Senna sur la terre est un sacrilège automobile",
+        "pt": "Um Senna na terra é um sacrilégio automotivo"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "945",
+      "notes": {
+        "en": "S2 class, track-focused",
+        "zh": "S2级，以赛道为主",
+        "ja": "S2クラス、トラック重視",
+        "ko": "S2 클래스, 트랙 중심",
+        "de": "S2-Klasse, rennstreckenorientiert",
+        "es": "Clase S2, centrada en la pista",
+        "fr": "Classe S2, axée sur la piste",
+        "pt": "Classe S2, focada na pista"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "1,198 kg dry weight — lighter than almost any competitor",
+      "zh": "1,198 公斤干重 — 比几乎所有竞争对手都轻",
+      "ja": "乾燥重量 1,198 kg — ほとんどの競合他社よりも軽い",
+      "ko": "건조 중량 1,198kg — 거의 모든 경쟁사보다 가볍습니다",
+      "de": "1.198 kg Trockengewicht – leichter als fast jeder Wettbewerber",
+      "es": "1.198 kg de peso en seco: más ligero que casi cualquier competidor",
+      "fr": "1 198 kg de poids à sec — plus léger que presque tous les concurrents",
+      "pt": "1.198 kg de peso seco – mais leve que quase qualquer concorrente"
+    },
+    {
+      "en": "800 kg of downforce at speed — cornering grip is obscene",
+      "zh": "高速时下压力为 800 公斤 — 转弯抓地力令人厌恶",
+      "ja": "高速走行時のダウンフォースは 800 kg – コーナリンググリップは卑劣です",
+      "ko": "속도에서 800kg의 다운포스 — 코너링 그립이 음란하다",
+      "de": "800 kg Abtrieb bei hoher Geschwindigkeit – Kurvengrip ist obszön",
+      "es": "800 kg de carga aerodinámica a gran velocidad: el agarre en las curvas es obsceno",
+      "fr": "800 kg d’appui à grande vitesse – l’adhérence dans les virages est obscène",
+      "pt": "800 kg de downforce em velocidade – a aderência nas curvas é obscena"
+    },
+    {
+      "en": "Pure ICE — no hybrid weight or battery management to worry about",
+      "zh": "纯 ICE — 无需担心混合动力重量或电池管理",
+      "ja": "Pure ICE — ハイブリッドの重量やバッテリー管理を心配する必要はありません",
+      "ko": "Pure ICE — 걱정할 하이브리드 무게나 배터리 관리가 없습니다",
+      "de": "Pure ICE – kein Hybridgewicht oder Batteriemanagement, um das man sich Sorgen machen muss",
+      "es": "Pure ICE: no hay que preocuparse por el peso híbrido ni por la gestión de la batería",
+      "fr": "Pure ICE – pas de poids hybride ni de gestion de la batterie à craindre",
+      "pt": "Pure ICE – sem peso híbrido ou gerenciamento de bateria para se preocupar"
+    },
+    {
+      "en": "Glass lower door panels let you see the track rushing by beneath you",
+      "zh": "玻璃下门板让您看到下方的轨道疾驰而过",
+      "ja": "ガラス製の下部ドアパネルにより、下を疾走するトラックが見えます",
+      "ko": "유리 하단 도어 패널을 통해 아래로 달려가는 선로를 볼 수 있습니다",
+      "de": "Die unteren Türverkleidungen aus Glas lassen Sie die unter Ihnen vorbeirauschende Strecke sehen",
+      "es": "Los paneles inferiores de vidrio de las puertas te permiten ver la pista corriendo debajo de ti.",
+      "fr": "Les panneaux de porte inférieurs en verre vous permettent de voir la piste passer sous vous",
+      "pt": "Os painéis inferiores de vidro das portas permitem que você veja o trilho passando abaixo de você"
+    },
+    {
+      "en": "Named after Ayrton Senna — the most meaningful badge in motorsport",
+      "zh": "以埃尔顿·塞纳 (Ayrton Senna) 命名——赛车运动中最有意义的徽章",
+      "ja": "アイルトン・セナにちなんで名付けられました - モータースポーツで最も意味のあるバッジ",
+      "ko": "모터스포츠에서 가장 의미 있는 배지인 Ayrton Senna의 이름을 따서 명명됨",
+      "de": "Benannt nach Ayrton Senna – das bedeutendste Abzeichen im Motorsport",
+      "es": "Lleva el nombre de Ayrton Senna, la insignia más significativa del automovilismo.",
+      "fr": "Nommé d'après Ayrton Senna – le badge le plus significatif du sport automobile",
+      "pt": "Nomeado em homenagem a Ayrton Senna – o distintivo mais significativo do automobilismo"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Aero drag limits top speed to ~340 km/h — Speed Traps are not its thing",
+      "zh": "空气阻力将最高速度限制在约 340 公里/小时 — 速度陷阱不是它的事",
+      "ja": "エアロドラッグは最高速度を約 340 km/h に制限します — スピードトラップは問題ではありません",
+      "ko": "에어로 드래그는 최고 속도를 ~340km/h로 제한합니다. 속도 트랩은 중요하지 않습니다",
+      "de": "Der Luftwiderstand begrenzt die Höchstgeschwindigkeit auf ~340 km/h – Radarfallen sind nicht sein Ding",
+      "es": "La resistencia aerodinámica limita la velocidad máxima a ~340 km/h; las trampas de velocidad no son lo suyo",
+      "fr": "La traînée aérodynamique limite la vitesse de pointe à environ 340 km/h – les pièges à vitesse ne sont pas son truc",
+      "pt": "O arrasto aerodinâmico limita a velocidade máxima a aproximadamente 340 km/h – radares de velocidade não são o seu forte"
+    },
+    {
+      "en": "Bone-shakingly stiff suspension — bumpy tracks are a nightmare",
+      "zh": "极其坚硬的悬架——崎岖不平的轨道是一场噩梦",
+      "ja": "骨が震えるほど硬いサスペンション - でこぼこした路面は悪夢です",
+      "ko": "뼈가 흔들릴 정도로 뻣뻣한 서스펜션 — 울퉁불퉁한 트랙은 악몽입니다",
+      "de": "Erschütternd steife Federung – holprige Strecken sind ein Albtraum",
+      "es": "Suspensión increíblemente rígida: las pistas con baches son una pesadilla",
+      "fr": "Suspension incroyablement rigide – les pistes cahoteuses sont un cauchemar",
+      "pt": "Suspensão extremamente rígida – pistas esburacadas são um pesadelo"
+    },
+    {
+      "en": "RWD + 789 hp = traction management is entirely your responsibility",
+      "zh": "RWD + 789 hp = 牵引力管理完全由您负责",
+      "ja": "RWD + 789 hp = トラクション管理はすべてあなたの責任です",
+      "ko": "RWD + 789 마력 = 견인력 관리는 전적으로 귀하의 책임입니다",
+      "de": "RWD + 789 PS = Traktionsmanagement liegt vollständig in Ihrer Verantwortung",
+      "es": "RWD + 789 hp = la gestión de la tracción es enteramente su responsabilidad",
+      "fr": "RWD + 789 ch = la gestion de la traction est entièrement sous votre responsabilité",
+      "pt": "RWD + 789 cv = gerenciamento de tração é de sua inteira responsabilidade"
+    },
+    {
+      "en": "Divisive styling — you either love the function-over-form look or you don't",
+      "zh": "分裂的造型——你要么喜欢功能重于形式的外观，要么不喜欢",
+      "ja": "意見が分かれるスタイリング — 見た目よりも機能を好むか、そうでないかのどちらかです",
+      "ko": "분열적인 스타일 — 기능보다 형식을 선호하는 스타일을 좋아하거나 그렇지 않은 경우",
+      "de": "Trennendes Styling – entweder gefällt Ihnen der Funktion-über-Form-Look oder nicht",
+      "es": "Estilo divisivo: o te encanta la apariencia de función sobre forma o no",
+      "fr": "Style qui divise : soit vous aimez le look fonctionnel plutôt que la forme, soit vous ne l'aimez pas",
+      "pt": "Estilo divisivo - ou você adora a aparência da função sobre a forma ou não"
+    },
+    {
+      "en": "High Autoshow price gates it from early-game players",
+      "zh": "高昂的车展价格使其远离早期游戏玩家",
+      "ja": "オートショーの価格が高いため、ゲーム初期のプレイヤーから締め出される",
+      "ko": "Autoshow의 높은 가격으로 인해 게임 초반 플레이어의 참여가 제한됩니다",
+      "de": "Hoher Autoshow-Preis sperrt es für Early-Game-Spieler ein",
+      "es": "El alto precio de Autoshow lo aleja de los jugadores iniciales",
+      "fr": "Le prix élevé de l'Autoshow l'empêche des joueurs débutants",
+      "pt": "O alto preço do Autoshow impede os jogadores do início do jogo"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Buy for <strong>1,050,000 CR</strong>. Available from the start.",
+        "zh": "以 <strong>1,050,000 CR</strong> 的价格购买。从一开始就可用。",
+        "ja": "<strong>1,050,000 CR</strong>で購入します。最初からご利用いただけます。",
+        "ko": "<strong>1,050,000 CR</strong>에 구매하세요. 처음부터 사용 가능합니다.",
+        "de": "Kaufen Sie für <strong>1.050.000 CR</strong>. Von Anfang an verfügbar.",
+        "es": "Cómpralo por <strong>1.050.000 CR</strong>. Disponible desde el principio.",
+        "fr": "Achetez pour <strong>1 050 000 CR</strong>. Disponible dès le départ.",
+        "pt": "Compre por <strong>1.050.000 CR</strong>. Disponível desde o início."
+      }
+    },
+    {
+      "title": {
+        "en": "Seasonal",
+        "zh": "季节性",
+        "ja": "季節限定",
+        "ko": "계절별",
+        "de": "Saisonal",
+        "es": "Estacional",
+        "fr": "Saisonnier",
+        "pt": "Sazonal"
+      },
+      "body": {
+        "en": "Occasionally appears as a Festival Playlist 200-point reward.",
+        "zh": "偶尔会作为节日播放列表 200 点奖励出现。",
+        "ja": "フェスティバルプレイリストの200ポイント報酬として時々出現します。",
+        "ko": "가끔 페스티벌 플레이리스트 200포인트 보상으로 등장합니다.",
+        "de": "Erscheint gelegentlich als 200-Punkte-Belohnung für die Festival-Playlist.",
+        "es": "De vez en cuando aparece como recompensa de 200 puntos de la lista de reproducción del festival.",
+        "fr": "Apparaît parfois comme récompense de 200 points sur la liste de lecture du festival.",
+        "pt": "Ocasionalmente aparece como uma recompensa de 200 pontos na Playlist do Festival."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing (S2)",
+        "zh": "公路赛车（S2）",
+        "ja": "ロードレース(S2)",
+        "ko": "로드 레이싱(S2)",
+        "de": "Straßenrennen (S2)",
+        "es": "Carreras en carretera (T2)",
+        "fr": "Course sur route (S2)",
+        "pt": "Corrida de estrada (S2)"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Arguably the best handling car in FH6 on circuits",
+        "zh": "可以说是 FH6 赛道上操控性最好的车",
+        "ja": "おそらくサーキットでの FH6 の中で最高のハンドリングカー",
+        "ko": "틀림없이 서킷에서 FH6 최고의 핸들링 차량",
+        "de": "Wohl das Auto mit dem besten Handling in FH6 auf Rundstrecken",
+        "es": "Posiblemente el FH6 con mejor manejo en circuitos",
+        "fr": "Sans doute la voiture la plus maniable du FH6 sur circuits",
+        "pt": "Indiscutivelmente o carro com melhor dirigibilidade do FH6 nos circuitos"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "800 kg downforce = physics-defying corner speed",
+        "zh": "800 公斤下压力 = 违反物理原理的弯道速度",
+        "ja": "800 kg のダウンフォース = 物理学を無視したコーナースピード",
+        "ko": "800kg 다운포스 = 물리학을 초월하는 코너 속도",
+        "de": "800 kg Abtrieb = physikalisch trotzende Kurvengeschwindigkeit",
+        "es": "800 kg de carga aerodinámica = velocidad en las curvas que desafía la física",
+        "fr": "800 kg d'appui = vitesse de virage défiant la physique",
+        "pt": "800 kg de downforce = velocidade em curva que desafia a física"
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene (S2)",
+        "zh": "街景（S2）",
+        "ja": "ストリートシーン(S2)",
+        "ko": "거리 풍경(S2)",
+        "de": "Straßenszene (S2)",
+        "es": "Escena callejera (T2)",
+        "fr": "Scène de rue (S2)",
+        "pt": "Cena de rua (S2)"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Stiff suspension + street bumps = challenging",
+        "zh": "僵硬的悬架+路面颠簸=具有挑战性",
+        "ja": "硬いサスペンション + 路面の凹凸 = 挑戦的",
+        "ko": "단단한 서스펜션 + 도로 요철 = 도전적",
+        "de": "Steife Federung + Straßenunebenheiten = anspruchsvoll",
+        "es": "Suspensión rígida + baches en la calle = desafiante",
+        "fr": "Suspension rigide + bosses de la rue = difficile",
+        "pt": "Suspensão rígida + solavancos nas ruas = desafiador"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Aero drag costs top speed — not its strength",
+        "zh": "空气阻力会影响最高速度，而不是其强度",
+        "ja": "エアロドラッグは最高速度を犠牲にするが、その強さは犠牲にしない",
+        "ko": "에어로 드래그는 최고 속도를 희생하지만 강도는 중요하지 않습니다",
+        "de": "Der Luftwiderstand kostet Höchstgeschwindigkeit – nicht seine Stärke",
+        "es": "La resistencia aerodinámica cuesta la velocidad máxima, no su fuerza",
+        "fr": "La traînée aérodynamique coûte la vitesse maximale – pas sa force",
+        "pt": "O arrasto aerodinâmico custa velocidade máxima – não sua força"
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Downforce says no to sliding",
+        "zh": "下压力对滑动说不",
+        "ja": "ダウンフォースはスライディングにノーを言います",
+        "ko": "다운포스는 슬라이딩을 거부합니다",
+        "de": "Abtrieb sagt Nein zum Rutschen",
+        "es": "La carga aerodinámica dice no al deslizamiento",
+        "fr": "Downforce dit non au glissement",
+        "pt": "Downforce diz não ao deslizamento"
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Track-only suspension will bottom out immediately",
+        "zh": "仅赛道悬架将立即触底",
+        "ja": "サーキット専用サスペンションはすぐに底打ちします",
+        "ko": "트랙 전용 서스펜션은 즉시 바닥을 칠 것입니다",
+        "de": "Die reine Schienenfederung erreicht sofort ihren Durchschlag",
+        "es": "La suspensión exclusiva de pista tocará fondo inmediatamente",
+        "fr": "La suspension sur piste uniquement atteindra immédiatement son point bas",
+        "pt": "A suspensão somente na pista chegará ao fundo imediatamente"
+      }
+    }
+  ],
+  "relatedGuides": [],
+  "mapLocations": [],
+  "history": [
+    {
+      "en": "The McLaren Senna, unveiled in 2018 and named after the legendary Ayrton Senna, is the most extreme road-legal McLaren ever built at its launch. Its 4.0L twin-turbo V8 (M840TR) produces 789 hp, but the real story is the aerodynamics: active front and rear wings, a massive rear diffuser, and transparent panels in the doors to show you the airflow. The Senna generates 800 kg of downforce at 250 km/h — more than many dedicated race cars. At just 1,198 kg dry, it's the lightest McLaren since the F1. The Senna is also the most divisively styled McLaren, prioritizing function so ruthlessly that many consider it ugly. Only 500 units were built. In FH6, the Senna is the definitive S2 grip car — it corners at speeds that feel like a physics glitch, and the downforce means you can take flat-out corners that would send any other car into the barrier.",
+      "zh": "McLaren Senna 于 2018 年推出，以传奇人物 Ayrton Senna 的名字命名，是迈凯伦有史以来推出的最极端的公路合法车型。其 4.0 升双涡轮增压 V8 (M840TR) 发动机可产生 789 马力，但真正的故事是空气动力学：主动式前后翼、巨大的后扩散器以及车门上的透明面板，可向您显示气流。 Senna 在 250 公里/小时的速度下可产生 800 公斤的下压力，超过许多专用赛车。干重仅为 1,198 公斤，是自 F1 以来最轻的迈凯伦。塞纳也是风格最分裂的迈凯伦车型，它对功能的优先考虑如此无情，以至于许多人认为它丑陋。仅建造了 500 台。在 FH6 中，Senna 是绝对的 S2 抓地力汽车 - 它的过弯速度感觉就像是物理故障，而下压力意味着你可以采取平直的弯道，这会让任何其他汽车撞上障碍物。",
+      "ja": "2018年に発表され、伝説のアイルトン・セナにちなんで名付けられたマクラーレン・セナは、これまで発売時に製造された最も極端な公道走行可能なマクラーレンです。 4.0L ツインターボ V8 (M840TR) は 789 馬力を発生しますが、本当の話は空力です。アクティブなフロントとリアのウィング、巨大なリアディフューザー、そして空気の流れを示すドアの透明パネルです。セナは時速 250 km で 800 kg のダウンフォースを生成します。これは多くの専用レースカーを上回ります。乾燥重量はわずか 1,198 kg で、F1 以来のマクラーレン最軽量です。セナはマクラーレンの中で最も意見の分かれるスタイルでもあり、冷酷に機能を優先しているため、多くの人がそれを醜いと考えています。わずか500台しか製造されませんでした。 FH6 では、セナは決定的な S2 グリップカーです。物理的な不具合のような速度でコーナリングします。ダウンフォースのおかげで、他の車ならバリアに突っ込んでしまうようなフラットなコーナーも可能です。",
+      "ko": "2018년에 공개되고 전설적인 Ayrton Senna의 이름을 딴 McLaren Senna는 출시 당시 제작된 McLaren 중 가장 극한의 도로 주행이 가능한 차량입니다. 4.0L 트윈 터보 V8(M840TR)은 789마력을 생산하지만 실제 이야기는 공기역학입니다. 액티브 프론트 및 리어 윙, 거대한 리어 디퓨저, 공기 흐름을 보여주는 도어의 투명 패널. Senna는 250km/h에서 800kg의 다운포스를 생성합니다. 이는 많은 전용 경주용 자동차보다 더 많은 수치입니다. 건조 중량이 1,198kg에 불과해 F1 이후 가장 가벼운 McLaren입니다. Senna는 또한 가장 분열적인 스타일의 McLaren으로, 많은 사람들이 그것을 추악하다고 생각할 정도로 기능을 무자비하게 우선시합니다. 500대만 생산되었습니다. FH6에서 Senna는 S2 그립 차량의 결정판입니다. 물리적인 결함처럼 느껴지는 속도로 코너링하며, 다운포스는 다른 차량을 장벽으로 보내는 평평한 코너를 주행할 수 있음을 의미합니다.",
+      "de": "Der 2018 vorgestellte und nach dem legendären Ayrton Senna benannte McLaren Senna ist bei seiner Markteinführung der extremste straßenzugelassene McLaren, der jemals gebaut wurde. Sein 4,0-Liter-Twin-Turbo-V8 (M840TR) leistet 789 PS, aber die wahre Geschichte ist die Aerodynamik: aktive Front- und Heckflügel, ein massiver Heckdiffusor und transparente Paneele in den Türen, die Ihnen den Luftstrom zeigen. Der Senna erzeugt 800 kg Abtrieb bei 250 km/h – mehr als viele engagierte Rennwagen. Mit nur 1.198 kg Trockengewicht ist er der leichteste McLaren seit der F1. Der Senna ist auch der am umstrittensten gestaltete McLaren, bei dem die Funktion so rücksichtslos im Vordergrund steht, dass viele ihn für hässlich halten. Es wurden nur 500 Einheiten gebaut. In FH6 ist der Senna das definitive S2-Grip-Auto – er fährt mit Geschwindigkeiten, die sich wie ein physikalischer Fehler anfühlen, und der Abtrieb bedeutet, dass Sie mit Vollgas Kurven fahren können, die jedes andere Auto in die Barriere schicken würden.",
+      "es": "El McLaren Senna, presentado en 2018 y que lleva el nombre del legendario Ayrton Senna, es el McLaren de carretera más extremo jamás construido en su lanzamiento. Su V8 biturbo de 4.0L (M840TR) produce 789 hp, pero la verdadera historia es la aerodinámica: aletas delanteras y traseras activas, un enorme difusor trasero y paneles transparentes en las puertas para mostrar el flujo de aire. El Senna genera 800 kg de carga aerodinámica a 250 km/h, más que muchos coches de carreras dedicados. Con sólo 1.198 kg en seco, es el McLaren más ligero desde la F1. El Senna es también el McLaren con el estilo más divisivo, priorizando la función de manera tan despiadada que muchos lo consideran feo. Sólo se construyeron 500 unidades. En FH6, el Senna es el auto con agarre S2 definitivo: toma curvas a velocidades que parecen un error físico, y la carga aerodinámica significa que puedes tomar curvas cerradas que enviarían a cualquier otro auto a la barrera.",
+      "fr": "La McLaren Senna, dévoilée en 2018 et nommée d'après le légendaire Ayrton Senna, est la McLaren homologuée pour la route la plus extrême jamais construite à son lancement. Son V8 biturbo de 4,0 L (M840TR) produit 789 chevaux, mais la véritable histoire réside dans l'aérodynamisme : des ailes avant et arrière actives, un diffuseur arrière massif et des panneaux transparents dans les portes pour vous montrer le flux d'air. La Senna génère 800 kg d’appui à 250 km/h, soit plus que de nombreuses voitures de course dédiées. Avec seulement 1 198 kg à sec, c'est la McLaren la plus légère depuis la F1. La Senna est également la McLaren au style le plus controversé, donnant la priorité à la fonction si impitoyablement que beaucoup la considèrent laide. Seulement 500 unités ont été construites. Dans FH6, la Senna est la voiture à grip S2 par excellence – elle prend des virages à des vitesses qui ressemblent à un problème physique, et la force d'appui signifie que vous pouvez prendre des virages à fond qui enverraient n'importe quelle autre voiture dans la barrière.",
+      "pt": "O McLaren Senna, lançado em 2018 e batizado em homenagem ao lendário Ayrton Senna, é o McLaren legal para estradas mais radical já construído em seu lançamento. Seu V8 biturbo 4.0L (M840TR) produz 789 cv, mas a verdadeira história é a aerodinâmica: asas dianteiras e traseiras ativas, um enorme difusor traseiro e painéis transparentes nas portas para mostrar o fluxo de ar. O Senna gera 800 kg de downforce a 250 km/h – mais do que muitos carros de corrida dedicados. Com apenas 1.198 kg a seco, é o McLaren mais leve desde a F1. O Senna também é o McLaren com o estilo mais polêmico, priorizando a função de forma tão implacável que muitos o consideram feio. Apenas 500 unidades foram construídas. No FH6, o Senna é o carro de aderência S2 definitivo – ele faz curvas em velocidades que parecem uma falha física, e a força descendente significa que você pode fazer curvas fechadas que enviariam qualquer outro carro contra a barreira."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "Slide the McLaren Senna on purpose, not by accident. Initiate with a sharp lift on corner entry — no handbrake, no clutch kick — and the rear will step out progressively. Catch it with throttle, not steering. Counter-steering too aggressively sets up a pendulum that spits you out the other side. Instead, hold a small correction angle and modulate the slide with your right foot. More throttle = more angle, less = the rear tucks back in. FH6's tire smoke in photo mode looks spectacular from this car's rear three-quarter angle, so keep the replay saved.",
+      "zh": "有意而非偶然地滑动 McLaren Senna。在进入弯道时猛烈抬起——不拉手刹，不踩离合——后部将逐渐向外迈出。用油门来抓住它，而不是用方向盘。过于激进的反向转向会导致钟摆将你从另一侧甩出去。相反，保持一个小的校正角度并用右脚调节滑动。更多油门 = 更大角度，更少 = 后部缩回。 FH6 在照片模式下的轮胎烟雾从这辆车的后四分之三角度看起来非常壮观，因此请保存回放。",
+      "ja": "マクラーレン セナを滑らせたのは偶然ではなく、意図的でした。ハンドブレーキやクラッチキックを使わずに、コーナー進入時に鋭いリフトで開始すると、リアが徐々に飛び出していきます。ステアリングではなくスロットルで捉えてください。カウンターステアリングがあまりにも積極的すぎると、振り子が発生し、反対側に吐き出されてしまいます。代わりに、小さな修正角度を保持し、右足でスライドを調整します。スロットルが大きい = 角度が大きくなり、スロットルが小さい = リアが後ろに下がります。FH6 の写真モードでのタイヤスモークは、この車のリア 4 分の 3 の角度から見ると見事に見えるので、リプレイを保存しておいてください。",
+      "ko": "우연히가 아니라 의도적으로 McLaren Senna를 밀어보세요. 코너 입구에서 날카로운 리프트로 시작하면(핸드브레이크도 없고 클러치 킥도 없음) 후면이 점진적으로 나옵니다. 스티어링이 아닌 스로틀로 잡으십시오. 너무 공격적으로 카운터 스티어링을 하면 진자가 생겨 반대편으로 튀어나오게 됩니다. 대신 작은 교정 각도를 유지하고 오른발로 슬라이드를 조절하세요. 더 많은 스로틀 = 더 많은 각도, 더 적은 = 후면이 다시 안으로 들어갑니다. 사진 모드에서 FH6의 타이어 연기는 이 차량의 후면 3/4 각도에서 장관을 이루므로 리플레이를 저장해 두세요.",
+      "de": "Schieben Sie den McLaren Senna absichtlich, nicht aus Versehen. Beginnen Sie mit einem kräftigen Anheben am Kurveneingang – keine Handbremse, kein Kupplungsdruck – und das Heck wird schrittweise ausfahren. Fangen Sie es mit dem Gashebel, nicht mit der Lenkung. Wenn Sie zu aggressiv gegensteuern, wird ein Pendel in Gang gesetzt, das Sie auf die andere Seite ausspuckt. Halten Sie stattdessen einen kleinen Korrekturwinkel und modulieren Sie die Bewegung mit Ihrem rechten Fuß. Mehr Gas = mehr Winkel, weniger = das Heck geht wieder ein. Der Reifenqualm des FH6 im Fotomodus sieht aus dem Dreiviertelwinkel des Hecks dieses Autos spektakulär aus, also bewahren Sie sich die Wiederholung auf.",
+      "es": "Desliza el McLaren Senna a propósito, no por accidente. Comience con un levantamiento brusco al entrar en la curva (sin freno de mano ni patada de embrague) y la parte trasera saldrá progresivamente. Atrápalo con el acelerador, no con el volante. Contravirar demasiado agresivamente crea un péndulo que te escupe hacia el otro lado. En su lugar, mantenga un pequeño ángulo de corrección y module el deslizamiento con el pie derecho. Más aceleración = más ángulo, menos = la parte trasera se pliega. El humo de los neumáticos del FH6 en modo fotografía se ve espectacular desde el ángulo de tres cuartos trasero de este auto, así que guarde la repetición.",
+      "fr": "Faites glisser la McLaren Senna volontairement, pas par accident. Commencez par une levée brusque à l’entrée du virage – pas de frein à main, pas de coup de pied d’embrayage – et l’arrière sortira progressivement. Attrapez-le avec l'accélérateur, pas avec la direction. Un contre-braquage trop agressif crée un pendule qui vous crache de l'autre côté. Maintenez plutôt un petit angle de correction et modulez le slide avec votre pied droit. Plus d'accélérateur = plus d'angle, moins = l'arrière se replie. La fumée des pneus du FH6 en mode photo est spectaculaire depuis l'angle de trois quarts arrière de cette voiture, alors gardez la rediffusion enregistrée.",
+      "pt": "Deslize o McLaren Senna de propósito, não por acidente. Comece com uma subida brusca na entrada da curva – sem freio de mão, sem chute de embreagem – e a traseira sairá progressivamente. Pegue-o com o acelerador, não com a direção. A contradireção muito agressiva configura um pêndulo que te lança para o outro lado. Em vez disso, mantenha um pequeno ângulo de correção e modele o deslizamento com o pé direito. Mais aceleração = mais ângulo, menos = a traseira recua. A fumaça do pneu do FH6 no modo foto parece espetacular do ângulo traseiro de três quartos deste carro, então mantenha o replay salvo."
+    },
+    {
+      "en": "Rev the McLaren Senna past 7,000 rpm just to hear it, but shift at 6,500 for your quickest acceleration. The power curve falls off a cliff in the last 500 rpm before the limiter, and you're making noise without making progress. On downshifts, blip the throttle manually even if you're using auto-clutch. The rev-match keeps the rear tires from chirping and unsettling the car on corner entry. In races over five laps, consistent shift points matter more than perfect ones — pick a shift RPM and stick to it every gear, every lap.",
+      "zh": "将 McLaren Senna 转速超过 7,000 rpm 只是为了听到它的声音，但以 6,500 rpm 换档以获得最快的加速。功率曲线在限制器之前的最后 500 rpm 处急剧下降，并且您会发出噪音而没有取得任何进展。降档时，即使您使用自动离合器，也要手动踩油门。转速匹配可以防止后轮胎在入弯时发出吱吱声并扰乱汽车。在超过五圈的比赛中，一致的换档点比完美的换档点更重要 - 选择一个换档转速并坚持每个档位、每圈。",
+      "ja": "音を聞くためにマクラーレン セナを 7,000 rpm を超えて回転させますが、最速の加速を得るには 6,500 rpm でシフトしてください。リミッター前の最後の500 rpmでパワーカーブが崖から落ち、進歩せずに騒音が発生します。シフトダウンの場合は、自動クラッチを使用している場合でも、手動でスロットルを操作してください。レブマッチにより、コーナー進入時にリアタイヤが鳴いて車が不安定になるのを防ぎます。 5 周にわたるレースでは、完璧なシフト ポイントよりも一貫したシフト ポイントの方が重要です。シフト RPM を選択し、どのギアでも、どのラップでもそれを守ります。",
+      "ko": "McLaren Senna를 듣기 위해 7,000rpm을 넘고, 가장 빠른 가속을 위해 6,500rpm으로 변속하십시오. 리미터 전 마지막 500rpm에서 출력 곡선이 절벽으로 떨어지고 진전이 없이 소음이 발생합니다. 저단 변속 시 자동 클러치를 사용 중이더라도 스로틀을 수동으로 조절하십시오. 회전식 매치는 코너 진입 시 뒷 타이어가 삐걱거리는 소리를 내거나 차량이 불안정해지는 것을 방지합니다. 5바퀴가 넘는 레이스에서는 완벽한 변속 지점보다 일관된 변속 지점이 더 중요합니다. 변속 RPM을 선택하고 모든 기어, 매 랩에 충실하십시오.",
+      "de": "Drehen Sie den McLaren Senna über 7.000 U/min, nur um es zu hören, aber schalten Sie auf 6.500 U/min, um die schnellste Beschleunigung zu erzielen. Die Leistungskurve fällt in den letzten 500 U/min vor dem Begrenzer steil ab und man macht Lärm, ohne voranzukommen. Betätigen Sie beim Herunterschalten den Gashebel manuell, auch wenn Sie die automatische Kupplung verwenden. Durch die Drehzahlanpassung wird verhindert, dass die Hinterreifen quietschen und das Auto am Kurveneingang verunsichern. Bei Rennen über fünf Runden sind konstante Schaltpunkte wichtiger als perfekte – wählen Sie eine Schaltdrehzahl und halten Sie diese in jedem Gang und in jeder Runde ein.",
+      "es": "Acelere el McLaren Senna a más de 7000 rpm solo para escucharlo, pero cambie a 6500 para obtener la aceleración más rápida. La curva de potencia cae por un precipicio en las últimas 500 rpm antes del limitador, y haces ruido sin avanzar. En cambios descendentes, pise el acelerador manualmente incluso si está usando el embrague automático. La combinación de revoluciones evita que los neumáticos traseros chirrían y desestabilicen el coche al entrar en la curva. En carreras de más de cinco vueltas, los puntos de cambio consistentes son más importantes que los perfectos: elige una RPM de cambio y mantenla en cada marcha, en cada vuelta.",
+      "fr": "Faites tourner la McLaren Senna au-delà de 7 000 tr/min juste pour l'entendre, mais passez à 6 500 pour votre accélération la plus rapide. La courbe de puissance chute d'une falaise dans les 500 derniers tours avant le limiteur, et vous faites du bruit sans progresser. Lors des rétrogradations, appuyez manuellement sur l'accélérateur, même si vous utilisez l'embrayage automatique. Le rev-match empêche les pneus arrière de gazouiller et de perturber la voiture à l’entrée du virage. Dans les courses de cinq tours, des points de changement de vitesse cohérents sont plus importants que des points de changement de vitesse parfaits : choisissez un régime de changement de vitesse et respectez-le à chaque rapport, à chaque tour.",
+      "pt": "Acelere o McLaren Senna além das 7.000 rpm só para ouvi-lo, mas mude para 6.500 para sua aceleração mais rápida. A curva de potência cai de um penhasco nas últimas 500 rpm antes do limitador, e você está fazendo barulho sem progredir. Nas reduções de marcha, pise no acelerador manualmente, mesmo se estiver usando a embreagem automática. A correspondência de rotação evita que os pneus traseiros cantem e perturbem o carro na entrada da curva. Em corridas com duração de cinco voltas, pontos de mudança consistentes são mais importantes do que pontos perfeitos – escolha uma rotação de mudança e cumpra-a em todas as marchas, em todas as voltas."
+    },
+    {
+      "en": "Comparison drives tell the real story. Take the McLaren Senna through the Lake District circuit back-to-back with any AWD car in the same PI band. The AWD car will feel easier — point, shoot, repeat. But check the delta. The McLaren Senna carries 5-8 km/h more mid-corner speed through every sweeper because it's not dragging a driven front axle through the turn. That advantage compounds over a lap. Through the fast esses at the top of the Mountain Descent, the car flows from curb to curb with a fluidity that AWD's front-axle drag disrupts. The tradeoff is vulnerability: rain, dirt, and kerbs that an AWD car ignores require respect here. Choose your battles and you'll win more than you lose.",
+      "zh": "比较驱动讲述真实的故事。驾驶迈凯伦塞纳 (McLaren Senna) 与任何处于同一 PI 频段的全轮驱动汽车背靠背穿过湖区赛道。全轮驱动汽车会感觉更容易——瞄准、射击、重复。但检查一下三角洲。迈凯伦塞纳 (McLaren Senna) 在每辆清扫车中的弯道中速提高了 5-8 公里/小时，因为它在转弯时不会拖动从动前轴。这种优势在一圈后会变得更加明显。通过山地下降顶部的快速通道，汽车从一个路边行驶到另一个路边，其流动性被全轮驱动的前轴阻力破坏了。代价是脆弱性：全轮驱动汽车忽视的雨水、污垢和路缘在这里需要尊重。选择你的战斗，你会赢得比失去更多的东西。",
+      "ja": "比較の動機が本当のストーリーを伝えます。マクラーレン セナを同じ PI バンド内の AWD 車と背中合わせに湖水地方サーキットを走行します。 AWD 車は、ポイント、ショット、繰り返しをより簡単に感じるでしょう。ただし、デルタを確認してください。マクラーレン セナは、ターン中に駆動されるフロント アクスルを引きずらないため、すべてのスイーパーでコーナー中間速度が 5 ～ 8 km/h 増加します。そのアドバンテージは周回を重ねるごとにさらに大きくなります。マウンテン ディセントの頂上にある高速エスケープを通過すると、車は AWD のフロント アクスルの抵抗を妨げる流動性で縁石から縁石へと流れます。トレードオフは脆弱性です。ここでは、AWD 車が無視する雨、汚れ、縁石を尊重する必要があります。戦いを選択すれば、負けるよりも勝つ方が多くなります。",
+      "ko": "비교 드라이브는 실제 이야기를 말해줍니다. McLaren Senna를 타고 동일한 PI 밴드에 속한 AWD 차량과 연속으로 Lake District 서킷을 통과하세요. AWD 자동차는 더 쉽게 느껴질 것입니다. 가리키고, 쏘고, 반복하세요. 하지만 델타를 확인해 보세요. McLaren Senna는 회전 시 구동 프론트 액슬을 끌지 않기 때문에 모든 스위퍼를 통해 코너 중간 속도가 5~8km/h 더 높습니다. 그 이점은 랩에 비해 더욱 복잡해집니다. 마운틴 디센트(Mountain Descent) 정상에 있는 빠른 속도의 도로를 통과하면서 자동차는 AWD의 프론트 액슬 드래그가 방해하는 유동성으로 연석에서 연석으로 흐릅니다. 절충안은 취약성입니다. AWD 자동차가 무시하는 비, 먼지 및 연석은 여기서 존중이 필요합니다. 전투를 선택하면 잃는 것보다 얻는 것이 더 많습니다.",
+      "de": "Vergleichsfahrten erzählen die wahre Geschichte. Fahren Sie mit dem McLaren Senna direkt hintereinander mit einem beliebigen Allradfahrzeug im selben PI-Band durch die Rennstrecke des Lake District. Das Auto mit Allradantrieb wird sich einfacher anfühlen – zielen, schießen, wiederholen. Aber überprüfen Sie das Delta. Der McLaren Senna bringt in jeder Kurve eine um 5–8 km/h höhere Geschwindigkeit in der Kurvenmitte mit sich, da er nicht eine angetriebene Vorderachse durch die Kurve schleppt. Dieser Vorteil vergrößert sich über eine Runde. Bei den schnellen Kurven am Gipfel der Bergabfahrt bewegt sich das Auto mit einer Fließfähigkeit von Bordstein zu Bordstein, die durch den Vorderachswiderstand des Allradantriebs gestört wird. Der Nachteil ist die Verwundbarkeit: Regen, Schmutz und Bordsteine, die ein Allradauto ignoriert, erfordern hier Respekt. Wählen Sie Ihre Schlachten und Sie werden mehr gewinnen als verlieren.",
+      "es": "Las campañas de comparación cuentan la historia real. Lleve el McLaren Senna por el circuito de Lake District seguido de cualquier automóvil AWD en la misma banda PI. El auto AWD te resultará más fácil: apunta, dispara y repite. Pero mira el delta. El McLaren Senna tiene entre 5 y 8 km/h más de velocidad en mitad de curva en cada curva porque no arrastra un eje delantero motriz en la curva. Esa ventaja se agrava en una vuelta. A través de los rápidos tramos en la cima de Mountain Descent, el auto fluye de bordillo a bordillo con una fluidez que la resistencia del eje delantero del AWD interrumpe. La compensación es la vulnerabilidad: la lluvia, la suciedad y los bordillos que un automóvil AWD ignora requieren respeto aquí. Elige tus batallas y ganarás más de lo que perderás.",
+      "fr": "Les campagnes de comparaison racontent la vraie histoire. Emmenez la McLaren Senna sur le circuit du Lake District dos à dos avec n'importe quelle voiture à traction intégrale dans la même bande PI. La voiture à traction intégrale semblera plus facile : visez, tirez, répétez. Mais vérifiez le delta. La McLaren Senna atteint une vitesse de 5 à 8 km/h de plus à mi-virage dans chaque balayeuse, car elle ne traîne pas d'essieu avant moteur dans le virage. Cet avantage s’aggrave sur un tour. À travers les passages rapides au sommet de la Mountain Descent, la voiture circule d'un trottoir à l'autre avec une fluidité que la traînée de l'essieu avant de la transmission intégrale perturbe. Le compromis est la vulnérabilité : la pluie, la saleté et les trottoirs qu'une voiture à traction intégrale ignore doivent être respectés ici. Choisissez vos batailles et vous gagnerez plus que vous ne perdrez.",
+      "pt": "Os impulsos de comparação contam a história real. Leve o McLaren Senna pelo circuito de Lake District lado a lado com qualquer carro AWD na mesma banda PI. O carro AWD parecerá mais fácil – aponte, dispare, repita. Mas verifique o delta. O McLaren Senna carrega de 5 a 8 km/h mais velocidade no meio da curva em cada varredura porque não arrasta o eixo dianteiro motriz durante a curva. Essa vantagem aumenta ao longo de uma volta. Através dos rápidos no topo da descida da montanha, o carro flui de meio-fio a meio-fio com uma fluidez que o arrasto do eixo dianteiro do AWD interrompe. A desvantagem é a vulnerabilidade: chuva, sujeira e meios-fios que um carro AWD ignora exigem respeito aqui. Escolha suas batalhas e você ganhará mais do que perderá."
+    },
+    {
+      "en": "Handling rates at 9.8/10 for good reason. Turn-in is immediate without being darty, and mid-corner grip holds long after you think the tires should have given up.",
+      "zh": "9.8/10 的处理率是有充分理由的。入弯很快，不会急躁，在您认为轮胎应该放弃的情况下，弯道中的抓地力仍能保持很长时间。",
+      "ja": "ハンドリングレートが 9.8/10 であるのには十分な理由があります。ターンインはダーティになることなく即座に行われ、タイヤが諦めたはずだと思った後もコーナー半ばのグリップは長く維持されます。",
+      "ko": "정당한 이유로 9.8/10의 요금을 처리합니다. 코너링은 무리하지 않고 즉각적이며, 타이어가 포기했어야 한다고 생각한 후에도 코너 중앙 그립이 오랫동안 유지됩니다.",
+      "de": "Die Bearbeitungsraten liegen aus gutem Grund bei 9,8/10. Das Einlenken erfolgt sofort, ohne ruckartig zu sein, und der Grip in der Kurvenmitte bleibt erhalten, lange nachdem man denkt, die Reifen hätten aufgeben sollen.",
+      "es": "Manejando tarifas de 9.8/10 por una buena razón. El giro es inmediato sin ser rápido y el agarre en la mitad de la curva se mantiene mucho después de que crees que los neumáticos deberían haberse rendido.",
+      "fr": "Des taux de traitement à 9,8/10 pour une bonne raison. Le virage est immédiat sans être dardant, et l'adhérence à mi-virage dure longtemps après que vous pensiez que les pneus auraient dû abandonner.",
+      "pt": "Lidando com taxas de 9,8/10 por um bom motivo. A entrada de curva é imediata, sem ser arriscada, e a aderência no meio da curva se mantém muito depois de você achar que os pneus deveriam ter desistido."
+    },
+    {
+      "en": "The brakes are a highlight — consistent, powerful, and fade-resistant even in extended 10+ lap races.",
+      "zh": "刹车是一大亮点——即使在 10 圈以上的比赛中，也能保持一致、强大且防褪色。",
+      "ja": "ブレーキはハイライトであり、10 周以上の長時間レースでも安定して強力でフェード耐性があります。",
+      "ko": "브레이크는 10회 이상의 랩 레이스에서도 일관되고 강력하며 퇴색 방지 기능이 특징입니다.",
+      "de": "Ein Highlight sind die Bremsen – gleichmäßig, kraftvoll und lichtbeständig, selbst bei längeren Rennen über 10 Runden.",
+      "es": "Los frenos son lo más destacado: consistentes, potentes y resistentes al desgaste incluso en carreras prolongadas de más de 10 vueltas.",
+      "fr": "Les freins sont un point fort : constants, puissants et résistants à l'évanouissement, même lors de courses prolongées de plus de 10 tours.",
+      "pt": "Os freios são um destaque – consistentes, potentes e resistentes ao desbotamento, mesmo em corridas prolongadas com mais de 10 voltas."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "For about 271,000 CR you can turn the McLaren Senna from a stock S2 car into a class leader. The key is spending in the right order. Tires. Weight. Suspension. Then power. Prioritize: At S2, aero is mandatory. Front splitter and rear wing before you touch the engine. Budget around 271,000 CR for this baseline.",
+      "zh": "只需花费约 271,000 CR，您就可以将 McLaren Senna 从普通 S2 赛车变成同级车中的佼佼者。关键是以正确的顺序支出。轮胎。重量。暂停。然后通电。优先考虑：在 S2，空气动力学是强制性的。在接触发动机之前先检查前分离器和后翼子板。此基准的预算约为 271,000 CR。",
+      "ja": "約 271,000 CR で、マクラーレン セナを標準の S2 車からクラスリーダーに変えることができます。重要なのは、正しい順序で支出することです。タイヤ。重さ。サスペンション。それから電源。優先順位: S2 ではエアロは必須です。エンジンに触れる前のフロントスプリッターとリアウイング。このベースラインの予算は約 271,000 CR です。",
+      "ko": "약 271,000 CR의 경우 McLaren Senna를 기본 S2 차량에서 클래스 리더로 바꿀 수 있습니다. 중요한 것은 올바른 순서로 지출하는 것입니다. 타이어. 무게. 보류. 그럼 힘. 우선순위: S2에서는 에어로가 필수입니다. 엔진을 만지기 전의 프론트 스플리터와 리어 윙. 이 기준에 대한 예산은 약 271,000 CR입니다.",
+      "de": "Für etwa 271.000 CR können Sie den McLaren Senna von einem serienmäßigen S2-Auto in einen Klassenprimus verwandeln. Der Schlüssel liegt darin, in der richtigen Reihenfolge auszugeben. Reifen. Gewicht. Suspension. Dann Macht. Priorisieren: Bei S2 ist Aero Pflicht. Frontsplitter und Heckflügel, bevor Sie den Motor berühren. Planen Sie für diese Basislinie etwa 271.000 CR ein.",
+      "es": "Por unos 271.000 CR puedes convertir el McLaren Senna de un coche S2 de serie en un líder de su clase. La clave es gastar en el orden correcto. Llantas. Peso. Suspensión. Luego poder. Priorizar: En S2, la aerodinámica es obligatoria. Splitter delantero y alerón trasero antes de tocar el motor. Presupuesta alrededor de 271.000 CR para esta línea de base.",
+      "fr": "Pour environ 271 000 CR, vous pouvez transformer la McLaren Senna d'une voiture S2 de série en une leader de sa catégorie. La clé est de dépenser dans le bon ordre. Pneus. Poids. Suspension. Puis le pouvoir. Prioriser : Au S2, l’aéro est obligatoire. Séparateur avant et aile arrière avant de toucher le moteur. Prévoyez environ 271 000 CR pour cette référence.",
+      "pt": "Por cerca de 271.000 CR você pode transformar o McLaren Senna de um carro S2 padrão em um líder de classe. A chave é gastar na ordem certa. Pneus. Peso. Suspensão. Então poder. Priorizar: No S2, aero é obrigatório. Splitter dianteiro e asa traseira antes de tocar no motor. Orçamente cerca de 271.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Circuit build —</strong> Race Slick tires, race suspension dropped to minimum ride height, anti-roll bars 2 clicks stiffer rear than front for rotation, full weight reduction, race differential. Add a splitter and wing for downforce — the PI cost is almost always justified by the cornering gain. With bolt-on engine work (intake, exhaust, cams, turbo if applicable), PI lands around 998. Budget roughly 180,000-280,000 CR total.",
+      "zh": "<strong>赛道构造 -</strong> 竞赛光头轮胎，竞赛悬架降低至最低行驶高度，防倾杆后部比前部更硬 2 格以进行旋转，完全减重，竞赛差速器。添加分流器和翼子板以获得下压力——PI 成本几乎总是通过转弯增益来证明是合理的。使用螺栓固定式发动机工作（进气、排气、凸轮、涡轮，如果适用），PI 约为 998。预算总计约为 180,000-280,000 CR。",
+      "ja": "<strong>サーキット構築 —</strong> レース スリック タイヤ、最低車高まで下げられたレース サスペンション、回転のためにフロントよりリアが 2 クリック硬いアンチロール バー、完全な軽量化、レース ディファレンシャル。ダウンフォースを得るためにスプリッターとウィングを追加します。PI コストはほとんどの場合、コーナリングゲインによって正当化されます。ボルトオンのエンジン作業 (該当する場合は吸気、排気、カム、ターボ) で、PI は約 998 に着陸します。予算は合計で約 180,000 ～ 280,000 CR です。",
+      "ko": "<strong>서킷 빌드 —</strong> 레이스 슬릭 타이어, 최소 승차 높이로 낮아진 레이스 서스펜션, 회전을 위해 앞쪽보다 뒤쪽이 2클릭 더 단단한 앤티롤 바, 전체 중량 감소, 레이스 차동장치. 다운포스를 위한 스플리터와 윙을 추가하세요. PI 비용은 거의 항상 코너링 이득으로 정당화됩니다. 볼트 온 엔진 작업(흡기, 배기, 캠, 터보(해당되는 경우))을 통해 PI는 약 998에 도달합니다. 총 예산은 약 180,000-280,000 CR입니다.",
+      "de": "<strong>Schaltungsaufbau –</strong> Race-Slick-Reifen, auf minimale Fahrhöhe abgesenkte Race-Federung, Stabilisatoren hinten 2 Klicks steifer als vorne für Rotation, vollständige Gewichtsreduzierung, Race-Differential. Fügen Sie einen Splitter und einen Flügel für den Abtrieb hinzu – die PI-Kosten werden fast immer durch den Kurvengewinn gerechtfertigt. Mit angebauten Motorkomponenten (Einlass, Auslass, Nockenwellen, Turbo, falls zutreffend) liegt der PI bei etwa 998. Das Budget beträgt insgesamt etwa 180.000 bis 280.000 CR.",
+      "es": "<strong>Construcción del circuito:</strong> neumáticos Race Slick, suspensión de carrera rebajada a la altura mínima de manejo, barras estabilizadoras traseras 2 clics más rígidas que las delanteras para rotación, reducción total de peso, diferencial de carrera. Agregue un divisor y un ala para la carga aerodinámica: el costo de PI casi siempre se justifica por la ganancia en las curvas. Con el trabajo del motor atornillado (admisión, escape, levas, turbo si corresponde), PI aterriza alrededor de 998. Presupuesto aproximadamente 180,000-280,000 CR en total.",
+      "fr": "<strong>Construction de circuit —</strong> Pneus Race Slick, suspension de course abaissée à la hauteur de caisse minimale, barres antiroulis 2 clics plus rigides à l'arrière qu'à l'avant pour la rotation, réduction totale du poids, différentiel de course. Ajoutez un séparateur et une aile pour l'appui – le coût PI est presque toujours justifié par le gain en virage. Avec un moteur boulonné (admission, échappement, cames, turbo le cas échéant), le PI atterrit autour de 998. Budget d'environ 180 000 à 280 000 CR au total.",
+      "pt": "<strong>Construção do circuito —</strong> Pneus Race Slick, suspensão de corrida rebaixada para a altura mínima de condução, barras estabilizadoras traseiras 2 cliques mais rígidas do que dianteiras para rotação, redução total de peso, diferencial de corrida. Adicione um divisor e asa para downforce – o custo do PI é quase sempre justificado pelo ganho nas curvas. Com o trabalho do motor aparafusado (admissão, escapamento, cames, turbo, se aplicável), o PI chega a cerca de 998. Orçamento de aproximadamente 180.000-280.000 CR no total."
+    },
+    {
+      "en": "Vintage racer: period-correct mods only — no engine swap, no modern aero, just suspension, tires, and light tuning. Creates a uniquely authentic driving experience that modern builds can't replicate.",
+      "zh": "老式赛车：仅限时代正确的改装 - 没有引擎更换，没有现代空气动力学，只有悬架、轮胎和灯光调整。创造现代建筑无法复制的独特、真实的驾驶体验。",
+      "ja": "ビンテージ レーサー: 当時のままの改造のみ。エンジン スワップや最新のエアロはなく、サスペンション、タイヤ、軽いチューニングのみです。現代のビルドでは再現できない、独自の本物の運転体験を生み出します。",
+      "ko": "빈티지 레이서: 기간에 맞는 모드만 사용 가능 - 엔진 교체 없음, 최신 에어로 없음, 서스펜션, 타이어 및 가벼운 튜닝만 가능합니다. 현대식 빌드에서는 재현할 수 없는 고유하고 실제적인 운전 경험을 만들어냅니다.",
+      "de": "Oldtimer-Renner: Nur zeitgemäße Mods – kein Motortausch, keine moderne Aerodynamik, nur Federung, Reifen und leichtes Tuning. Erzeugt ein einzigartig authentisches Fahrerlebnis, das moderne Konstruktionen nicht reproduzieren können.",
+      "es": "Corredor vintage: solo modificaciones de época correcta: sin cambio de motor, sin aerodinámica moderna, solo suspensión, neumáticos y ajustes ligeros. Crea una experiencia de conducción única y auténtica que las versiones modernas no pueden replicar.",
+      "fr": "Voiture de course vintage : mods d'époque uniquement – pas d'échange de moteur, pas d'aérodynamique moderne, juste une suspension, des pneus et un réglage de l'éclairage. Crée une expérience de conduite authentique et unique que les constructions modernes ne peuvent pas reproduire.",
+      "pt": "Piloto vintage: apenas mods com período correto – sem troca de motor, sem aerodinâmica moderna, apenas suspensão, pneus e ajustes de luz. Cria uma experiência de condução única e autêntica que as construções modernas não conseguem replicar."
+    },
+    {
+      "en": "Skip the engine swap unless you're building a dedicated drag car. The Racing V8 conversion adds 300+ hp but destroys the chassis balance that makes this car special. Stock motor with bolt-ons is the smart choice for circuit work. A fully maxed McLaren Senna — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "除非您正在建造专用的牵引车，否则请跳过发动机更换。 Racing V8 改装增加了 300 多马力，但破坏了使这款车与众不同的底盘平衡。带螺栓连接的库存电机是电路工作的明智选择。一辆完全满载的 McLaren Senna（每次升级，无预算限制）大约可以运行 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "専用のドラッグカーを構築しない限り、エンジンの交換はスキップしてください。 Racing V8 への変換により 300 馬力以上の馬力が追加されますが、この車を特別なものにするシャーシ バランスは破壊されます。ボルトオンのストックモーターはサーキット走行に最適です。フルマックスのマクラーレン セナは、すべてのアップグレード、予算制限なしで、スワップの選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR で落札されます。",
+      "ko": "전용 드래그카를 제작하는 경우가 아니라면 엔진 교체를 건너뛰세요. Racing V8 변환은 300마력 이상을 추가하지만 이 차를 특별하게 만드는 섀시 균형을 파괴합니다. 볼트온이 있는 기본 모터는 서킷 작업을 위한 현명한 선택입니다. 업그레이드할 때마다, 예산 제한 없이 완전히 최대화된 McLaren Senna는 스왑 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Überspringen Sie den Motortausch, es sei denn, Sie bauen ein spezielles Drag-Car. Der Racing-V8-Umbau leistet mehr als 300 PS, zerstört aber die Fahrwerksbalance, die dieses Auto so besonders macht. Der serienmäßige Motor mit Anschraubteilen ist die kluge Wahl für Schaltungsarbeiten. Ein voll ausgestatteter McLaren Senna – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Omite el cambio de motor a menos que estés construyendo un auto de arrastre exclusivo. La conversión Racing V8 agrega más de 300 hp pero destruye el equilibrio del chasis que hace que este auto sea especial. El motor original con pernos es la opción inteligente para el trabajo de circuitos. Un McLaren Senna al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280.000 y 450.000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Évitez l'échange de moteur, sauf si vous construisez une voiture de dragster dédiée. La conversion Racing V8 ajoute plus de 300 ch mais détruit l'équilibre du châssis qui rend cette voiture spéciale. Le moteur d'origine avec boulons est le choix intelligent pour le travail sur circuit. Une McLaren Senna au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "Ignore a troca de motor, a menos que você esteja construindo um carro de arrasto dedicado. A conversão do Racing V8 adiciona mais de 300 cv, mas destrói o equilíbrio do chassi que torna este carro especial. O motor padrão com parafusos é a escolha inteligente para trabalhos de circuito. Um McLaren Senna totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "Learn left-foot braking. Even in a RWD car, dragging the brake slightly through fast sweepers keeps the nose pinned and prevents mid-corner push.",
+      "zh": "学习左脚制动。即使在后轮驱动汽车中，通过快速扫地机稍微拖动制动器也可以保持车头固定并防止中角推力。",
+      "ja": "左足ブレーキを学びましょう。 RWD 車の場合でも、高速スイーパーでブレーキをわずかに引きずると、ノーズが固定され、コーナーの途中でのプッシュが防止されます。",
+      "ko": "왼발 브레이크를 배워보세요. RWD 자동차에서도 빠른 스위퍼를 통해 브레이크를 살짝 끌면 코가 고정되고 코너 중앙에서 밀리는 것을 방지할 수 있습니다.",
+      "de": "Lernen Sie das Bremsen mit dem linken Fuß. Selbst bei einem Auto mit Hinterradantrieb hält ein leichtes Ziehen der Bremse bei schnellen Kehrmaschinen die Nase fest und verhindert ein Schieben in der Kurvenmitte.",
+      "es": "Aprenda a frenar con el pie izquierdo. Incluso en un automóvil con tracción trasera, arrastrar ligeramente el freno a través de curvas rápidas mantiene el morro inmovilizado y evita el empuje en mitad de la curva.",
+      "fr": "Apprenez à freiner avec le pied gauche. Même dans une voiture RWD, faire glisser légèrement le frein sur les balayeuses rapides maintient le nez coincé et empêche une poussée en milieu de virage.",
+      "pt": "Aprenda a frear com o pé esquerdo. Mesmo em um carro RWD, arrastar levemente o freio através de varreduras rápidas mantém o nariz preso e evita o empurrão no meio da curva."
+    },
+    {
+      "en": "This car has the chassis to handle more speed than the stock engine provides. Once you've mastered the stock setup, add 30-40 hp — the suspension can cope with the extra pace.",
+      "zh": "这辆车的底盘能够比普通发动机提供更高的速度。一旦您掌握了库存设置，就可以增加 30-40 马力——悬架可以应对额外的速度。",
+      "ja": "この車は、純正エンジンが提供するよりも高速に対応できるシャーシを備えています。純正セットアップをマスターしたら、30 ～ 40 馬力を追加します。サスペンションは追加のペースに対応できます。",
+      "ko": "이 자동차에는 기본 엔진이 제공하는 것보다 더 많은 속도를 처리할 수 있는 섀시가 있습니다. 기본 설정을 마스터한 후에는 30~40마력을 추가하세요. 서스펜션이 추가 속도를 감당할 수 있습니다.",
+      "de": "Dieses Auto verfügt über ein Fahrwerk, das höhere Geschwindigkeiten bewältigen kann, als der Serienmotor bietet. Sobald Sie das serienmäßige Setup beherrschen, fügen Sie 30–40 PS hinzu – die Federung kann das zusätzliche Tempo bewältigen.",
+      "es": "Este automóvil tiene el chasis para manejar más velocidad que la que proporciona el motor original. Una vez que haya dominado la configuración original, agregue entre 30 y 40 hp; la suspensión puede soportar el ritmo adicional.",
+      "fr": "Cette voiture a le châssis pour gérer plus de vitesse que celle fournie par le moteur d'origine. Une fois que vous maîtrisez la configuration d'origine, ajoutez 30 à 40 ch : la suspension peut supporter le rythme supplémentaire.",
+      "pt": "Este carro tem o chassi para lidar com mais velocidade do que o motor padrão oferece. Depois de dominar a configuração original, adicione 30-40 cv – a suspensão pode lidar com o ritmo extra."
+    },
+    {
+      "en": "Feed throttle like you're squeezing a trigger in a first-person shooter — one smooth, progressive pull rather than an on/off switch.",
+      "zh": "按下油门就像在第一人称射击游戏中扣动扳机一样——平稳、渐进的拉动而不是开/关开关。",
+      "ja": "一人称視点のシューティング ゲームでトリガーを握るのと同じようにスロットルを操作します。オン/オフ スイッチではなく、スムーズで段階的に 1 回引くだけです。",
+      "ko": "1인칭 슈팅 게임에서 방아쇠를 당기는 것처럼 스로틀을 피드하세요. 켜기/끄기 스위치가 아닌 부드럽고 점진적으로 당기는 것입니다.",
+      "de": "Geben Sie Gas, als würden Sie den Abzug in einem Ego-Shooter betätigen – ein sanfter, progressiver Zug statt eines Ein-/Ausschalters.",
+      "es": "Acelera como si estuvieras apretando un gatillo en un juego de disparos en primera persona: un tirón suave y progresivo en lugar de un interruptor de encendido/apagado.",
+      "fr": "Accélérez comme si vous appuyiez sur la gâchette dans un jeu de tir à la première personne : une traction douce et progressive plutôt qu'un interrupteur marche/arrêt.",
+      "pt": "Acelere como se estivesse apertando um gatilho em um jogo de tiro em primeira pessoa – um puxão suave e progressivo em vez de um botão liga/desliga."
+    },
+    {
+      "en": "Turn off the racing line assist once you know the track. The suggested line is conservative — it brakes earlier and turns in later than the car's actual limit.",
+      "zh": "一旦您了解赛道，请关闭赛车线路辅助。建议的路线是保守的——它比汽车的实际极限更早刹车、更晚转弯。",
+      "ja": "コースがわかったらレーシングラインアシストをオフにしてください。提案されたラインは保守的で、車の実際の限界よりも早くブレーキをかけ、遅くターンインします。",
+      "ko": "트랙을 알게 되면 레이싱 라인 어시스트를 끄십시오. 제안된 라인은 보수적입니다. 즉, 차량의 실제 한계보다 더 일찍 브레이크를 밟고 나중에 회전합니다.",
+      "de": "Schalten Sie den Ideallinienassistenten aus, sobald Sie die Strecke kennen. Die vorgeschlagene Linie ist konservativ – das Fahrzeug bremst früher und lenkt später ein als die tatsächliche Grenze des Fahrzeugs.",
+      "es": "Desactiva la asistencia de línea de carrera una vez que conozcas la pista. La línea sugerida es conservadora: frena antes y gira más tarde que el límite real del automóvil.",
+      "fr": "Désactivez l'assistance de ligne de course une fois que vous connaissez la piste. La ligne suggérée est prudente : elle freine plus tôt et tourne plus tard que la limite réelle de la voiture.",
+      "pt": "Desligue o assistente de linha de corrida assim que conhecer a pista. A linha sugerida é conservadora – ele freia mais cedo e vira depois do limite real do carro."
+    },
+    {
+      "en": "On a wheel, set rotation to 540 degrees for this car. 900 is too lazy; 360 is too twitchy. 540 gives you the right balance of precision and response.",
+      "zh": "在车轮上，将此车的旋转设置为 540 度。 900太懒了； 360太骚了。 540 为您提供精度和响应之间的适当平衡。",
+      "ja": "この車のホイールでは、回転を 540 度に設定します。 900 では怠けすぎます。 360はピチピチすぎる。 540 は精度とレスポンスの適切なバランスを提供します。",
+      "ko": "바퀴에서 이 자동차의 회전을 540도로 설정합니다. 900은 너무 게으르다. 360은 너무 빡빡해요. 540은 정밀도와 반응성의 적절한 균형을 제공합니다.",
+      "de": "Stellen Sie an einem Rad die Drehung für dieses Auto auf 540 Grad ein. 900 ist zu faul; 360 ist zu nervös. 540 bietet Ihnen die richtige Balance aus Präzision und Reaktion.",
+      "es": "En una rueda, ajuste la rotación a 540 grados para este automóvil. 900 es demasiado vago; 360 es demasiado nervioso. 540 le ofrece el equilibrio adecuado entre precisión y respuesta.",
+      "fr": "Sur une roue, réglez la rotation à 540 degrés pour cette voiture. 900, c'est trop paresseux ; 360 est trop nerveux. 540 vous offre le bon équilibre entre précision et réponse.",
+      "pt": "Em uma roda, defina a rotação para 540 graus para este carro. 900 é muito preguiçoso; 360 é muito inquieto. 540 oferece o equilíbrio certo entre precisão e resposta."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "McLaren P1",
+      "slug": "mclaren-p1",
+      "meta": "S2 · RWD · Hybrid predecessor, more versatile"
+    },
+    {
+      "name": "Ford GT",
+      "slug": "ford-gt",
+      "meta": "S1 · RWD · Track-focused American alternative"
+    },
+    {
+      "name": "Porsche 911 GT3 RS",
+      "slug": "porsche-911-gt3-rs",
+      "meta": "S1 · RWD · Rear-engine track weapon"
+    },
+    {
+      "name": "Ferrari F40 Competizione",
+      "slug": "ferrari-f40-competizione",
+      "meta": "S1 · RWD · Raw, analog track experience"
+    }
+  ]
+}

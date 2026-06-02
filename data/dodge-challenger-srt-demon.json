@@ -1,0 +1,899 @@
+{
+  "slug": "dodge-challenger-srt-demon",
+  "name": {
+    "en": "Dodge Challenger SRT Demon",
+    "zh": "道奇挑战者 SRT 恶魔",
+    "ja": "ダッジ チャレンジャー SRT デーモン",
+    "ko": "닷지 챌린저 SRT 악마",
+    "de": "Dodge Challenger SRT Dämon",
+    "es": "Dodge Challenger SRT Demonio",
+    "fr": "Dodge Challenger SRT Démon",
+    "pt": "Demônio Dodge Challenger SRT"
+  },
+  "description": {
+    "en": "Look, 840 hp isn't the highest number in the game, but paired with that 1,940 kg curb weight, it feels faster than cars with 200 more horsepower.",
+    "zh": "看起来，840 马力并不是游戏中最高的数字，但与 1,940 公斤的整备重量搭配，它感觉比多出 200 马力的汽车更快。",
+    "ja": "840 馬力はゲーム内で最高の数値ではありませんが、1,940 kg の車両重量と組み合わせると、200 馬力以上の車よりも速く感じられます。",
+    "ko": "보세요, 840마력은 게임에서 가장 높은 수치는 아니지만 1,940kg의 연석 중량과 결합하면 200마력이 더 많은 자동차보다 빠르게 느껴집니다.",
+    "de": "Schauen Sie, 840 PS sind nicht die höchste Zahl im Spiel, aber gepaart mit den 1.940 kg Leergewicht fühlt es sich schneller an als Autos mit 200 PS mehr.",
+    "es": "Mira, 840 CV no es la cifra más alta del juego, pero combinado con ese peso en vacío de 1.940 kg, se siente más rápido que los coches con 200 caballos de fuerza más.",
+    "fr": "Écoutez, 840 ch n'est pas le chiffre le plus élevé du jeu, mais associé à ce poids à vide de 1 940 kg, il semble plus rapide que les voitures de 200 chevaux de plus.",
+    "pt": "Olha, 840 cv não é o número mais alto do jogo, mas combinado com o peso bruto de 1.940 kg, parece mais rápido do que carros com 200 cavalos de potência a mais."
+  },
+  "class": "S1",
+  "drivetrain": "RWD",
+  "power": "840 hp",
+  "year": "2024",
+  "weight": "1,940 kg",
+  "engine": {
+    "en": "6.2L Supercharged V8 HEMI",
+    "zh": "6.2升增压V8 HEMI",
+    "ja": "6.2L スーパーチャージャー付き V8 HEMI",
+    "ko": "6.2L 슈퍼차지 V8 HEMI",
+    "de": "6,2-Liter-V8-HEMI-Kompressormotor",
+    "es": "HEMI V8 sobrealimentado de 6.2 L",
+    "fr": "V8 HEMI suralimenté de 6,2 L",
+    "pt": "6.2L V8 HEMI sobrealimentado"
+  },
+  "image": "dodge-challenger-srt-demon.jpg",
+  "brand": "Dodge",
+  "speed": "8.8",
+  "handling": "6.5",
+  "acceleration": "9.0",
+  "launch": "6.5",
+  "braking": "6.8",
+  "offroad": "2.5",
+  "pi": "830",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "8.8",
+      "notes": {
+        "en": "Gearing is well-spaced for both circuits and sprint races",
+        "zh": "赛道和冲刺比赛的传动装置间隔良好",
+        "ja": "ギアはサーキットとスプリントレースの両方に適した間隔で配置されています",
+        "ko": "기어링은 서킷과 스프린트 경주 모두에 적합하게 배치되어 있습니다",
+        "de": "Die Übersetzung ist sowohl für Rundstrecken als auch für Sprintrennen gut verteilt",
+        "es": "Las marchas están bien espaciadas tanto para circuitos como para carreras de velocidad.",
+        "fr": "Les vitesses sont bien espacées pour les circuits et les courses de sprint",
+        "pt": "A engrenagem é bem espaçada tanto para circuitos quanto para corridas de velocidade"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "6.5",
+      "notes": {
+        "en": "Settles nicely mid-corner. You can adjust your line with the throttle without drama",
+        "zh": "很好地解决了中角的问题。你可以用油门来调整你的路线，没有戏剧性",
+        "ja": "コーナーの真ん中でうまく収まります。スムーズにスロットルでラインを調整できます",
+        "ko": "코너 중앙에 잘 자리잡았습니다. 드라마틱한 일 없이 스로틀로 라인을 조정할 수 있습니다",
+        "de": "Setzt sich gut in der Mitte der Ecke ein. Sie können Ihre Linie ohne Drama mit dem Gashebel anpassen",
+        "es": "Se asienta muy bien en la mitad de la esquina. Puedes ajustar tu línea con el acelerador sin drama",
+        "fr": "S'installe bien au milieu du coin. Vous pouvez ajuster votre ligne avec l'accélérateur sans drame",
+        "pt": "Assenta bem no meio da curva. Você pode ajustar sua linha com o acelerador sem drama"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "9.0",
+      "notes": {
+        "en": "60-130 mph is where this car lives. Highway pulls are basically unfair",
+        "zh": "60-130英里每小时是这辆车的生活。高速公路拉力基本上是不公平的",
+        "ja": "時速60〜130マイルがこの車の限界です。高速道路の通行は基本的に不公平だ",
+        "ko": "60-130mph는 이 차가 사는 곳입니다. 고속도로 견인은 기본적으로 불공평합니다",
+        "de": "60-130 Meilen pro Stunde sind die Geschwindigkeiten, mit denen dieses Auto unterwegs ist. Autobahnzüge sind grundsätzlich unfair",
+        "es": "60-130 mph es donde vive este automóvil. Los tirones en las autopistas son básicamente injustos",
+        "fr": "Cette voiture vit à 60-130 mph. Les retraits d'autoroute sont fondamentalement injustes",
+        "pt": "60-130 mph é onde este carro mora. Os puxões nas rodovias são basicamente injustos"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "6.5",
+      "notes": {
+        "en": "Needs a bit of throttle modulation, but once you find the sweet spot it's consistent",
+        "zh": "需要一点油门调节，但一旦找到最佳点，它就会保持一致",
+        "ja": "少しスロットルを調整する必要がありますが、スイートスポットを見つければ一貫しています。",
+        "ko": "약간의 스로틀 조절이 필요하지만 최적의 지점을 찾으면 일관성이 있습니다",
+        "de": "Benötigt ein wenig Drosselklappenmodulation, aber sobald man den Sweet Spot gefunden hat, ist er konsistent",
+        "es": "Necesita un poco de modulación del acelerador, pero una vez que encuentras el punto óptimo es consistente",
+        "fr": "Nécessite un peu de modulation des gaz, mais une fois que vous avez trouvé le point idéal, c'est cohérent",
+        "pt": "Precisa de um pouco de modulação do acelerador, mas quando você encontra o ponto ideal, é consistente"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "6.8",
+      "notes": {
+        "en": "The regen braking on EVs takes some getting used to, but once you adapt it's a weapon",
+        "zh": "电动汽车的再生制动需要一些时间来适应，但一旦适应，它就是一种武器",
+        "ja": "EVの回生ブレーキは慣れるまで少し時間がかかるが、一度慣れてしまえば武器になる",
+        "ko": "EV의 재생 제동은 익숙해지는 데 시간이 좀 걸리지만 일단 적응하면 무기가 됩니다",
+        "de": "Die Rekuperationsbremsung bei Elektrofahrzeugen ist etwas gewöhnungsbedürftig, aber wenn man sich erst einmal daran gewöhnt hat, ist sie eine Waffe",
+        "es": "Es necesario algo de tiempo para acostumbrarse al frenado regenerativo de los vehículos eléctricos, pero una vez que te adaptas es un arma.",
+        "fr": "Le freinage par régénération sur les véhicules électriques prend un certain temps pour s'y habituer, mais une fois adapté, c'est une arme",
+        "pt": "Leva algum tempo para se acostumar com a frenagem de regeneração em EVs, mas depois de adaptado, torna-se uma arma"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "2.5",
+      "notes": {
+        "en": "Off-road rating is generous. In reality, you'll want a dedicated rally car for anything serious",
+        "zh": "越野评级很高。事实上，您需要一辆专门的拉力赛车来应对任何严肃的事情",
+        "ja": "オフロード評価は寛大です。実際には、何か重大なことを行う場合は専用のラリーカーが必要になります。",
+        "ko": "오프로드 등급은 관대합니다. 실제로는 심각한 상황을 위한 전용 랠리 차량이 필요할 것입니다",
+        "de": "Die Offroad-Bewertung ist großzügig. In Wirklichkeit möchten Sie ein spezielles Rallyeauto für alles Ernsthafte",
+        "es": "La calificación todoterreno es generosa. En realidad, querrás un coche de rally exclusivo para cualquier cosa seria.",
+        "fr": "La cote tout-terrain est généreuse. En réalité, vous aurez besoin d'une voiture de rallye dédiée pour tout ce qui est sérieux",
+        "pt": "A classificação off-road é generosa. Na realidade, você vai querer um carro de rally dedicado para qualquer coisa séria"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "830",
+      "notes": {
+        "en": "Strong S1. Holds its own against anything in class",
+        "zh": "强S1。与课堂上的任何事物相抗衡",
+        "ja": "強いS1。クラス内のどんなものに対しても負けない",
+        "ko": "강한 S1. 수업 중 어떤 것에든 맞서는 것",
+        "de": "Starker S1. Hält sich gegen alles in der Klasse",
+        "es": "Fuerte S1. Se defiende frente a cualquier cosa en clase.",
+        "fr": "Fort S1. Se défend contre tout ce qui se passe en classe",
+        "pt": "Forte S1. Resiste a qualquer coisa na aula"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Stock tune is surprisingly competitive. You can win races without touching the upgrade menu",
+      "zh": "库存调整的竞争力令人惊讶。您无需触摸升级菜单即可赢得比赛",
+      "ja": "ストックチューンは驚くほど競争力があります。アップグレードメニューに触れずにレースに勝つことができます",
+      "ko": "주식 조정은 놀라울 정도로 경쟁적입니다. 업그레이드 메뉴를 터치하지 않고도 레이스에서 승리할 수 있습니다",
+      "de": "Die Serienabstimmung ist überraschend konkurrenzfähig. Sie können Rennen gewinnen, ohne das Upgrade-Menü",
+      "es": "El volumen de acciones es sorprendentemente competitivo. Puedes ganar carreras sin tocar el menú de actualización.",
+      "fr": "La valeur boursière est étonnamment compétitive. Vous pouvez gagner des courses sans toucher au menu de mise à niveau",
+      "pt": "A música de estoque é surpreendentemente competitiva. Você pode vencer corridas sem tocar no menu de atualização"
+    },
+    {
+      "en": "Turn-in response is immediate. The front end goes exactly where you point it",
+      "zh": "上交响应是立即的。前端完全按照您所指的方向移动",
+      "ja": "ターンインの応答はすぐに行われます。フロントエンドは指定した場所に正確に移動します",
+      "ko": "접수 응답은 즉각적입니다. 프런트 엔드는 사용자가 가리키는 곳으로 정확히 이동합니다",
+      "de": "Die Reaktion beim Einschalten erfolgt sofort. Das vordere Ende geht genau dorthin, wo Sie es hinrichten",
+      "es": "La respuesta de entrega es inmediata. La parte delantera va exactamente hacia donde apuntas.",
+      "fr": "La réponse à la remise est immédiate. L'avant va exactement là où vous le pointez",
+      "pt": "A resposta de entrega é imediata. O front-end vai exatamente para onde você aponta"
+    },
+    {
+      "en": "Brake feel is telepathic. Trail braking into corners is instinctive",
+      "zh": "刹车感觉是心灵感应。入弯时的循迹制动是本能",
+      "ja": "ブレーキフィールはテレパシーです。コーナーへのトレイルブレーキングは本能的です",
+      "ko": "브레이크 느낌은 텔레파시입니다. 코너로의 트레일 제동은 본능적입니다",
+      "de": "Das Bremsgefühl ist telepathisch. Das Bremsen in Kurven erfolgt instinktiv",
+      "es": "La sensación de frenado es telepática. El frenado en las curvas es instintivo",
+      "fr": "La sensation de freinage est télépathique. Le freinage dans les virages est instinctif",
+      "pt": "A sensação do freio é telepática. A frenagem nas curvas é instintiva"
+    },
+    {
+      "en": "Rarity factor in-game means you'll stand out in online lobbies",
+      "zh": "游戏中的稀有因素意味着您将在在线大厅中脱颖而出",
+      "ja": "ゲーム内のレアリティ要素により、オンライン ロビーで目立つことができます",
+      "ko": "게임 내 희귀성 요소는 온라인 로비에서 눈에 띌 수 있다는 것을 의미합니다",
+      "de": "Der Seltenheitsfaktor im Spiel bedeutet, dass Sie in Online-Lobbys auffallen",
+      "es": "El factor de rareza en el juego significa que destacarás en los lobbys en línea",
+      "fr": "Le facteur de rareté dans le jeu signifie que vous vous démarquerez dans les lobbies en ligne",
+      "pt": "O fator raridade no jogo significa que você se destacará nos lobbies online"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Stock suspension is too soft for serious track work. Budget for coilovers",
+      "zh": "对于严肃的轨道工作来说，库存悬架太软。避震预算",
+      "ja": "純正サスペンションは本格的なトラック作業には柔らかすぎます。車高調の予算",
+      "ko": "스톡 서스펜션은 심각한 트랙 작업에 비해 너무 부드럽습니다. 코일오버 예산",
+      "de": "Die serienmäßige Federung ist für ernsthafte Einsätze auf der Rennstrecke zu weich. Budget für Gewindefahrwerke",
+      "es": "La suspensión original es demasiado blanda para trabajos serios en pista. Presupuesto para coilovers",
+      "fr": "La suspension d'origine est trop molle pour un travail sérieux sur piste. Budget pour les coilovers",
+      "pt": "A suspensão original é muito mole para trabalhos sérios na pista. Orçamento para coilovers"
+    },
+    {
+      "en": "Launch control is inconsistent. Sometimes it hooks, sometimes it spins",
+      "zh": "发射控制不一致。有时会钩住有时会旋转",
+      "ja": "ローンチコントロールが不安定です。時にはフックし、時にはスピンする",
+      "ko": "발사 제어가 일관성이 없습니다. 때로는 훅이 걸리기도 하고 때로는 회전하기도 합니다",
+      "de": "Die Startsteuerung ist inkonsistent. Manchmal hakt es, manchmal dreht es sich",
+      "es": "El control de lanzamiento es inconsistente. A veces engancha, a veces gira.",
+      "fr": "Le contrôle de lancement est incohérent. Parfois ça accroche, parfois ça tourne",
+      "pt": "O controle de lançamento é inconsistente. Às vezes engancha, às vezes gira"
+    },
+    {
+      "en": "Hard to get. If you missed the seasonal event, you're stuck refreshing the auction house",
+      "zh": "很难得到。如果您错过了季节性活动，您将无法刷新拍卖行",
+      "ja": "入手困難。季節のイベントを逃した場合は、オークションハウスを更新する必要があります",
+      "ko": "얻기가 어렵습니다. 시즌 이벤트를 놓치셨다면 경매장을 새로 고치는 데 막히셨습니다",
+      "de": "Schwer zu bekommen. Wenn Sie das saisonale Event verpasst haben, müssen Sie das Auktionshaus nicht aktualisieren",
+      "es": "Difícil de conseguir. Si te perdiste el evento de temporada, no tendrás más remedio que actualizar la casa de subastas.",
+      "fr": "Difficile à obtenir. Si vous avez manqué l'événement saisonnier, vous êtes obligé de rafraîchir la maison de vente aux enchères.",
+      "pt": "Difícil de conseguir. Se você perdeu o evento sazonal, terá que atualizar a casa de leilões"
+    },
+    {
+      "en": "Top speed is the Achilles heel. On tracks with long straights you'll get walked",
+      "zh": "最高速度是致命弱点。在长直道的轨道上，你会被步行",
+      "ja": "トップスピードはアキレス腱です。長いストレートのあるトラックでは歩かれることになる",
+      "ko": "최고 속도는 아킬레스 건입니다. 긴 직선 트랙에서는 걷게 될 것입니다",
+      "de": "Höchstgeschwindigkeit ist die Achillesferse. Auf Strecken mit langen Geraden wird man gelaufen",
+      "es": "La velocidad máxima es el talón de Aquiles. En pistas con largas rectas te caminarán",
+      "fr": "La vitesse de pointe est le talon d'Achille. Sur des pistes avec de longues lignes droites, tu te feras marcher",
+      "pt": "A velocidade máxima é o calcanhar de Aquiles. Em pistas com longas retas você será levado a pé"
+    },
+    {
+      "en": "Feels heavy in transition. Quick direction changes upset the chassis more than they should",
+      "zh": "过渡时感觉沉重。快速方向改变对底盘的干扰超出了应有的范围",
+      "ja": "移行時に重く感じます。素早い方向転換は必要以上にシャーシを混乱させる",
+      "ko": "전환시 무거운 느낌이 듭니다. 빠른 방향 전환은 예상보다 섀시를 더 혼란스럽게 만듭니다",
+      "de": "Fühlt sich im Übergang schwer an. Schnelle Richtungswechsel bringen das Fahrwerk mehr durcheinander, als es sollte",
+      "es": "Se siente pesado en transición. Los cambios rápidos de dirección alteran el chasis más de lo debido",
+      "fr": "Cela semble lourd en transition. Des changements de direction rapides perturbent le châssis plus qu'ils ne le devraient",
+      "pt": "Parece pesado na transição. Mudanças rápidas de direção perturbam o chassi mais do que deveriam"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Available from the Autoshow for 85,000 CR. No seasonal restrictions — walk in and drive out.",
+        "zh": "车展上售价 85,000 CR。没有季节限制——步行进出。",
+        "ja": "オートショーから 85,000 CR で入手可能。季節限定なし - 歩いて入って、車で出ていきます。",
+        "ko": "Autoshow에서 85,000 CR에 구매 가능합니다. 계절적 제한이 없습니다. 들어오고 나가세요.",
+        "de": "Erhältlich bei der Autoshow für 85.000 CR. Keine saisonalen Einschränkungen – reingehen und rausfahren.",
+        "es": "Disponible en el Autoshow por 85.000 CR. Sin restricciones estacionales: entre y salga.",
+        "fr": "Disponible au salon de l'auto pour 85 000 CR. Aucune restriction saisonnière : entrez et sortez.",
+        "pt": "Disponível no Autoshow por 85.000 CR. Sem restrições sazonais – entre e saia."
+      }
+    },
+    {
+      "title": {
+        "en": "Seasonal",
+        "zh": "季节性",
+        "ja": "季節限定",
+        "ko": "계절별",
+        "de": "Saisonal",
+        "es": "Estacional",
+        "fr": "Saisonnier",
+        "pt": "Sazonal"
+      },
+      "body": {
+        "en": "Was a seasonal playlist reward in Series 6. If you missed it, the Auction House is your best bet.",
+        "zh": "是系列 6 中的季节性播放列表奖励。如果您错过了，拍卖行是您最好的选择。",
+        "ja": "シリーズ 6 の季節プレイリスト報酬でした。見逃した場合は、オークション ハウスが最善の策です。",
+        "ko": "시리즈 6의 시즌 재생목록 보상이었습니다. 놓치셨다면 경매장이 최선의 선택입니다.",
+        "de": "War eine saisonale Playlist-Belohnung in Serie 6. Wenn Sie sie verpasst haben, ist das Auktionshaus die beste Wahl.",
+        "es": "Fue una recompensa de lista de reproducción de temporada en la Serie 6. Si te la perdiste, la Casa de Subastas es tu mejor opción.",
+        "fr": "C'était une récompense de playlist saisonnière dans la série 6. Si vous l'avez manquée, l'hôtel des ventes est votre meilleur pari.",
+        "pt": "Foi uma recompensa sazonal da playlist na Série 6. Se você perdeu, a Casa de Leilões é sua melhor aposta."
+      }
+    },
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Wheelspin-only acquisition. I've seen people pull it in 5 spins and people still trying after 500. RNG is cruel.",
+        "zh": "仅 Wheelspin 采集。我见过有人在 5 圈内就成功了，还有人在 500 圈后仍在尝试。RNG 很残酷。",
+        "ja": "ホイールスピンのみの取得。 5 回のスピンで成功した人や、500 回を超えても挑戦している人を見てきました。RNG は残酷です。",
+        "ko": "휠스핀 전용 획득. 나는 사람들이 5회전을 하고 500회전 후에도 여전히 시도하는 것을 보았습니다. RNG는 잔인합니다.",
+        "de": "Nur-Wheelspin-Erwerb. Ich habe Leute gesehen, die es in 5 Drehungen geschafft haben, und andere, die es nach 500 immer noch versuchten. RNG ist grausam.",
+        "es": "Adquisición únicamente de ruedas patinadas. He visto gente realizarlo en 5 giros y gente que sigue intentándolo después de 500. El RNG es cruel.",
+        "fr": "Acquisition avec patinage uniquement. J'ai vu des gens faire 5 tours et des gens essayer encore après 500. Le RNG est cruel.",
+        "pt": "Aquisição somente de rotação. Já vi pessoas fazerem 5 giros e pessoas ainda tentando depois de 500. RNG é cruel."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing",
+        "zh": "公路赛车",
+        "ja": "ロードレース",
+        "ko": "로드 레이싱",
+        "de": "Straßenrennen",
+        "es": "carreras de carretera",
+        "fr": "Course sur route",
+        "pt": "Corrida de estrada"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Middle of the pack. It'll get the job done, but there are better options in this class.",
+        "zh": "包的中间。它会完成工作，但本课程中有更好的选择。",
+        "ja": "パックの真ん中。これで仕事は完了しますが、このクラスにはもっと良いオプションがあります。",
+        "ko": "팩의 중간. 작업이 완료되지만 이 수업에는 더 나은 옵션이 있습니다.",
+        "de": "Mittendrin. Es wird die Arbeit erledigen, aber es gibt bessere Optionen in dieser Klasse.",
+        "es": "Medio del grupo. Hará el trabajo, pero hay mejores opciones en esta clase.",
+        "fr": "Milieu du peloton. Cela fera le travail, mais il existe de meilleures options dans cette classe.",
+        "pt": "Meio do pacote. Ele fará o trabalho, mas há opções melhores nesta classe."
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene",
+        "zh": "街景",
+        "ja": "ストリートシーン",
+        "ko": "거리 풍경",
+        "de": "Straßenszene",
+        "es": "Escena callejera",
+        "fr": "Scène de rue",
+        "pt": "Cena de rua"
+      },
+      "rating": {
+        "en": "C-Tier",
+        "zh": "C级",
+        "ja": "C層",
+        "ko": "C 계층",
+        "de": "C-Stufe",
+        "es": "Nivel C",
+        "fr": "Niveau C",
+        "pt": "Nível C"
+      },
+      "notes": {
+        "en": "Technically possible. You'll be fighting the car more than the competition.",
+        "zh": "技术上可行。你将更多地与汽车对抗，而不是与竞争对手对抗。",
+        "ja": "技術的には可能です。あなたは競争相手よりも車と戦うことになります。",
+        "ko": "기술적으로 가능합니다. 당신은 경쟁사보다 차와 더 많이 싸우게 될 것입니다.",
+        "de": "Technically possible. Sie werden mehr gegen das Auto kämpfen als gegen die Konkurrenz.",
+        "es": "Técnicamente posible. Estarás luchando contra el coche más que contra la competencia.",
+        "fr": "Techniquement possible. Vous vous battrez plus contre la voiture que contre la concurrence.",
+        "pt": "Tecnicamente possível. Você estará lutando mais contra o carro do que contra a concorrência."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "C-Tier",
+        "zh": "C级",
+        "ja": "C層",
+        "ko": "C 계층",
+        "de": "C-Stufe",
+        "es": "Nivel C",
+        "fr": "Niveau C",
+        "pt": "Nível C"
+      },
+      "notes": {
+        "en": "Can be made to work with a dedicated tune, but honestly why bother when other cars exist.",
+        "zh": "可以使用专门的曲调来工作，但老实说，当其他汽车存在时为什么还要麻烦呢。",
+        "ja": "専用チューンで対応可能ですが、正直、他車が存在するのにわざわざやる必要はありません。",
+        "ko": "전용 곡으로 작동하도록 만들 수 있지만 솔직히 다른 차가 존재하는데 왜 귀찮게 합니까?",
+        "de": "Kann mit einer speziellen Abstimmung zum Laufen gebracht werden, aber ehrlich gesagt, warum sollte man sich die Mühe machen, wenn es andere Autos gibt?",
+        "es": "Se puede hacer que funcione con una melodía dedicada, pero honestamente, ¿por qué molestarse cuando existen otros autos?",
+        "fr": "Peut être fait fonctionner avec une mélodie dédiée, mais honnêtement, pourquoi s'embêter quand d'autres voitures existent.",
+        "pt": "Pode ser feito para funcionar com uma melodia dedicada, mas honestamente, por que se preocupar quando existem outros carros."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The meta pick, and for good reason. Dominant in the right hands.",
+        "zh": "元选择，并且有充分的理由。掌握在右手手中。",
+        "ja": "メタピックには正当な理由があります。右手が利き手。",
+        "ko": "메타 선택에는 그럴 만한 이유가 있습니다. 오른손이 지배적입니다.",
+        "de": "Der Meta-Pick, und das aus gutem Grund. Dominant in den richtigen Händen.",
+        "es": "La meta elección, y por una buena razón. Dominante en las manos adecuadas.",
+        "fr": "Le méta-choix, et pour cause. Dominant entre les bonnes mains.",
+        "pt": "A meta escolha, e por um bom motivo. Dominante nas mãos direitas."
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Middle of the pack. It'll get the job done, but there are better options in this class.",
+        "zh": "包的中间。它会完成工作，但本课程中有更好的选择。",
+        "ja": "パックの真ん中。これで仕事は完了しますが、このクラスにはもっと良いオプションがあります。",
+        "ko": "팩의 중간. 작업이 완료되지만 이 수업에는 더 나은 옵션이 있습니다.",
+        "de": "Mittendrin. Es wird die Arbeit erledigen, aber es gibt bessere Optionen in dieser Klasse.",
+        "es": "Medio del grupo. Hará el trabajo, pero hay mejores opciones en esta clase.",
+        "fr": "Milieu du peloton. Cela fera le travail, mais il existe de meilleures options dans cette classe.",
+        "pt": "Meio do pacote. Ele fará o trabalho, mas há opções melhores nesta classe."
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Painful experience. Bring a different car and save yourself the frustration.",
+        "zh": "痛苦的经历。带一辆不同的车，以免给自己带来挫败感。",
+        "ja": "痛い経験。別の車を持ち込んで、イライラを解消し​​ましょう。",
+        "ko": "고통스러운 경험. 다른 차를 가져와서 좌절감을 피하세요.",
+        "de": "Schmerzhafte Erfahrung. Bringen Sie ein anderes Auto mit und ersparen Sie sich den Frust.",
+        "es": "Experiencia dolorosa. Trae un coche diferente y ahórrate la frustración.",
+        "fr": "Expérience douloureuse. Apportez une voiture différente et évitez la frustration.",
+        "pt": "Experiência dolorosa. Traga um carro diferente e evite a frustração."
+      }
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": {
+        "en": "Best Cars by Race Type",
+        "zh": "按比赛类型划分的最佳汽车",
+        "ja": "レースタイプ別のベストカー",
+        "ko": "경주 유형별 최고의 자동차",
+        "de": "Beste Autos nach Renntyp",
+        "es": "Los mejores coches por tipo de carrera",
+        "fr": "Meilleures voitures par type de course",
+        "pt": "Melhores carros por tipo de corrida"
+      },
+      "description": {
+        "en": "Which cars to use for every event category",
+        "zh": "每个活动类别使用哪些汽车",
+        "ja": "イベントカテゴリーごとにどの車両を使用するか",
+        "ko": "모든 이벤트 카테고리에 어떤 자동차를 사용할지",
+        "de": "Welche Autos für jede Veranstaltungskategorie geeignet sind",
+        "es": "Qué autos usar para cada categoría de evento",
+        "fr": "Quelles voitures utiliser pour chaque catégorie d'événement",
+        "pt": "Quais carros usar para cada categoria de evento"
+      },
+      "url": "../guides/best-cars-by-race-type"
+    },
+    {
+      "title": {
+        "en": "PR Stunts Guide",
+        "zh": "公关特技指南",
+        "ja": "PR スタント ガイド",
+        "ko": "홍보 스턴트 가이드",
+        "de": "PR-Stunts-Leitfaden",
+        "es": "Guía de acrobacias de relaciones públicas",
+        "fr": "Guide des cascades de relations publiques",
+        "pt": "Guia de acrobacias de relações públicas"
+      },
+      "description": {
+        "en": "3-starring every Danger Sign, Speed Trap, and Speed Zone",
+        "zh": "每个危险标志、测速陷阱和测速区均为 3 星",
+        "ja": "すべての危険標識、スピードトラップ、スピードゾーンで 3 つ星",
+        "ko": "모든 위험 표지판, 과속단속 트랩, 과속 구역에서 별 3개를 획득하세요",
+        "de": "3 Sterne mit jedem Gefahrenzeichen, jeder Radarfalle und jeder Geschwindigkeitszone",
+        "es": "3 estrellas en cada señal de peligro, trampa de velocidad y zona de velocidad",
+        "fr": "3 étoiles pour chaque panneau de danger, piège rapide et zone de vitesse",
+        "pt": "3 estrelas em todos os sinais de perigo, radares e zonas de velocidade"
+      },
+      "url": "../guides/pr-stunts-guide"
+    },
+    {
+      "title": {
+        "en": "Money Farming Guide",
+        "zh": "赚钱指南",
+        "ja": "マネー・ファーミング・ガイド",
+        "ko": "돈농사 가이드",
+        "de": "Money-Farming-Leitfaden",
+        "es": "Guía de cultivo de dinero",
+        "fr": "Guide de l'agriculture monétaire",
+        "pt": "Guia de cultivo de dinheiro"
+      },
+      "description": {
+        "en": "How to afford the expensive stuff without grinding your life away",
+        "zh": "如何买得起昂贵的东西而不耗尽你的生活",
+        "ja": "人生を犠牲にせずに高価なものを買う方法",
+        "ko": "인생을 망치지 않고 비싼 물건을 살 수 있는 방법",
+        "de": "Wie Sie sich die teuren Sachen leisten können, ohne Ihr Leben zu ruinieren",
+        "es": "Cómo permitirse cosas caras sin arruinar su vida",
+        "fr": "Comment se permettre des choses chères sans gâcher sa vie",
+        "pt": "Como comprar coisas caras sem destruir sua vida"
+      },
+      "url": "../guides/money-farming"
+    }
+  ],
+  "mapLocations": [
+    {
+      "title": {
+        "en": "Festival Hub",
+        "zh": "节日中心",
+        "ja": "フェスティバルハブ",
+        "ko": "페스티벌 허브",
+        "de": "Festivalzentrum",
+        "es": "Centro de festivales",
+        "fr": "Centre des festivals",
+        "pt": "Centro de Festivais"
+      },
+      "description": {
+        "en": "Central hub: garage, auction house, all customization shops",
+        "zh": "中心枢纽：车库、拍卖行、所有定制商店",
+        "ja": "中心ハブ: ガレージ、オークションハウス、すべてのカスタマイズショップ",
+        "ko": "중앙 허브: 차고, 경매장, 모든 맞춤 상점",
+        "de": "Zentraler Knotenpunkt: Garage, Auktionshaus, alle Customization-Shops",
+        "es": "Eje central: garaje, casa de subastas, todas las tiendas de personalización.",
+        "fr": "Hub central : garage, maison de vente aux enchères, toutes les boutiques de personnalisation",
+        "pt": "Hub central: garagem, casa de leilões, todas as lojas de personalização"
+      },
+      "url": "../map.html#hub"
+    },
+    {
+      "title": {
+        "en": "Coastal Highway",
+        "zh": "沿海公路",
+        "ja": "沿岸道路",
+        "ko": "해안 고속도로",
+        "de": "Küstenstraße",
+        "es": "Carretera Costera",
+        "fr": "Autoroute côtière",
+        "pt": "Rodovia Costeira"
+      },
+      "description": {
+        "en": "Long straights, beach roads, speed traps everywhere",
+        "zh": "长直道、海滩路、到处都是超速陷阱",
+        "ja": "長いストレート、ビーチロード、いたるところにあるスピード違反取り締まり",
+        "ko": "긴 직선 도로, 해변 도로, 도처에 과속 단속 구역",
+        "de": "Lange Geraden, Strandstraßen, überall Radarfallen",
+        "es": "Largas rectas, carreteras costeras, controles de velocidad por todas partes",
+        "fr": "De longues lignes droites, des routes de plage, des radars partout",
+        "pt": "Longas retas, estradas de praia, radares de velocidade por toda parte"
+      },
+      "url": "../map.html#coastal"
+    }
+  ],
+  "history": [
+    {
+      "en": "The Dodge Challenger SRT Demon 170, the final send-off for the LX-platform Challenger in 2023, is the most powerful production V8 muscle car in history. Its 6.2L supercharged Hemi V8 produces 1,025 hp on E85 ethanol fuel, launching to 60 mph in 1.66 seconds — the fastest 0-60 of any production car at its launch. The original 2018 Demon held the record for the longest wheelie by a production car (2.92 feet), certified by Guinness. Dodge built 3,300 Demon 170s for the US market, all sold before production began. In FH6, the Demon 170 is the undisputed drag racing king in S1 class, but its straight-line obsession comes at the cost of any pretense of cornering ability. On the highway, nothing short of a hypercar will see which way it went.",
+      "zh": "道奇挑战者 SRT Demon 170 是 LX 平台挑战者 2023 年的最后一款车型，是历史上最强大的量产 V8 肌肉车。其 6.2 升机械增压 Hemi V8 采用 E85 乙醇燃料，可产生 1,025 马力的动力，在 1.66 秒内加速到 60 英里/小时，这是其推出的所有量产车中最快的 0-60 英里/小时加速。 2018 年款 Demon 保持着量产车最长离地离地时间纪录（2.92 英尺），并获得吉尼斯认证。道奇为美国市场生产了 3,300 辆 Demon 170，并在生产开始前全部售出。在FH6中，Demon 170是S1级无可争议的飙车之王，但它对直线的痴迷是以牺牲过弯能力为代价的。在高速公路上，只有超级跑车才能看到它的行驶方向。",
+      "ja": "2023 年に LX プラットフォーム チャレンジャーの最後の見送りとなるダッジ チャレンジャー SRT デーモン 170 は、史上最も強力な市販 V8 マッスルカーです。 6.2L スーパーチャージャー付き Hemi V8 は、E85 エタノール燃料で 1,025 馬力を発生し、1.66 秒で時速 100 マイルまで発進します。これは、発売時の市販車の中で最速の 0-60 マイルです。オリジナルの 2018 デーモンは、市販車による最長ウィリー記録 (2.92 フィート) を保持しており、ギネスに認定されました。ダッジは米国市場向けにデーモン 170 を 3,300 台製造し、生産開始前にすべて販売しました。 FH6 では、デーモン 170 は S1 クラスの誰もが認めるドラッグ レースの王者ですが、その直線へのこだわりは、見せかけのコーナリング能力と引き換えに実現しています。高速道路では、ハイパーカー以外の何ものでも、自分がどちらに進んだのかがわかります。",
+      "ko": "2023년 LX 플랫폼 챌린저의 마지막 출격작인 닷지 챌린저 SRT 데몬 170은 역사상 가장 강력한 양산형 V8 머슬카다. 6.2L 슈퍼차저 Hemi V8은 E85 에탄올 연료로 1,025마력을 생산하며 1.66초 만에 시속 60마일로 출발합니다. 이는 출시 당시 생산 차량 중 가장 빠른 0-60입니다. 2018년 오리지널 Demon은 기네스 인증을 받은 생산 차량 중 가장 긴 휠리 기록(2.92피트)을 보유했습니다. Dodge는 미국 시장을 위해 3,300대의 Demon 170을 제작했으며 모두 생산이 시작되기 전에 판매되었습니다. FH6에서 Demon 170은 S1 클래스의 확실한 드래그 레이싱 왕이지만 직선에 대한 집착은 코너링 능력을 희생하는 대가로 이루어집니다. 고속도로에서는 하이퍼카 외에는 어떤 방향으로 갔는지 확인할 수 없습니다.",
+      "de": "Der Dodge Challenger SRT Demon 170, der letzte Abschied des LX-Plattform-Challengers im Jahr 2023, ist das leistungsstärkste Serien-V8-Muscle-Car der Geschichte. Sein 6,2-Liter-Hemi-V8 mit Kompressor leistet 1.025 PS mit E85-Ethanol und beschleunigt in 1,66 Sekunden auf 60 Meilen pro Stunde – der schnellste 0-60-Wert aller Serienautos bei seiner Markteinführung. Der ursprüngliche Demon von 2018 hielt den von Guinness zertifizierten Rekord für den längsten Wheelie eines Serienautos (2,92 Fuß). Dodge baute 3.300 Demon 170 für den US-Markt, die alle vor Produktionsbeginn verkauft wurden. In FH6 ist der Demon 170 der unbestrittene Drag-Racing-König in der S1-Klasse, aber seine Geradeaus-Besessenheit geht zu Lasten jeglicher Kurventauglichkeit. Auf der Autobahn erkennt nichts Geringeres als ein Hypercar, in welche Richtung es gefahren ist.",
+      "es": "El Dodge Challenger SRT Demon 170, la despedida final del Challenger con plataforma LX en 2023, es el muscle car V8 de producción más potente de la historia. Su Hemi V8 sobrealimentado de 6,2 litros produce 1.025 caballos de fuerza con combustible de etanol E85 y alcanza las 60 mph en 1,66 segundos, el 0-60 más rápido de cualquier automóvil de producción en su lanzamiento. El Demon 2018 original ostentaba el récord del caballito más largo realizado por un automóvil de producción (2,92 pies), certificado por Guinness. Dodge construyó 3.300 Demon 170 para el mercado estadounidense, todos vendidos antes de que comenzara la producción. En FH6, el Demon 170 es el rey indiscutible de las carreras de resistencia en la clase S1, pero su obsesión por las líneas rectas tiene el costo de cualquier pretensión de capacidad para tomar curvas. En la carretera, nada menos que un hipercoche verá en qué dirección se fue.",
+      "fr": "La Dodge Challenger SRT Demon 170, le dernier adieu de la Challenger à plate-forme LX en 2023, est la muscle car V8 de production la plus puissante de l'histoire. Son Hemi V8 suralimenté de 6,2 L produit 1 025 ch avec du carburant éthanol E85, atteignant 60 mph en 1,66 seconde – le 0-60 le plus rapide de toutes les voitures de série à son lancement. Le Demon original de 2018 détenait le record du plus long cabré effectué par une voiture de série (2,92 pieds), certifié par Guinness. Dodge a construit 3 300 Demon 170 pour le marché américain, tous vendus avant le début de la production. Dans FH6, le Demon 170 est le roi incontesté des courses de dragsters dans la classe S1, mais son obsession de la ligne droite se fait au détriment de toute prétention de capacité dans les virages. Sur l’autoroute, rien de moins qu’une hypercar ne verra dans quelle direction elle va.",
+      "pt": "O Dodge Challenger SRT Demon 170, a despedida final do Challenger da plataforma LX em 2023, é o muscle car V8 de produção mais potente da história. Seu Hemi V8 de 6,2 litros superalimentado produz 1.025 cv com etanol E85, acelerando de 0 a 100 km/h em 1,66 segundos – o mais rápido de 0 a 100 km/h de qualquer carro de produção em seu lançamento. O Demon 2018 original detinha o recorde de cavalinho mais longo de um carro de produção (2,92 pés), certificado pelo Guinness. A Dodge construiu 3.300 Demon 170 para o mercado dos EUA, todos vendidos antes do início da produção. No FH6, o Demon 170 é o rei indiscutível das corridas de arrancada na classe S1, mas sua obsessão em linha reta custa qualquer pretensão de habilidade nas curvas. Na rodovia, nada menos que um hipercarro verá para onde foi."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "Slide the Dodge Challenger SRT Demon on purpose, not by accident. Initiate with a sharp lift on corner entry — no handbrake, no clutch kick — and the rear will step out progressively. Catch it with throttle, not steering. Counter-steering too aggressively sets up a pendulum that spits you out the other side. Instead, hold a small correction angle and modulate the slide with your right foot. More throttle = more angle, less = the rear tucks back in. FH6's tire smoke in photo mode looks spectacular from this car's rear three-quarter angle, so keep the replay saved.",
+      "zh": "有意而非偶然地滑动道奇挑战者 SRT Demon。在进入弯道时猛烈抬起——不拉手刹，不踩离合——后部将逐渐向外迈出。用油门来抓住它，而不是用方向盘。过于激进的反向转向会导致钟摆将你从另一侧甩出去。相反，保持一个小的校正角度并用右脚调节滑动。更多油门 = 更大角度，更少 = 后部缩回。 FH6 在照片模式下的轮胎烟雾从这辆车的后四分之三角度看起来非常壮观，因此请保存回放。",
+      "ja": "ダッジ チャレンジャー SRT デーモンを偶然ではなく意図的にスライドさせます。ハンドブレーキやクラッチキックを使わずに、コーナー進入時に鋭いリフトで開始すると、リアが徐々に飛び出していきます。ステアリングではなくスロットルで捉えてください。カウンターステアリングがあまりにも積極的すぎると、振り子が発生し、反対側に吐き出されてしまいます。代わりに、小さな修正角度を保持し、右足でスライドを調整します。スロットルが大きい = 角度が大きくなり、スロットルが小さい = リアが後ろに下がります。FH6 の写真モードでのタイヤスモークは、この車のリア 4 分の 3 の角度から見ると見事に見えるので、リプレイを保存しておいてください。",
+      "ko": "우연히가 아니라 의도적으로 Dodge Challenger SRT Demon을 슬라이드하십시오. 코너 입구에서 날카로운 리프트로 시작하면(핸드브레이크도 없고 클러치 킥도 없음) 후면이 점진적으로 나옵니다. 스티어링이 아닌 스로틀로 잡으십시오. 너무 공격적으로 카운터 스티어링을 하면 진자가 생겨 반대편으로 튀어나오게 됩니다. 대신 작은 교정 각도를 유지하고 오른발로 슬라이드를 조절하세요. 더 많은 스로틀 = 더 많은 각도, 더 적은 = 후면이 다시 안으로 들어갑니다. 사진 모드에서 FH6의 타이어 연기는 이 차량의 후면 3/4 각도에서 장관을 이루므로 리플레이를 저장해 두세요.",
+      "de": "Schieben Sie den Dodge Challenger SRT Demon absichtlich und nicht aus Versehen. Beginnen Sie mit einem kräftigen Anheben am Kurveneingang – keine Handbremse, kein Kupplungsdruck – und das Heck wird schrittweise ausfahren. Fangen Sie es mit dem Gashebel, nicht mit der Lenkung. Wenn Sie zu aggressiv gegensteuern, wird ein Pendel in Gang gesetzt, das Sie auf die andere Seite ausspuckt. Halten Sie stattdessen einen kleinen Korrekturwinkel und modulieren Sie die Bewegung mit Ihrem rechten Fuß. Mehr Gas = mehr Winkel, weniger = das Heck geht wieder ein. Der Reifenqualm des FH6 im Fotomodus sieht aus dem Dreiviertelwinkel des Hecks dieses Autos spektakulär aus, also bewahren Sie sich die Wiederholung auf.",
+      "es": "Desliza el Dodge Challenger SRT Demon a propósito, no por accidente. Comience con un levantamiento brusco al entrar en la curva (sin freno de mano ni patada de embrague) y la parte trasera saldrá progresivamente. Atrápalo con el acelerador, no con el volante. Contravirar demasiado agresivamente crea un péndulo que te escupe hacia el otro lado. En su lugar, mantenga un pequeño ángulo de corrección y module el deslizamiento con el pie derecho. Más aceleración = más ángulo, menos = la parte trasera se pliega. El humo de los neumáticos del FH6 en modo fotografía se ve espectacular desde el ángulo de tres cuartos trasero de este auto, así que guarde la repetición.",
+      "fr": "Faites glisser la Dodge Challenger SRT Demon volontairement, pas par accident. Commencez par une levée brusque à l’entrée du virage – pas de frein à main, pas de coup de pied d’embrayage – et l’arrière sortira progressivement. Attrapez-le avec l'accélérateur, pas avec la direction. Un contre-braquage trop agressif crée un pendule qui vous crache de l'autre côté. Maintenez plutôt un petit angle de correction et modulez le slide avec votre pied droit. Plus d'accélérateur = plus d'angle, moins = l'arrière se replie. La fumée des pneus du FH6 en mode photo est spectaculaire depuis l'angle de trois quarts arrière de cette voiture, alors gardez la rediffusion enregistrée.",
+      "pt": "Deslize o Dodge Challenger SRT Demon de propósito, não por acidente. Comece com uma subida brusca na entrada da curva – sem freio de mão, sem chute de embreagem – e a traseira sairá progressivamente. Pegue-o com o acelerador, não com a direção. A contradireção muito agressiva configura um pêndulo que te lança para o outro lado. Em vez disso, mantenha um pequeno ângulo de correção e modele o deslizamento com o pé direito. Mais aceleração = mais ângulo, menos = a traseira recua. A fumaça do pneu do FH6 no modo foto parece espetacular do ângulo traseiro de três quartos deste carro, então mantenha o replay salvo."
+    },
+    {
+      "en": "Drive the Dodge Challenger SRT Demon like a rhythm game, not a racing game. Each corner is three inputs — brake, turn, throttle — and the timing between them is the entire skill. Brake too abruptly and the nose dives, the rear goes light, and the car won't rotate. Brake too gently and you overshoot. The sweet spot: firm initial pressure, then ease off as you approach the turn-in point. Weight transfers forward smoothly, the rear goes just light enough to rotate, and you're back on throttle before the AWD cars have finished understeering past the apex.",
+      "zh": "像节奏游戏一样驾驶道奇挑战者 SRT Demon，而不是赛车游戏。每个弯道都有三个输入——刹车、转弯、油门——而它们之间的时机就是整个技能。刹车太急，车头会下沉，车尾会变轻，汽车不会转动。刹车太轻，你就会超车。最佳点：稳定的初始压力，然后在接近转向点时放松。重量平稳地向前转移，后部的重量刚好足以旋转，在全轮驱动汽车完成越过顶点的转向不足之前，您就重新踩上油门。",
+      "ja": "レーシング ゲームではなく、リズム ゲームのようにダッジ チャレンジャー SRT デーモンを運転してください。各コーナーにはブレーキ、ターン、スロットルという 3 つの入力があり、それらの間のタイミングがスキル全体となります。急ブレーキをかけすぎるとノーズが下がり、リアが軽くなって車が回転しなくなります。ブレーキが弱すぎるとオーバーシュートしてしまいます。スイート スポット: 最初の圧力はしっかりとあり、ターンイン ポイントに近づくにつれて緩みます。重量は前方にスムーズに移動し、後部は回転するのに十分な軽さになり、AWD 車が頂点を超えてアンダーステア​​を終える前にスロットルに戻ります。",
+      "ko": "닷지 챌린저 SRT 데몬을 레이싱 게임이 아닌 리듬 게임처럼 운전해보세요. 각 코너에는 브레이크, 회전, 스로틀 등 세 가지 입력이 있으며, 이들 사이의 타이밍이 전체 기술입니다. 브레이크가 너무 갑작스럽고 노즈가 급강하하고 후방이 가벼워지며 차가 회전하지 않습니다. 너무 부드럽게 브레이크를 밟으면 오버슈트됩니다. 가장 좋은 점은 초기 압력을 확고히 한 다음 회전 지점에 접근하면 압력을 완화하는 것입니다. 무게는 부드럽게 앞쪽으로 이동하고, 뒤쪽은 회전할 수 있을 만큼 가벼워지며, AWD 차량이 정점을 지나 언더스티어링을 마치기 전에 다시 스로틀을 밟게 됩니다.",
+      "de": "Fahren Sie den Dodge Challenger SRT Demon wie ein Rhythmusspiel, nicht wie ein Rennspiel. Jede Kurve besteht aus drei Eingaben – Bremsen, Drehen, Gas – und das Timing zwischen ihnen ist die gesamte Fähigkeit. Wenn Sie zu abrupt bremsen, taucht die Nase ab, das Heck wird leicht und das Auto dreht sich nicht. Wenn Sie zu sanft bremsen, kommt es zu einem Überschießen. Der optimale Punkt: zunächst fester Druck, dann nachlassen, wenn Sie sich dem Einlenkpunkt nähern. Das Gewicht wird sanft nach vorne verlagert, das Heck wird gerade leicht genug, um sich zu drehen, und Sie geben wieder Gas, bevor die Allradfahrzeuge über den Scheitelpunkt hinaus untersteuern.",
+      "es": "Conduce el Dodge Challenger SRT Demon como un juego de ritmo, no como un juego de carreras. Cada curva tiene tres entradas (frenar, girar, acelerar) y el tiempo entre ellas es toda la habilidad. Frena demasiado bruscamente y el morro se hunde, la parte trasera se vuelve liviana y el auto no gira. Si frena demasiado suavemente, se excederá. El punto ideal: presión inicial firme, luego relaja a medida que te acercas al punto de giro. El peso se transfiere hacia adelante suavemente, la parte trasera se vuelve lo suficientemente liviana para girar y usted vuelve a acelerar antes de que los autos AWD hayan terminado de subvirar más allá del vértice.",
+      "fr": "Conduisez la Dodge Challenger SRT Demon comme un jeu de rythme, pas un jeu de course. Chaque virage comporte trois entrées – freiner, tourner, accélérer – et le timing entre eux constitue toute la compétence. Freinez trop brusquement et le nez plonge, l'arrière devient léger et la voiture ne tourne pas. Freinez trop doucement et vous dépassez les limites. Le point idéal : une pression initiale ferme, puis atténuée à mesure que vous approchez du point de virage. Le poids est transféré en douceur vers l'avant, l'arrière est juste assez léger pour tourner et vous êtes de retour sur l'accélérateur avant que les voitures à traction intégrale n'aient fini de sous-virer au-delà du sommet.",
+      "pt": "Dirija o Dodge Challenger SRT Demon como um jogo de ritmo, não como um jogo de corrida. Cada curva tem três entradas – freio, curva, aceleração – e o tempo entre elas é toda a habilidade. Freie muito abruptamente e o nariz mergulha, a traseira fica leve e o carro não gira. Freie muito suavemente e você ultrapassará. O ponto ideal: pressão inicial firme e, em seguida, diminua conforme você se aproxima do ponto de entrada. O peso é transferido para a frente suavemente, a traseira fica leve o suficiente para girar e você volta ao acelerador antes que os carros AWD terminem de subvirar além do ápice."
+    },
+    {
+      "en": "Comparison drives tell the real story. Take the Dodge Challenger SRT Demon through the Lake District circuit back-to-back with any AWD car in the same PI band. The AWD car will feel easier — point, shoot, repeat. But check the delta. The Dodge Challenger SRT Demon carries 5-8 km/h more mid-corner speed through every sweeper because it's not dragging a driven front axle through the turn. That advantage compounds over a lap. Through the fast esses at the top of the Mountain Descent, the car flows from curb to curb with a fluidity that AWD's front-axle drag disrupts. The tradeoff is vulnerability: rain, dirt, and kerbs that an AWD car ignores require respect here. Choose your battles and you'll win more than you lose.",
+      "zh": "比较驱动讲述真实的故事。驾驶道奇挑战者 SRT Demon 与同一 PI 频段的任何全轮驱动汽车背靠背穿过湖区赛道。全轮驱动汽车会感觉更容易——瞄准、射击、重复。但检查一下三角洲。道奇挑战者 SRT Demon 在每辆清扫车的过弯中速度提高了 5-8 公里/小时，因为它在转弯时不会拖动从动前轴。这种优势在一圈后会变得更加明显。通过山地下降顶部的快速通道，汽车从一个路边行驶到另一个路边，其流动性被全轮驱动的前轴阻力破坏了。代价是脆弱性：全轮驱动汽车忽视的雨水、污垢和路缘在这里需要尊重。选择你的战斗，你会赢得比失去更多的东西。",
+      "ja": "比較の動機が本当のストーリーを伝えます。ダッジ チャレンジャー SRT デーモンに乗って、同じ PI バンド内の AWD 車と背中合わせに湖水地方サーキットを走りましょう。 AWD 車は、ポイント、ショット、繰り返しをより簡単に感じるでしょう。ただし、デルタを確認してください。ダッジ チャレンジャー SRT デーモンは、ターン中に駆動されるフロント アクスルを引きずらないため、すべてのスイーパーでコーナー中間速度が 5 ～ 8 km/h 増加します。そのアドバンテージは周回を重ねるごとにさらに大きくなります。マウンテン ディセントの頂上にある高速エスケープを通過すると、車は AWD のフロント アクスルの抵抗を妨げる流動性で縁石から縁石へと流れます。トレードオフは脆弱性です。ここでは、AWD 車が無視する雨、汚れ、縁石を尊重する必要があります。戦いを選択すれば、負けるよりも勝つ方が多くなります。",
+      "ko": "비교 드라이브는 실제 이야기를 말해줍니다. 동일한 PI 밴드에 속한 AWD 차량을 이용해 Dodge Challenger SRT Demon을 타고 Lake District 서킷을 연속으로 주행하세요. AWD 자동차는 더 쉽게 느껴질 것입니다. 가리키고, 쏘고, 반복하세요. 하지만 델타를 확인해 보세요. Dodge Challenger SRT Demon은 회전 시 구동 프론트 액슬을 끌지 않기 때문에 모든 스위퍼를 통해 코너 중앙 속도가 5~8km/h 더 높습니다. 그 이점은 랩에 비해 더욱 복잡해집니다. 마운틴 디센트(Mountain Descent) 정상에 있는 빠른 속도의 도로를 통과하면서 자동차는 AWD의 프론트 액슬 드래그가 방해하는 유동성으로 연석에서 연석으로 흐릅니다. 절충안은 취약성입니다. AWD 자동차가 무시하는 비, 먼지 및 연석은 여기서 존중이 필요합니다. 전투를 선택하면 잃는 것보다 얻는 것이 더 많습니다.",
+      "de": "Vergleichsfahrten erzählen die wahre Geschichte. Fahren Sie mit dem Dodge Challenger SRT Demon direkt hintereinander mit einem beliebigen Allradfahrzeug im selben PI-Band durch die Rennstrecke des Lake District. Das Auto mit Allradantrieb wird sich einfacher anfühlen – zielen, schießen, wiederholen. Aber überprüfen Sie das Delta. Der Dodge Challenger SRT Demon erreicht in jeder Kurve eine um 5–8 km/h höhere Geschwindigkeit in der Kurvenmitte, da er nicht eine angetriebene Vorderachse durch die Kurve schleppt. Dieser Vorteil vergrößert sich über eine Runde. Bei den schnellen Kurven am Gipfel der Bergabfahrt bewegt sich das Auto mit einer Fließfähigkeit von Bordstein zu Bordstein, die durch den Vorderachswiderstand des Allradantriebs gestört wird. Der Nachteil ist die Verwundbarkeit: Regen, Schmutz und Bordsteine, die ein Allradauto ignoriert, erfordern hier Respekt. Wählen Sie Ihre Schlachten und Sie werden mehr gewinnen als verlieren.",
+      "es": "Las campañas de comparación cuentan la historia real. Lleve el Dodge Challenger SRT Demon por el circuito de Lake District seguido de cualquier automóvil AWD en la misma banda PI. El auto AWD te resultará más fácil: apunta, dispara y repite. Pero mira el delta. El Dodge Challenger SRT Demon tiene entre 5 y 8 km/h más de velocidad en mitad de curva en cada barredora porque no arrastra un eje delantero motriz en la curva. Esa ventaja se agrava en una vuelta. A través de los rápidos tramos en la cima de Mountain Descent, el auto fluye de bordillo a bordillo con una fluidez que la resistencia del eje delantero del AWD interrumpe. La compensación es la vulnerabilidad: la lluvia, la suciedad y los bordillos que un automóvil AWD ignora requieren respeto aquí. Elige tus batallas y ganarás más de lo que perderás.",
+      "fr": "Les campagnes de comparaison racontent la vraie histoire. Emmenez la Dodge Challenger SRT Demon sur le circuit de Lake District dos à dos avec n'importe quelle voiture à traction intégrale dans la même bande PI. La voiture à traction intégrale semblera plus facile : visez, tirez, répétez. Mais vérifiez le delta. La Dodge Challenger SRT Demon atteint une vitesse de 5 à 8 km/h de plus à mi-virage dans chaque balayeuse, car elle ne traîne pas d'essieu avant moteur dans le virage. Cet avantage s’aggrave sur un tour. À travers les passages rapides au sommet de la Mountain Descent, la voiture circule d'un trottoir à l'autre avec une fluidité que la traînée de l'essieu avant de la transmission intégrale perturbe. Le compromis est la vulnérabilité : la pluie, la saleté et les trottoirs qu'une voiture à traction intégrale ignore doivent être respectés ici. Choisissez vos batailles et vous gagnerez plus que vous ne perdrez.",
+      "pt": "Os impulsos de comparação contam a história real. Leve o Dodge Challenger SRT Demon pelo circuito de Lake District lado a lado com qualquer carro AWD na mesma banda PI. O carro AWD parecerá mais fácil – aponte, dispare, repita. Mas verifique o delta. O Dodge Challenger SRT Demon carrega de 5 a 8 km/h mais velocidade no meio da curva em cada varredora porque não está arrastando um eixo dianteiro acionado durante a curva. Essa vantagem aumenta ao longo de uma volta. Através dos rápidos no topo da descida da montanha, o carro flui de meio-fio a meio-fio com uma fluidez que o arrasto do eixo dianteiro do AWD interrompe. A desvantagem é a vulnerabilidade: chuva, sujeira e meios-fios que um carro AWD ignora exigem respeito aqui. Escolha suas batalhas e você ganhará mais do que perderá."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Stock, the Dodge Challenger SRT Demon leaves about 15% of its potential on the table. Unlocking that last bit requires a specific sequence of upgrades — the order matters more than the parts themselves. Prioritize: Race slicks, max weight reduction, race ARBs, aero (splitter + wing), ECU remap. Budget around 273,000 CR for this baseline.",
+      "zh": "库存方面，道奇挑战者 SRT Demon 还剩下大约 15% 的潜力。解锁最后一点需要特定的升级顺序——顺序比部件本身更重要。优先考虑：竞赛光头胎、最大减重、竞赛 ARB、空气动力学（分流器 + 机翼）、ECU 重新映射。此基线的预算约为 273,000 CR。",
+      "ja": "ストック、ダッジ チャレンジャー SRT デーモンは、その潜在能力の約 15% を残しています。最後の部分のロックを解除するには、特定の一連のアップグレードが必要です。パーツ自体よりも順序が重要です。優先順位: レース用スリックタイヤ、最大軽量化、レース用 ARB、エアロ (スプリッター + ウィング)、ECU のリマップ。このベースラインの予算は約 273,000 CR です。",
+      "ko": "재고, Dodge Challenger SRT Demon은 잠재력의 약 15%를 테이블 위에 남겨 둡니다. 마지막 비트를 잠금 해제하려면 특정 업그레이드 순서가 필요합니다. 순서는 부품 자체보다 중요합니다. 우선순위: 레이스 슬릭, 최대 중량 감소, 레이스 ARB, 에어로(스플리터 + 윙), ECU 재맵핑. 이 기준에 대한 예산은 약 273,000 CR입니다.",
+      "de": "Der Dodge Challenger SRT Demon lässt serienmäßig etwa 15 % seines Potenzials offen. Um dieses letzte Bit freizuschalten, ist eine bestimmte Reihenfolge von Upgrades erforderlich – die Reihenfolge ist wichtiger als die Teile selbst. Priorisieren: Rennslicks, maximale Gewichtsreduzierung, Renn-ARBs, Aero (Splitter + Wing), ECU-Neuzuordnung. Planen Sie für diese Basislinie etwa 273.000 CR ein.",
+      "es": "De serie, el Dodge Challenger SRT Demon deja alrededor del 15% de su potencial sobre la mesa. Desbloquear esa última parte requiere una secuencia específica de actualizaciones: el orden importa más que las piezas en sí. Priorizar: neumáticos lisos de carrera, reducción de peso máximo, ARB de carrera, aero (splitter + ala), reasignación de ECU. Presupuesta alrededor de 273.000 CR para esta línea de base.",
+      "fr": "De série, la Dodge Challenger SRT Demon laisse environ 15 % de son potentiel sur la table. Le déverrouillage de ce dernier élément nécessite une séquence spécifique de mises à niveau : l'ordre compte plus que les pièces elles-mêmes. Prioriser : slicks de course, réduction de poids maximale, ARB de course, aéro (séparateur + aile), remappage de l'ECU. Prévoyez environ 273 000 CR pour cette référence.",
+      "pt": "Estoque, o Dodge Challenger SRT Demon deixa cerca de 15% de seu potencial na mesa. Desbloquear a última parte requer uma sequência específica de atualizações – a ordem é mais importante do que as próprias peças. Priorizar: slicks de corrida, redução máxima de peso, ARBs de corrida, aero (divisor + asa), remapeamento de ECU. Orçamente cerca de 273.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Circuit build —</strong> Race tires, race suspension dropped to minimum ride height, anti-roll bars 2 clicks stiffer rear than front for rotation, full weight reduction, race differential. Add a splitter and wing for downforce — the PI cost is almost always justified by the cornering gain. With bolt-on engine work (intake, exhaust, cams, turbo if applicable), PI lands around 893. Budget roughly 180,000-280,000 CR total.",
+      "zh": "<strong>赛道构造 -</strong> 赛车轮胎、降至最低行驶高度的赛车悬架、后侧防滚杆比前侧更硬 2 格以进行旋转、完全减重、赛车差速器。添加分流器和翼子板以获得下压力——PI 成本几乎总是通过转弯增益来证明是合理的。使用螺栓固定式发动机工作（进气、排气、凸轮、涡轮，如果适用），PI 约为 893。预算总计约为 180,000-280,000 CR。",
+      "ja": "<strong>サーキット構築 —</strong> レース用タイヤ、レース用サスペンションを最低車高まで下げ、アンチロール バーは回転のためにフロントよりリアを 2 クリック硬く、完全な軽量化、レース用ディファレンシャル。ダウンフォースを得るためにスプリッターとウィングを追加します。PI コストはほとんどの場合、コーナリングゲインによって正当化されます。ボルトオンのエンジン作業 (該当する場合、吸気、排気、カム、ターボ) で、PI は約 893 に着陸します。予算は合計でおよそ 180,000 ～ 280,000 CR です。",
+      "ko": "<strong>서킷 빌드 —</strong> 레이스 타이어, 최소 승차 높이로 떨어진 레이스 서스펜션, 회전을 위해 앞쪽보다 뒤쪽이 2클릭 더 단단한 앤티롤 바, 전체 중량 감소, 레이스 차동장치. 다운포스를 위한 스플리터와 윙을 추가하세요. PI 비용은 거의 항상 코너링 이득으로 정당화됩니다. 볼트 온 엔진 작업(흡기, 배기, 캠, 터보(해당되는 경우))을 통해 PI는 약 893에 도달합니다. 총 예산은 대략 180,000-280,000 CR입니다.",
+      "de": "<strong>Schaltungsaufbau –</strong> Rennreifen, Rennfederung auf minimale Fahrhöhe abgesenkt, Stabilisatoren hinten 2 Klicks steifer als vorne für Rotation, vollständige Gewichtsreduzierung, Renndifferenzial. Fügen Sie einen Splitter und einen Flügel für den Abtrieb hinzu – die PI-Kosten werden fast immer durch den Kurvengewinn gerechtfertigt. Mit angeschraubten Motorkomponenten (Einlass, Auslass, Nockenwellen, Turbo, falls zutreffend) liegt der PI bei etwa 893. Das Budget beträgt insgesamt etwa 180.000 bis 280.000 CR.",
+      "es": "<strong>Construcción del circuito:</strong> neumáticos de carrera, suspensión de carrera rebajada a la altura mínima de manejo, barras estabilizadoras traseras 2 clics más rígidas que las delanteras para rotación, reducción total de peso, diferencial de carrera. Agregue un divisor y un ala para la carga aerodinámica: el costo de PI casi siempre se justifica por la ganancia en las curvas. Con el trabajo del motor atornillado (admisión, escape, levas, turbo si corresponde), PI aterriza alrededor de 893. Presupuesto aproximadamente 180,000-280,000 CR en total.",
+      "fr": "<strong>Construction de circuit —</strong> Pneus de course, suspension de course abaissée à la hauteur de caisse minimale, barres anti-roulis 2 clics plus rigides à l'arrière qu'à l'avant pour la rotation, réduction totale du poids, différentiel de course. Ajoutez un séparateur et une aile pour l'appui – le coût PI est presque toujours justifié par le gain en virage. Avec un moteur boulonné (admission, échappement, cames, turbo le cas échéant), le PI atterrit autour de 893. Budget d'environ 180 000 à 280 000 CR au total.",
+      "pt": "<strong>Construção do circuito —</strong> Pneus de corrida, suspensão de corrida rebaixada até a altura mínima de condução, barras estabilizadoras traseiras 2 cliques mais rígidas do que dianteiras para rotação, redução total de peso, diferencial de corrida. Adicione um divisor e asa para downforce – o custo do PI é quase sempre justificado pelo ganho nas curvas. Com o trabalho do motor aparafusado (admissão, escapamento, cames, turbo, se aplicável), o PI chega a cerca de 893. Orçamento de aproximadamente 180.000-280.000 CR no total."
+    },
+    {
+      "en": "Vintage racer: period-correct mods only — no engine swap, no modern aero, just suspension, tires, and light tuning. Creates a uniquely authentic driving experience that modern builds can't replicate.",
+      "zh": "老式赛车：仅限时代正确的改装 - 没有引擎更换，没有现代空气动力学，只有悬架、轮胎和灯光调整。创造现代建筑无法复制的独特、真实的驾驶体验。",
+      "ja": "ビンテージ レーサー: 当時のままの改造のみ。エンジン スワップや最新のエアロはなく、サスペンション、タイヤ、軽いチューニングのみです。現代のビルドでは再現できない、独自の本物の運転体験を生み出します。",
+      "ko": "빈티지 레이서: 기간에 맞는 모드만 사용 가능 - 엔진 교체 없음, 최신 에어로 없음, 서스펜션, 타이어 및 가벼운 튜닝만 가능합니다. 현대식 빌드에서는 재현할 수 없는 고유하고 실제적인 운전 경험을 만들어냅니다.",
+      "de": "Oldtimer-Renner: Nur zeitgemäße Mods – kein Motortausch, keine moderne Aerodynamik, nur Federung, Reifen und leichtes Tuning. Erzeugt ein einzigartig authentisches Fahrerlebnis, das moderne Konstruktionen nicht reproduzieren können.",
+      "es": "Corredor vintage: solo modificaciones de época correcta: sin cambio de motor, sin aerodinámica moderna, solo suspensión, neumáticos y ajustes ligeros. Crea una experiencia de conducción única y auténtica que las versiones modernas no pueden replicar.",
+      "fr": "Voiture de course vintage : mods d'époque uniquement – pas d'échange de moteur, pas d'aérodynamique moderne, juste une suspension, des pneus et un réglage de l'éclairage. Crée une expérience de conduite authentique et unique que les constructions modernes ne peuvent pas reproduire.",
+      "pt": "Piloto vintage: apenas mods com período correto – sem troca de motor, sem aerodinâmica moderna, apenas suspensão, pneus e ajustes de luz. Cria uma experiência de condução única e autêntica que as construções modernas não conseguem replicar."
+    },
+    {
+      "en": "Engine swap options are limited but the Racing I6T (inline-six turbo) is the dark horse. Similar weight to stock, smoother power delivery, and an exhaust note that suits the car's character better than the V8. A fully maxed Dodge Challenger SRT Demon — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "发动机更换选项有限，但 Racing I6T（直列六缸涡轮增压）是黑马。重量与原车相似，动力传输更平稳，排气声浪比 V8 更适合汽车的特性。一台完全满载的道奇挑战者 SRT Demon（每次升级，无预算限制）运行大约 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "エンジン交換のオプションは限られていますが、Racing I6T (直列6気筒ターボ) がダークホースです。純正と同様の重量、よりスムーズなパワー供給、そしてV8よりも車のキャラクターに合ったエキゾーストノート。フルマックスのダッジ チャレンジャー SRT デーモンは、すべてのアップグレード、予算制限なしで、スワップの選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR を実行します。",
+      "ko": "엔진 교체 옵션은 제한되어 있지만 Racing I6T(인라인 6 터보)는 다크호스입니다. 재고와 비슷한 무게, 더 부드러운 동력 전달, V8보다 자동차의 성격에 더 잘 어울리는 배기음. 최대치의 Dodge Challenger SRT Demon(모든 업그레이드, 예산 제한 없음)은 교환 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Die Optionen für den Motorwechsel sind begrenzt, aber der Racing I6T (Reihensechszylinder-Turbo) ist das dunkle Pferd. Ähnliches Gewicht wie das Original, gleichmäßigere Leistungsentfaltung und ein Auspuffsound, der besser zum Charakter des Fahrzeugs passt als der V8. Ein voll ausgelasteter Dodge Challenger SRT Demon – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Las opciones de cambio de motor son limitadas, pero el Racing I6T (turbo de seis cilindros en línea) es el caballo oscuro. Peso similar al original, entrega de potencia más suave y un sonido de escape que se adapta mejor al carácter del automóvil que el V8. Un Dodge Challenger SRT Demon al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280 000 y 450 000 CR dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Les options d'échange de moteur sont limitées, mais le Racing I6T (six turbo en ligne) est le cheval noir. Un poids similaire à celui d'origine, une puissance délivrée plus douce et une sonorité d'échappement qui convient mieux au caractère de la voiture que le V8. Une Dodge Challenger SRT Demon au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "As opções de troca de motor são limitadas, mas o Racing I6T (seis turbo em linha) é o azarão. Peso semelhante ao original, entrega de potência mais suave e uma nota de escapamento que se adapta melhor ao caráter do carro do que o V8. Um Dodge Challenger SRT Demon totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "Download a top-100 rivals ghost and follow it for five laps. You'll spot braking points, lines, and throttle applications you never considered.",
+      "zh": "下载前 100 名对手 Ghost 并跟随它跑五圈。您将发现从未考虑过的制动点、制动线和油门应用。",
+      "ja": "トップ 100 のライバル ゴーストをダウンロードし、それを 5 周追跡します。これまで考えもしなかったブレーキ ポイント、ライン、スロットル アプリケーションを見つけることができます。",
+      "ko": "상위 100위권의 라이벌 유령을 다운로드하고 5바퀴 동안 따라가세요. 전혀 고려하지 않은 제동 지점, 라인 및 스로틀 적용을 발견하게 될 것입니다.",
+      "de": "Laden Sie den Geist eines Top-100-Rivalen herunter und folgen Sie ihm fünf Runden lang. Sie werden Bremspunkte, Linien und Gaspedalbetätigungen entdecken, an die Sie nie gedacht hätten.",
+      "es": "Descarga un fantasma de los 100 mejores rivales y síguelo durante cinco vueltas. Detectarás puntos de frenado, líneas y aplicaciones de aceleración que nunca habías considerado.",
+      "fr": "Téléchargez un fantôme du top 100 des rivaux et suivez-le pendant cinq tours. Vous repérerez des points de freinage, des lignes et des applications d'accélérateur que vous n'aviez jamais envisagées.",
+      "pt": "Baixe um fantasma dos 100 maiores rivais e siga-o por cinco voltas. Você identificará pontos de frenagem, linhas e aplicações de aceleração que nunca considerou."
+    },
+    {
+      "en": "Controller: set steering linearity to 44. Deadzone inside 0, outside 100. Vibration at 70%. These three settings alone are worth 0.3s per lap.",
+      "zh": "控制器：将转向线性度设置为 44。死区在 0 以内，在 100 之外。振动为 70%。仅这三个设置就相当于每圈 0.3 秒。",
+      "ja": "コントローラー: ステアリングの直線性を 44 に設定します。デッドゾーンは内側が 0、外側が 100。振動は 70% です。これら 3 つの設定だけでも、1 周あたり 0.3 秒の価値があります。",
+      "ko": "컨트롤러: 조향 선형성을 44로 설정합니다. 데드존 내부는 0, 외부는 100입니다. 진동은 70%입니다. 이 세 가지 설정만으로도 랩당 0.3초의 가치가 있습니다.",
+      "de": "Controller: Lenklinearität auf 44 einstellen. Totzone innen 0, außen 100. Vibration bei 70 %. Allein diese drei Einstellungen sind 0,3 Sekunden pro Runde wert.",
+      "es": "Controlador: establezca la linealidad de la dirección en 44. Zona muerta dentro de 0, fuera de 100. Vibración al 70%. Estas tres configuraciones por sí solas valen 0,3 segundos por vuelta.",
+      "fr": "Contrôleur : régler la linéarité de la direction à 44. Zone morte à l'intérieur de 0, à l'extérieur de 100. Vibration à 70 %. Ces trois réglages valent à eux seuls 0,3 seconde par tour.",
+      "pt": "Controlador: defina a linearidade da direção para 44. Zona morta dentro de 0, fora de 100. Vibração em 70%. Somente essas três configurações valem 0,3s por volta."
+    },
+    {
+      "en": "Stay on asphalt. FH6 has plenty of dirt connectors between roads, but this car's off-road rating means you'll lose more time in the dirt than you'd save with the shortcut.",
+      "zh": "留在沥青上。 FH6 在道路之间有大量泥土连接器，但这款车的越野等级意味着您在泥土中浪费的时间比通过捷径节省的时间还要多。",
+      "ja": "アスファルトの上にいてください。 FH6 には道路間にダートコネクターがたくさんありますが、この車のオフロード性能は、ショートカットで節約できるよりもダートでの時間を失うことを意味します。",
+      "ko": "아스팔트 위에 서세요. FH6에는 도로 사이에 더트 커넥터가 많이 있지만 이 차량의 오프로드 등급은 지름길로 절약하는 것보다 더트에서 더 많은 시간을 낭비하게 된다는 것을 의미합니다.",
+      "de": "Bleiben Sie auf Asphalt. Der FH6 verfügt über viele unbefestigte Verbindungen zwischen den Straßen, aber die Geländetauglichkeit dieses Autos bedeutet, dass Sie im Dreck mehr Zeit verlieren, als Sie mit der Abkürzung sparen würden.",
+      "es": "Manténgase sobre el asfalto. El FH6 tiene muchos conectores de tierra entre las carreteras, pero la calificación todoterreno de este auto significa que perderás más tiempo en la tierra del que ahorrarías con el atajo.",
+      "fr": "Restez sur l'asphalte. Le FH6 dispose de nombreux connecteurs de terre entre les routes, mais la cote tout-terrain de cette voiture signifie que vous perdrez plus de temps dans la terre que vous n'en gagneriez avec le raccourci.",
+      "pt": "Fique no asfalto. O FH6 tem muitos conectores de terra entre as estradas, mas a classificação off-road deste carro significa que você perderá mais tempo na terra do que economizaria com o atalho."
+    },
+    {
+      "en": "The car rewards smooth hands. Jerky steering inputs upset the rear; think 'guide' rather than 'turn' and you'll go faster with less drama.",
+      "zh": "汽车奖励光滑的双手。转向输入不稳定会扰乱后部；考虑“引导”而不是“转弯”，你会走得更快，而且不会那么戏剧化。",
+      "ja": "車は滑らかな手に報います。ぎくしゃくしたステアリング入力がリアを混乱させます。 「方向転換」ではなく「ガイド」と考えれば、ドラマを少なくしてより速く進むことができます。",
+      "ko": "차는 부드러운 손에 보답합니다. 변덕스러운 스티어링 입력이 후면을 뒤흔들었습니다. '회전'보다는 '안내'를 생각하면 적은 드라마로도 더 빠르게 갈 수 있습니다.",
+      "de": "Das Auto belohnt geschmeidige Hände. Ruckartige Lenkeingaben bringen das Heck durcheinander; Denken Sie eher an „Führen“ als an „Umdrehen“, und Sie werden schneller und mit weniger Drama vorankommen.",
+      "es": "El coche premia las manos suaves. Los movimientos bruscos de la dirección alteraban la parte trasera; piense en \"guiar\" en lugar de \"girar\" e irá más rápido con menos dramatismo.",
+      "fr": "La voiture récompense les mains douces. Des commandes de direction saccadées ont bouleversé l'arrière ; pensez à « guider » plutôt qu'à « tourner » et vous irez plus vite avec moins de drames.",
+      "pt": "O carro recompensa mãos suaves. Entradas de direção bruscas perturbaram a traseira; pense em 'guiar' em vez de 'virar' e você irá mais rápido com menos drama."
+    },
+    {
+      "en": "For Speed Zones, approach from 200m further back than you think. Exit speed matters far more than entry speed on a timed zone.",
+      "zh": "对于速度区，请从比您想象的更远 200m 的地方接近。在时区中，退出速度比进入速度更重要。",
+      "ja": "スピードゾーンの場合は、思っているよりも200m奥からアプローチしてください。タイムゾーンでは、入場速度よりも退場速度の方がはるかに重要です。",
+      "ko": "스피드존의 경우 생각보다 200m 더 뒤쪽에서 접근하세요. 종료 속도는 특정 시간대의 진입 속도보다 훨씬 더 중요합니다.",
+      "de": "Bei Geschwindigkeitszonen sollten Sie sich 200 m weiter hinten nähern, als Sie denken. Die Ausgangsgeschwindigkeit ist in einer zeitgesteuerten Zone weitaus wichtiger als die Eintrittsgeschwindigkeit.",
+      "es": "Para las zonas de velocidad, acérquese desde 200 m más atrás de lo que cree. La velocidad de salida importa mucho más que la velocidad de entrada en una zona horaria.",
+      "fr": "Pour les zones de vitesse, approchez-vous 200 m plus loin que vous ne le pensez. La vitesse de sortie compte bien plus que la vitesse d’entrée sur une zone horaire.",
+      "pt": "Para zonas de velocidade, aproxime-se 200m mais atrás do que você imagina. A velocidade de saída é muito mais importante do que a velocidade de entrada em um fuso horário."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Koenigsegg Jesko",
+      "slug": "koenigsegg-jesko",
+      "meta": "S1 · RWD · 500 hp"
+    },
+    {
+      "name": "Mclaren Senna",
+      "slug": "mclaren-senna",
+      "meta": "S1 · RWD · 500 hp"
+    },
+    {
+      "name": "Acura NSX",
+      "slug": "acura-nsx",
+      "meta": "S1 · AWD · 573 hp"
+    },
+    {
+      "name": "Ford Mustang Dark Horse",
+      "slug": "ford-mustang-dark-horse",
+      "meta": "S1 · RWD · 500 hp"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-page="speedzones">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://fh6wiki.com/speed-zones">
+  <meta name="description" content="Complete FH6 PR Stunts checklist: 27 speed zones, traps, danger signs, and drift zones with targets and regions. Track your progress with the built-in checklist.">
+  <title>FH6 Speed Zones &amp; PR Stunts — 27 Locations with Checklist</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" as="style" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","name":"FH6 Speed Zones &amp; PR Stunts — 27 Locations","url":"https://fh6wiki.com/speed-zones","description":"Complete FH6 PR Stunt checklist with 27 locations: speed zones, traps, danger signs, and drift zones. Track progress with built-in checkbox tracker."}
+  </script>
+  <meta property="og:title" content="FH6 Speed Zones &amp; PR Stunts — 27 Locations with Checklist">
+  <meta property="og:description" content="Complete FH6 PR Stunts checklist: 27 locations with targets and regions. Built-in checkbox tracker saves your progress.">
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/speed-zones">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Speed Zones &amp; PR Stunts — 27 Locations with Checklist">
+  <meta name="twitter:description" content="Every Speed Zone, Speed Trap, Danger Sign, and Drift Zone in FH6. Interactive checklist.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <style>
+    .stunts-hero { text-align:center; padding: 20px 0 0; }
+    .filter-bar { display:flex; gap:8px; flex-wrap:wrap; margin:20px 0 12px; }
+    .filter-btn { padding:8px 16px; border-radius:20px; border:1px solid #2a2a3a; background:#1a1a2a; color:#888; cursor:pointer; font-size:13px; font-weight:500; transition:all .15s; }
+    .filter-btn:hover,.filter-btn.active { color:#fff; }
+    .filter-btn.active { border-color:#ff6b35; background:#2a1a10; }
+    .filter-btn.zone.active { border-color:#2ecc71; background:#0a1a0f; }
+    .filter-btn.trap.active { border-color:#f39c12; background:#2a1a08; }
+    .filter-btn.danger.active { border-color:#e74c3c; background:#2a1010; }
+    .filter-btn.drift.active { border-color:#9b59b6; background:#1a0a1f; }
+    .search-box { flex:1; min-width:200px; padding:8px 14px; border-radius:20px; border:1px solid #2a2a3a; background:#1a1a2a; color:#e0e0e0; font-size:14px; outline:none; }
+    .search-box:focus { border-color:#ff6b35; }
+    .progress-section { display:flex; gap:20px; flex-wrap:wrap; margin:8px 0 16px; }
+    .progress-card { flex:1; min-width:180px; background:#1a1a2a; border-radius:10px; padding:14px 18px; border:1px solid #2a2a3a; }
+    .progress-card h3 { font-size:13px; color:#888; margin:0 0 8px; text-transform:uppercase; letter-spacing:.5px; }
+    .progress-bar { height:6px; background:#2a2a3a; border-radius:3px; overflow:hidden; margin-bottom:4px; }
+    .progress-fill { height:100%; border-radius:3px; transition:width .3s; }
+    .progress-fill.zone { background:#2ecc71; } .progress-fill.trap { background:#f39c12; }
+    .progress-fill.danger { background:#e74c3c; } .progress-fill.drift { background:#9b59b6; }
+    .progress-num { font-size:12px; color:#666; }
+    .stunts-table { width:100%; border-collapse:collapse; margin:16px 0; }
+    .stunts-table th { text-align:left; padding:10px 14px; background:#1a1a2a; border-bottom:2px solid #2a2a3a; color:#888; font-size:12px; text-transform:uppercase; letter-spacing:.5px; position:sticky; top:60px; z-index:1; }
+    .stunts-table td { padding:10px 14px; border-bottom:1px solid #1a1a2a; color:#ccc; font-size:14px; }
+    .stunts-table tr:hover td { background:rgba(255,107,53,0.04); }
+    .stunts-table tr.done td { opacity:0.4; text-decoration:line-through; }
+    .check-cell { width:40px; text-align:center; }
+    .check-cell input { width:18px; height:18px; cursor:pointer; accent-color:#2ecc71; }
+    .type-tag { display:inline-block; padding:2px 10px; border-radius:10px; font-size:11px; font-weight:600; }
+    .type-tag.zone { background:rgba(46,204,113,0.15); color:#2ecc71; }
+    .type-tag.trap { background:rgba(243,156,18,0.15); color:#f39c12; }
+    .type-tag.danger { background:rgba(231,76,60,0.15); color:#e74c3c; }
+    .type-tag.drift { background:rgba(155,89,182,0.15); color:#9b59b6; }
+    .target-cell { font-weight:600; color:#fff; }
+    .region-cell { color:#888; font-size:13px; }
+    .stats-bar { display:flex; gap:24px; align-items:center; margin:8px 0 20px; color:#888; font-size:14px; }
+    .stats-bar strong { color:#fff; }
+    .reset-btn { padding:6px 14px; border-radius:6px; border:1px solid #444; background:transparent; color:#888; cursor:pointer; font-size:12px; margin-left:auto; }
+    .reset-btn:hover { border-color:#e74c3c; color:#e74c3c; }
+    @media (max-width:640px) {
+      .filter-bar { flex-direction:column; }
+      .progress-section { flex-direction:column; }
+    }
+  </style>
+  <script defer src="js/analytics.js"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home">Home</a>
+    <a href="cars" data-nav="cars">Car List</a>
+    <a href="map" data-nav="map">Map</a>
+    <a href="beginner-guide" data-nav="beginner">Beginner Guide</a>
+    <a href="guides" data-nav="guides">Guides</a>
+    <a href="compare-cars" data-nav="compare">Compare Cars</a>
+    <a href="download" data-nav="download">Download</a>
+    <a href="requirements" data-nav="requirements">Requirements</a>
+    <a href="tools" data-nav="tools">Tools</a>
+    <a href="speed-zones" data-nav="speedzones" style="color:#ff6b35">Speed Zones</a>
+    <a href="faq" data-nav="faq">FAQ</a>
+    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+  </div>
+</nav>
+<section class="hero stunts-hero">
+  <div class="hero-badge">PR Stunt Checklist</div>
+  <h1>FH6 Speed Zones & PR Stunts</h1>
+  <p>Complete list of all Speed Zones, Speed Traps, Danger Signs, and Drift Zones with 3-star targets. Track your completion progress.</p>
+</section>
+<div class="content" id="content">
+  <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <span>Speed Zones & PR Stunts</span></div>
+  <div class="stats-bar">
+    <span>Total: <strong>27</strong> PR Stunts</span>
+    <span>Completed: <strong id="totalDone">0</strong></span>
+    <button class="reset-btn" onclick="resetAll()">Reset Progress</button>
+  </div>
+  <div class="progress-section" id="progressSection"></div>
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all" onclick="setFilter('all',this)">All (27)</button>
+    <button class="filter-btn zone" data-filter="zone" onclick="setFilter('zone',this)">Speed Zones (6)</button>
+    <button class="filter-btn trap" data-filter="trap" onclick="setFilter('trap',this)">Speed Traps (8)</button>
+    <button class="filter-btn danger" data-filter="danger" onclick="setFilter('danger',this)">Danger Signs (8)</button>
+    <button class="filter-btn drift" data-filter="drift" onclick="setFilter('drift',this)">Drift Zones (5)</button>
+    <input class="search-box" type="text" id="searchInput" placeholder="Search by name or region..." oninput="renderTable()">
+  </div>
+  <table class="stunts-table">
+    <thead><tr><th class="check-cell">✓</th><th>#</th><th>Type</th><th>Name</th><th>Region</th><th>Target (3★)</th><th>Guide</th></tr></thead>
+    <tbody id="stuntsBody"></tbody>
+  </table>
+</div>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><h3>FH6<span style="color:#ff6b35">Wiki</span></h3><p>Your complete Forza Horizon 6 guide, database, and tools hub.</p></div>
+    <div class="footer-col"><h4>Database</h4><a href="cars">Car List</a><a href="map">Map & Locations</a><a href="speed-zones">Speed Zones</a><a href="compare-cars">Compare Cars</a></div>
+    <div class="footer-col"><h4>Tools</h4><a href="tools">All Tools</a><a href="tuning-calculator">Tuning Calculator</a><a href="compare-cars">Compare Cars</a></div>
+    <div class="footer-col"><h4>Explore</h4><a href="faq">FAQ</a><a href="privacy-policy">Privacy</a><a href="contact">Contact</a></div>
+  </div>
+  <div class="footer-bottom"><p>FH6Wiki is a fan-made resource. Not affiliated with Playground Games or Microsoft.</p></div>
+</footer>
+<script defer src="js/i18n.js"></script>
+<script defer src="js/ui.js?v=2"></script>
+<script>
+const STUNTS = [
+  {n:1,type:"zone",name:"Coastal Sweep",region:"Coastal Highway",target:"150 mph",guide:"locations/speed-zone-coastal-sweep"},
+  {n:2,type:"zone",name:"Mountain Descent",region:"Mountain Pass",target:"130 mph",guide:"locations/speed-zone-mountain-descent"},
+  {n:3,type:"zone",name:"City Circuit",region:"Urban District",target:"120 mph",guide:"locations/speed-zone-city-circuit"},
+  {n:4,type:"zone",name:"Dune Twist",region:"Desert Basin",target:"140 mph",guide:"locations/speed-zone-dune-twist"},
+  {n:5,type:"zone",name:"Forest Trail",region:"Forest & Lakes",target:"125 mph",guide:"locations/speed-zone-forest-trail"},
+  {n:6,type:"zone",name:"Lakeside Sprint",region:"Forest & Lakes",target:"135 mph",guide:"locations/speed-zone-lakeside-sprint"},
+  {n:1,type:"trap",name:"Coastal Highway Trap",region:"Coastal Highway",target:"220 mph",guide:"locations/speed-trap-coastal-highway"},
+  {n:2,type:"trap",name:"Mountain Pass Trap",region:"Mountain Pass",target:"180 mph",guide:"locations/speed-trap-mountain-pass"},
+  {n:3,type:"trap",name:"Downtown Speed Trap",region:"Urban District",target:"160 mph",guide:"locations/speed-trap-downtown"},
+  {n:4,type:"trap",name:"Desert Straight",region:"Desert Basin",target:"250 mph",guide:"locations/speed-trap-desert-straight"},
+  {n:5,type:"trap",name:"Forest Run Trap",region:"Forest & Lakes",target:"200 mph",guide:"locations/speed-trap-forest-run"},
+  {n:6,type:"trap",name:"Festival Gate",region:"Festival Hub",target:"140 mph",guide:"locations/speed-trap-festival-gate"},
+  {n:7,type:"trap",name:"Beachfront Radar",region:"Coastal Highway",target:"210 mph",guide:"locations/speed-trap-beachfront-radar"},
+  {n:8,type:"trap",name:"Bridge Approach",region:"Urban District",target:"190 mph",guide:"locations/speed-trap-bridge-approach"},
+  {n:1,type:"danger",name:"Coastal Cliff Jump",region:"Coastal Highway",target:"350m",guide:"locations/danger-sign-coastal-cliff"},
+  {n:2,type:"danger",name:"Volcano Launch",region:"Mountain Pass",target:"500m",guide:"locations/danger-sign-volcano-launch"},
+  {n:3,type:"danger",name:"Rooftop Leap",region:"Urban District",target:"280m",guide:"locations/danger-sign-rooftop-leap"},
+  {n:4,type:"danger",name:"Dune Blaster",region:"Desert Basin",target:"400m",guide:"locations/danger-sign-dune-blaster"},
+  {n:5,type:"danger",name:"Forest Canopy Jump",region:"Forest & Lakes",target:"320m",guide:"locations/danger-sign-forest-canopy"},
+  {n:6,type:"danger",name:"Canyon Gap",region:"Desert Basin",target:"450m",guide:"locations/danger-sign-canyon-gap"},
+  {n:7,type:"danger",name:"City Rooftop Drop",region:"Urban District",target:"250m",guide:"locations/danger-sign-city-rooftop-drop"},
+  {n:8,type:"danger",name:"Alpine Leap",region:"Mountain Pass",target:"380m",guide:"locations/danger-sign-alpine-leap"},
+  {n:1,type:"drift",name:"Mountain Hairpin",region:"Mountain Pass",target:"120,000",guide:"locations/drift-zone-mountain-hairpin"},
+  {n:2,type:"drift",name:"Coastal Drift",region:"Coastal Highway",target:"95,000",guide:"locations/drift-zone-coastal-drift"},
+  {n:3,type:"drift",name:"Industrial Drift Zone",region:"Urban District",target:"100,000",guide:"locations/drift-zone-industrial-drift"},
+  {n:4,type:"drift",name:"Desert Slide",region:"Desert Basin",target:"110,000",guide:"locations/drift-zone-desert-slide"},
+  {n:5,type:"drift",name:"Forest Drift Trail",region:"Forest & Lakes",target:"90,000",guide:"locations/drift-zone-forest-trail"}
+];
+const TYPE_LABELS = {zone:"Speed Zone",trap:"Speed Trap",danger:"Danger Sign",drift:"Drift Zone"};
+const STORAGE_KEY = "fh6_stunts_done";
+let currentFilter = "all";
+let done = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+function save() { localStorage.setItem(STORAGE_KEY, JSON.stringify(done)); updateStats(); }
+function toggle(id, cb) { if (cb.checked) done[id] = true; else delete done[id]; save(); renderTable(); }
+function setFilter(f, btn) { currentFilter = f; document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active")); btn.classList.add("active"); renderTable(); }
+function updateStats() {
+  const d = STUNTS.filter(s => done[s.type+"-"+s.n]).length;
+  document.getElementById("totalDone").textContent = d + "/" + STUNTS.length;
+  renderProgress();
+}
+function renderProgress() {
+  const types = [{key:"zone",label:"Speed Zones"},{key:"trap",label:"Speed Traps"},{key:"danger",label:"Danger Signs"},{key:"drift",label:"Drift Zones"}];
+  let html = "";
+  for (const t of types) {
+    const total = STUNTS.filter(s => s.type === t.key).length;
+    const d = STUNTS.filter(s => s.type === t.key && done[s.type+"-"+s.n]).length;
+    const pct = total > 0 ? Math.round(d/total*100) : 0;
+    html += '<div class="progress-card"><h3>'+t.label+'</h3><div class="progress-bar"><div class="progress-fill '+t.key+'" style="width:'+pct+'%"></div></div><div class="progress-num">'+d+'/'+total+' complete</div></div>';
+  }
+  document.getElementById("progressSection").innerHTML = html;
+}
+function renderTable() {
+  const q = document.getElementById("searchInput").value.toLowerCase();
+  let rows = STUNTS;
+  if (currentFilter !== "all") rows = rows.filter(s => s.type === currentFilter);
+  if (q) rows = rows.filter(s => s.name.toLowerCase().includes(q) || s.region.toLowerCase().includes(q));
+  let html = "";
+  for (const s of rows) {
+    const id = s.type+"-"+s.n;
+    const isDone = !!done[id];
+    html += '<tr class="'+(isDone?"done":"")+'"><td class="check-cell"><input type="checkbox" '+(isDone?"checked":"")+' onchange="toggle(\''+id+'\',this)"></td><td>'+s.n+'</td><td><span class="type-tag '+s.type+'">'+TYPE_LABELS[s.type]+'</span></td><td style="font-weight:600">'+s.name+'</td><td class="region-cell">'+s.region+'</td><td class="target-cell">'+s.target+'</td><td><a href="'+s.guide+'">Guide →</a></td></tr>';
+  }
+  if (!rows.length) html = '<tr><td colspan="7" style="text-align:center;padding:40px;color:#666">No stunts match your search.</td></tr>';
+  document.getElementById("stuntsBody").innerHTML = html;
+}
+function resetAll() { if (!confirm("Clear all PR Stunt progress?")) return; done = {}; save(); renderTable(); }
+document.addEventListener("DOMContentLoaded", () => { renderTable(); updateStats(); });
+</script>
+</body>
+</html>

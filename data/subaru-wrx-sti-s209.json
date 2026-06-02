@@ -1,0 +1,792 @@
+{
+  "slug": "subaru-wrx-sti-s209",
+  "name": {
+    "en": "Subaru WRX STI S209",
+    "zh": "斯巴鲁 WRX STI S209",
+    "ja": "スバル WRX STI S209",
+    "ko": "스바루 WRX STI S209",
+    "de": "Subaru WRX STI S209",
+    "es": "Subaru WRX STI S209",
+    "fr": "Subaru WRX STI S209",
+    "pt": "Subaru WRX STI S209"
+  },
+  "description": {
+    "en": "The ultimate factory STI — 341 hp, widened bodywork, and the first S-line STI ever sold in America. A homologation special for the street.",
+    "zh": "终极工厂 STI — 341 马力、加宽车身，也是第一款在美国销售的 S 系列 STI。专为街道设计的认证。",
+    "ja": "究極のファクトリー STI — 341 馬力、ワイドなボディワーク、そしてアメリカで販売された最初の S ライン STI。ストリート向けの特別なホモロゲーション。",
+    "ko": "궁극의 공장 STI — 341마력, 넓어진 차체, 미국에서 판매된 최초의 S-라인 STI입니다. 거리에 대한 승인 스페셜입니다.",
+    "de": "Der ultimative Werks-STI – 341 PS, verbreiterte Karosserie und der erste S-Line-STI, der jemals in Amerika verkauft wurde. Ein Homologations-Special für die Straße.",
+    "es": "El STI de fábrica definitivo: 341 hp, carrocería ensanchada y el primer STI S-line jamás vendido en Estados Unidos. Una homologación especial para la calle.",
+    "fr": "La STI d'usine ultime — 341 ch, une carrosserie élargie et la première STI S-line jamais vendue en Amérique. Une homologation spéciale pour la rue.",
+    "pt": "O STI de fábrica definitivo – 341 cv, carroceria alargada e o primeiro STI da linha S já vendido na América. Uma homologação especial para a rua."
+  },
+  "class": "A",
+  "drivetrain": "AWD",
+  "power": "341 hp",
+  "year": "2023",
+  "weight": "1,575 kg",
+  "engine": {
+    "en": "2.5L Turbo Flat-4",
+    "zh": "2.5L 涡轮增压四缸发动机",
+    "ja": "2.5Lターボフラット4",
+    "ko": "2.5L 터보 플랫-4",
+    "de": "2,5L Turbo Flat-4",
+    "es": "2.5L Turbo Plano-4",
+    "fr": "Turbo plat-4 de 2,5 L",
+    "pt": "2.5L Turbo Flat-4"
+  },
+  "image": "subaru-wrx-sti-s209.jpg",
+  "brand": "Subaru",
+  "speed": "7.0",
+  "handling": "8.0",
+  "acceleration": "7.5",
+  "launch": "8.5",
+  "braking": "7.5",
+  "offroad": "6.5",
+  "pi": "740",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "7.0",
+      "notes": {
+        "en": "Good for A class, runs out of steam above 260 km/h",
+        "zh": "适合 A 级车，时速超过 260 公里就会失去动力",
+        "ja": "A クラスに適していますが、時速 260 km を超えると力尽きます。",
+        "ko": "A클래스에 적합, 260km/h 이상에서는 증기가 부족함",
+        "de": "Gut für die A-Klasse, geht bei über 260 km/h die Puste aus",
+        "es": "Bueno para la clase A, pierde fuerza a partir de 260 km/h",
+        "fr": "Bon pour la classe A, s'essouffle au-dessus de 260 km/h",
+        "pt": "Bom para classe A, perde força acima de 260 km/h"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "8.0",
+      "notes": {
+        "en": "AWD + DCCD + wide track = incredible grip",
+        "zh": "AWD + DCCD + 宽轮距 = 令人难以置信的抓地力",
+        "ja": "AWD + DCCD + ワイドトレッド = 驚異的なグリップ",
+        "ko": "AWD + DCCD + 넓은 트랙 = 놀라운 그립",
+        "de": "AWD + DCCD + breite Spur = unglaublicher Grip",
+        "es": "AWD + DCCD + vía ancha = agarre increíble",
+        "fr": "AWD + DCCD + voie large = adhérence incroyable",
+        "pt": "AWD + DCCD + pista larga = aderência incrível"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "7.5",
+      "notes": {
+        "en": "EJ25 turbo punch is strong in the mid-range",
+        "zh": "EJ25涡轮冲床中档强劲",
+        "ja": "EJ25ターボパンチは中速域に強い",
+        "ko": "EJ25 터보 펀치는 중거리에 강하다",
+        "de": "Der Turbo-Punch des EJ25 ist im mittleren Bereich stark",
+        "es": "La potencia turbo del EJ25 es fuerte en la gama media",
+        "fr": "Le punch du turbo EJ25 est fort dans le milieu de gamme",
+        "pt": "O turbo punch EJ25 é forte na faixa intermediária"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "8.5",
+      "notes": {
+        "en": "AWD + turbo = consistent, strong launches",
+        "zh": "AWD + 涡轮增压 = 一致、强劲的发布",
+        "ja": "AWD + ターボ = 安定した強力な発進",
+        "ko": "AWD + 터보 = 일관되고 강력한 출시",
+        "de": "AWD + Turbo = gleichmäßige, starke Starts",
+        "es": "AWD + turbo = lanzamientos consistentes y fuertes",
+        "fr": "AWD + turbo = lancements cohérents et forts",
+        "pt": "AWD + turbo = lançamentos consistentes e fortes"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "7.5",
+      "notes": {
+        "en": "Brembo 6-piston, good modulation",
+        "zh": "Brembo 6活塞，调制良好",
+        "ja": "Brembo 6 ピストン、良好なモジュレーション",
+        "ko": "브렘보 6피스톤, 좋은 모듈레이션",
+        "de": "Brembo 6-Kolben, gute Modulation",
+        "es": "Brembo de 6 pistones, buena modulación.",
+        "fr": "Brembo 6 pistons, bonne modulation",
+        "pt": "Brembo 6 pistões, boa modulação"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "6.5",
+      "notes": {
+        "en": "Rally DNA — surprisingly capable on dirt with tire swap",
+        "zh": "拉力赛 DNA — 通过更换轮胎，在污垢上表现出惊人的能力",
+        "ja": "ラリー DNA — タイヤ交換によりダートでも驚くほどの能力を発揮",
+        "ko": "Rally DNA — 타이어 교체로 흙 위에서 놀라울 정도로 뛰어난 능력",
+        "de": "Rallye-DNA – überraschend leistungsfähig im Dreck mit Reifenwechsel",
+        "es": "Rally DNA: sorprendentemente capaz en tierra con cambio de neumáticos",
+        "fr": "ADN de rallye – étonnamment performant sur terre avec échange de pneus",
+        "pt": "Rally DNA – surpreendentemente capaz em terra com troca de pneus"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "740",
+      "notes": {
+        "en": "Mid A class, room for S1 upgrades",
+        "zh": "中A级，S1升级空间",
+        "ja": "ミッド A クラス、S1 アップグレードの余地あり",
+        "ko": "Mid A 클래스, S1 업그레이드 여지",
+        "de": "Mittlere A-Klasse, Platz für S1-Upgrades",
+        "es": "Clase media A, espacio para mejoras S1",
+        "fr": "Classe Mid A, place pour les surclassements S1",
+        "pt": "Classe Mid A, espaço para upgrades S1"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Last and most powerful STI ever — collectible JDM icon",
+      "zh": "最后也是最强大的 STI — 可收藏的 JDM 图标",
+      "ja": "史上最後にして最も強力な STI — 収集可能な JDM アイコン",
+      "ko": "마지막이자 가장 강력한 STI — 소장용 JDM 아이콘",
+      "de": "Letzter und leistungsstärkster STI aller Zeiten – sammelbare JDM-Ikone",
+      "es": "La última y más poderosa ITS jamás creada: ícono JDM coleccionable",
+      "fr": "Dernière et la plus puissante STI jamais créée : icône JDM à collectionner",
+      "pt": "Última e mais poderosa STI de todos os tempos – ícone JDM colecionável"
+    },
+    {
+      "en": "Driver Controlled Center Differential (DCCD) for adjustable torque split",
+      "zh": "驾驶员控制中心差速器 (DCCD) 可调节扭矩分配",
+      "ja": "トルク分割を調整できるドライバー制御センターディファレンシャル (DCCD)",
+      "ko": "조정 가능한 토크 분할을 위한 운전자 제어 중앙 차동장치(DCCD)",
+      "de": "Driver Controlled Center Differential (DCCD) für einstellbare Drehmomentverteilung",
+      "es": "Diferencial central controlado por el conductor (DCCD) para división de par ajustable",
+      "fr": "Différentiel central contrôlé par le conducteur (DCCD) pour une répartition du couple réglable",
+      "pt": "Diferencial central controlado pelo motorista (DCCD) para divisão de torque ajustável"
+    },
+    {
+      "en": "Wide fenders and aggressive aero from the factory",
+      "zh": "出厂时的宽挡泥板和激进的空气动力",
+      "ja": "工場出荷時のワイドフェンダーとアグレッシブなエアロ",
+      "ko": "공장에서 나온 넓은 펜더와 공격적인 에어로",
+      "de": "Breite Kotflügel und aggressive Aerodynamik ab Werk",
+      "es": "Guardabarros anchos y aerodinámica agresiva de fábrica.",
+      "fr": "Ailes larges et aérodynamique agressif de l'usine",
+      "pt": "Pára-lamas largos e aerodinâmica agressiva de fábrica"
+    },
+    {
+      "en": "Massive brake setup — Brembo 6-piston fronts with cross-drilled rotors",
+      "zh": "大型制动装置 — Brembo 6 活塞前端，带交叉钻孔转子",
+      "ja": "強力なブレーキセットアップ - クロスドリルローターを備えた Brembo 6 ピストンフロント",
+      "ko": "대규모 브레이크 설정 — 크로스 드릴 로터가 있는 Brembo 6피스톤 전면",
+      "de": "Massives Bremsen-Setup – Brembo 6-Kolben-Vorderräder mit quergebohrten Bremsscheiben",
+      "es": "Configuración de frenos masiva: frentes Brembo de 6 pistones con rotores perforados en cruz",
+      "fr": "Configuration de freinage massive - Avant Brembo à 6 pistons avec rotors percés en croix",
+      "pt": "Configuração de freio enorme – frentes Brembo de 6 pistões com rotores perfurados"
+    },
+    {
+      "en": "Excellent dirt racing potential with a simple tire swap",
+      "zh": "通过简单的轮胎更换即可实现卓越的泥土赛车潜力",
+      "ja": "簡単なタイヤ交換で優れたダートレースの可能性を実現",
+      "ko": "간단한 타이어 교체로 탁월한 더트 레이싱 잠재력",
+      "de": "Hervorragendes Dirt-Racing-Potenzial mit einem einfachen Reifenwechsel",
+      "es": "Excelente potencial para carreras de tierra con un simple cambio de neumáticos.",
+      "fr": "Excellent potentiel de course sur terre avec un simple échange de pneus",
+      "pt": "Excelente potencial para corridas de terra com uma simples troca de pneus"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Ancient EJ25 engine platform dates back to the 1990s",
+      "zh": "古老的 EJ25 发动机平台可以追溯到 20 世纪 90 年代",
+      "ja": "古代の EJ25 エンジン プラットフォームの歴史は 1990 年代にまで遡ります",
+      "ko": "고대 EJ25 엔진 플랫폼의 역사는 1990년대로 거슬러 올라갑니다",
+      "de": "Die alte EJ25-Motorplattform stammt aus den 1990er Jahren",
+      "es": "La antigua plataforma del motor EJ25 se remonta a la década de 1990.",
+      "fr": "L'ancienne plate-forme du moteur EJ25 remonte aux années 1990",
+      "pt": "A antiga plataforma do motor EJ25 remonta à década de 1990"
+    },
+    {
+      "en": "1,575 kg — heavy for an A class sports sedan",
+      "zh": "1,575 公斤 — 对于 A 级运动轿车来说很重",
+      "ja": "1,575kg - Aクラススポーツセダンとしては重い",
+      "ko": "1,575kg — A클래스 스포츠 세단치고는 무겁다",
+      "de": "1.575 kg – schwer für eine Sportlimousine der A-Klasse",
+      "es": "1.575 kg: pesado para un sedán deportivo de clase A",
+      "fr": "1 575 kg — lourd pour une berline sport de classe A",
+      "pt": "1.575 kg – pesado para um sedã esportivo classe A"
+    },
+    {
+      "en": "Turbo lag is noticeable below 3,500 rpm",
+      "zh": "低于 3,500 rpm 时涡轮迟滞明显",
+      "ja": "ターボラグは3,500rpm以下で顕著になります",
+      "ko": "3,500rpm 이하에서는 터보랙이 눈에 띈다.",
+      "de": "Unterhalb von 3.500 U/min macht sich ein Turboloch bemerkbar",
+      "es": "El retraso del turbo se nota por debajo de 3.500 rpm",
+      "fr": "Le décalage du turbo est perceptible en dessous de 3 500 tr/min",
+      "pt": "O turbo lag é perceptível abaixo de 3.500 rpm"
+    },
+    {
+      "en": "Understeers at the limit with stock suspension tuning",
+      "zh": "原厂悬架调整导致转向不足达到极限",
+      "ja": "純正サスペンションチューニングで限界アンダーステア",
+      "ko": "스톡 서스펜션 튜닝으로 한계에 도달한 언더스티어",
+      "de": "Untersteuern im Grenzbereich mit serienmäßiger Fahrwerksabstimmung",
+      "es": "Subviraje al límite con ajuste de suspensión original",
+      "fr": "Sous-virage à la limite avec le réglage de la suspension d'origine",
+      "pt": "Subviragem no limite com ajuste de suspensão padrão"
+    },
+    {
+      "en": "Fuel economy is terrible — short pit intervals on endurance races",
+      "zh": "燃油经济性很糟糕——耐力赛的维修站间隔很短",
+      "ja": "燃費は最悪 – 耐久レースではピットインターバルが短い",
+      "ko": "연비는 형편없습니다. 지구력 경주에서 피트 간격이 짧습니다",
+      "de": "Der Kraftstoffverbrauch ist schrecklich – kurze Boxenpausen bei Langstreckenrennen",
+      "es": "La economía de combustible es terrible: intervalos cortos en boxes en carreras de resistencia",
+      "fr": "L'économie de carburant est terrible - intervalles courts aux stands lors des courses d'endurance",
+      "pt": "A economia de combustível é terrível – intervalos curtos nas boxes em corridas de resistência"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Buy for <strong>65,000 CR</strong>. Available from the start.",
+        "zh": "以 <strong>65,000 CR</strong> 的价格购买。从一开始就可用。",
+        "ja": "<strong>65,000 CR</strong>で購入します。最初からご利用いただけます。",
+        "ko": "<strong>65,000 CR</strong>에 구매하세요. 처음부터 사용 가능합니다.",
+        "de": "Kaufen Sie für <strong>65.000 CR</strong>. Von Anfang an verfügbar.",
+        "es": "Cómpralo por <strong>65.000 CR</strong>. Disponible desde el principio.",
+        "fr": "Achetez pour <strong>65 000 CR</strong>. Disponible dès le départ.",
+        "pt": "Compre por <strong>65.000 CR</strong>. Disponível desde o início."
+      }
+    },
+    {
+      "title": {
+        "en": "Seasonal",
+        "zh": "季节性",
+        "ja": "季節限定",
+        "ko": "계절별",
+        "de": "Saisonal",
+        "es": "Estacional",
+        "fr": "Saisonnier",
+        "pt": "Sazonal"
+      },
+      "body": {
+        "en": "Regularly featured in JDM and rally Festival Playlists.",
+        "zh": "经常出现在 JDM 和拉力节播放列表中。",
+        "ja": "JDM やラリー フェスティバルのプレイリストで定期的に取り上げられています。",
+        "ko": "JDM 및 랠리 페스티벌 재생 목록에 정기적으로 등장합니다.",
+        "de": "Regelmäßig in JDM- und Rallye-Festival-Playlists enthalten.",
+        "es": "Aparece regularmente en las listas de reproducción de festivales de JDM y rally.",
+        "fr": "Régulièrement présenté dans les playlists du JDM et du festival de rallye.",
+        "pt": "Apresentado regularmente em JDM e listas de reprodução de festivais de rally."
+      }
+    },
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Common Wheelspin drop. Easy to find.",
+        "zh": "常见的车轮空转掉落。很容易找到。",
+        "ja": "一般的なホイールスピンの低下。見つけやすい。",
+        "ko": "일반 휠스핀 드롭. 쉽게 찾을 수 있습니다.",
+        "de": "Häufiger Wheelspin-Drop. Leicht zu finden.",
+        "es": "Caída común de patinaje de ruedas. Fácil de encontrar.",
+        "fr": "Chute courante de patinage des roues. Facile à trouver.",
+        "pt": "Queda comum de Wheelspin. Fácil de encontrar."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing (A)",
+        "zh": "公路赛车（A）",
+        "ja": "ロードレース(A)",
+        "ko": "로드 레이싱(A)",
+        "de": "Straßenrennen (A)",
+        "es": "Carreras en carretera (A)",
+        "fr": "Course sur route (A)",
+        "pt": "Corrida de estrada (A)"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Competent all-rounder on tarmac",
+        "zh": "停机坪上的全能选手",
+        "ja": "ターマックでの有能なオールラウンダー",
+        "ko": "활주로에서 유능한 만능 선수",
+        "de": "Kompetenter Allrounder auf Asphalt",
+        "es": "Un todoterreno competente en asfalto",
+        "fr": "Un polyvalent compétent sur le tarmac",
+        "pt": "Versátil e competente no asfalto"
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing (A)",
+        "zh": "泥土赛车 (A)",
+        "ja": "ダートレーシング(A)",
+        "ko": "더트 레이싱(A)",
+        "de": "Dirt Racing (A)",
+        "es": "Carreras de tierra (A)",
+        "fr": "Course de saleté (A)",
+        "pt": "Corrida de terra (A)"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Rally heritage shines — natural habitat",
+        "zh": "拉力赛遗产闪耀——自然栖息地",
+        "ja": "ラリーの伝統が輝く - 自然の生息地",
+        "ko": "랠리 유산이 빛난다 — 자연 서식지",
+        "de": "Rallye-Erbe glänzt – natürlicher Lebensraum",
+        "es": "El patrimonio del rally brilla: hábitat natural",
+        "fr": "L’héritage du rallye brille – habitat naturel",
+        "pt": "A herança do rali brilha – habitat natural"
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene (A)",
+        "zh": "街景（A）",
+        "ja": "街並み(A)",
+        "ko": "거리 풍경 (A)",
+        "de": "Straßenszene (A)",
+        "es": "Escena callejera (A)",
+        "fr": "Scène de rue (A)",
+        "pt": "Cena de rua (A)"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "AWD confidence on wet streets",
+        "zh": "全轮驱动在潮湿街道上的信心",
+        "ja": "濡れた路面でも安心のAWD",
+        "ko": "젖은 거리에서의 AWD 자신감",
+        "de": "AWD-Vertrauen auf nassen Straßen",
+        "es": "Confianza en AWD en calles mojadas",
+        "fr": "Confiance de la traction intégrale sur les rues mouillées",
+        "pt": "Confiança AWD em ruas molhadas"
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "C-Tier",
+        "zh": "C级",
+        "ja": "C層",
+        "ko": "C 계층",
+        "de": "C-Stufe",
+        "es": "Nivel C",
+        "fr": "Niveau C",
+        "pt": "Nível C"
+      },
+      "notes": {
+        "en": "AWD fights drifting, but snow/dirt helps",
+        "zh": "全轮驱动可以对抗漂移，但雪/泥土有帮助",
+        "ja": "AWD はドリフトに強いが、雪や汚れは役に立つ",
+        "ko": "AWD는 표류에 맞서 싸우지만 눈/흙이 도움이 됩니다",
+        "de": "Der Allradantrieb bekämpft das Driften, aber Schnee/Schmutz hilft",
+        "es": "AWD combate la deriva, pero la nieve y la tierra ayudan",
+        "fr": "La traction intégrale combat la dérive, mais la neige et la saleté aident",
+        "pt": "AWD combate a deriva, mas a neve/sujeira ajuda"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Good grip, average top speed",
+        "zh": "抓地力好，最高速度平均",
+        "ja": "優れたグリップ力、平均的なトップスピード",
+        "ko": "좋은 그립감, 평균 최고 속도",
+        "de": "Guter Grip, durchschnittliche Höchstgeschwindigkeit",
+        "es": "Buen agarre, velocidad máxima media.",
+        "fr": "Bonne adhérence, vitesse de pointe moyenne",
+        "pt": "Boa aderência, velocidade máxima média"
+      }
+    },
+    {
+      "type": {
+        "en": "Cross Country",
+        "zh": "越野",
+        "ja": "クロスカントリー",
+        "ko": "크로스 컨트리",
+        "de": "Langlauf",
+        "es": "A campo traviesa",
+        "fr": "Cross-country",
+        "pt": "Pelo país"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "With rally suspension, surprisingly capable",
+        "zh": "具有拉力悬挂，能力惊人",
+        "ja": "ラリーサスペンション搭載で驚くほどの実力",
+        "ko": "랠리 중단으로 놀라운 능력",
+        "de": "Mit Rallye-Fahrwerk überraschend leistungsfähig",
+        "es": "Con suspensión de rally, sorprendentemente capaz",
+        "fr": "Avec suspension de rallye, étonnamment performante",
+        "pt": "Com suspensão de rali, surpreendentemente capaz"
+      }
+    }
+  ],
+  "relatedGuides": [],
+  "mapLocations": [],
+  "history": [
+    {
+      "en": "The Subaru WRX STI S209, launched in 2019, is the first S-series STI officially sold in the United States and the most powerful factory WRX STI ever built. Its 2.5L turbocharged EJ25 flat-four produces 341 hp with an HKS-sourced turbocharger, forged pistons, and upgraded intercooler spray. Only 209 units were built exclusively for the US market, making it one of the rarest modern Subarus. Wider fenders, front canards, a carbon-fiber roof spoiler, and a massive rear wing generate meaningful downforce. The Bilstein dampers, stiffer springs, and flexible tower brace were developed on Japanese circuits. In FH6, the S209 brings WRC pedigree to A-class road racing — the EJ25's mid-range torque punches it out of corners harder than the numbers suggest, and the driver-controlled center differential lets you dial in handling balance on the fly. It's the ultimate evolution of the EJ-powered STI lineage.",
+      "zh": "2019年推出的斯巴鲁WRX STI S209是第一款在美国正式销售的S系列STI，也是有史以来最强大的工厂WRX STI。其 2.5 升涡轮增压 EJ25 水平对置四缸发动机配备 HKS 涡轮增压器、锻造活塞和升级的中冷器喷雾，可产生 341 马力的功率。专门为美国市场生产了 209 辆，使其成为最稀有的现代斯巴鲁汽车之一。更宽的挡泥板、前鸭翼、碳纤维车顶扰流板和巨大的尾翼可产生有意义的下压力。 Bilstein 阻尼器、更硬的弹簧和灵活的塔架支架是在日本赛道上开发的。在 FH6 中，S209 为 A 级公路赛车带来了 WRC 血统——EJ25 的中档扭矩比数字显示的更能将其冲出弯道，而驾驶员控制的中央差速器可让您在行驶中调节操控平衡。它是 EJ 驱动的 STI 系列的终极进化。",
+      "ja": "2019年に発売されたスバル WRX STI S209 は、米国で正式に販売された最初の S シリーズ STI であり、これまでに製造された最も強力なファクトリー WRX STI です。 2.5L ターボチャージャー付き EJ25 フラット 4 は、HKS 製ターボチャージャー、鍛造ピストン、アップグレードされたインタークーラー スプレーにより 341 馬力を発生します。米国市場専用にわずか 209 台のみ製造された、最も希少な現代スバルの 1 つです。幅広のフェンダー、フロントカナード、カーボンファイバールーフスポイラー、巨大なリアウイングが大きなダウンフォースを生成します。ビルシュタインのダンパー、より硬いスプリング、そして柔軟なタワーブレースは日本のサーキットで開発されました。 FH6 では、S209 が WRC の血統を A クラス ロード レースにもたらします。EJ25 のミッドレンジ トルクは、数値が示すよりも強力にコーナーから抜け出します。ドライバー制御のセンター ディファレンシャルにより、その場でハンドリング バランスを調整できます。 EJを搭載したSTIの系譜を究極的に進化させたモデルです。",
+      "ko": "2019년 출시된 스바루 WRX STI S209는 미국에서 공식 판매된 최초의 S 시리즈 STI이자 지금까지 구축된 가장 강력한 공장 WRX STI입니다. 2.5L 터보차지 EJ25 플랫 4는 HKS 공급 터보차저, 단조 피스톤 및 업그레이드된 인터쿨러 스프레이를 통해 341마력을 생산합니다. 오직 209대만이 미국 시장만을 위해 제작되어 가장 희귀한 현대식 스바루 중 하나입니다. 더 넓어진 펜더, 전면 카나드, 탄소 섬유 루프 스포일러, 거대한 후면 윙이 의미 있는 다운포스를 생성합니다. Bilstein 댐퍼, 더 견고한 스프링 및 유연한 타워 브레이스는 일본 서킷에서 개발되었습니다. FH6에서 S209는 WRC 혈통을 A클래스 로드 레이싱에 접목시켰습니다. EJ25의 미드레인지 토크는 숫자가 제시하는 것보다 더 강한 코너에서 펀치를 날리고, 운전자 제어 센터 디퍼렌셜을 통해 핸들링 균형을 즉시 조정할 수 있습니다. 이는 EJ 기반 STI 계보의 궁극적인 진화입니다.",
+      "de": "Der 2019 eingeführte Subaru WRX STI S209 ist der erste S-Serie-STI, der offiziell in den USA verkauft wird, und der leistungsstärkste Werks-WRX STI, der jemals gebaut wurde. Sein 2,5-Liter-Turbo-EJ25-Boxermotor leistet 341 PS mit einem HKS-Turbolader, geschmiedeten Kolben und einem verbesserten Ladeluftkühlerspray. Nur 209 Exemplare wurden ausschließlich für den US-Markt gebaut, was ihn zu einem der seltensten modernen Subarus macht. Breitere Kotflügel, vordere Canards, ein Dachspoiler aus Kohlefaser und ein massiver Heckflügel sorgen für deutlichen Abtrieb. Die Bilstein-Dämpfer, steiferen Federn und die flexible Turmstrebe wurden auf japanischen Rennstrecken entwickelt. Im FH6 bringt der S209 den WRC-Stammbaum in den A-Klasse-Straßenrennsport – das Drehmoment des EJ25 im mittleren Drehzahlbereich bringt ihn härter aus Kurven heraus, als die Zahlen vermuten lassen, und mit dem vom Fahrer gesteuerten Mittendifferenzial können Sie die Fahrbalance im Handumdrehen einstellen. Es ist die ultimative Weiterentwicklung der EJ-angetriebenen STI-Linie.",
+      "es": "El Subaru WRX STI S209, lanzado en 2019, es el primer STI de la serie S vendido oficialmente en los Estados Unidos y el WRX STI de fábrica más potente jamás construido. Su EJ25 de cuatro cilindros turboalimentado de 2.5L produce 341 hp con un turbocompresor de HKS, pistones forjados y un rociador intercooler mejorado. Sólo se construyeron 209 unidades exclusivamente para el mercado estadounidense, lo que lo convierte en uno de los Subarus modernos más raros. Guardabarros más anchos, canards delanteros, un alerón de techo de fibra de carbono y un enorme alerón trasero generan una carga aerodinámica significativa. Los amortiguadores Bilstein, los resortes más rígidos y la torre flexible se desarrollaron en circuitos japoneses. En FH6, el S209 lleva el pedigrí WRC a las carreras de carretera de clase A: el torque de rango medio del EJ25 lo saca de las curvas con más fuerza de lo que sugieren los números, y el diferencial central controlado por el conductor le permite ajustar el equilibrio de manejo sobre la marcha. Es la última evolución del linaje de ITS impulsado por EJ.",
+      "fr": "La Subaru WRX STI S209, lancée en 2019, est la première STI de série S officiellement vendue aux États-Unis et la WRX STI d'usine la plus puissante jamais construite. Son quatre cylindres à plat EJ25 turbocompressé de 2,5 L produit 341 ch avec un turbocompresseur de source HKS, des pistons forgés et un spray de refroidisseur intermédiaire amélioré. Seules 209 unités ont été construites exclusivement pour le marché américain, ce qui en fait l'une des Subaru modernes les plus rares. Des ailes plus larges, des canards avant, un becquet de toit en fibre de carbone et un aileron arrière massif génèrent une force d'appui significative. Les amortisseurs Bilstein, les ressorts plus rigides et le renfort de tour flexible ont été développés sur des circuits japonais. Dans le FH6, le S209 apporte le pedigree WRC aux courses sur route de classe A - le couple à mi-régime de l'EJ25 le frappe plus fort dans les virages que les chiffres ne le suggèrent, et le différentiel central contrôlé par le conducteur vous permet de régler l'équilibre de la maniabilité à la volée. C'est l'évolution ultime de la lignée STI propulsée par EJ.",
+      "pt": "O Subaru WRX STI S209, lançado em 2019, é o primeiro STI da série S vendido oficialmente nos Estados Unidos e o WRX STI de fábrica mais potente já construído. Seu EJ25 flat-four 2.5L turboalimentado produz 341 cv com um turbocompressor de origem HKS, pistões forjados e spray intercooler atualizado. Apenas 209 unidades foram construídas exclusivamente para o mercado dos EUA, tornando-o um dos mais raros Subarus modernos. Pára-lamas mais largos, canards dianteiros, um spoiler de teto em fibra de carbono e uma enorme asa traseira geram uma força descendente significativa. Os amortecedores Bilstein, molas mais rígidas e suporte de torre flexível foram desenvolvidos em circuitos japoneses. No FH6, o S209 traz o pedigree do WRC para as corridas de estrada da classe A - o torque de médio alcance do EJ25 faz com que ele saia das curvas com mais força do que os números sugerem, e o diferencial central controlado pelo motorista permite que você ajuste o equilíbrio em tempo real. É a evolução definitiva da linhagem STI com motor EJ."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "The Subaru WRX STI S209 won't dance like a RWD car. Accept that upfront and you'll appreciate what it does instead: it demolishes lap times through consistency. Every corner exit is identical. The front tires pull you through understeer moments that would have spun a rear-drive car two corners ago. In FH6's variable weather — where a dry race can turn wet mid-lap — that predictability converts to positions gained while others are pirouetting into the scenery. The tradeoff is feel. The steering filters out some of the chassis nuance that RWD competitors serve up raw. You won't get the delicate, fingertip balance of a car rotating around your hips. What you get in return is the confidence to push harder, brake later, and commit to corners with less mental overhead.",
+      "zh": "斯巴鲁 WRX STI S209 不会像后轮驱动汽车那样跳舞。提前接受这一点，你就会欣赏它的作用：它通过一致性缩短单圈时间。每个角落的出口都是相同的。前轮胎可以帮助您度过转向不足的时刻，而在两个弯道之前，后轮驱动的汽车就会发生旋转。在 FH6 多变的天气中——干燥的比赛可能会在中圈变得湿滑——这种可预测性会转化为在其他人在风景中旋转时获得的位置。权衡是感觉。转向系统过滤掉了后轮驱动竞争对手提供的一些底盘细微差别。你无法像汽车绕着你的臀部旋转那样获得微妙的、指尖的平衡。你得到的回报是更有信心更努力地推动、稍后刹车，并以更少的精神负担投入到弯道中。",
+      "ja": "スバル WRX STI S209 は、RWD 車のように踊りません。それを事前に受け入れれば、その代わりにその効果を理解できるでしょう。一貫性によってラップタイムを破壊するのです。どの角の出口も同じです。後輪駆動車なら2コーナー前にスピンしてしまうようなアンダーステア​​の瞬間も、フロントタイヤが牽引してくれる。 FH6 の変わりやすい天候では、ドライなレースがラップの途中でウェットに変わることもありますが、その予測可能性は、他の選手が景色の中にピルエットしている間に獲得した順位に変換されます。トレードオフは感触です。ステアリングは、RWDの競合他社が生で提供するシャシーのニュアンスの一部を除去します。腰の周りで回転する車のような繊細な指先のバランスは得られません。その見返りとして得られるのは、より精神的なオーバーヘッドを少なくして、より強くプッシュし、後でブレーキをかけ、コーナーにコミットする自信です。",
+      "ko": "Subaru WRX STI S209는 RWD 자동차처럼 춤추지 않습니다. 이를 미리 받아들이면 그것이 무엇을 하는지 감사하게 될 것입니다. 즉, 일관성을 통해 랩 타임을 무너뜨립니다. 모든 코너 출구는 동일합니다. 앞 타이어는 코너 두 개 전만 해도 뒷바퀴굴림 차량이 회전했을 것 같은 언더스티어 순간을 헤쳐나갈 수 있도록 해줍니다. FH6의 변덕스러운 날씨(건조한 경주가 랩 중간에 젖어 있을 수 있음)에서 예측 가능성은 다른 사람들이 풍경 속으로 피루엣을 하는 동안 획득한 위치로 전환됩니다. 단점은 느낌입니다. 스티어링은 RWD 경쟁업체가 원시적으로 제공하는 섀시 뉘앙스 중 일부를 걸러냅니다. 엉덩이 주위를 회전하는 자동차의 섬세한 손끝 균형을 얻을 수 없습니다. 그 대가로 얻는 것은 더 세게 밀고, 나중에 브레이크를 밟고, 정신적 부담을 덜 느끼면서 코너에 전념할 수 있는 자신감입니다.",
+      "de": "Der Subaru WRX STI S209 tanzt nicht wie ein Auto mit Hinterradantrieb. Akzeptieren Sie das im Voraus und Sie werden zu schätzen wissen, was es stattdessen bewirkt: Es vernichtet die Rundenzeiten durch Konstanz. Jeder Eckausgang ist identisch. Die Vorderreifen ziehen Sie durch Untersteuermomente, die vor zwei Kurven ein Auto mit Heckantrieb zum Durchdrehen gebracht hätten. Bei wechselhaftem Wetter in FH6 – wo ein trockenes Rennen mitten in der Runde nass werden kann – verwandelt sich diese Vorhersehbarkeit in gewonnene Positionen, während andere Pirouetten in die Landschaft drehen. Der Kompromiss ist das Gefühl. Die Lenkung filtert einige der Fahrwerksnuancen heraus, die die RWD-Konkurrenz roh darbietet. Sie werden nicht die zarte Fingerspitzenbalance eines Autos hinbekommen, das sich um Ihre Hüften dreht. Was Sie im Gegenzug erhalten, ist das Selbstvertrauen, stärker zu pushen, später zu bremsen und sich mit weniger mentalem Aufwand auf Kurven einzulassen.",
+      "es": "El Subaru WRX STI S209 no bailará como un automóvil con tracción trasera. Acéptalo desde el principio y apreciarás lo que hace: derriba los tiempos de vuelta a través de la consistencia. Cada salida de esquina es idéntica. Los neumáticos delanteros te ayudan a atravesar momentos de subviraje que habrían hecho girar a un auto con tracción trasera hace dos curvas. En el clima variable del FH6, donde una carrera seca puede volverse húmeda a mitad de vuelta, esa previsibilidad se convierte en posiciones ganadas mientras otros hacen piruetas en el escenario. La compensación es la sensación. La dirección filtra algunos de los matices del chasis que los competidores de tracción trasera presentan en bruto. No obtendrá el delicado equilibrio de un automóvil que gira alrededor de sus caderas. Lo que obtienes a cambio es la confianza para esforzarte más, frenar más tarde y comprometerte en las curvas con menos sobrecarga mental.",
+      "fr": "La Subaru WRX STI S209 ne dansera pas comme une voiture à propulsion. Acceptez cela d’emblée et vous apprécierez ce qu’il fait à la place : il démolit les temps au tour grâce à la cohérence. Chaque sortie de coin est identique. Les pneus avant vous permettent de traverser des moments de sous-virage qui auraient fait tourner une voiture à propulsion arrière il y a deux virages. Dans les conditions météorologiques variables du FH6 – où une course sur sol sec peut devenir mouillée à mi-tour – cette prévisibilité se transforme en positions gagnées pendant que d'autres pirouettent dans le paysage. Le compromis est la sensation. La direction filtre certaines des nuances du châssis que les concurrents du RWD proposent brutes. Vous n’obtiendrez pas l’équilibre délicat du bout des doigts d’une voiture tournant autour de vos hanches. Ce que vous obtenez en retour, c'est la confiance nécessaire pour pousser plus fort, freiner plus tard et s'engager dans les virages avec moins de surcharge mentale.",
+      "pt": "O Subaru WRX STI S209 não dança como um carro RWD. Aceite isso antecipadamente e você apreciará o que ele faz: destrói os tempos de volta através da consistência. Cada saída de canto é idêntica. Os pneus dianteiros ajudam você em momentos de subviragem que teriam feito um carro com tração traseira girar há duas curvas. No clima variável do FH6 – onde uma corrida seca pode se tornar molhada no meio da volta – essa previsibilidade se converte em posições conquistadas enquanto outros fazem piruetas no cenário. A compensação é sentir. A direção filtra algumas das nuances do chassi que os concorrentes RWD apresentam cruas. Você não obterá o equilíbrio delicado de um carro girando em torno de seus quadris. O que você recebe em troca é a confiança para forçar mais, frear mais tarde e se comprometer com curvas com menos sobrecarga mental."
+    },
+    {
+      "en": "In the dry, Subaru WRX STI S209's AWD system hooks up early on corner exit — you can stand on the throttle a full beat before the RWD cars and just drive around the outside. Rain transforms the equation entirely. On the Forest Rally circuit during a downpour, the front axle digs into standing water and finds purchase where rear-drive cars are hydroplaning toward the barrier. You'll feel a gentle push on corner entry in fast sweepers like the Lake District esses, but a slight throttle lift shifts weight forward and the nose tucks back in. The car never snaps; it communicates through the wheel rim with a progressive lightening that says 'ease off' rather than screaming it.",
+      "zh": "在干燥的情况下，斯巴鲁 WRX STI S209 的全轮驱动系统会在出弯时提前启动——您可以比后轮驱动车辆早踩油门，然后在外侧行驶。雨彻底改变了这个方程式。在倾盆大雨期间的森林拉力赛赛道上，前轴陷入积水并在后驱动汽车向障碍物打滑时找到支撑。在像 Lake District eses 这样的快速清扫车中，您会在弯道入口处感受到轻轻的推力，但轻微的油门提升会使重量向前移动，车头会向后收起。它通过轮辋与渐进式灯光进行通信，表示“放松”而不是尖叫。",
+      "ja": "ドライ路面では、スバル WRX STI S209 の AWD システムがコーナー出口の早い段階で作動します。RWD 車よりも 1 ビート前にスロットルを踏み込んで、外側を走り回ることができます。雨は方程式を完全に変えます。土砂降りのフォレストラリーサーキットでは、後輪駆動車がバリアに向かってハイドロプレーニング現象を起こしているところで、フロントアクスルがたまった水に食い込み、水没してしまう。湖水地方の車両のような高速スイーパーでは、コーナー進入時に穏やかな押し心地を感じるでしょうが、スロットルをわずかに持ち上げると体重が前方に移動し、ノーズが後ろに下がります。車は決してスナップしません。ホイールのリムを介して、叫び声ではなく「楽に外せ」という段階的な照明効果が伝わります。",
+      "ko": "건조한 도로에서는 Subaru WRX STI S209의 AWD 시스템이 코너 출구에 일찍 연결됩니다. RWD 차량보다 먼저 스로틀을 최대로 밟고 바깥쪽으로 운전할 수 있습니다. Rain은 방정식을 완전히 변형시킵니다. 폭우가 쏟아지는 포레스트 랠리 서킷에서 앞차축은 고인 물 속으로 파고들어 뒷바퀴굴림 차량이 장벽을 향해 수막현상을 일으키고 있는 곳을 찾습니다. 레이크 디스트릭트처럼 빠른 스위퍼를 타고 코너에 진입할 때 부드럽게 밀리는 느낌이 들지만, 스로틀을 살짝 들어올리면 무게가 앞으로 이동하고 노즈가 뒤로 들어가게 됩니다. 차는 절대로 찰칵 소리가 나지 않습니다. 비명을 지르는 대신 '꺼져'라고 말하는 점진적인 조명으로 휠 림을 통해 통신합니다.",
+      "de": "Im Trockenen schaltet sich das AWD-System des Subaru WRX STI S209 schon früh am Kurvenausgang ein – Sie können eine ganze Weile vor den RWD-Fahrzeugen auf dem Gaspedal stehen und einfach außen herumfahren. Regen verändert die Gleichung völlig. Auf der Forest Rally-Strecke gräbt sich die Vorderachse während eines Regengusses in stehendes Wasser ein und findet dort Halt, wo Autos mit Heckantrieb Aquaplaning in Richtung der Barriere machen. Bei schnellen Kehrfahrzeugen wie den Lake District Esses spüren Sie beim Einfahren in die Kurve einen sanften Druck, aber ein leichter Gasanstieg verlagert das Gewicht nach vorne und die Nase zieht sich wieder ein. Das Auto bricht nie ein; Es kommuniziert durch die Felge mit einer progressiven Aufhellung, die „Ease Off“ sagt, anstatt es zu schreien.",
+      "es": "En seco, el sistema AWD del Subaru WRX STI S209 se conecta temprano al salir de la curva: puedes pisar el acelerador un poco antes que los autos RWD y simplemente conducir por el exterior. La lluvia transforma la ecuación por completo. En el circuito del Forest Rally, durante un aguacero, el eje delantero se hunde en el agua estancada y encuentra apoyo donde los autos con tracción trasera se deslizan hacia la barrera. Sentirás un suave empujón al entrar en las curvas en curvas rápidas como las esses de Lake District, pero un ligero impulso del acelerador desplaza el peso hacia adelante y el morro se pliega hacia atrás. El auto nunca se rompe; se comunica a través de la llanta de la rueda con un aligeramiento progresivo que dice \"afloja\" en lugar de gritarlo.",
+      "fr": "Sur le sec, le système de transmission intégrale de la Subaru WRX STI S209 s'active dès la sortie d'un virage : vous pouvez appuyer sur l'accélérateur un battement complet avant les voitures à traction intégrale et simplement contourner l'extérieur. La pluie transforme complètement l’équation. Sur le circuit Forest Rally, lors d'une averse, l'essieu avant s'enfonce dans l'eau stagnante et trouve un appui là où les voitures à propulsion arrière font de l'aquaplanage en direction de la barrière. Vous ressentirez une légère poussée à l'entrée du virage dans les balayeuses rapides comme les esses de Lake District, mais une légère levée de l'accélérateur déplace le poids vers l'avant et le nez se rentre. La voiture ne casse jamais ; il communique à travers la jante avec un éclaircissement progressif qui dit « calmez-vous » plutôt que de le crier.",
+      "pt": "No seco, o sistema AWD do Subaru WRX STI S209 é ativado cedo na saída da curva - você pode pisar no acelerador um pouco antes dos carros RWD e simplesmente dirigir pelo lado de fora. A chuva transforma totalmente a equação. No circuito Forest Rally, durante uma chuva torrencial, o eixo dianteiro afunda em água parada e encontra apoio onde os carros com tração traseira estão aquaplanando em direção à barreira. Você sentirá um leve empurrão na entrada da curva em varredores rápidos como os de Lake District, mas uma leve aceleração desloca o peso para a frente e o nariz se dobra para trás. ele se comunica através do aro da roda com uma iluminação progressiva que diz “acalmar” em vez de gritar."
+    },
+    {
+      "en": "The Subaru WRX STI S209 rides curbs with authority. Where RWD cars skip sideways over rumble strips, the front axle pulls the car straight and the rear follows obediently. This is a genuine competitive advantage on FH6's tighter circuits where the fastest line often involves heavy curb usage. The chassis absorbs single impacts well — one wheel on a curb, three on pavement — but struggles with simultaneous bumps to all four wheels. Avoid the stacked curbs on the Urban Street circuit's chicane. The car will buck sideways and the AWD system can't correct it before you're in the barrier. Single-curb attacks only.",
+      "zh": "斯巴鲁 WRX STI S209 拥有权威的路缘骑行体验。当后轮驱动汽车侧向跳过隆隆带时，前轴将汽车拉直，后轴则乖乖跟随。在 FH6 较紧凑的赛道上，这是真正的竞争优势，因为最快的赛道通常需要大量路缘使用。底盘可以很好地吸收单一冲击——一个轮子在路边，三个轮子在人行道上——但很难同时承受所有四个轮子的碰撞。避开城市街道赛道急弯处堆积如山的路缘石。汽车会向侧面倾斜，在您进入障碍物之前，全轮驱动系统无法纠正它。仅限单次遏制攻击。",
+      "ja": "スバル WRX STI S209 は、縁石を力強く走ります。 RWD車がランブルストリップを横にスキップする場合、フロントアクスルが車をまっすぐに引っ張り、リア車が素直に追従します。これは、最速のラインが頻繁に縁石を使用することになる FH6 のより狭いサーキットにおいて、真の競争上の利点となります。シャーシは、単一の衝撃（1 つの車輪が縁石に、3 つの車輪が舗装路に）をよく吸収しますが、4 つの車輪すべてに同時に衝撃が加わると困難を伴います。アーバン ストリート サーキットのシケインにある積み重なった縁石を避けてください。車は横に倒れてしまい、AWD システムはバリアに入る前にそれを修正できません。単一縁石攻撃のみ。",
+      "ko": "Subaru WRX STI S209는 권위 있게 도로변을 질주합니다. RWD 차량이 럼블 스트립을 옆으로 건너뛸 때 앞차축이 차를 똑바로 당기고 뒷차축이 순순히 따라갑니다. 이는 가장 빠른 라인이 종종 과도한 연석 사용을 포함하는 FH6의 더 좁은 서킷에서 진정한 경쟁 우위입니다. 섀시는 연석에 한 바퀴, 포장 도로에 세 바퀴 등 단일 충격을 잘 흡수하지만 네 바퀴 모두에 동시에 충격이 가해지면 어려움을 겪습니다. Urban Street 서킷의 치케인에 쌓인 연석을 피하세요. 차가 옆으로 휘어지고 AWD 시스템은 장애물에 들어가기 전에는 이를 교정할 수 없습니다. 단일 연석 공격만 가능합니다.",
+      "de": "Der Subaru WRX STI S209 meistert Bordsteine ​​mit Souveränität. Wo Fahrzeuge mit Hinterradantrieb seitwärts über Rüttelstreifen springen, zieht die Vorderachse das Auto geradeaus und die Hinterachse folgt gehorsam. Dies ist ein echter Wettbewerbsvorteil auf den engeren Strecken des FH6, wo die schnellste Strecke oft mit starker Bordsteinbeanspruchung einhergeht. Das Fahrwerk absorbiert einzelne Stöße gut – ein Rad auf einen Bordstein, drei auf dem Bürgersteig –, hat aber Probleme mit gleichzeitigen Stößen auf alle vier Räder. Vermeiden Sie die gestapelten Bordsteine ​​in der Schikane des Urban Street-Kurses. Das Auto ruckelt seitwärts und das AWD-System kann dies nicht korrigieren, bevor Sie sich in der Barriere befinden. Nur Einzelkantenangriffe.",
+      "es": "El Subaru WRX STI S209 sube los bordillos con autoridad. Cuando los autos con tracción trasera saltan de lado sobre las bandas sonoras, el eje delantero tira del auto en línea recta y el trasero lo sigue obedientemente. Esta es una auténtica ventaja competitiva en los circuitos más estrechos del FH6, donde la línea más rápida a menudo implica un uso intensivo de las aceras. El chasis absorbe bien impactos individuales (una rueda en la acera, tres en el pavimento), pero tiene problemas con golpes simultáneos en las cuatro ruedas. Evite los bordillos apilados en la chicane del circuito de Urban Street. El automóvil se inclinará hacia los lados y el sistema AWD no podrá corregirlo antes de que usted esté en la barrera. Sólo ataques a una sola acera.",
+      "fr": "La Subaru WRX STI S209 roule avec autorité sur les trottoirs. Là où les voitures RWD sautent latéralement sur les bandes rugueuses, l'essieu avant tire la voiture tout droit et l'arrière suit docilement. Il s'agit d'un véritable avantage concurrentiel sur les circuits plus étroits du FH6, où la ligne la plus rapide implique souvent une utilisation intensive des trottoirs. Le châssis absorbe bien les impacts uniques – une roue sur un trottoir, trois sur la chaussée – mais a du mal à supporter les chocs simultanés sur les quatre roues. Évitez les bordures superposées de la chicane du circuit Urban Street. La voiture se déplacera latéralement et le système AWD ne pourra pas corriger la situation avant que vous n'atteigniez la barrière. Attaques à un seul trottoir uniquement.",
+      "pt": "O Subaru WRX STI S209 anda no meio-fio com autoridade. Onde os carros RWD saltam lateralmente nas faixas de ruído, o eixo dianteiro puxa o carro em linha reta e a traseira segue obedientemente. Esta é uma vantagem competitiva genuína nos circuitos mais estreitos do FH6, onde a linha mais rápida geralmente envolve uso intenso do meio-fio. O chassi absorve bem impactos únicos – uma roda no meio-fio, três na calçada – mas luta contra impactos simultâneos nas quatro rodas. Evite as calçadas empilhadas na chicane do circuito Urban Street. O carro irá tombar para o lado e o sistema AWD não poderá corrigi-lo antes que você chegue à barreira. Apenas ataques de meio-fio único."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Building the Subaru WRX STI S209 comes down to one question: grip or power? Pick one to prioritize with your first 100k, because trying to do both at once leaves you with a car that's mediocre at everything. Prioritize: Race tires, full weight reduction, race suspension, anti-roll bars, sport turbo. Budget around 173,000 CR for this baseline.",
+      "zh": "打造斯巴鲁 WRX STI S209 归结为一个问题：抓地力还是动力？在你的第一个 10 万英里中选择一辆优先，因为试图同时做这两件事会让你的车在所有方面都很平庸。优先考虑：赛车轮胎、全面减重、赛车悬架、防倾杆、运动涡轮增压。此基准的预算约为 173,000 CR。",
+      "ja": "スバル WRX STI S209 を構築するには、グリップかパワーかという 1 つの疑問が残ります。最初の 100k 走行で優先するのはどちらか 1 つを選択してください。両方を同時に実行しようとすると、すべてが平凡な車になってしまうからです。優先順位: レース用タイヤ、完全な軽量化、レース用サスペンション、アンチロールバー、スポーツターボ。このベースラインの予算は約 173,000 CR です。",
+      "ko": "Subaru WRX STI S209를 만드는 것은 그립력인가 아니면 힘인가라는 한 가지 질문으로 귀결됩니다. 처음 10만km에서 우선순위를 정하려면 하나를 선택하세요. 두 가지를 동시에 수행하려고 하면 모든 면에서 평범한 차가 남게 되기 때문입니다. 우선순위: 경주용 타이어, 완전 중량 감소, 경주 서스펜션, 안티롤 바, 스포츠 터보. 이 기준에 대해 약 173,000 CR의 예산을 책정합니다.",
+      "de": "Beim Bau des Subaru WRX STI S209 kommt es auf eine Frage an: Grip oder Leistung? Wählen Sie eines aus, das Sie bei Ihren ersten 100 km priorisieren sollten, denn wenn Sie versuchen, beides gleichzeitig zu schaffen, erhalten Sie ein Auto, das in allem mittelmäßig ist. Priorisieren: Rennreifen, volle Gewichtsreduzierung, Rennfahrwerk, Stabilisatoren, Sportturbo. Planen Sie für diese Basislinie etwa 173.000 CR ein.",
+      "es": "Construir el Subaru WRX STI S209 se reduce a una pregunta: ¿agarre o potencia? Elige uno para priorizar con tus primeros 100k, porque intentar hacer ambas cosas a la vez te deja con un auto mediocre en todo. Priorizar: neumáticos de carrera, reducción total de peso, suspensión de carrera, barras estabilizadoras, turbo deportivo. Presupuesta alrededor de 173.000 CR para esta línea de base.",
+      "fr": "Construire la Subaru WRX STI S209 se résume à une seule question : adhérence ou puissance ? Choisissez-en une à prioriser lors de vos premiers 100 km, car essayer de faire les deux à la fois vous laisse avec une voiture médiocre en tout. Prioriser : Pneus de course, réduction totale du poids, suspension de course, barres anti-roulis, turbo sport. Prévoyez environ 173 000 CR pour cette référence.",
+      "pt": "Construir o Subaru WRX STI S209 se resume a uma questão: aderência ou potência? Escolha um para priorizar seus primeiros 100k, porque tentar fazer as duas coisas ao mesmo tempo deixa você com um carro medíocre em tudo. Priorizar: pneus de corrida, redução total de peso, suspensão de corrida, barras estabilizadoras, turbo esportivo. Orçamente cerca de 173.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Momentum build —</strong> extreme weight reduction (all stages), lightweight wheels, carbon driveshaft, and only modest power adds (ECU + intake only). The idea: shed mass, sharpen response, and let the improved power-to-weight ratio do the work. This build sacrifices top speed for razor-sharp direction changes and late braking. PI ends around 795. Total roughly 200,000 CR. Works exceptionally well on tight circuits like the Urban Street track.",
+      "zh": "<strong>动力构建-</strong>极度减重（所有阶段）、轻质车轮、碳传动轴，并且仅增加适度的功率（仅 ECU + 进气）。其想法是：减轻质量、提高响应速度，并让改进的功率重量比发挥作用。这种结构牺牲了最高速度，以换取急剧的方向变化和延迟制动。 PI 结束于 795 左右。总计约 200,000 CR。在城市街道赛道等狭窄赛道上表现出色。",
+      "ja": "<strong>勢いのあるビルド —</strong> 極端な軽量化 (全ステージ)、軽量ホイール、カーボン ドライブシャフト、そして適度なパワー追加のみ (ECU + インテークのみ)。そのアイデアは、質量を減らし、レスポンスを鋭くし、改善されたパワーウェイトレシオに機能させることです。この構造では、鋭い方向転換と遅いブレーキングのために最高速度が犠牲になります。 PIは795あたりで終了。合計約20万CR。アーバンストリートトラックのような狭いサーキットで非常にうまく機能します。",
+      "ko": "<strong>모멘텀 구축 —</strong> 극도의 중량 감소(모든 단계), 경량 휠, 카본 구동축, 적당한 출력 추가(ECU + 흡기 전용). 아이디어: 질량을 줄이고, 반응을 날카롭게 하며, 향상된 중량 대 출력 비율로 작업을 수행하도록 하는 것입니다. 이 빌드는 날카로운 방향 전환과 늦은 제동을 위해 최고 속도를 희생합니다. PI는 약 795로 끝납니다. 총계는 약 200,000 CR입니다. Urban Street 트랙과 같은 좁은 서킷에서 매우 잘 작동합니다.",
+      "de": "<strong>Momentum Build –</strong> extreme Gewichtsreduzierung (alle Stufen), leichte Räder, Carbon-Antriebswelle und nur bescheidene Leistungssteigerung (nur ECU + Einlass). Die Idee: Masse einsparen, Ansprechverhalten verbessern und das verbesserte Leistungsgewicht die Arbeit machen lassen. Dieser Aufbau opfert Höchstgeschwindigkeit für messerscharfe Richtungswechsel und spätes Bremsen. PI endet um 795. Insgesamt etwa 200.000 CR. Funktioniert außergewöhnlich gut auf engen Strecken wie der Urban Street-Strecke.",
+      "es": "<strong>Generación de impulso:</strong> reducción extrema de peso (todas las etapas), ruedas livianas, eje de transmisión de carbono y solo modestos aumentos de potencia (ECU + admisión solamente). La idea: perder masa, mejorar la respuesta y dejar que la relación potencia-peso mejorada haga el trabajo. Esta construcción sacrifica la velocidad máxima por cambios de dirección bruscos y frenadas tardías. PI termina alrededor de 795. Total aproximadamente 200.000 CR. Funciona excepcionalmente bien en circuitos estrechos como la pista de Urban Street.",
+      "fr": "<strong>Construction Momentum —</strong> réduction de poids extrême (toutes les étapes), roues légères, arbre de transmission en carbone et ajouts de puissance seulement modestes (ECU + admission uniquement). L’idée : perdre de la masse, affiner la réponse et laisser le rapport puissance/poids amélioré faire le travail. Cette construction sacrifie la vitesse de pointe pour des changements de direction précis et un freinage tardif. PI se termine vers 795. Total environ 200 000 CR. Fonctionne exceptionnellement bien sur des circuits étroits comme la piste Urban Street.",
+      "pt": "<strong>Construção de impulso —</strong> extrema redução de peso (todos os estágios), rodas leves, eixo de transmissão de carbono e apenas modestos acréscimos de potência (somente ECU + admissão). A ideia: perder massa, aguçar a resposta e deixar que a melhor relação potência-peso faça o trabalho. Esta construção sacrifica a velocidade máxima em troca de mudanças de direção bruscas e frenagens tardias. PI termina em torno de 795. Total de cerca de 200.000 CR. Funciona excepcionalmente bem em circuitos apertados como a pista Urban Street."
+    },
+    {
+      "en": "Drag setup: drag tires, full weight reduction (rear seats and interior stripped), longest final drive ratio, and anti-lag turbo if available. AWD launch traction gives you an edge over RWD drag builds at the tree.",
+      "zh": "阻力设置：阻力轮胎、完全减重（后排座椅和内饰剥离）、最长的最终传动比以及防滞后涡轮（如果有）。全轮驱动启动牵引力使您比在树上建立的后轮驱动阻力更具优势。",
+      "ja": "ドラッグセットアップ: ドラッグタイヤ、完全な軽量化 (リアシートと内装を取り除いた)、最長の最終ドライブレシオ、およびアンチラグターボ (利用可能な場合)。 AWD の発進トラクションにより、樹上での RWD のドラッグビルドよりも優位に立つことができます。",
+      "ko": "드래그 설정: 드래그 타이어, 전체 중량 감소(뒷좌석 및 내부 스트립 제거), 가장 긴 최종 주행 비율 및 지연 방지 터보(가능한 경우). AWD 출시 견인력은 트리에서 RWD 드래그 빌드보다 우위를 제공합니다.",
+      "de": "Drag-Setup: Drag-Reifen, vollständige Gewichtsreduzierung (Rücksitze und Innenausstattung entfernt), längste Achsübersetzung und Anti-Lag-Turbo, falls verfügbar. Die AWD-Starttraktion verschafft Ihnen einen Vorteil gegenüber RWD-Drag-Builds am Baum.",
+      "es": "Configuración de arrastre: neumáticos de arrastre, reducción total de peso (asientos traseros e interior despojados), relación de transmisión final más larga y turbo anti-retraso si está disponible. La tracción de lanzamiento AWD le brinda una ventaja sobre la resistencia de tracción RWD en el árbol.",
+      "fr": "Configuration drag : pneus drag, réduction totale du poids (sièges arrière et intérieur dépouillés), rapport de transmission final le plus long et turbo anti-lag si disponible. La traction de lancement AWD vous donne un avantage sur la traînée RWD au niveau de l'arbre.",
+      "pt": "Configuração de arrasto: pneus de arrasto, redução total de peso (bancos traseiros e interior despojados), relação de transmissão final mais longa e turbo anti-lag, se disponível. A tração de lançamento AWD oferece uma vantagem sobre as construções de arrasto RWD na árvore."
+    },
+    {
+      "en": "If you're set on a swap, the Racing V8 offers the best weight-to-power ratio. It's lighter than the V12 and the power delivery is more progressive, which matters when you're managing four contact patches. A fully maxed Subaru WRX STI S209 — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "如果您打算更换，Racing V8 可提供最佳的重量功率比。它比 V12 更轻，动力输出也更先进，这在您处理四个接触面时很重要。一台完全满载的斯巴鲁 WRX STI S209——每次升级，没有预算限制——运行大约 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "交換を検討している場合は、Racing V8 が最高の重量対パワー比を提供します。 V12 よりも軽量で、電力供給はより進歩的です。これは、4 つのコンタクト パッチを管理する場合に重要です。フルマックスのスバル WRX STI S209 は、すべてのアップグレード、予算制限なしで、交換の選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR で落札されます。",
+      "ko": "교체하려는 경우 Racing V8이 최고의 중량 대 출력 비율을 제공합니다. V12보다 가벼우며 전력 공급이 더 진보적이므로 4개의 접촉 패치를 관리할 때 중요합니다. 최대치의 Subaru WRX STI S209(모든 업그레이드, 예산 제한 없음)는 스왑 선택 및 경매장 운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Wenn Sie sich für einen Tausch entscheiden, bietet der Racing V8 das beste Gewichts-Leistungs-Verhältnis. Er ist leichter als der V12 und die Leistungsentfaltung ist progressiver, was wichtig ist, wenn Sie vier Aufstandsflächen bewältigen müssen. Ein vollständig ausgelasteter Subaru WRX STI S209 – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Si está decidido a cambiar, el Racing V8 ofrece la mejor relación peso-potencia. Es más liviano que el V12 y la entrega de potencia es más progresiva, lo cual es importante cuando manejas cuatro zonas de contacto. Un Subaru WRX STI S209 al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280 000 y 450 000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Si vous envisagez un échange, le Racing V8 offre le meilleur rapport poids/puissance. Il est plus léger que le V12 et la puissance délivrée est plus progressive, ce qui est important lorsque vous gérez quatre zones de contact. Une Subaru WRX STI S209 au maximum – chaque mise à niveau, sans limite budgétaire – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "Se você estiver decidido a trocar, o Racing V8 oferece a melhor relação peso-potência. É mais leve que o V12 e a entrega de potência é mais progressiva, o que é importante quando você gerencia quatro áreas de contato. Um Subaru WRX STI S209 totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "Set the differential to 65% rear bias for a more playful character. The tail will step out under power like a RWD car but the front axle pulls you straight.",
+      "zh": "将差速器设置为 65% 后偏置，以获得更有趣的角色。尾部会像后轮驱动汽车一样在动力作用下伸出，但前轴将您拉直。",
+      "ja": "より遊び心のあるキャラクターを表現するには、ディファレンシャルをリアバイアス 65% に設定します。 RWD車のようにパワーがかかるとテールが飛び出しますが、フロントアクスルが真っ直ぐに引っ張ります。",
+      "ko": "보다 재미있는 캐릭터를 위해 차동 장치를 65% 후방 바이어스로 설정하십시오. 꼬리는 RWD 자동차처럼 힘을 받아 앞으로 나오지만 앞 차축이 직선으로 끌어당깁니다.",
+      "de": "Stellen Sie das Differenzial auf 65 % Hinterradvorspannung ein, um einen verspielteren Charakter zu erzielen. Das Heck fährt unter Krafteinwirkung aus wie bei einem Auto mit Hinterradantrieb, aber die Vorderachse zieht Sie geradeaus.",
+      "es": "Establezca el diferencial en un 65 % de polarización trasera para obtener un carácter más divertido. La cola saldrá con potencia como un automóvil con tracción trasera, pero el eje delantero lo mantendrá recto.",
+      "fr": "Réglez le différentiel sur une polarisation arrière de 65 % pour un caractère plus ludique. La queue sortira sous la puissance comme une voiture RWD, mais l'essieu avant vous tire droit.",
+      "pt": "Defina o diferencial para 65% de inclinação traseira para um personagem mais divertido. A cauda sairá com força como um carro RWD, mas o eixo dianteiro o puxa em linha reta."
+    },
+    {
+      "en": "For Speed Zones, approach from 200m further back than you think. Exit speed matters far more than entry speed on a timed zone.",
+      "zh": "对于速度区，请从比您想象的更远 200m 的地方接近。在时区中，退出速度比进入速度更重要。",
+      "ja": "スピードゾーンの場合は、思っているよりも200m奥からアプローチしてください。タイムゾーンでは、入場速度よりも退場速度の方がはるかに重要です。",
+      "ko": "스피드존의 경우 생각보다 200m 더 뒤쪽에서 접근하세요. 종료 속도는 특정 시간대의 진입 속도보다 훨씬 더 중요합니다.",
+      "de": "Bei Geschwindigkeitszonen sollten Sie sich 200 m weiter hinten nähern, als Sie denken. Die Ausgangsgeschwindigkeit ist in einer zeitgesteuerten Zone weitaus wichtiger als die Eintrittsgeschwindigkeit.",
+      "es": "Para las zonas de velocidad, acérquese desde 200 m más atrás de lo que cree. La velocidad de salida importa mucho más que la velocidad de entrada en una zona horaria.",
+      "fr": "Pour les zones de vitesse, approchez-vous 200 m plus loin que vous ne le pensez. La vitesse de sortie compte bien plus que la vitesse d’entrée sur une zone horaire.",
+      "pt": "Para zonas de velocidade, aproxime-se 200m mais atrás do que você imagina. A velocidade de saída é muito mais importante do que a velocidade de entrada em um fuso horário."
+    },
+    {
+      "en": "Download a top-100 rivals ghost and follow it for five laps. You'll spot braking points, lines, and throttle applications you never considered.",
+      "zh": "下载前 100 名对手 Ghost 并跟随它跑五圈。您将发现从未考虑过的制动点、制动线和油门应用。",
+      "ja": "トップ 100 のライバル ゴーストをダウンロードし、それを 5 周追跡します。これまで考えもしなかったブレーキ ポイント、ライン、スロットル アプリケーションを見つけることができます。",
+      "ko": "상위 100위권의 라이벌 유령을 다운로드하고 5바퀴 동안 따라가세요. 전혀 고려하지 않은 제동 지점, 라인 및 스로틀 적용을 발견하게 될 것입니다.",
+      "de": "Laden Sie den Geist eines Top-100-Rivalen herunter und folgen Sie ihm fünf Runden lang. Sie werden Bremspunkte, Linien und Gaspedalbetätigungen entdecken, an die Sie nie gedacht hätten.",
+      "es": "Descarga un fantasma de los 100 mejores rivales y síguelo durante cinco vueltas. Detectarás puntos de frenado, líneas y aplicaciones de aceleración que nunca habías considerado.",
+      "fr": "Téléchargez un fantôme du top 100 des rivaux et suivez-le pendant cinq tours. Vous repérerez des points de freinage, des lignes et des applications d'accélérateur que vous n'aviez jamais envisagées.",
+      "pt": "Baixe um fantasma dos 100 maiores rivais e siga-o por cinco voltas. Você identificará pontos de frenagem, linhas e aplicações de aceleração que nunca considerou."
+    },
+    {
+      "en": "The car understeers on entry if you carry too much speed. Fix mid-corner with a brief throttle lift — the weight transfer tucks the nose back in without braking.",
+      "zh": "如果速度太快，汽车在进入时就会转向不足。通过短暂的油门提升来修复弯道中部——重量转移将机头收回，无需制动。",
+      "ja": "スピードが出すぎると、車は進入時にアンダーステア​​になります。コーナーの途中でスロットルを少し持ち上げて修正します。ブレーキをかけずに重量移動によりノーズが元の位置に戻ります。",
+      "ko": "속도를 너무 높이면 진입 시 차량이 언더스티어됩니다. 짧은 스로틀 리프트로 코너 중앙을 고정합니다. 체중 이동으로 인해 제동 없이 기수가 뒤로 들어가게 됩니다.",
+      "de": "Das Auto untersteuert beim Einfahren, wenn die Geschwindigkeit zu hoch ist. Fixieren Sie die Kurvenmitte mit einem kurzen Gashebel – die Gewichtsverlagerung zieht die Nase wieder nach innen, ohne zu bremsen.",
+      "es": "El coche subvira al entrar si lleva demasiada velocidad. Fije la mitad de la curva con un breve impulso del acelerador: la transferencia de peso mete el morro hacia adentro sin frenar.",
+      "fr": "La voiture sous-vire à l’entrée si vous roulez trop vite. Réparez le milieu du virage avec une brève levée de l'accélérateur - le transfert de poids rentre le nez sans freiner.",
+      "pt": "O carro subvira na entrada se você estiver com muita velocidade. Corrija o meio da curva com um breve levantamento do acelerador – a transferência de peso enfia o nariz de volta sem frear."
+    },
+    {
+      "en": "Stay on asphalt. FH6 has plenty of dirt connectors between roads, but this car's off-road rating means you'll lose more time in the dirt than you'd save with the shortcut.",
+      "zh": "留在沥青上。 FH6 在道路之间有大量泥土连接器，但这款车的越野等级意味着您在泥土中浪费的时间比通过捷径节省的时间还要多。",
+      "ja": "アスファルトの上にいてください。 FH6 には道路間にダートコネクターがたくさんありますが、この車のオフロード性能は、ショートカットで節約できるよりもダートでの時間を失うことを意味します。",
+      "ko": "아스팔트 위에 서세요. FH6에는 도로 사이에 더트 커넥터가 많이 있지만 이 차량의 오프로드 등급은 지름길로 절약하는 것보다 더트에서 더 많은 시간을 낭비하게 된다는 것을 의미합니다.",
+      "de": "Bleiben Sie auf Asphalt. Der FH6 verfügt über viele unbefestigte Verbindungen zwischen den Straßen, aber die Geländetauglichkeit dieses Autos bedeutet, dass Sie im Dreck mehr Zeit verlieren, als Sie mit der Abkürzung sparen würden.",
+      "es": "Manténgase sobre el asfalto. El FH6 tiene muchos conectores de tierra entre las carreteras, pero la calificación todoterreno de este auto significa que perderás más tiempo en la tierra del que ahorrarías con el atajo.",
+      "fr": "Restez sur l'asphalte. Le FH6 dispose de nombreux connecteurs de terre entre les routes, mais la cote tout-terrain de cette voiture signifie que vous perdrez plus de temps dans la terre que vous n'en gagneriez avec le raccourci.",
+      "pt": "Fique no asfalto. O FH6 tem muitos conectores de terra entre as estradas, mas a classificação off-road deste carro significa que você perderá mais tempo na terra do que economizaria com o atalho."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Subaru Impreza 22B STI",
+      "slug": "subaru-impreza-22b-sti",
+      "meta": "B · AWD · The rally icon that started the STI legend"
+    },
+    {
+      "name": "Nissan Skyline GT-R V-Spec II",
+      "slug": "nissan-skyline-gtr-v-spec-ii",
+      "meta": "A · AWD · JDM AWD rival"
+    },
+    {
+      "name": "Toyota GR Corolla",
+      "slug": "toyota-gr-corolla",
+      "meta": "A · AWD · Modern rally-inspired hot hatch"
+    },
+    {
+      "name": "Ford Escort RS Cosworth",
+      "slug": "ford-escort-rs-cosworth",
+      "meta": "B · AWD · Rally rival from Europe"
+    }
+  ]
+}

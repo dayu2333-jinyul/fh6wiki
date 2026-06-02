@@ -1,0 +1,174 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - navigation [ref=e4]:
+        - link "Future Tools logo Future Tools" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "Future Tools logo" [ref=e6]
+          - generic [ref=e7]: Future Tools
+        - generic [ref=e8]:
+          - link "Tools" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - link "AI News" [ref=e10] [cursor=pointer]:
+            - /url: /news
+          - link "Videos" [ref=e11] [cursor=pointer]:
+            - /url: https://mattwolfe.com
+          - link "Submit a Tool" [ref=e12] [cursor=pointer]:
+            - /url: /submit-a-tool
+        - generic [ref=e13]:
+          - button "Switch to light mode" [ref=e14] [cursor=pointer]:
+            - img [ref=e15]
+          - link "Subscribe" [ref=e21] [cursor=pointer]:
+            - /url: /newsletter
+            - button "Subscribe" [ref=e22]
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e27]:
+          - img [ref=e29]
+          - heading "Submit a Tool" [level=1] [ref=e32]
+          - paragraph [ref=e33]: Know an AI tool that should be in our database? Submit it below and Matt will review it.
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]: Your Name
+            - textbox "Your Name" [ref=e39]:
+              - /placeholder: Jane Doe
+              - text: Jin
+          - generic [ref=e40]:
+            - generic [ref=e41]: Tool Name *
+            - textbox "Tool Name *" [ref=e42]:
+              - /placeholder: e.g. ChatGPT
+              - text: AI Logo
+          - generic [ref=e43]:
+            - generic [ref=e44]: Tool URL *
+            - textbox "Tool URL *" [ref=e45]:
+              - /placeholder: https://example.com
+              - text: https://aielogo.com
+          - generic [ref=e46]:
+            - generic [ref=e47]: Short Description *
+            - textbox "Short Description *" [active] [ref=e48]:
+              - /placeholder: Briefly describe what the tool does...
+              - text: Generate professional SVG logos with AI — choose your style, colors, and layout, get an editable vector logo in seconds.
+          - generic [ref=e49]:
+            - generic [ref=e50]: Category *
+            - combobox "Category *" [ref=e51] [cursor=pointer]:
+              - option "Select a category" [disabled]
+              - option "Chat"
+              - option "Generative Art"
+              - option "Generative Video"
+              - option "Generative Code"
+              - option "Text-To-Speech"
+              - option "Search Engines"
+              - option "Productivity"
+              - option "Marketing"
+              - option "Design" [selected]
+              - option "Writing"
+              - option "Music"
+              - option "Research"
+              - option "Education"
+              - option "Finance"
+              - option "Healthcare"
+              - option "Legal"
+              - option "Sales"
+              - option "Customer Support"
+              - option "Other"
+          - generic [ref=e52]:
+            - generic [ref=e53]: Pricing *
+            - generic [ref=e54]:
+              - generic [ref=e55] [cursor=pointer]:
+                - radio "Free" [ref=e56]
+                - text: Free
+              - generic [ref=e58] [cursor=pointer]:
+                - radio "Freemium" [ref=e59]
+                - text: Freemium
+              - generic [ref=e61] [cursor=pointer]:
+                - radio "Paid" [ref=e62]
+                - text: Paid
+              - generic [ref=e64] [cursor=pointer]:
+                - radio "Open Source" [ref=e65]
+                - text: Open Source
+          - generic [ref=e67]:
+            - generic [ref=e68]: Your Email *
+            - textbox "Your Email *" [ref=e69]:
+              - /placeholder: you@example.com
+          - generic [ref=e71] [cursor=pointer]:
+            - checkbox "Join the Future Tools newsletter for AI news and tool recommendations. (Optional)" [ref=e72]
+            - generic [ref=e73]: Join the Future Tools newsletter for AI news and tool recommendations. (Optional)
+          - button "Submit Tool" [ref=e77] [cursor=pointer]
+    - contentinfo [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - heading "Site" [level=3] [ref=e82]
+            - list [ref=e83]:
+              - listitem [ref=e84]:
+                - link "AI News" [ref=e85] [cursor=pointer]:
+                  - /url: /news
+              - listitem [ref=e86]:
+                - link "Tools" [ref=e87] [cursor=pointer]:
+                  - /url: /tools
+              - listitem [ref=e88]:
+                - link "Newly Added" [ref=e89] [cursor=pointer]:
+                  - /url: /newly-added
+              - listitem [ref=e90]:
+                - link "Glossary" [ref=e91] [cursor=pointer]:
+                  - /url: /glossary
+              - listitem [ref=e92]:
+                - link "Newsletter" [ref=e93] [cursor=pointer]:
+                  - /url: /newsletter
+              - listitem [ref=e94]:
+                - link "FAQ" [ref=e95] [cursor=pointer]:
+                  - /url: /faq
+              - listitem [ref=e96]:
+                - link "Submit a Tool" [ref=e97] [cursor=pointer]:
+                  - /url: /submit-a-tool
+          - generic [ref=e98]:
+            - heading "Social" [level=3] [ref=e99]
+            - list [ref=e100]:
+              - listitem [ref=e101]:
+                - link "YouTube" [ref=e102] [cursor=pointer]:
+                  - /url: https://youtube.com/@mreflow
+                  - img [ref=e103]
+                  - text: YouTube
+              - listitem [ref=e106]:
+                - link "X" [ref=e107] [cursor=pointer]:
+                  - /url: https://x.com/mreflow
+                  - img [ref=e108]
+                  - text: X
+              - listitem [ref=e110]:
+                - link "Instagram" [ref=e111] [cursor=pointer]:
+                  - /url: https://instagram.com/mr.eflow/
+                  - img [ref=e112]
+                  - text: Instagram
+              - listitem [ref=e115]:
+                - link "Threads" [ref=e116] [cursor=pointer]:
+                  - /url: https://www.threads.com/@mr.eflow
+                  - img [ref=e117]
+                  - text: Threads
+              - listitem [ref=e119]:
+                - link "LinkedIn" [ref=e120] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/matt-wolfe-30841712/
+                  - img [ref=e121]
+                  - text: LinkedIn
+              - listitem [ref=e125]:
+                - link "TikTok" [ref=e126] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@mattrwolfe
+                  - img [ref=e127]
+                  - text: TikTok
+          - generic [ref=e129]:
+            - heading "Legal" [level=3] [ref=e130]
+            - list [ref=e131]:
+              - listitem [ref=e132]:
+                - link "Terms of Use" [ref=e133] [cursor=pointer]:
+                  - /url: https://app.termly.io/document/terms-of-use-for-website/e9e30fa0-42fc-4d01-8def-22f74cf7096f
+              - listitem [ref=e134]:
+                - link "Privacy Policy" [ref=e135] [cursor=pointer]:
+                  - /url: https://app.termly.io/document/privacy-policy/5667009e-9755-48de-ba93-4a0fe61528d7
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - img "Future Tools logo" [ref=e139]
+            - paragraph [ref=e140]: © 2026 FutureTools.io. All rights reserved.
+          - paragraph [ref=e141]:
+            - text: Built by
+            - link "Matt Wolfe" [ref=e142] [cursor=pointer]:
+              - /url: https://mattwolfe.com
+  - alert [ref=e143]

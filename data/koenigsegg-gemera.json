@@ -1,0 +1,939 @@
+{
+  "slug": "koenigsegg-gemera",
+  "name": {
+    "en": "Koenigsegg Gemera",
+    "zh": "科尼赛克双子座",
+    "ja": "ケーニグセグ ゲメラ",
+    "ko": "코닉세그 게메라",
+    "de": "Koenigsegg Gemera",
+    "es": "Koenigsegg Gemera",
+    "fr": "Koenigsegg Gemera",
+    "pt": "Koenigsegg Gema"
+  },
+  "description": {
+    "en": "One of those cars where the numbers (1,700 hp, 1,850 kg) don't tell the full story. You need to drive it to get it.",
+    "zh": "其中一辆汽车的数字（1,700 马力，1,850 公斤）并不能说明全部情况。你需要驾驶它才能得到它。",
+    "ja": "数値 (1,700 馬力、1,850 kg) がすべてを物語るわけではない車の 1 つです。入手するには運転する必要があります。",
+    "ko": "숫자(1,700마력, 1,850kg)만으로는 전체 내용을 알 수 없는 자동차 중 하나입니다. 그것을 얻으려면 운전해야합니다.",
+    "de": "Eines dieser Autos, bei denen die Zahlen (1.700 PS, 1.850 kg) nicht die ganze Geschichte erzählen. Sie müssen damit fahren, um es zu bekommen.",
+    "es": "Uno de esos coches en los que las cifras (1.700 CV, 1.850 kg) no cuentan la historia completa. Tienes que conducirlo para conseguirlo.",
+    "fr": "Une de ces voitures dont les chiffres (1 700 ch, 1 850 kg) ne disent pas tout. Vous devez le conduire pour l'obtenir.",
+    "pt": "Um daqueles carros onde os números (1.700 cv, 1.850 kg) não contam toda a história. Você precisa dirigi-lo para obtê-lo."
+  },
+  "class": "S2",
+  "drivetrain": "AWD",
+  "power": "1,700 hp",
+  "year": "2024",
+  "weight": "1,850 kg",
+  "engine": {
+    "en": "2.0L Twin-Turbo 3-Cylinder + 3 Electric Motors",
+    "zh": "2.0L双涡轮3缸+3电机",
+    "ja": "2.0L ツインターボ 3 気筒 + 3 電気モーター",
+    "ko": "2.0L 트윈터보 3기통 + 전기 모터 3개",
+    "de": "2.0L Twin-Turbo 3-Zylinder + 3 Elektromotoren",
+    "es": "2.0L Twin-Turbo 3 cilindros + 3 motores eléctricos",
+    "fr": "3 cylindres biturbo de 2,0 L + 3 moteurs électriques",
+    "pt": "2.0L Twin-Turbo 3 cilindros + 3 motores elétricos"
+  },
+  "image": "koenigsegg-gemera.jpg",
+  "brand": "Koenigsegg",
+  "speed": "9.7",
+  "handling": "9.3",
+  "acceleration": "9.8",
+  "launch": "10.0",
+  "braking": "9.5",
+  "offroad": "2.5",
+  "pi": "990",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "9.7",
+      "notes": {
+        "en": "Aero drag kicks in around 180, but up to that point it's phenomenal",
+        "zh": "空气阻力约为 180，但到目前为止，它已经是惊人的了",
+        "ja": "エアロドラッグは180あたりから始まりますが、その時点までは驚異的です",
+        "ko": "에어로 드래그는 약 180이지만 그 지점까지는 경이로운 수준입니다",
+        "de": "Der Luftwiderstand beginnt bei etwa 180, aber bis dahin ist er phänomenal",
+        "es": "La resistencia aerodinámica comienza alrededor de 180, pero hasta ese punto es fenomenal.",
+        "fr": "La traînée aérodynamique démarre autour de 180, mais jusque-là, c'est phénoménal",
+        "pt": "O aero drag entra em ação por volta de 180, mas até esse ponto é fenomenal"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "9.3",
+      "notes": {
+        "en": "Takes a corner or two to warm up, but once the tires are hot it's point-and-shoot",
+        "zh": "需要一两个弯道来热身，但一旦轮胎变热，就可以轻松射击",
+        "ja": "ウォームアップにはコーナーを 1 ～ 2 回かかりますが、タイヤが温まれば、ポイント アンド シュートが可能です",
+        "ko": "워밍업을 위해 한두 번의 코너를 돌지만 일단 타이어가 뜨거워지면 바로 조준 사격을 하게 됩니다",
+        "de": "Es braucht ein oder zwei Kurven, um sich aufzuwärmen, aber sobald die Reifen heiß sind, geht es ans Ziel",
+        "es": "Se necesitan una o dos curvas para calentar, pero una vez que los neumáticos están calientes, es cuestión de apuntar y disparar.",
+        "fr": "Il faut un virage ou deux pour s'échauffer, mais une fois que les pneus sont chauds, il faut viser et tirer",
+        "pt": "É preciso uma ou duas curvas para aquecer, mas quando os pneus esquentam é hora de apontar e disparar"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "9.8",
+      "notes": {
+        "en": "Mid-range torque is the sweet spot — 3rd and 4th gear pulls are brutal",
+        "zh": "中档扭矩是最佳选择——第三档和第四档的拉力非常残酷",
+        "ja": "ミッドレンジのトルクがスイートスポットです - 3 速と 4 速のギアの引きは強烈です",
+        "ko": "중거리 토크가 가장 적합합니다. 3단 및 4단 기어 당김은 잔인합니다",
+        "de": "Das Drehmoment im mittleren Drehzahlbereich ist der Sweet Spot – die Zugkräfte im 3. und 4. Gang sind brutal",
+        "es": "El par a medio régimen es el punto ideal: los tirones de 3.ª y 4.ª marcha son brutales",
+        "fr": "Le couple à mi-régime est le point idéal – les tractions sur les 3e et 4e vitesses sont brutales",
+        "pt": "O torque médio é o ponto ideal – as puxadas de 3ª e 4ª marchas são brutais"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "10.0",
+      "notes": {
+        "en": "Needs a bit of throttle modulation, but once you find the sweet spot it's consistent",
+        "zh": "需要一点油门调节，但一旦找到最佳点，它就会保持一致",
+        "ja": "少しスロットルを調整する必要がありますが、スイートスポットを見つければ一貫しています。",
+        "ko": "약간의 스로틀 조절이 필요하지만 최적의 지점을 찾으면 일관성이 있습니다",
+        "de": "Benötigt ein wenig Drosselklappenmodulation, aber sobald man den Sweet Spot gefunden hat, ist er konsistent",
+        "es": "Necesita un poco de modulación del acelerador, pero una vez que encuentras el punto óptimo es consistente",
+        "fr": "Nécessite un peu de modulation des gaz, mais une fois que vous avez trouvé le point idéal, c'est cohérent",
+        "pt": "Precisa de um pouco de modulação do acelerador, mas quando você encontra o ponto ideal, é consistente"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "9.5",
+      "notes": {
+        "en": "Carbon ceramics bite hard and don't fade. You can brake later than almost anything in class",
+        "zh": "碳陶瓷咬合力强，不褪色。你可以比课堂上几乎所有的人都晚刹车",
+        "ja": "カーボンセラミックはしっかりと噛みつき、色褪せしません。クラスのほとんどの誰よりも遅くブレーキをかけることができます",
+        "ko": "탄소 세라믹은 단단하고 퇴색하지 않습니다. 수업 시간에 누구보다 늦게 브레이크를 밟을 수 있어요",
+        "de": "Kohlenstoffkeramik hat einen festen Halt und verblasst nicht. Du kannst später bremsen als fast alles im Unterricht",
+        "es": "Las cerámicas de carbono muerden con fuerza y ​​no se desvanecen. Puedes frenar más tarde que casi cualquier cosa en clase.",
+        "fr": "Les céramiques de carbone mordent fort et ne se décolorent pas. Vous pouvez freiner plus tard que presque n'importe qui en classe",
+        "pt": "A cerâmica de carbono morde com força e não desbota. Você pode frear mais tarde do que quase tudo na aula"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "2.5",
+      "notes": {
+        "en": "Surprisingly capable on packed dirt. Deep sand or mud, not so much",
+        "zh": "令人惊讶的是，它能够处理堆积的污垢。深沙或泥，没有那么多",
+        "ja": "パックされたダートで驚くほどの能力を発揮します。深い砂や泥、それほど多くない",
+        "ko": "놀랍게도 포장된 흙 위에서 능력을 발휘합니다. 깊은 모래나 진흙, 그다지 많지는 않음",
+        "de": "Überraschend leistungsfähig auf festsitzendem Schmutz. Tiefer Sand oder Schlamm, nicht so sehr",
+        "es": "Sorprendentemente capaz en tierra compactada. Arena profunda o barro, no tanto.",
+        "fr": "Étonnamment capable sur la terre battue. Sable profond ou boue, pas tellement",
+        "pt": "Surpreendentemente capaz em sujeira acumulada. Areia profunda ou lama, nem tanto"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "990",
+      "notes": {
+        "en": "Borderline X-class. One of the highest PI cars in the game",
+        "zh": "边缘X级。游戏中 PI 最高的汽车之一",
+        "ja": "ボーダーラインのXクラス。ゲーム内で最も高いPI車の1つ",
+        "ko": "경계선 X급. 게임에서 가장 높은 PI 자동차 중 하나",
+        "de": "Grenzreiche X-Klasse. Eines der Autos mit dem höchsten PI im Spiel",
+        "es": "Clase X límite. Uno de los coches con PI más alto del juego.",
+        "fr": "Classe X limite. L'une des voitures PI les plus élevées du jeu",
+        "pt": "Classe X limítrofe. Um dos carros com PI mais alto do jogo"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Cockpit view is gorgeous and well-modeled. Immersion factor is off the charts",
+      "zh": "驾驶舱的视野很华丽，模型也很好。沉浸感超乎想象",
+      "ja": "コックピットビューはゴージャスでよくモデル化されています。没入感が桁違いです",
+      "ko": "조종석보기는 화려하고 잘 모델링되었습니다. 몰입도가 차트에서 벗어났습니다",
+      "de": "Die Cockpitansicht ist wunderschön und gut modelliert. Der Immersionsfaktor ist außergewöhnlich",
+      "es": "La vista de la cabina es preciosa y está bien modelada. El factor de inmersión está fuera de serie",
+      "fr": "La vue du cockpit est magnifique et bien modélisée. Le facteur d’immersion est hors du commun",
+      "pt": "A vista do cockpit é linda e bem modelada. O fator de imersão está fora dos gráficos"
+    },
+    {
+      "en": "Tire wear is surprisingly good. Can push hard for longer stints",
+      "zh": "轮胎磨损出奇地好。可以努力争取更长的任期",
+      "ja": "タイヤの磨耗は驚くほど良好です。より長いスティントでハードにプッシュできる",
+      "ko": "타이어 마모는 의외로 좋습니다. 더 오랫동안 강하게 밀어붙일 수 있음",
+      "de": "Der Reifenverschleiß ist überraschend gut. Kann bei längeren Einsätzen hart pushen",
+      "es": "El desgaste de los neumáticos es sorprendentemente bueno. Puede esforzarse mucho durante períodos más largos",
+      "fr": "L’usure des pneus est étonnamment bonne. Peut pousser fort pour des relais plus longs",
+      "pt": "O desgaste dos pneus é surpreendentemente bom. Pode empurrar com força por períodos mais longos"
+    },
+    {
+      "en": "PI efficiency is excellent — punches well above its number in the right hands",
+      "zh": "PI 效率非常出色 — 在正确的手中，其效率远远高于其效率",
+      "ja": "PI 効率は優れており、適切な数値をはるかに上回ります。",
+      "ko": "PI 효율성이 뛰어납니다. 오른손에서 그 숫자보다 훨씬 높은 펀치를 날립니다",
+      "de": "Die PI-Effizienz ist ausgezeichnet – schlägt in den richtigen Händen weit über seine Zahl hinaus",
+      "es": "La eficiencia de PI es excelente: golpea muy por encima de su número en las manos adecuadas",
+      "fr": "L'efficacité du PI est excellente – frappe bien au-dessus de son nombre entre de bonnes mains",
+      "pt": "A eficiência do PI é excelente – socos bem acima do seu número na mão direita"
+    },
+    {
+      "en": "Turn-in response is immediate. The front end goes exactly where you point it",
+      "zh": "上交响应是立即的。前端完全按照您所指的方向移动",
+      "ja": "ターンインの応答はすぐに行われます。フロントエンドは指定した場所に正確に移動します",
+      "ko": "접수 응답은 즉각적입니다. 프런트 엔드는 사용자가 가리키는 곳으로 정확히 이동합니다",
+      "de": "Die Reaktion beim Einschalten erfolgt sofort. Das vordere Ende geht genau dorthin, wo Sie es hinrichten",
+      "es": "La respuesta de entrega es inmediata. La parte delantera va exactamente hacia donde apuntas.",
+      "fr": "La réponse à la remise est immédiate. L'avant va exactement là où vous le pointez",
+      "pt": "A resposta de entrega é imediata. O front-end vai exatamente para onde você aponta"
+    },
+    {
+      "en": "Engine note is intoxicating — one of the best sounding cars in the game",
+      "zh": "引擎声令人陶醉——游戏中声音最好的汽车之一",
+      "ja": "エンジン音は人を魅了する - ゲーム内で最高のサウンドを誇る車の 1 つ",
+      "ko": "엔진 소리는 중독성이 있습니다. 게임에서 가장 좋은 소리를 내는 자동차 중 하나입니다",
+      "de": "Der Motorsound ist berauschend – eines der am besten klingenden Autos im Spiel",
+      "es": "La nota del motor es embriagadora: uno de los autos con mejor sonido del juego",
+      "fr": "La sonorité du moteur est enivrante : l'une des meilleures voitures du jeu",
+      "pt": "A nota do motor é inebriante – um dos carros com melhor som do jogo"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Stock suspension is too soft for serious track work. Budget for coilovers",
+      "zh": "对于严肃的轨道工作来说，库存悬架太软。避震预算",
+      "ja": "純正サスペンションは本格的なトラック作業には柔らかすぎます。車高調の予算",
+      "ko": "스톡 서스펜션은 심각한 트랙 작업에 비해 너무 부드럽습니다. 코일오버 예산",
+      "de": "Die serienmäßige Federung ist für ernsthafte Einsätze auf der Rennstrecke zu weich. Budget für Gewindefahrwerke",
+      "es": "La suspensión original es demasiado blanda para trabajos serios en pista. Presupuesto para coilovers",
+      "fr": "La suspension d'origine est trop molle pour un travail sérieux sur piste. Budget pour les coilovers",
+      "pt": "A suspensão original é muito mole para trabalhos sérios na pista. Orçamento para coilovers"
+    },
+    {
+      "en": "A bit one-dimensional. Excels at one thing, mediocre at everything else",
+      "zh": "有点一维。在某一件事上表现出色，在其他方面表现平平",
+      "ja": "ちょっと一次元的。ある事では優れているが、他の事では凡庸",
+      "ko": "좀 1차원적이네요. 한 가지 면에서는 탁월하지만 다른 면에서는 보통 수준입니다",
+      "de": "Etwas eindimensional. In einer Sache hervorragend, in allem anderen mittelmäßig",
+      "es": "Un poco unidimensional. Destaca en una cosa, mediocre en todo lo demás.",
+      "fr": "Un peu unidimensionnel. Excelle dans une chose, médiocre dans tout le reste",
+      "pt": "Um pouco unidimensional. Excelente em uma coisa, medíocre em todo o resto"
+    },
+    {
+      "en": "Wheelspin prone in 1st and 2nd. Short-shifting helps but it's annoying to manage",
+      "zh": "第一和第二处车轮容易打滑。短班有帮助，但管理起来很烦人",
+      "ja": "1速と2速でホイールスピンしやすい。短いシフトは便利ですが、管理するのが面倒です",
+      "ko": "1차와 2차에서는 휠스핀이 발생하기 쉽습니다. 짧은 변속은 도움이 되지만 관리하기가 귀찮습니다",
+      "de": "Neigung zum Durchdrehen der Räder im 1. und 2. Gang. Kurzes Schalten hilft, aber es ist nervig, damit umzugehen",
+      "es": "Las ruedas son propensas a patinar en 1.ª y 2.ª. Los cambios cortos ayudan pero es molesto manejarlos",
+      "fr": "Les roues sont sujettes au patinage en 1ère et 2ème. Les changements de vitesse courts aident mais c'est ennuyeux à gérer",
+      "pt": "Wheelspin propenso em 1º e 2º. Mudanças curtas ajudam, mas é chato de gerenciar"
+    },
+    {
+      "en": "Oversteer on lift-off can catch you out if you're not paying attention mid-corner",
+      "zh": "如果您在弯道中不注意，起飞时转向过度可能会导致您出局",
+      "ja": "コーナーの途中で注意を怠っていると、リフトオフ時のオーバーステアに巻き込まれる可能性があります",
+      "ko": "코너 중간에 주의를 기울이지 않으면 이륙할 때 오버스티어를 하면 잡힐 수 있습니다",
+      "de": "Übersteuern beim Abheben kann Sie überraschen, wenn Sie in der Kurvenmitte nicht aufpassen",
+      "es": "El sobreviraje en el despegue puede atraparte si no estás prestando atención en la mitad de la curva.",
+      "fr": "Un survirage au décollage peut vous surprendre si vous n'y prêtez pas attention au milieu d'un virage.",
+      "pt": "A sobreviragem na decolagem pode te surpreender se você não estiver prestando atenção no meio da curva"
+    },
+    {
+      "en": "PI rating is a bit inflated — struggles against top-tier cars in the same class",
+      "zh": "PI评级有点夸大——与同级别的顶级汽车相比",
+      "ja": "PI 評価は少し膨らんでいます – 同じクラスのトップクラスの車に対して苦戦しています",
+      "ko": "PI 등급이 약간 부풀려졌습니다. 같은 클래스의 최상위 차량과의 싸움",
+      "de": "Die PI-Wertung ist etwas überhöht – Probleme mit Spitzenautos derselben Klasse",
+      "es": "La calificación PI está un poco inflada: lucha contra autos de primer nivel en la misma clase",
+      "fr": "La note PI est un peu gonflée – lutte contre les voitures de premier plan dans la même catégorie",
+      "pt": "A classificação PI está um pouco inflada – luta contra carros de primeira linha da mesma classe"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Autoshow listing: 1,700,000 CR. Not cheap, but name another car in this class at this price.",
+        "zh": "车展列表：1,700,000 CR。不便宜，但以这个价格命名该级别的另一辆车。",
+        "ja": "オートショーのリスト: 1,700,000 CR。安くはありませんが、この価格でこのクラスの車は他にありません。",
+        "ko": "오토쇼 목록: 1,700,000 CR. 저렴하지는 않지만 이 가격에 이 클래스의 다른 자동차를 지정해 보세요.",
+        "de": "Autoshow-Eintrag: 1.700.000 CR. Nicht billig, aber zu diesem Preis gibt es ein anderes Auto dieser Klasse.",
+        "es": "Listado de exhibición de autos: 1,700,000 CR. No es barato, pero mencione otro automóvil de esta clase a este precio.",
+        "fr": "Cotation au salon automatique : 1 700 000 CR. Pas bon marché, mais nommez une autre voiture de cette classe à ce prix.",
+        "pt": "Listagem do Autoshow: 1.700.000 CR. Não é barato, mas cite outro carro dessa classe por esse preço."
+      }
+    },
+    {
+      "title": {
+        "en": "Seasonal",
+        "zh": "季节性",
+        "ja": "季節限定",
+        "ko": "계절별",
+        "de": "Saisonal",
+        "es": "Estacional",
+        "fr": "Saisonnier",
+        "pt": "Sazonal"
+      },
+      "body": {
+        "en": "Dropped as a seasonal championship prize. Worth the grind if it comes back around.",
+        "zh": "作为赛季冠军奖品被放弃。如果它回来了，值得磨练。",
+        "ja": "シーズンチャンピオンシップ賞としてドロップされました。それが戻ってきたら、苦労する価値があります。",
+        "ko": "시즌 챔피언십 상금으로 삭제되었습니다. 그것이 다시 돌아 오면 갈 가치가 있습니다.",
+        "de": "Als saisonaler Meisterschaftspreis entfallen. Die Mühe lohnt sich, wenn es wieder kommt.",
+        "es": "Eliminado como premio de campeonato de temporada. Vale la pena esforzarse si vuelve.",
+        "fr": "Abandonné comme prix de championnat saisonnier. Ça vaut le coup si ça revient.",
+        "pt": "Caiu como prêmio do campeonato sazonal. Vale a pena se ele voltar."
+      }
+    },
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Wheelspin luck required. Pro tip: save your super wheelspins and open them in bulk. Doesn't change the odds, but it feels better.",
+        "zh": "需要旋转的运气。专业提示：保存您的超级车轮旋转并批量打开它们。不会改变赔率，但感觉更好。",
+        "ja": "ホイールスピンの運が必要。プロのヒント: スーパー ホイールスピンを保存し、一括で開きます。確率は変わりませんが、気分は良くなります。",
+        "ko": "휠스핀 행운이 필요합니다. 전문가 팁: 슈퍼 휠스핀을 저장하고 대량으로 열어보세요. 확률은 변하지 않지만 기분은 좋아집니다.",
+        "de": "Wheelspin-Glück erforderlich. Profi-Tipp: Speichern Sie Ihre Super-Wheelspins und öffnen Sie sie in großen Mengen. Ändert nichts an den Chancen, aber es fühlt sich besser an.",
+        "es": "Se requiere suerte. Consejo profesional: guarde sus súper giros y ábralos en bloque. No cambia las probabilidades, pero se siente mejor.",
+        "fr": "Chance de patinage requise. Conseil de pro : enregistrez vos super wheelpins et ouvrez-les en masse. Cela ne change rien aux chances, mais ça fait du bien.",
+        "pt": "É necessária sorte no giro da roda. Dica profissional: salve suas super rodas e abra-as em massa. Não muda as probabilidades, mas é melhor."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing",
+        "zh": "公路赛车",
+        "ja": "ロードレース",
+        "ko": "로드 레이싱",
+        "de": "Straßenrennen",
+        "es": "carreras de carretera",
+        "fr": "Course sur route",
+        "pt": "Corrida de estrada"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The meta pick, and for good reason. Dominant in the right hands.",
+        "zh": "元选择，并且有充分的理由。掌握在右手手中。",
+        "ja": "メタピックには正当な理由があります。右手が利き手。",
+        "ko": "메타 선택에는 그럴 만한 이유가 있습니다. 오른손이 지배적입니다.",
+        "de": "Der Meta-Pick, und das aus gutem Grund. Dominant in den richtigen Händen.",
+        "es": "La meta elección, y por una buena razón. Dominante en las manos adecuadas.",
+        "fr": "Le méta-choix, et pour cause. Dominant entre les bonnes mains.",
+        "pt": "A meta escolha, e por um bom motivo. Dominante nas mãos direitas."
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene",
+        "zh": "街景",
+        "ja": "ストリートシーン",
+        "ko": "거리 풍경",
+        "de": "Straßenszene",
+        "es": "Escena callejera",
+        "fr": "Scène de rue",
+        "pt": "Cena de rua"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Genuinely one of the best cars in the game for this event type. Full stop.",
+        "zh": "确实是游戏中适合此类赛事的最佳汽车之一。句号。",
+        "ja": "まさに、このタイプのイベントではゲーム内で最高の車の 1 台です。フルストップ。",
+        "ko": "이 이벤트 유형에서는 게임 내 최고의 차량 중 하나입니다. 마침표.",
+        "de": "Wirklich eines der besten Autos im Spiel für diese Art von Veranstaltung. Punkt.",
+        "es": "Realmente uno de los mejores autos del juego para este tipo de evento. Punto final.",
+        "fr": "Véritablement l’une des meilleures voitures du jeu pour ce type d’événement. Arrêt complet.",
+        "pt": "Genuinamente um dos melhores carros do jogo para este tipo de evento. Ponto final."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Genuinely one of the best cars in the game for this event type. Full stop.",
+        "zh": "确实是游戏中适合此类赛事的最佳汽车之一。句号。",
+        "ja": "まさに、このタイプのイベントではゲーム内で最高の車の 1 台です。フルストップ。",
+        "ko": "이 이벤트 유형에서는 게임 내 최고의 차량 중 하나입니다. 마침표.",
+        "de": "Wirklich eines der besten Autos im Spiel für diese Art von Veranstaltung. Punkt.",
+        "es": "Realmente uno de los mejores autos del juego para este tipo de evento. Punto final.",
+        "fr": "Véritablement l’une des meilleures voitures du jeu pour ce type d’événement. Arrêt complet.",
+        "pt": "Genuinamente um dos melhores carros do jogo para este tipo de evento. Ponto final."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The meta pick, and for good reason. Dominant in the right hands.",
+        "zh": "元选择，并且有充分的理由。掌握在右手手中。",
+        "ja": "メタピックには正当な理由があります。右手が利き手。",
+        "ko": "메타 선택에는 그럴 만한 이유가 있습니다. 오른손이 지배적입니다.",
+        "de": "Der Meta-Pick, und das aus gutem Grund. Dominant in den richtigen Händen.",
+        "es": "La meta elección, y por una buena razón. Dominante en las manos adecuadas.",
+        "fr": "Le méta-choix, et pour cause. Dominant entre les bonnes mains.",
+        "pt": "A meta escolha, e por um bom motivo. Dominante nas mãos direitas."
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Middle of the pack. It'll get the job done, but there are better options in this class.",
+        "zh": "包的中间。它会完成工作，但本课程中有更好的选择。",
+        "ja": "パックの真ん中。これで仕事は完了しますが、このクラスにはもっと良いオプションがあります。",
+        "ko": "팩의 중간. 작업이 완료되지만 이 수업에는 더 나은 옵션이 있습니다.",
+        "de": "Mittendrin. Es wird die Arbeit erledigen, aber es gibt bessere Optionen in dieser Klasse.",
+        "es": "Medio del grupo. Hará el trabajo, pero hay mejores opciones en esta clase.",
+        "fr": "Milieu du peloton. Cela fera le travail, mais il existe de meilleures options dans cette classe.",
+        "pt": "Meio do pacote. Ele fará o trabalho, mas há opções melhores nesta classe."
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Wrong tool for the job. Like using a scalpel to chop firewood.",
+        "zh": "不适合这项工作的工具。就像用手术刀砍柴一样。",
+        "ja": "仕事には間違ったツールです。メスを使って薪を割るようなものです。",
+        "ko": "작업에 잘못된 도구입니다. 메스를 사용하여 장작을 자르는 것과 같습니다.",
+        "de": "Falsches Werkzeug für den Job. Als würde man mit einem Skalpell Brennholz hacken.",
+        "es": "Herramienta incorrecta para el trabajo. Como usar un bisturí para cortar leña.",
+        "fr": "Mauvais outil pour le travail. C'est comme utiliser un scalpel pour couper du bois de chauffage.",
+        "pt": "Ferramenta errada para o trabalho. É como usar um bisturi para cortar lenha."
+      }
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": {
+        "en": "Money Farming Guide",
+        "zh": "赚钱指南",
+        "ja": "マネー・ファーミング・ガイド",
+        "ko": "돈농사 가이드",
+        "de": "Money-Farming-Leitfaden",
+        "es": "Guía de cultivo de dinero",
+        "fr": "Guide de l'agriculture monétaire",
+        "pt": "Guia de cultivo de dinheiro"
+      },
+      "description": {
+        "en": "How to afford the expensive stuff without grinding your life away",
+        "zh": "如何买得起昂贵的东西而不耗尽你的生活",
+        "ja": "人生を犠牲にせずに高価なものを買う方法",
+        "ko": "인생을 망치지 않고 비싼 물건을 살 수 있는 방법",
+        "de": "Wie Sie sich die teuren Sachen leisten können, ohne Ihr Leben zu ruinieren",
+        "es": "Cómo permitirse cosas caras sin arruinar su vida",
+        "fr": "Comment se permettre des choses chères sans gâcher sa vie",
+        "pt": "Como comprar coisas caras sem destruir sua vida"
+      },
+      "url": "../guides/money-farming"
+    },
+    {
+      "title": {
+        "en": "Engine Swap Guide",
+        "zh": "发动机更换指南",
+        "ja": "エンジンスワップガイド",
+        "ko": "엔진 교체 안내",
+        "de": "Anleitung zum Motorwechsel",
+        "es": "Guía de cambio de motor",
+        "fr": "Guide d'échange de moteur",
+        "pt": "Guia de troca de motor"
+      },
+      "description": {
+        "en": "Which engine swaps are actually worth it",
+        "zh": "哪些引擎更换实际上是值得的",
+        "ja": "実際に価値のあるエンジン交換はどれですか",
+        "ko": "어떤 엔진 교체가 실제로 가치가 있나요",
+        "de": "Welcher Motortausch sich wirklich lohnt",
+        "es": "¿Qué cambios de motor realmente valen la pena?",
+        "fr": "Quels échanges de moteur valent vraiment la peine",
+        "pt": "Quais trocas de motor realmente valem a pena"
+      },
+      "url": "../guides/engine-swaps-guide"
+    },
+    {
+      "title": {
+        "en": "PR Stunts Guide",
+        "zh": "公关特技指南",
+        "ja": "PR スタント ガイド",
+        "ko": "홍보 스턴트 가이드",
+        "de": "PR-Stunts-Leitfaden",
+        "es": "Guía de acrobacias de relaciones públicas",
+        "fr": "Guide des cascades de relations publiques",
+        "pt": "Guia de acrobacias de relações públicas"
+      },
+      "description": {
+        "en": "3-starring every Danger Sign, Speed Trap, and Speed Zone",
+        "zh": "每个危险标志、测速陷阱和测速区均为 3 星",
+        "ja": "すべての危険標識、スピードトラップ、スピードゾーンで 3 つ星",
+        "ko": "모든 위험 표지판, 과속단속 트랩, 과속 구역에서 별 3개를 획득하세요",
+        "de": "3 Sterne mit jedem Gefahrenzeichen, jeder Radarfalle und jeder Geschwindigkeitszone",
+        "es": "3 estrellas en cada señal de peligro, trampa de velocidad y zona de velocidad",
+        "fr": "3 étoiles pour chaque panneau de danger, piège rapide et zone de vitesse",
+        "pt": "3 estrelas em todos os sinais de perigo, radares e zonas de velocidade"
+      },
+      "url": "../guides/pr-stunts-guide"
+    }
+  ],
+  "mapLocations": [
+    {
+      "title": {
+        "en": "Urban District",
+        "zh": "市区",
+        "ja": "都市部",
+        "ko": "도시 지구",
+        "de": "Stadtbezirk",
+        "es": "Distrito Urbano",
+        "fr": "District urbain",
+        "pt": "Distrito Urbano"
+      },
+      "description": {
+        "en": "Street racing central. Narrow roads, parking garages, rooftop circuits",
+        "zh": "街头赛车中心。狭窄道路、停车场、屋顶赛道",
+        "ja": "ストリートレーシングの中心。狭い道路、駐車場、屋上サーキット",
+        "ko": "스트리트 레이싱의 중심. 좁은 도로, 주차장, 옥상 서킷",
+        "de": "Straßenrennen-Zentrale. Enge Straßen, Parkhäuser, Rundstrecken auf dem Dach",
+        "es": "Central de carreras callejeras. Carreteras estrechas, aparcamientos, circuitos en azoteas",
+        "fr": "Centrale de courses de rue. Routes étroites, parkings couverts, circuits sur les toits",
+        "pt": "Central de corridas de rua. Estradas estreitas, estacionamentos, circuitos em telhados"
+      },
+      "url": "../map.html#urban"
+    },
+    {
+      "title": {
+        "en": "Festival Hub",
+        "zh": "节日中心",
+        "ja": "フェスティバルハブ",
+        "ko": "페스티벌 허브",
+        "de": "Festivalzentrum",
+        "es": "Centro de festivales",
+        "fr": "Centre des festivals",
+        "pt": "Centro de Festivais"
+      },
+      "description": {
+        "en": "Central hub: garage, auction house, all customization shops",
+        "zh": "中心枢纽：车库、拍卖行、所有定制商店",
+        "ja": "中心ハブ: ガレージ、オークションハウス、すべてのカスタマイズショップ",
+        "ko": "중앙 허브: 차고, 경매장, 모든 맞춤 상점",
+        "de": "Zentraler Knotenpunkt: Garage, Auktionshaus, alle Customization-Shops",
+        "es": "Eje central: garaje, casa de subastas, todas las tiendas de personalización.",
+        "fr": "Hub central : garage, maison de vente aux enchères, toutes les boutiques de personnalisation",
+        "pt": "Hub central: garagem, casa de leilões, todas as lojas de personalização"
+      },
+      "url": "../map.html#hub"
+    }
+  ],
+  "history": [
+    {
+      "en": "The Koenigsegg Gemera, revealed in 2020, is the world's first four-seat 'Mega-GT' hypercar. Its 2.0L twin-turbo three-cylinder 'Tiny Friendly Giant' (TFG) engine produces 600 hp, paired with three electric motors for 1,700 hp combined. The TFG uses Koenigsegg's Freevalve camless technology — each valve independently controlled by pneumatic actuators, no camshafts needed. The Gemera seats four adults with dihedral doors and only 300 units will be built. In FH6, the Gemera redefines S2 class — hypercar acceleration that embarrasses dedicated two-seaters, with enough luggage space for four people's weekend bags. The three-cylinder engine note is uniquely addictive.",
+      "zh": "科尼赛克 Gemera 于 2020 年发布，是世界上第一款四座“Mega-GT”超级跑车。其 2.0 升双涡轮增压三缸“Tiny Friends Giant”(TFG) 发动机可产生 600 马力的功率，搭配三台电动机可产生 1,700 马力的总功率。 TFG 采用科尼赛克的 Freevalve 无凸轮技术，每个阀门均由气动执行器独立控制，无需凸轮轴。 Gemera 可容纳 4 名成人，配有双面门，仅生产 300 套。在 FH6 中，Gemera 重新定义了 S2 级——超级跑车的加速能力让专用的双座车感到尴尬，但行李空间足以容纳四个人的周末行李。三缸发动机的声音特别令人上瘾。",
+      "ja": "2020年に発表されたケーニグセグ ゲメラは、世界初の4人乗り「メガGT」ハイパーカーです。 2.0L ツインターボ 3 気筒「タイニー フレンドリー ジャイアント」(TFG) エンジンは 600 馬力を発生し、3 つの電気モーターと組み合わせて合計 1,700 馬力を発揮します。 TFG はケーニグセグの Freevalve カムレス技術を使用しています。各バルブは空気圧アクチュエーターによって個別に制御され、カムシャフトは必要ありません。ゲメラはディヘドラルドアを備えた大人 4 人乗りで、300 台のみ製造されます。 FH6 では、ジェメラは S2 クラスを再定義します。ハイパーカーは専用の 2 シーターとは思えないほどの加速を実現し、4 人分の週末バッグを収納できる十分な荷物スペースを備えています。 3気筒のエンジンノートは独特の中毒性があります。",
+      "ko": "2020년 공개된 코닉세그 게메라(Koenigsegg Gemera)는 세계 최초의 4인승 '메가-GT' 하이퍼카이다. 2.0L 트윈터보 3기통 'Tiny Friendly Giant'(TFG) 엔진은 600hp를 생산하며, 3개의 전기 모터와 결합하여 1,700hp를 발휘합니다. TFG는 Koenigsegg의 Freevalve 캠리스 기술을 사용합니다. 각 밸브는 공압 액추에이터에 의해 독립적으로 제어되며 캠축이 필요하지 않습니다. Gemera는 2면체 도어를 갖춘 성인 4명을 수용할 수 있으며 300대만 건설될 예정입니다. FH6에서 Gemera는 S2 클래스를 재정의합니다. 하이퍼카 가속은 4인용 주말 가방을 위한 충분한 수하물 공간을 갖춘 2인승 전용 차량입니다. 3기통 엔진 노트는 독특하게 중독성이 있습니다.",
+      "de": "Der 2020 vorgestellte Koenigsegg Gemera ist das weltweit erste viersitzige „Mega-GT“-Hyperauto. Sein 2,0-Liter-Twin-Turbo-Dreizylinder-„Tiny Friendly Giant“ (TFG)-Motor leistet 600 PS, gepaart mit drei Elektromotoren für zusammen 1.700 PS. Der TFG nutzt die nockenlose Freevalve-Technologie von Koenigsegg – jedes Ventil wird unabhängig von pneumatischen Aktuatoren gesteuert, Nockenwellen sind nicht erforderlich. Der Gemera bietet Platz für vier Erwachsene mit V-förmigen Türen und es werden nur 300 Einheiten gebaut. Mit dem FH6 definiert der Gemera die S2-Klasse neu – eine Hypercar-Beschleunigung, die engagierte Zweisitzer in Verlegenheit bringt, mit genügend Gepäckraum für die Wochenendtaschen von vier Personen. Die Note des Dreizylindermotors macht einzigartig süchtig.",
+      "es": "El Koenigsegg Gemera, presentado en 2020, es el primer hipercoche 'Mega-GT' de cuatro asientos del mundo. Su motor 'Tiny Friendly Giant' (TFG) de tres cilindros y doble turbo de 2.0 litros produce 600 hp, combinado con tres motores eléctricos para 1,700 hp combinados. El TFG utiliza la tecnología sin levas Freevalve de Koenigsegg: cada válvula se controla de forma independiente mediante actuadores neumáticos, sin necesidad de árboles de levas. El Gemera tiene capacidad para cuatro adultos con puertas diédricas y sólo se construirán 300 unidades. En el FH6, el Gemera redefine la clase S2: aceleración de hiperauto que avergüenza a los biplaza dedicados, con suficiente espacio para equipaje para las maletas de fin de semana de cuatro personas. El sonido del motor de tres cilindros es singularmente adictivo.",
+      "fr": "La Koenigsegg Gemera, dévoilée en 2020, est la première hypercar « Mega-GT » à quatre places au monde. Son moteur trois cylindres biturbo de 2,0 L « Tiny Friendly Giant » (TFG) produit 600 ch, associé à trois moteurs électriques pour 1 700 ch combinés. Le TFG utilise la technologie sans came Freevalve de Koenigsegg : chaque vanne est contrôlée indépendamment par des actionneurs pneumatiques, aucun arbre à cames n'est nécessaire. Le Gemera peut accueillir quatre adultes avec des portes dièdres et seulement 300 unités seront construites. Dans le FH6, la Gemera redéfinit la classe S2 : une accélération d'hypercar qui embarrasse les biplaces dédiées, avec suffisamment d'espace pour les bagages du week-end de quatre personnes. La note du moteur trois cylindres est particulièrement addictive.",
+      "pt": "O Koenigsegg Gemera, revelado em 2020, é o primeiro hipercarro ‘Mega-GT’ de quatro lugares do mundo. Seu motor 2.0L biturbo de três cilindros 'Tiny Friendly Giant' (TFG) produz 600 cv, combinado com três motores elétricos de 1.700 cv combinados. O TFG usa a tecnologia Freevalve camless da Koenigsegg – cada válvula controlada independentemente por atuadores pneumáticos, sem necessidade de eixos de comando. O Gemera acomoda quatro adultos com portas diédricas e serão construídas apenas 300 unidades. No FH6, o Gemera redefine a classe S2 – aceleração de hipercarro que embaraça os dois lugares dedicados, com espaço de bagagem suficiente para as malas de fim de semana de quatro pessoas. A nota do motor de três cilindros é exclusivamente viciante."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "In the dry, Koenigsegg Gemera's AWD system hooks up early on corner exit — you can stand on the throttle a full beat before the RWD cars and just drive around the outside. Rain transforms the equation entirely. On the Forest Rally circuit during a downpour, the front axle digs into standing water and finds purchase where rear-drive cars are hydroplaning toward the barrier. You'll feel a gentle push on corner entry in fast sweepers like the Lake District esses, but a slight throttle lift shifts weight forward and the nose tucks back in. The car never snaps; it communicates through the wheel rim with a progressive lightening that says 'ease off' rather than screaming it.",
+      "zh": "在干燥的情况下，Koenigsegg Gemera 的 AWD 系统会在拐角出口处提前启动——您可以在 RWD 车辆之前踩下油门，然后在外侧行驶。雨彻底改变了这个方程式。在倾盆大雨期间的森林拉力赛赛道上，前轴陷入积水并在后驱动汽车向障碍物打滑时找到支撑。在像 Lake District eses 这样的快速清扫车中，您会在弯道入口处感受到轻轻的推力，但轻微的油门提升会使重量向前移动，车头会向后收起。它通过轮辋与渐进式灯光进行通信，表示“放松”而不是尖叫。",
+      "ja": "ドライ路面では、ケーニグセグ ゲメラの AWD システムがコーナー出口の早い段階で機能します。RWD 車よりも 1 ビート前にスロットルを踏み込んで、外側を走り回ることができます。雨は方程式を完全に変えます。土砂降りのフォレストラリーサーキットでは、後輪駆動車がバリアに向かってハイドロプレーニング現象を起こしているところで、フロントアクスルがたまった水に食い込み、水没してしまう。湖水地方の車両のような高速スイーパーでは、コーナー進入時に穏やかな押し心地を感じるでしょうが、スロットルをわずかに持ち上げると体重が前方に移動し、ノーズが後ろに下がります。車は決してスナップしません。ホイールのリムを介して、叫び声ではなく「楽に外せ」という段階的な照明効果が伝わります。",
+      "ko": "건조한 도로에서는 Koenigsegg Gemera의 AWD 시스템이 코너 출구에 일찍 연결됩니다. RWD 차량보다 먼저 스로틀을 최대로 밟고 바깥쪽으로 운전할 수 있습니다. Rain은 방정식을 완전히 변형시킵니다. 폭우가 쏟아지는 포레스트 랠리 서킷에서 앞차축은 고인 물 속으로 파고들어 뒷바퀴굴림 차량이 장벽을 향해 수막현상을 일으키고 있는 곳을 찾습니다. 레이크 디스트릭트처럼 빠른 스위퍼를 타고 코너에 진입할 때 부드럽게 밀리는 느낌이 들지만, 스로틀을 살짝 들어올리면 무게가 앞으로 이동하고 노즈가 뒤로 들어가게 됩니다. 차는 절대로 찰칵 소리가 나지 않습니다. 비명을 지르는 대신 '꺼져'라고 말하는 점진적인 조명으로 휠 림을 통해 통신합니다.",
+      "de": "Im Trockenen schaltet sich das AWD-System des Koenigsegg Gemera schon früh am Kurvenausgang ein – Sie können eine ganze Weile vor den RWD-Fahrzeugen auf dem Gaspedal stehen und einfach außen herumfahren. Regen verändert die Gleichung völlig. Auf der Forest Rally-Strecke gräbt sich die Vorderachse während eines Regengusses in stehendes Wasser ein und findet dort Halt, wo Autos mit Heckantrieb Aquaplaning in Richtung der Barriere machen. Bei schnellen Kehrfahrzeugen wie den Lake District Esses spüren Sie beim Einfahren in die Kurve einen sanften Druck, aber ein leichter Gasanstieg verlagert das Gewicht nach vorne und die Nase zieht sich wieder ein. Das Auto bricht nie ein; Es kommuniziert durch die Felge mit einer progressiven Aufhellung, die „Ease Off“ sagt, anstatt es zu schreien.",
+      "es": "En seco, el sistema AWD del Koenigsegg Gemera se activa temprano al salir de la curva: puedes pisar el acelerador un poco antes que los autos RWD y simplemente conducir por el exterior. La lluvia transforma la ecuación por completo. En el circuito del Forest Rally, durante un aguacero, el eje delantero se hunde en el agua estancada y encuentra apoyo donde los autos con tracción trasera se deslizan hacia la barrera. Sentirás un suave empujón al entrar en las curvas en curvas rápidas como las esses de Lake District, pero un ligero impulso del acelerador desplaza el peso hacia adelante y el morro se pliega hacia atrás. El auto nunca se rompe; se comunica a través de la llanta de la rueda con un aligeramiento progresivo que dice \"afloja\" en lugar de gritarlo.",
+      "fr": "Sur le sec, le système AWD de la Koenigsegg Gemera s'enclenche dès la sortie d'un virage : vous pouvez rester sur l'accélérateur un battement complet avant les voitures RWD et simplement conduire à l'extérieur. La pluie transforme complètement l’équation. Sur le circuit Forest Rally, lors d'une averse, l'essieu avant s'enfonce dans l'eau stagnante et trouve un appui là où les voitures à propulsion arrière font de l'aquaplanage en direction de la barrière. Vous ressentirez une légère poussée à l'entrée du virage dans les balayeuses rapides comme les esses de Lake District, mais une légère levée de l'accélérateur déplace le poids vers l'avant et le nez se rentre. La voiture ne casse jamais ; il communique à travers la jante avec un éclaircissement progressif qui dit « calmez-vous » plutôt que de le crier.",
+      "pt": "No seco, o sistema AWD do Koenigsegg Gemera é ativado cedo na saída da curva – você pode pisar no acelerador um pouco antes dos carros RWD e simplesmente dirigir pelo lado de fora. A chuva transforma totalmente a equação. No circuito Forest Rally, durante uma chuva torrencial, o eixo dianteiro afunda em água parada e encontra apoio onde os carros com tração traseira estão aquaplanando em direção à barreira. Você sentirá um leve empurrão na entrada da curva em varredores rápidos como os de Lake District, mas uma leve aceleração desloca o peso para a frente e o nariz se dobra para trás. ele se comunica através do aro da roda com uma iluminação progressiva que diz “acalmar” em vez de gritar."
+    },
+    {
+      "en": "The Koenigsegg Gemera's steering is honest, not chatty. It tells you what you need to know — when the front tires are approaching their limit — without the constant stream of surface detail that some RWD cars transmit. On a controller, the impulse triggers activate progressively; a light buzz means 'approaching limit,' full vibration means 'you're already understeering, fix it.' On a wheel, dial the rotation to 540 degrees. The factory 900-degree setting makes the car feel lazy on turn-in because the steering ratio was designed for real-world speeds, not FH6's arcade-leaning physics. Once you find the right wheel setting, the car's communication improves dramatically.",
+      "zh": "科尼赛克 Gemera 的转向很诚实，而不是喋喋不休。当前轮胎接近极限时，它会告诉您需要了解的信息，而无需像某些后轮驱动汽车那样不断传输表面细节。在控制器上，脉冲触发器逐渐激活；轻微的嗡嗡声意味着“接近极限”，完全振动意味着“您已经转向不足，请修复它。”在轮子上，将旋转旋转至 540 度。出厂时的 900 度设置让汽车在转弯时感觉懒惰，因为转向比是针对现实世界的速度而设计的，而不是 FH6 街机风格的物理特性。一旦找到正确的车轮设置，汽车的通讯能力就会显着改善。",
+      "ja": "ケーニグセグ ゲメラのステアリングは正直で、おしゃべりではありません。一部の RWD 車のように表面の詳細情報が絶え間なく送信されることなく、フロント タイヤが限界に近づいたとき、何を知るべきかを教えてくれます。コントローラーでは、インパルス トリガーが段階的にアクティブになります。軽いブザー音は「限界に近づいている」ことを意味し、完全な振動は「すでにアンダーステア​​になっているので修正してください」ことを意味します。ホイールの場合は、回転を 540 度にダイヤルします。工場出荷時の 900 度設定では、ステアリング比が FH6 のアーケード寄りの物理学ではなく、現実世界の速度に合わせて設計されているため、ターンイン時に車が怠惰に感じられます。適切なホイール設定を見つけると、車のコミュニケーションが劇的に改善されます。",
+      "ko": "Koenigsegg Gemera의 스티어링은 수다스럽지 않고 정직합니다. 일부 RWD 차량이 전송하는 지속적인 표면 세부 정보 없이도 앞 타이어가 한계에 도달했을 때 알아야 할 사항을 알려줍니다. 컨트롤러에서 임펄스 트리거는 점진적으로 활성화됩니다. 가벼운 윙윙거리는 소리는 '한계에 접근함'을 의미하고, 완전한 진동은 '이미 언더스티어링이 발생하고 있으니 고쳐주세요'를 의미합니다. 휠에서 회전을 540도로 다이얼합니다. 공장 900도 설정은 조향 비율이 FH6의 아케이드 성향의 물리학이 아닌 실제 속도에 맞게 설계되었기 때문에 회전 시 자동차가 게으른 느낌을 줍니다. 올바른 휠 설정을 찾으면 자동차의 통신이 극적으로 향상됩니다.",
+      "de": "Die Lenkung des Koenigsegg Gemera ist ehrlich, nicht geschwätzig. Es sagt Ihnen, was Sie wissen müssen – wenn die Vorderreifen an ihre Grenzen stoßen – ohne den ständigen Strom von Oberflächendetails, den manche Fahrzeuge mit Hinterradantrieb übertragen. Bei einem Controller werden die Impulsauslöser nach und nach aktiviert; Ein leichtes Summen bedeutet „naht der Grenze“, volle Vibration bedeutet „Sie untersteuern bereits, beheben Sie das Problem.“ Stellen Sie bei einem Rad die Drehung auf 540 Grad ein. Durch die werkseitige 900-Grad-Einstellung fühlt sich das Auto beim Einlenken träge an, da die Lenkübersetzung auf reale Geschwindigkeiten ausgelegt ist und nicht auf die Arcade-Physik des FH6. Sobald Sie die richtige Radeinstellung gefunden haben, verbessert sich die Kommunikation im Auto erheblich.",
+      "es": "La dirección del Koenigsegg Gemera es honesta, nada habladora. Le dice lo que necesita saber (cuando los neumáticos delanteros se acercan a su límite) sin el flujo constante de detalles de la superficie que transmiten algunos autos RWD. En un controlador, los disparadores de impulso se activan progresivamente; un ligero zumbido significa \"acercándose al límite\", una vibración completa significa \"ya estás subvirando, arréglalo\". En una rueda, marque la rotación a 540 grados. La configuración de fábrica de 900 grados hace que el auto se sienta flojo al girar porque la relación de dirección fue diseñada para velocidades del mundo real, no para la física arcade del FH6. Una vez que encuentre la configuración correcta de las ruedas, la comunicación del automóvil mejora dramáticamente.",
+      "fr": "La direction du Koenigsegg Gemera est honnête, pas bavarde. Il vous indique ce que vous devez savoir – lorsque les pneus avant approchent de leur limite – sans le flux constant de détails de surface que transmettent certaines voitures à propulsion. Sur un contrôleur, les déclencheurs impulsionnels s'activent progressivement ; un léger bourdonnement signifie « approche de la limite », une vibration complète signifie « vous êtes déjà en sous-virage, réparez-le ». Sur une roue, composez la rotation à 540 degrés. Le réglage d'usine à 900 degrés rend la voiture paresseuse au virage, car le rapport de direction a été conçu pour des vitesses réelles, et non pour la physique de type arcade du FH6. Une fois que vous avez trouvé le bon réglage des roues, la communication de la voiture s'améliore considérablement.",
+      "pt": "A direção do Koenigsegg Gemera é honesta, não tagarela. Ele informa o que você precisa saber – quando os pneus dianteiros estão se aproximando do limite – sem o fluxo constante de detalhes da superfície que alguns carros RWD transmitem. Num controlador, os gatilhos de impulso são ativados progressivamente; um leve zumbido significa 'aproximando-se do limite', vibração total significa 'você já está subviragem, conserte-o'. Em uma roda, ajuste a rotação para 540 graus. A configuração de fábrica de 900 graus faz com que o carro pareça preguiçoso na curva porque a relação de direção foi projetada para velocidades do mundo real, e não para a física inclinada ao arcade do FH6. Depois de encontrar a configuração correta das rodas, a comunicação do carro melhora drasticamente."
+    },
+    {
+      "en": "The Koenigsegg Gemera disguises its weight well in steady-state cornering, but the illusion breaks in rapid transitions. Through the Forest Rally's chicane section, you feel the mass resisting the direction change — there's a half-beat delay between steering input and chassis response. Smooth things out with your hands; jerking the wheel only makes it worse. Once the suspension takes a set, grip levels are genuinely impressive for the class. The limit arrives not as a sharp breakaway but as a gradual, four-wheel drift that's easy to catch. On worn tires (below 40% wear), the understeer becomes more pronounced — the front end washes wide mid-corner and requires patience to gather back up. Pit for fresh rubber before the handling degrades too far.",
+      "zh": "科尼赛克 Gemera 在稳态转弯时很好地掩盖了其重量，但这种错觉在快速过渡时就会破裂。通过森林拉力赛的减速弯部分，您会感觉到质量阻碍方向改变——转向输入和底盘响应之间存在半拍延迟。用手把东西弄平；猛拉方向盘只会让情况变得更糟。一旦悬架设置完毕，抓地力水平对于同级车来说确实令人印象深刻。极限并不是突然的突破，而是渐进的四轮漂移，很容易抓住。在磨损的轮胎上（磨损率低于 40%），转向不足会变得更加明显 - 前端在弯道中冲得很宽，需要耐心才能恢复正常。在处理性能下降太多之前，将新鲜橡胶挖入坑中。",
+      "ja": "ケーニグセグ ジェメラは、定常状態のコーナリングではその重さをうまく隠していますが、急速なトランジションではその錯覚が壊れます。フォレスト ラリーのシケイン セクションでは、方向転換に抵抗する質量を感じます。ステアリング入力とシャーシの応答の間には、半拍の遅れがあります。手で滑らかにしてください。ホイールをぎくしゃくさせると状況が悪化するだけです。サスペンションが調整されると、グリップレベルはこのクラスとしては真に印象的になります。限界は急激な離脱としてではなく、追いつきやすい緩やかな四輪ドリフトとして到達します。摩耗したタイヤ (摩耗度 40% 未満) では、アンダーステア​​がより顕著になります。フロントエンドがコーナー中央で大きく流れ、元に戻すには忍耐が必要になります。取り扱いが悪化する前に、新しいゴムを交換してください。",
+      "ko": "Koenigsegg Gemera는 안정된 코너링에서 무게를 잘 위장하지만, 빠른 전환에서는 환상이 깨집니다. Forest Rally의 시케인 섹션을 통과하면 방향 변경에 저항하는 질량이 느껴집니다. 스티어링 입력과 섀시 반응 사이에 반 비트 지연이 있습니다. 손으로 물건을 부드럽게 만드세요. 바퀴를 갑자기 움직이면 상황이 더 악화될 뿐입니다. 서스펜션이 설정되면 그립 수준이 동급에서 정말 인상적입니다. 한계는 급격한 이탈이 아니라 잡기 쉬운 점진적인 4륜 드리프트로 다가온다. 마모된 타이어(마모율 40% 미만)에서는 언더스티어가 더욱 뚜렷해집니다. 프런트 엔드가 코너 중앙을 넓게 덮고 다시 일어나려면 인내심이 필요합니다. 핸들링이 너무 저하되기 전에 새 고무를 구하십시오.",
+      "de": "Der Koenigsegg Gemera verbirgt sein Gewicht bei gleichmäßiger Kurvenfahrt gut, doch bei schnellen Übergängen bricht die Illusion. Im Schikanenabschnitt der Forest Rally spürt man, wie die Masse sich der Richtungsänderung widersetzt – zwischen der Lenkeingabe und der Reaktion des Fahrwerks kommt es zu einer Verzögerung von einer halben Herzfrequenz. Glätten Sie die Dinge mit Ihren Händen; Wenn man am Rad ruckelt, wird es nur noch schlimmer. Sobald die Federung eingestellt ist, sind die Grip-Werte für diese Klasse wirklich beeindruckend. Die Grenze stellt sich nicht als scharfes Ausbrechen ein, sondern als allmähliches Allraddrift, das leicht zu fangen ist. Bei abgenutzten Reifen (weniger als 40 % Abnutzung) wird das Untersteuern stärker ausgeprägt – die Frontpartie wird in der Mitte der Kurve weit ausgewaschen und erfordert Geduld, um sich wieder zu sammeln. Holen Sie sich frisches Gummi, bevor sich das Fahrverhalten zu sehr verschlechtert.",
+      "es": "El Koenigsegg Gemera disimula bien su peso en las curvas constantes, pero la ilusión se rompe en las transiciones rápidas. A lo largo de la sección de chicane del Forest Rally, sientes que la masa se resiste al cambio de dirección: hay un retraso de medio tiempo entre la acción de la dirección y la respuesta del chasis. Suaviza las cosas con las manos; Dar un tirón al volante sólo empeora las cosas. Una vez que la suspensión se ajusta, los niveles de agarre son realmente impresionantes para la clase. El límite llega no como una escapada brusca sino como un derrape gradual en las cuatro ruedas que es fácil de captar. Con neumáticos gastados (menos del 40% de desgaste), el subviraje se vuelve más pronunciado: la parte delantera se lava en la mitad de la curva y requiere paciencia para recuperarse. Foso para caucho nuevo antes de que el manejo se degrade demasiado.",
+      "fr": "La Koenigsegg Gemera dissimule bien son poids dans les virages en régime permanent, mais l'illusion se brise dans les transitions rapides. Dans la section chicane du Forest Rally, vous sentez la masse résister au changement de direction – il y a un demi-temps de retard entre l'action de la direction et la réponse du châssis. Lissez les choses avec vos mains ; secouer le volant ne fait qu'empirer les choses. Une fois que la suspension prend un certain réglage, les niveaux d’adhérence sont véritablement impressionnants pour la catégorie. La limite n'arrive pas sous la forme d'une échappée brutale mais sous la forme d'une dérive progressive des quatre roues, facile à rattraper. Sur des pneus usés (inférieurs à 40 % d'usure), le sous-virage devient plus prononcé : l'avant s'efface largement au milieu du virage et nécessite de la patience pour se relever. Fosse pour le caoutchouc frais avant que la manipulation ne se dégrade trop.",
+      "pt": "O Koenigsegg Gemera disfarça bem seu peso nas curvas em estado estacionário, mas a ilusão se quebra em transições rápidas. Através da seção de chicanes do Forest Rally, você sente a massa resistindo à mudança de direção – há um atraso de meio tempo entre a ação da direção e a resposta do chassi. Alise as coisas com as mãos; sacudir o volante só piora a situação. Depois que a suspensão é ajustada, os níveis de aderência são genuinamente impressionantes para a classe. O limite chega não como uma ruptura brusca, mas como uma derrapagem gradual nas quatro rodas que é fácil de detectar. Em pneus gastos (abaixo de 40% de desgaste), a subviragem torna-se mais pronunciada – a extremidade dianteira fica mais larga no meio da curva e requer paciência para se recompor. Faça um poço para obter borracha nova antes que o manuseio se degrade muito."
+    },
+    {
+      "en": "On the Highway Drag, the Koenigsegg Gemera simply walks away from same-class competition — top-end pull is relentless and you'll cross the traps deep into the speedometer's upper reaches.",
+      "zh": "在高速公路阻力赛中，科尼赛克 Gemera 完全摆脱了同级竞争——高端拉力是无情的，您将穿过陷阱深入到速度表的上游。",
+      "ja": "高速道路のドラッグでは、ケーニグセグ ゲメラは同クラスの競争相手を簡単に引き離します。トップエンドの引っ張りは容赦なく、トラップを越えてスピードメーターの上流に深く到達します。",
+      "ko": "고속도로 드래그에서 Koenigsegg Gemera는 동급 경쟁에서 간단히 벗어났습니다. 최고 수준의 견인력은 가차 없으며 속도계의 상류 깊숙한 곳까지 함정을 건너게 됩니다.",
+      "de": "Auf dem Highway Drag lässt der Koenigsegg Gemera die gleichwertige Konkurrenz einfach hinter sich – der Zug am oberen Ende ist unerbittlich und Sie werden die Fallen bis weit in den oberen Bereich des Tachos überqueren.",
+      "es": "En Highway Drag, el Koenigsegg Gemera simplemente se aleja de la competencia de su misma clase: la tracción de gama alta es implacable y cruzarás las trampas hasta llegar a los tramos superiores del velocímetro.",
+      "fr": "Sur l'autoroute, la Koenigsegg Gemera s'éloigne tout simplement de la concurrence de même classe : la traction haut de gamme est implacable et vous traverserez les pièges profondément dans la partie supérieure du compteur de vitesse.",
+      "pt": "No Highway Drag, o Koenigsegg Gemera simplesmente se afasta da competição da mesma classe – a tração de ponta é implacável e você cruzará as armadilhas profundamente na parte superior do velocímetro."
+    },
+    {
+      "en": "Handling rates at 9.3/10 for good reason. Turn-in is immediate without being darty, and mid-corner grip holds long after you think the tires should have given up.",
+      "zh": "9.3/10 的处理率是有充分理由的。入弯很快，不会急躁，在您认为轮胎应该放弃的情况下，弯道中的抓地力仍能保持很长时间。",
+      "ja": "ハンドリングレートが 9.3/10 であるのには十分な理由があります。ターンインはダーティになることなく即座に行われ、タイヤが諦めたはずだと思った後もコーナー半ばのグリップは長く維持されます。",
+      "ko": "정당한 이유로 9.3/10의 처리율을 적용합니다. 코너링은 무리하지 않고 즉각적이며, 타이어가 포기했어야 한다고 생각한 후에도 코너 중앙 그립이 오랫동안 유지됩니다.",
+      "de": "Die Bearbeitungsraten liegen aus gutem Grund bei 9,3/10. Das Einlenken erfolgt sofort, ohne ruckartig zu sein, und der Grip in der Kurvenmitte bleibt erhalten, lange nachdem man denkt, die Reifen hätten aufgeben sollen.",
+      "es": "Tasas de manejo de 9,3/10 por una buena razón. El giro es inmediato sin ser rápido y el agarre en la mitad de la curva se mantiene mucho después de que crees que los neumáticos deberían haberse rendido.",
+      "fr": "Des taux de traitement à 9,3/10 pour une bonne raison. Le virage est immédiat sans être dardant, et l'adhérence à mi-virage dure longtemps après que vous pensiez que les pneus auraient dû abandonner.",
+      "pt": "Lidando com taxas de 9,3/10 por um bom motivo. A entrada de curva é imediata, sem ser arriscada, e a aderência no meio da curva se mantém muito depois de você achar que os pneus deveriam ter desistido."
+    },
+    {
+      "en": "The brakes are a highlight — consistent, powerful, and fade-resistant even in extended 10+ lap races.",
+      "zh": "刹车是一大亮点——即使在 10 圈以上的比赛中，也能保持一致、强大且防褪色。",
+      "ja": "ブレーキはハイライトであり、10 周以上の長時間レースでも安定して強力でフェード耐性があります。",
+      "ko": "브레이크는 10회 이상의 랩 레이스에서도 일관되고 강력하며 퇴색 방지 기능이 특징입니다.",
+      "de": "Ein Highlight sind die Bremsen – gleichmäßig, kraftvoll und lichtbeständig, selbst bei längeren Rennen über 10 Runden.",
+      "es": "Los frenos son lo más destacado: consistentes, potentes y resistentes al desgaste incluso en carreras prolongadas de más de 10 vueltas.",
+      "fr": "Les freins sont un point fort : constants, puissants et résistants à l'évanouissement, même lors de courses prolongées de plus de 10 tours.",
+      "pt": "Os freios são um destaque – consistentes, potentes e resistentes ao desbotamento, mesmo em corridas prolongadas com mais de 10 voltas."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Don't drop a V12 into the Koenigsegg Gemera on day one. The smart money goes into suspension, tires, and weight reduction first. Once the car can handle the stock power, then you add more. Prioritize: Race slicks, full weight reduction, race ARBs, full aero, ECU + turbo upgrades. Budget around 346,000 CR for this baseline.",
+      "zh": "不要在第一天就将 V12 车扔进 Koenigsegg Gemera。聪明的钱首先投入到悬架、轮胎和减重上。一旦汽车可以处理库存功率，您就可以添加更多功率。优先考虑：竞赛光头胎、全面减重、竞赛 ARB、完整空气动力、ECU + 涡轮升级。此基准的预算约为 346,000 CR。",
+      "ja": "初日からケーニグセグ ゲメラに V12 を落とさないでください。賢明な資金は、まずサスペンション、タイヤ、軽量化に注ぎ込まれます。車がストックパワーを処理できるようになったら、さらにパワーを追加します。優先順位: レース用スリックタイヤ、完全な軽量化、レース用 ARB、フルエアロ、ECU + ターボのアップグレード。このベースラインの予算は約 346,000 CR です。",
+      "ko": "첫날부터 Koenigsegg Gemera에 V12를 떨어뜨리지 마십시오. 현명한 돈은 서스펜션, 타이어, 경량화에 먼저 들어갑니다. 자동차가 재고 전력을 처리할 수 있게 되면 더 많은 전력을 추가할 수 있습니다. 우선순위: 레이스 슬릭, 전체 중량 감소, 레이스 ARB, 풀 에어로, ECU + 터보 업그레이드. 이 기준에 대한 예산은 약 346,000 CR입니다.",
+      "de": "Lassen Sie nicht gleich am ersten Tag einen V12-Motor in den Koenigsegg Gemera einsteigen. Das kluge Geld fließt zunächst in Federung, Reifen und Gewichtsreduzierung. Sobald das Auto mit der Serienleistung zurechtkommt, fügst du mehr hinzu. Priorisieren: Rennslicks, vollständige Gewichtsreduzierung, Renn-ARBs, vollständige Aero-, ECU- und Turbo-Upgrades. Planen Sie für diese Basislinie etwa 346.000 CR ein.",
+      "es": "No dejes caer un V12 en el Koenigsegg Gemera el primer día. El dinero inteligente se destina primero a la suspensión, los neumáticos y la reducción de peso. Una vez que el automóvil puede soportar la potencia original, agrega más. Priorizar: neumáticos lisos de carrera, reducción total de peso, ARB de carrera, aerodinámica completa, actualizaciones de ECU + turbo. Presupuesta alrededor de 346.000 CR para esta línea de base.",
+      "fr": "Ne déposez pas un V12 dans la Koenigsegg Gemera dès le premier jour. L’argent intelligent va d’abord à la suspension, aux pneus et à la réduction de poids. Une fois que la voiture peut gérer la puissance d’origine, vous en ajoutez davantage. Prioriser : slicks de course, réduction complète du poids, ARB de course, aérodynamique complète, mises à niveau ECU + turbo. Prévoyez environ 346 000 CR pour cette référence.",
+      "pt": "Não deixe cair um V12 no Koenigsegg Gemera no primeiro dia. O dinheiro inteligente vai primeiro para suspensão, pneus e redução de peso. Assim que o carro aguentar a potência padrão, você adiciona mais. Priorizar: slicks de corrida, redução total de peso, ARBs de corrida, aerodinâmica total, atualizações de ECU + turbo. Orçamente cerca de 346.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Power-first approach —</strong> all available engine mods first (turbo conversion, intercooler, intake, exhaust, cams, ECU) before touching chassis. The car will be a handful — too much power for the stock suspension and tires — but on speed traps and highway pulls it'll dominate. Once the engine is maxed, add Race Slick tires and suspension to make the power usable. Final PI around 1013. Total cost 220,000-320,000 CR.",
+      "zh": "<strong>动力优先方法 -</strong> 在接触底盘之前，首先使用所有可用的发动机模块（涡轮增压转换、中冷器、进气、排气、凸轮、ECU）。这辆车的性能会很差——对于原厂悬架和轮胎来说动力太大了——但在超速陷阱和高速公路拉力方面，它将占据主导地位。一旦发动机达到最大功率，添加 Race Slick 轮胎和悬架以使动力可用。最终PI在1013左右。总成本220,000-320,000 CR。",
+      "ja": "<strong>パワーファーストのアプローチ -</strong> シャーシに触れる前に、利用可能なすべてのエンジン改造 (ターボ変換、インタークーラー、吸気、排気、カム、ECU) を最初に行います。この車はほんの一握りで、純正のサスペンションとタイヤにはパワーが大きすぎますが、スピード違反や高速道路の渋滞では圧倒的なパワーを発揮します。エンジンが最大になったら、レース スリック タイヤとサスペンションを追加して、パワーを利用できるようにします。最終PIは1013年頃。総コスト220,000～320,000CR。",
+      "ko": "<strong>전력 우선 접근 방식 —</strong> 섀시를 만지기 전에 사용 가능한 모든 엔진 모드(터보 변환, 인터쿨러, 흡기, 배기, 캠, ECU)를 먼저 확인합니다. 자동차는 소수에 불과할 것입니다. 스톡 서스펜션과 타이어에 비해 출력이 너무 높지만 과속 방지턱과 고속도로 견인에서는 압도적일 것입니다. 엔진이 최대로 작동되면 Race Slick 타이어와 서스펜션을 추가하여 출력을 사용할 수 있게 만드세요. 최종 PI는 1013년경입니다. 총 비용은 220,000-320,000 CR입니다.",
+      "de": "<strong>Power-First-Ansatz –</strong> zuerst alle verfügbaren Motormodifikationen (Turboumwandlung, Ladeluftkühler, Einlass, Auslass, Nocken, ECU), bevor das Chassis berührt wird. Das Auto wird eine Handvoll sein – zu viel Leistung für die serienmäßige Federung und die Reifen –, aber bei Geschwindigkeitsüberschreitungen und Autobahnfahrten wird es dominieren. Sobald der Motor seine maximale Leistung erreicht hat, fügen Sie Race Slick-Reifen und Federung hinzu, um die Leistung nutzbar zu machen. Endgültiger PI um 1013. Gesamtkosten 220.000–320.000 CR.",
+      "es": "<strong>Enfoque de potencia primero:</strong> primero todas las modificaciones del motor disponibles (conversión turbo, intercooler, admisión, escape, levas, ECU) antes de tocar el chasis. El auto será difícil (demasiada potencia para la suspensión y los neumáticos originales), pero dominará en las trampas de velocidad y en las carreteras. Una vez que el motor esté al máximo, agregue neumáticos Race Slick y suspensión para que la potencia sea utilizable. PI final alrededor de 1013. Costo total 220.000-320.000 CR.",
+      "fr": "<strong>Approche axée sur la puissance –</strong> tous les mods de moteur disponibles en premier (conversion turbo, refroidisseur intermédiaire, admission, échappement, cames, ECU) avant de toucher au châssis. La voiture sera une poignée – trop de puissance pour la suspension et les pneus d’origine – mais sur les radars et les autoroutes, elle dominera. Une fois le moteur au maximum, ajoutez des pneus et une suspension Race Slick pour rendre la puissance utilisable. PI final vers 1013. Coût total 220 000-320 000 CR.",
+      "pt": "<strong>Abordagem de potência em primeiro lugar —</strong> todos os mods de motor disponíveis primeiro (conversão turbo, intercooler, admissão, escapamento, cames, ECU) antes de tocar no chassi. O carro será difícil - muita potência para a suspensão e os pneus originais - mas em radares de velocidade e em estradas ele dominará. Quando o motor estiver no máximo, adicione pneus Race Slick e suspensão para tornar a potência utilizável. PI final por volta de 1013. Custo total 220.000-320.000 CR."
+    },
+    {
+      "en": "Rally-cross conversion: rally suspension with raised ride height, off-road tires, and the center diff set to 70% rear bias. The AWD system plus dirt tires makes you competitive on any mixed-surface event without sacrificing too much asphalt pace.",
+      "zh": "拉力赛-交叉赛转换：提高行驶高度的拉力赛悬架、越野轮胎以及设置为 70% 后偏置的中央差速器。全轮驱动系统加上泥土轮胎使您在任何混合路面赛事中都具有竞争力，而无需牺牲太多的沥青速度。",
+      "ja": "ラリークロスコンバージョン：車高を上げたラリーサスペンション、オフロードタイヤ、リアバイアス70%に設定されたセンターデフ。 AWD システムとダート タイヤにより、アスファルトでのペースをあまり犠牲にすることなく、あらゆる混合路面イベントで競争力を発揮できます。",
+      "ko": "랠리-크로스 변환: 지상고가 높아진 랠리 서스펜션, 오프로드 타이어, 중앙 디퍼렌셜이 70% 후방 바이어스로 설정됨. AWD 시스템과 더트 타이어는 아스팔트 속도를 너무 많이 희생하지 않고도 혼합 표면 이벤트에서 경쟁력을 높여줍니다.",
+      "de": "Rallye-Cross-Umbau: Rallye-Fahrwerk mit erhöhter Fahrhöhe, Offroad-Reifen und auf 70 % Hinterachsvorspannung eingestelltes Mitteldifferenzial. Mit dem AWD-System und den Dirt-Reifen sind Sie bei jedem Event auf gemischtem Untergrund konkurrenzfähig, ohne dass Sie zu viel Geschwindigkeit auf dem Asphalt einbüßen müssen.",
+      "es": "Conversión de rally-cross: suspensión de rally con altura de manejo elevada, neumáticos todoterreno y diferencial central configurado al 70% de inclinación trasera. El sistema AWD más neumáticos de tierra te hacen competitivo en cualquier evento de superficie mixta sin sacrificar demasiado el ritmo del asfalto.",
+      "fr": "Conversion rallye-cross : suspension de rallye avec hauteur de caisse surélevée, pneus tout-terrain et différentiel central réglé à 70 % vers l'arrière. Le système AWD et les pneus tout-terrain vous rendent compétitif sur n'importe quel événement sur surface mixte sans sacrifier trop de rythme sur l'asphalte.",
+      "pt": "Conversão Rally-Cross: suspensão Rally com altura elevada, pneus off-road e diferencial central ajustado para 70% de inclinação traseira. O sistema AWD mais pneus de terra tornam você competitivo em qualquer evento de superfície mista sem sacrificar muito o ritmo do asfalto."
+    },
+    {
+      "en": "The Racing V12 swap is tempting — huge power, incredible sound — but the added weight over the front axle creates understeer you can't tune out. Best reserved for highway and speed zone builds where cornering isn't the priority. A fully maxed Koenigsegg Gemera — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "Racing V12 改装很诱人——巨大的动力、令人难以置信的声音——但前轴上增加的重量会造成你无法忽视的转向不足。最适合用于不优先考虑转弯的高速公路和速度区建筑。一辆完全满载的 Koenigsegg Gemera（每次升级，无预算限制）运行大约 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "Racing V12 スワップは、巨大なパワー、信じられないほどのサウンドで魅力的ですが、フロントアクスルに追加された重量により、調整できないアンダーステア​​が発生します。コーナリングが優先されない高速道路やスピードゾーンのビルドに最適です。フルマックスのケーニグセグ ゲメラは、すべてのアップグレード、予算制限なしで、スワップの選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR を実行します。",
+      "ko": "Racing V12 교체는 엄청난 파워, 놀라운 사운드로 유혹적이지만 프론트 액슬에 추가된 무게로 인해 무시할 수 없는 언더스티어가 발생합니다. 코너링이 우선순위가 아닌 고속도로 및 속도 구역 구축에 가장 적합합니다. 모든 업그레이드, 예산 제한 없이 완전히 최대화된 Koenigsegg Gemera는 스왑 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Der Racing-V12-Tausch ist verlockend – enorme Leistung, unglaublicher Sound – aber das zusätzliche Gewicht über der Vorderachse erzeugt ein Untersteuern, das man nicht ausschalten kann. Am besten für Autobahnen und Geschwindigkeitszonen geeignet, bei denen Kurvenfahrten nicht im Vordergrund stehen. Ein voll ausgelasteter Koenigsegg Gemera – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "El cambio Racing V12 es tentador (potencia enorme, sonido increíble), pero el peso adicional sobre el eje delantero crea un subviraje que no puedes ignorar. Es mejor reservarlo para construcciones de autopistas y zonas de velocidad donde tomar curvas no es la prioridad. Un Koenigsegg Gemera al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280.000 y 450.000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "L'échange Racing V12 est tentant – puissance énorme, son incroyable – mais le poids supplémentaire sur l'essieu avant crée un sous-virage que vous ne pouvez pas ignorer. Idéalement réservé aux constructions d’autoroutes et de zones de vitesse où les virages ne sont pas la priorité. Un Koenigsegg Gemera au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "A troca do Racing V12 é tentadora – enorme potência, som incrível – mas o peso adicional sobre o eixo dianteiro cria uma subviragem que você não consegue ignorar. Melhor reservado para construções em rodovias e zonas de velocidade onde as curvas não são a prioridade. Um Koenigsegg Gemera totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "On the Coastal Highway speed trap, begin your run from 800 meters out. The Koenigsegg Gemera needs the full run-up to reach terminal velocity.",
+      "zh": "在沿海高速公路速度陷阱上，从 800 米外开始跑步。科尼赛克 Gemera 需要完全助跑才能达到最终速度。",
+      "ja": "コースタル ハイウェイのスピード トラップでは、800 メートル先から走り始めます。ケーニグセグ ゲメラは、最終速度に達するには完全な助走が必要です。",
+      "ko": "해안 고속도로 과속 트랩에서는 800m 밖에서 달리기를 시작하세요. Koenigsegg Gemera는 최종 속도에 도달하려면 전체 준비가 필요합니다.",
+      "de": "Beginnen Sie Ihren Lauf auf der Radarfalle des Coastal Highway aus einer Entfernung von 800 Metern. Der Koenigsegg Gemera benötigt den vollen Anlauf, um die Endgeschwindigkeit zu erreichen.",
+      "es": "En el control de velocidad de la autopista costera, comienza a correr desde 800 metros de distancia. El Koenigsegg Gemera necesita toda la aceleración para alcanzar la velocidad terminal.",
+      "fr": "Sur le radar de la Coastal Highway, commencez votre course à 800 mètres. Le Koenigsegg Gemera a besoin d'un point fixe complet pour atteindre sa vitesse terminale.",
+      "pt": "No radar de velocidade da Coastal Highway, comece sua corrida a 800 metros de distância. O Koenigsegg Gemera precisa de toda a aceleração para atingir a velocidade terminal."
+    },
+    {
+      "en": "Stay on asphalt. FH6 has plenty of dirt connectors between roads, but this car's off-road rating means you'll lose more time in the dirt than you'd save with the shortcut.",
+      "zh": "留在沥青上。 FH6 在道路之间有大量泥土连接器，但这款车的越野等级意味着您在泥土中浪费的时间比通过捷径节省的时间还要多。",
+      "ja": "アスファルトの上にいてください。 FH6 には道路間にダートコネクターがたくさんありますが、この車のオフロード性能は、ショートカットで節約できるよりもダートでの時間を失うことを意味します。",
+      "ko": "아스팔트 위에 서세요. FH6에는 도로 사이에 더트 커넥터가 많이 있지만 이 차량의 오프로드 등급은 지름길로 절약하는 것보다 더트에서 더 많은 시간을 낭비하게 된다는 것을 의미합니다.",
+      "de": "Bleiben Sie auf Asphalt. Der FH6 verfügt über viele unbefestigte Verbindungen zwischen den Straßen, aber die Geländetauglichkeit dieses Autos bedeutet, dass Sie im Dreck mehr Zeit verlieren, als Sie mit der Abkürzung sparen würden.",
+      "es": "Manténgase sobre el asfalto. El FH6 tiene muchos conectores de tierra entre las carreteras, pero la calificación todoterreno de este auto significa que perderás más tiempo en la tierra del que ahorrarías con el atajo.",
+      "fr": "Restez sur l'asphalte. Le FH6 dispose de nombreux connecteurs de terre entre les routes, mais la cote tout-terrain de cette voiture signifie que vous perdrez plus de temps dans la terre que vous n'en gagneriez avec le raccourci.",
+      "pt": "Fique no asfalto. O FH6 tem muitos conectores de terra entre as estradas, mas a classificação off-road deste carro significa que você perderá mais tempo na terra do que economizaria com o atalho."
+    },
+    {
+      "en": "On a wheel, set rotation to 540 degrees for this car. 900 is too lazy; 360 is too twitchy. 540 gives you the right balance of precision and response.",
+      "zh": "在车轮上，将此车的旋转设置为 540 度。 900太懒了； 360太骚了。 540 为您提供精度和响应之间的适当平衡。",
+      "ja": "この車のホイールでは、回転を 540 度に設定します。 900 では怠けすぎます。 360はピチピチすぎる。 540 は精度とレスポンスの適切なバランスを提供します。",
+      "ko": "바퀴에서 이 자동차의 회전을 540도로 설정합니다. 900은 너무 게으르다. 360은 너무 빡빡해요. 540은 정밀도와 반응성의 적절한 균형을 제공합니다.",
+      "de": "Stellen Sie an einem Rad die Drehung für dieses Auto auf 540 Grad ein. 900 ist zu faul; 360 ist zu nervös. 540 bietet Ihnen die richtige Balance aus Präzision und Reaktion.",
+      "es": "En una rueda, ajuste la rotación a 540 grados para este automóvil. 900 es demasiado vago; 360 es demasiado nervioso. 540 le ofrece el equilibrio adecuado entre precisión y respuesta.",
+      "fr": "Sur une roue, réglez la rotation à 540 degrés pour cette voiture. 900, c'est trop paresseux ; 360 est trop nerveux. 540 vous offre le bon équilibre entre précision et réponse.",
+      "pt": "Em uma roda, defina a rotação para 540 graus para este carro. 900 é muito preguiçoso; 360 é muito inquieto. 540 oferece o equilíbrio certo entre precisão e resposta."
+    },
+    {
+      "en": "Manual with clutch for drag builds; standard manual for circuit racing. The race automatic (tuned to hold gears in manual mode) is a viable third option.",
+      "zh": "带离合器的手动变速箱，用于阻力构建；赛道赛车的标准手册。比赛自动变速箱（调整为在手动模式下保持齿轮）是可行的第三种选择。",
+      "ja": "ドラッグビルド用のクラッチ付きマニュアル。サーキット走行用のスタンダードマニュアル。レースオートマチック（マニュアルモードでギアを保持するように調整されている）は、実行可能な3番目のオプションです。",
+      "ko": "드래그 빌드용 클러치가 포함된 수동; 서킷 레이싱의 표준 매뉴얼. 레이스 자동(수동 모드에서 기어를 유지하도록 조정됨)은 실행 가능한 세 번째 옵션입니다.",
+      "de": "Manuell mit Kupplung für Drag-Builds; Standardhandbuch für Rundstreckenrennen. Die Rennautomatik (die darauf abgestimmt ist, die Gänge im manuellen Modus zu halten) ist eine praktikable dritte Option.",
+      "es": "Manual con embrague para construcciones de arrastre; Manual estándar para carreras de circuito. La carrera automática (ajustada para mantener las marchas en modo manual) es una tercera opción viable.",
+      "fr": "Manuel avec embrayage pour les constructions drag ; manuel standard pour les courses sur circuit. La course automatique (réglée pour maintenir les vitesses en mode manuel) est une troisième option viable.",
+      "pt": "Manual com embreagem para construções de arrasto; manual padrão para corridas de circuito. A corrida automática (ajustada para manter as marchas no modo manual) é uma terceira opção viável."
+    },
+    {
+      "en": "Turn off the racing line assist once you know the track. The suggested line is conservative — it brakes earlier and turns in later than the car's actual limit.",
+      "zh": "一旦您了解赛道，请关闭赛车线路辅助。建议的路线是保守的——它比汽车的实际极限更早刹车、更晚转弯。",
+      "ja": "コースがわかったらレーシングラインアシストをオフにしてください。提案されたラインは保守的で、車の実際の限界よりも早くブレーキをかけ、遅くターンインします。",
+      "ko": "트랙을 알게 되면 레이싱 라인 어시스트를 끄십시오. 제안된 라인은 보수적입니다. 즉, 차량의 실제 한계보다 더 일찍 브레이크를 밟고 나중에 회전합니다.",
+      "de": "Schalten Sie den Ideallinienassistenten aus, sobald Sie die Strecke kennen. Die vorgeschlagene Linie ist konservativ – das Fahrzeug bremst früher und lenkt später ein als die tatsächliche Grenze des Fahrzeugs.",
+      "es": "Desactiva la asistencia de línea de carrera una vez que conozcas la pista. La línea sugerida es conservadora: frena antes y gira más tarde que el límite real del automóvil.",
+      "fr": "Désactivez l'assistance de ligne de course une fois que vous connaissez la piste. La ligne suggérée est prudente : elle freine plus tôt et tourne plus tard que la limite réelle de la voiture.",
+      "pt": "Desligue o assistente de linha de corrida assim que conhecer a pista. A linha sugerida é conservadora – ele freia mais cedo e vira depois do limite real do carro."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Aston Martin Valkyrie",
+      "slug": "aston-martin-valkyrie",
+      "meta": "S2 · RWD · 1,160 hp"
+    },
+    {
+      "name": "Ferrari FXX-K Evo",
+      "slug": "ferrari-fxx-k-evo",
+      "meta": "S2 · RWD · 1,036 hp"
+    },
+    {
+      "name": "McLaren 720S",
+      "slug": "mclaren-720s",
+      "meta": "S2 · RWD · 710 hp"
+    },
+    {
+      "name": "Lamborghini Aventador SVJ",
+      "slug": "lamborghini-aventador-svj",
+      "meta": "S2 · AWD · 770 hp"
+    }
+  ]
+}

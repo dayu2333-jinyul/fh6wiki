@@ -1,0 +1,949 @@
+{
+  "slug": "bugatti-bolide",
+  "name": {
+    "en": "Bugatti Bolide",
+    "zh": "布加迪Bolide",
+    "ja": "ブガッティ ボリード",
+    "ko": "부가티 볼리드",
+    "de": "Bugatti Bolide",
+    "es": "Bugatti Bólido",
+    "fr": "Bugatti Bolide",
+    "pt": "Bólido Bugatti"
+  },
+  "description": {
+    "en": "Look, 1,825 hp isn't the highest number in the game, but paired with that 1,240 kg curb weight, it feels faster than cars with 200 more horsepower.",
+    "zh": "看，1,825 马力并不是游戏中最高的数字，但与 1,240 公斤的整备重量搭配，它感觉比马力多 200 的汽车更快。",
+    "ja": "1,825 馬力はゲーム内で最高の数値ではありませんが、その 1,240 kg の車両重量と組み合わせると、200 馬力以上の車よりも速く感じられます。",
+    "ko": "보세요, 1,825마력은 게임에서 가장 높은 수치는 아니지만 1,240kg의 연석 중량과 결합하면 200마력이 더 많은 자동차보다 빠르게 느껴집니다.",
+    "de": "Schauen Sie, 1.825 PS sind nicht die höchste Zahl im Spiel, aber gepaart mit den 1.240 kg Leergewicht fühlt es sich schneller an als Autos mit 200 PS mehr.",
+    "es": "Mira, 1.825 caballos de fuerza no es el número más alto del juego, pero combinado con ese peso en vacío de 1.240 kg, se siente más rápido que los autos con 200 caballos de fuerza más.",
+    "fr": "Écoutez, 1 825 chevaux n'est pas le chiffre le plus élevé du jeu, mais associé à ce poids à vide de 1 240 kg, il semble plus rapide que les voitures de 200 chevaux de plus.",
+    "pt": "Olha, 1.825 cv não é o número mais alto do jogo, mas combinado com o peso bruto de 1.240 kg, parece mais rápido do que carros com 200 cavalos de potência a mais."
+  },
+  "class": "S2",
+  "drivetrain": "AWD",
+  "power": "1,825 hp",
+  "year": "2025",
+  "weight": "1,240 kg",
+  "engine": {
+    "en": "8.0L Quad-Turbo W16",
+    "zh": "8.0L 四涡轮 W16",
+    "ja": "8.0L クアッドターボ W16",
+    "ko": "8.0L 쿼드 터보 W16",
+    "de": "8,0 l Quad-Turbo W16",
+    "es": "8.0L Cuádruple Turbo W16",
+    "fr": "Moteur W16 quadri-turbo de 8,0 L",
+    "pt": "8.0L Quad-Turbo W16"
+  },
+  "image": "bugatti-bolide.jpg",
+  "brand": "Bugatti",
+  "speed": "9.9",
+  "handling": "9.2",
+  "acceleration": "9.8",
+  "launch": "9.7",
+  "braking": "9.3",
+  "offroad": "1.5",
+  "pi": "998",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "9.9",
+      "notes": {
+        "en": "Top end is strong, pulls hard past 150 mph",
+        "zh": "高端强劲，时速超过 150 英里",
+        "ja": "トップエンドは強力で、時速150マイルを超える速度でもしっかり引っ張ります",
+        "ko": "상단 끝은 강하고 시속 150마일을 넘어 세게 당깁니다",
+        "de": "Das obere Ende ist stark und zieht kräftig über 150 Meilen pro Stunde",
+        "es": "La parte superior es fuerte, tira con fuerza a más de 150 mph",
+        "fr": "Le haut de gamme est solide, tire fort au-delà de 150 mph",
+        "pt": "A extremidade superior é forte, ultrapassa os 150 mph"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "9.2",
+      "notes": {
+        "en": "On rails. The chassis communicates everything the tires are doing",
+        "zh": "在铁轨上。底盘传达轮胎所做的一切",
+        "ja": "レールの上で。シャーシはタイヤの動作すべてを伝達します",
+        "ko": "레일에. 섀시는 타이어가 하는 모든 일을 전달합니다",
+        "de": "Auf Schienen. Das Chassis übermittelt alles, was die Reifen tun",
+        "es": "Sobre rieles. El chasis comunica todo lo que hacen los neumáticos.",
+        "fr": "Sur les rails. Le châssis communique tout ce que font les pneus",
+        "pt": "Nos trilhos. O chassi comunica tudo o que os pneus estão fazendo"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "9.8",
+      "notes": {
+        "en": "Turbo lag is minimal, boost comes on smooth and early in the rev range",
+        "zh": "涡轮迟滞极小，增压在转速范围内平稳且早期",
+        "ja": "ターボラグは最小限で、ブーストは回転域の早い段階でスムーズに立ち上がります。",
+        "ko": "터보 지연이 최소화되고 부스트가 회전수 범위 초기에 원활하게 발생합니다",
+        "de": "Die Turboverzögerung ist minimal, der Boost setzt sanft und früh im Drehzahlbereich ein",
+        "es": "El retraso del turbo es mínimo, el impulso se activa de manera suave y temprana en el rango de revoluciones",
+        "fr": "Le décalage du turbo est minime, le boost apparaît en douceur et dès le début de la plage de régime",
+        "pt": "O turbo lag é mínimo, o boost é suave e no início da faixa de rotação"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "9.7",
+      "notes": {
+        "en": "Sticky tires and good weight transfer make for consistently strong launches",
+        "zh": "粘性轮胎和良好的重量转移有助于持续强劲的发射",
+        "ja": "粘りのあるタイヤと優れた重量移動により、一貫して強力な蹴り出しが可能",
+        "ko": "끈끈한 타이어와 좋은 무게 이동 덕분에 지속적으로 강력한 발사가 가능합니다",
+        "de": "Haftende Reifen und gute Gewichtsverlagerung sorgen für konstant starke Starts",
+        "es": "Los neumáticos adherentes y la buena transferencia de peso hacen que los lanzamientos sean consistentemente fuertes.",
+        "fr": "Des pneus collants et un bon transfert de poids permettent des lancements toujours forts",
+        "pt": "Pneus pegajosos e boa transferência de peso proporcionam lançamentos consistentemente fortes"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "9.3",
+      "notes": {
+        "en": "Stopping power is good, not great. Upgrading pads helps a lot",
+        "zh": "制动力是好的，但不是很好。升级垫有很大帮助",
+        "ja": "制動力は優れているが、優れているわけではない。パッドのアップグレードは非常に役立ちます",
+        "ko": "제동력은 좋지만 좋지는 않습니다. 패드를 업그레이드하면 많은 도움이 됩니다",
+        "de": "Die Bremskraft ist gut, nicht großartig. Das Aufrüsten der Pads hilft sehr",
+        "es": "El poder de frenado es bueno, no excelente. Actualizar las almohadillas ayuda mucho",
+        "fr": "Le pouvoir d’arrêt est bon, mais pas génial. La mise à niveau des pads aide beaucoup",
+        "pt": "O poder de parada é bom, não ótimo. Atualizar pads ajuda muito"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "1.5",
+      "notes": {
+        "en": "Off-road rating is generous. In reality, you'll want a dedicated rally car for anything serious",
+        "zh": "越野评级很高。事实上，您需要一辆专门的拉力赛车来应对任何严肃的事情",
+        "ja": "オフロード評価は寛大です。実際には、何か重大なことを行う場合は専用のラリーカーが必要になります。",
+        "ko": "오프로드 등급은 관대합니다. 실제로는 심각한 상황을 위한 전용 랠리 차량이 필요할 것입니다",
+        "de": "Die Offroad-Bewertung ist großzügig. In Wirklichkeit möchten Sie ein spezielles Rallyeauto für alles Ernsthafte",
+        "es": "La calificación todoterreno es generosa. En realidad, querrás un coche de rally exclusivo para cualquier cosa seria.",
+        "fr": "La cote tout-terrain est généreuse. En réalité, vous aurez besoin d'une voiture de rallye dédiée pour tout ce qui est sérieux",
+        "pt": "A classificação off-road é generosa. Na realidade, você vai querer um carro de rally dedicado para qualquer coisa séria"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "998",
+      "notes": {
+        "en": "Borderline X-class. One of the highest PI cars in the game",
+        "zh": "边缘X级。游戏中 PI 最高的汽车之一",
+        "ja": "ボーダーラインのXクラス。ゲーム内で最も高いPI車の1つ",
+        "ko": "경계선 X급. 게임에서 가장 높은 PI 자동차 중 하나",
+        "de": "Grenzreiche X-Klasse. Eines der Autos mit dem höchsten PI im Spiel",
+        "es": "Clase X límite. Uno de los coches con PI más alto del juego.",
+        "fr": "Classe X limite. L'une des voitures PI les plus élevées du jeu",
+        "pt": "Classe X limítrofe. Um dos carros com PI mais alto do jogo"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Gearing is spot-on out of the box. No awkward gaps in the powerband",
+      "zh": "传动装置开箱即用。功率带中没有尴尬的间隙",
+      "ja": "ギアは箱から出してすぐに使えます。パワーバンドに厄介なギャップはありません",
+      "ko": "기어링은 기본적으로 정확합니다. 파워밴드에 어색한 틈이 없습니다",
+      "de": "Das Getriebe ist sofort einsatzbereit. Keine unangenehmen Lücken im Leistungsband",
+      "es": "El engranaje es perfecto desde el primer momento. Sin espacios incómodos en la banda de potencia",
+      "fr": "L'engrenage est parfait dès la sortie de la boîte. Pas de lacunes gênantes dans la bande de puissance",
+      "pt": "A engrenagem está pronta para uso. Sem lacunas estranhas na faixa de potência"
+    },
+    {
+      "en": "Power delivery is smooth and predictable, making it easy to drive fast",
+      "zh": "动力传输平稳且可预测，让您轻松快速驾驶",
+      "ja": "電力供給はスムーズで予測可能であり、高速運転が容易になります。",
+      "ko": "동력 전달이 원활하고 예측 가능하여 빠르게 운전하기가 쉽습니다",
+      "de": "Die Leistungsabgabe erfolgt gleichmäßig und vorhersehbar, sodass Sie problemlos schnell fahren können",
+      "es": "La entrega de potencia es suave y predecible, lo que facilita conducir rápido",
+      "fr": "La fourniture de puissance est fluide et prévisible, ce qui facilite une conduite rapide",
+      "pt": "A entrega de potência é suave e previsível, facilitando a condução rápida"
+    },
+    {
+      "en": "Absolutely glued to the road in medium and high-speed corners",
+      "zh": "在中高速弯中完全粘在路面上",
+      "ja": "中高速コーナーでは路面にしっかりと吸い付きます",
+      "ko": "중속 및 고속 코너에서 도로에 완벽하게 밀착됨",
+      "de": "In mittelschnellen und schnellen Kurven absolut auf der Straße klebt",
+      "es": "Absolutamente pegado a la carretera en curvas de media y alta velocidad.",
+      "fr": "Absolument collé à la route dans les virages à vitesse moyenne et élevée",
+      "pt": "Absolutamente colado à estrada em curvas de média e alta velocidade"
+    },
+    {
+      "en": "Aftermarket support in-game is deep. You can build this car 10 different ways",
+      "zh": "游戏内的售后支持非常深入。您可以用 10 种不同的方式建造这辆车",
+      "ja": "ゲーム内のアフターマーケットサポートは充実しています。この車は 10 通りの方法で組み立てることができます",
+      "ko": "게임 내 애프터마켓 지원은 심도가 깊습니다. 이 차를 10가지 다른 방법으로 만들 수 있습니다",
+      "de": "Der Aftermarket-Support im Spiel ist umfassend. Sie können dieses Auto auf 10 verschiedene Arten bauen",
+      "es": "El soporte posventa en el juego es profundo. Puedes construir este auto de 10 maneras diferentes.",
+      "fr": "Le support après-vente dans le jeu est approfondi. Vous pouvez construire cette voiture de 10 manières différentes",
+      "pt": "O suporte pós-venda no jogo é profundo. Você pode construir este carro de 10 maneiras diferentes"
+    },
+    {
+      "en": "Aero package actually works. You can feel the downforce in high-speed sweepers",
+      "zh": "Aero 套件确实有效。您可以感受到高速扫地机的下压力",
+      "ja": "Aeroパッケージは実際に機能します。高速スイーパーでダウンフォースを体感できる",
+      "ko": "Aero 패키지가 실제로 작동합니다. 고속 스위퍼에서 다운포스를 느낄 수 있다",
+      "de": "Das Aero-Paket funktioniert tatsächlich. Bei Hochgeschwindigkeitskehrmaschinen spürt man den Abtrieb",
+      "es": "El paquete Aero realmente funciona. Puedes sentir la carga aerodinámica en las barredoras de alta velocidad.",
+      "fr": "Le package Aero fonctionne réellement. Vous pouvez sentir la force d'appui dans les balayeuses à grande vitesse",
+      "pt": "O pacote Aero realmente funciona. Você pode sentir a força descendente em varredoras de alta velocidade"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Hard to get. If you missed the seasonal event, you're stuck refreshing the auction house",
+      "zh": "很难得到。如果您错过了季节性活动，您将无法刷新拍卖行",
+      "ja": "入手困難。季節のイベントを逃した場合は、オークションハウスを更新する必要があります",
+      "ko": "얻기가 어렵습니다. 시즌 이벤트를 놓치셨다면 경매장을 새로 고치는 데 막히셨습니다",
+      "de": "Schwer zu bekommen. Wenn Sie das saisonale Event verpasst haben, müssen Sie das Auktionshaus nicht aktualisieren",
+      "es": "Difícil de conseguir. Si te perdiste el evento de temporada, no tendrás más remedio que actualizar la casa de subastas.",
+      "fr": "Difficile à obtenir. Si vous avez manqué l'événement saisonnier, vous êtes obligé de rafraîchir la maison de vente aux enchères.",
+      "pt": "Difícil de conseguir. Se você perdeu o evento sazonal, terá que atualizar a casa de leilões"
+    },
+    {
+      "en": "Upgrade costs add up fast. Budget another 200k CR to make it truly competitive",
+      "zh": "升级成本快速增加。另外预算 200k CR 以使其真正具有竞争力",
+      "ja": "アップグレードのコストはすぐに膨れ上がります。真に競争力のあるものにするために、さらに 200,000 CR を予算化します",
+      "ko": "업그레이드 비용이 빠르게 추가됩니다. 진정한 경쟁력을 갖추려면 추가로 200,000 CR 예산을 책정하세요",
+      "de": "Die Upgrade-Kosten summieren sich schnell. Planen Sie weitere 200.000 CR ein, um wirklich wettbewerbsfähig zu sein",
+      "es": "Los costos de actualización se acumulan rápidamente. Presupuesta otros 200.000 CR para hacerlo realmente competitivo",
+      "fr": "Les coûts de mise à niveau s’additionnent rapidement. Prévoyez 200 000 CR supplémentaires pour le rendre vraiment compétitif",
+      "pt": "Os custos de atualização aumentam rapidamente. Faça um orçamento de mais 200 mil CR para torná-lo verdadeiramente competitivo"
+    },
+    {
+      "en": "Top speed is the Achilles heel. On tracks with long straights you'll get walked",
+      "zh": "最高速度是致命弱点。在长直道的轨道上，你会被步行",
+      "ja": "トップスピードはアキレス腱です。長いストレートのあるトラックでは歩かれることになる",
+      "ko": "최고 속도는 아킬레스 건입니다. 긴 직선 트랙에서는 걷게 될 것입니다",
+      "de": "Höchstgeschwindigkeit ist die Achillesferse. Auf Strecken mit langen Geraden wird man gelaufen",
+      "es": "La velocidad máxima es el talón de Aquiles. En pistas con largas rectas te caminarán",
+      "fr": "La vitesse de pointe est le talon d'Achille. Sur des pistes avec de longues lignes droites, tu te feras marcher",
+      "pt": "A velocidade máxima é o calcanhar de Aquiles. Em pistas com longas retas você será levado a pé"
+    },
+    {
+      "en": "Wheelspin prone in 1st and 2nd. Short-shifting helps but it's annoying to manage",
+      "zh": "第一和第二处车轮容易打滑。短班有帮助，但管理起来很烦人",
+      "ja": "1速と2速でホイールスピンしやすい。短いシフトは便利ですが、管理するのが面倒です",
+      "ko": "1차와 2차에서는 휠스핀이 발생하기 쉽습니다. 짧은 변속은 도움이 되지만 관리하기가 귀찮습니다",
+      "de": "Neigung zum Durchdrehen der Räder im 1. und 2. Gang. Kurzes Schalten hilft, aber es ist nervig, damit umzugehen",
+      "es": "Las ruedas son propensas a patinar en 1.ª y 2.ª. Los cambios cortos ayudan pero es molesto manejarlos",
+      "fr": "Les roues sont sujettes au patinage en 1ère et 2ème. Les changements de vitesse courts aident mais c'est ennuyeux à gérer",
+      "pt": "Wheelspin propenso em 1º e 2º. Mudanças curtas ajudam, mas é chato de gerenciar"
+    },
+    {
+      "en": "Stock tires are a letdown. Budget for a tire upgrade before you take it online",
+      "zh": "库存轮胎令人失望。在网上进行轮胎升级之前先做好预算",
+      "ja": "純正タイヤは残念です。オンラインでタイヤをアップグレードする前に、タイヤのアップグレードの予算を立てましょう",
+      "ko": "재고 타이어는 실망 스럽습니다. 온라인으로 구매하기 전에 타이어 업그레이드 예산을 책정하세요",
+      "de": "Serienreifen sind eine Enttäuschung. Planen Sie ein Reifen-Upgrade ein, bevor Sie es online in Anspruch nehmen",
+      "es": "Los neumáticos originales son una decepción. Haga un presupuesto para una actualización de llantas antes de ponerla en línea",
+      "fr": "Les pneus d'origine sont une déception. Budget pour une mise à niveau de pneu avant de le mettre en ligne",
+      "pt": "Os pneus originais são uma decepção. Orçamento para uma atualização de pneu antes de colocá-lo online"
+    },
+    {
+      "en": "Launch control is inconsistent. Sometimes it hooks, sometimes it spins",
+      "zh": "发射控制不一致。有时会钩住有时会旋转",
+      "ja": "ローンチコントロールが不安定です。時にはフックし、時にはスピンする",
+      "ko": "발사 제어가 일관성이 없습니다. 때로는 훅이 걸리기도 하고 때로는 회전하기도 합니다",
+      "de": "Die Startsteuerung ist inkonsistent. Manchmal hakt es, manchmal dreht es sich",
+      "es": "El control de lanzamiento es inconsistente. A veces engancha, a veces gira.",
+      "fr": "Le contrôle de lancement est incohérent. Parfois ça accroche, parfois ça tourne",
+      "pt": "O controle de lançamento é inconsistente. Às vezes engancha, às vezes gira"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "You can grab this one at the Autoshow for 4,800,000 CR. Good value considering what you get.",
+        "zh": "您可以在车展上花费 4,800,000 CR 购买这辆车。考虑到你所得到的，物有所值。",
+        "ja": "これはオートショーで 4,800,000 CR で入手できます。得られるものを考えると良い価値があります。",
+        "ko": "Autoshow에서 4,800,000 CR에 구매할 수 있습니다. 당신이 얻는 것을 고려하면 좋은 가치입니다.",
+        "de": "Sie können dieses Exemplar auf der Autoshow für 4.800.000 CR erwerben. Guter Wert, wenn man bedenkt, was man bekommt.",
+        "es": "Puedes conseguirlo en el Autoshow por 4.800.000 CR. Buen valor considerando lo que obtienes.",
+        "fr": "Vous pouvez récupérer celui-ci au Salon de l’Auto pour 4 800 000 CR. Bon rapport qualité/prix compte tenu de ce que vous obtenez.",
+        "pt": "Você pode adquirir este no Autoshow por 4.800.000 CR. Bom valor considerando o que você recebe."
+      }
+    },
+    {
+      "title": {
+        "en": "Seasonal",
+        "zh": "季节性",
+        "ja": "季節限定",
+        "ko": "계절별",
+        "de": "Saisonal",
+        "es": "Estacional",
+        "fr": "Saisonnier",
+        "pt": "Sazonal"
+      },
+      "body": {
+        "en": "Seasonal exclusive from Series 8. These pop up in the Forzathon Shop occasionally, so keep an eye out.",
+        "zh": "系列 8 的季节性独家产品。这些偶尔会出现在 Forzath​​on 商店中，因此请留意。",
+        "ja": "シリーズ 8 の季節限定アイテムです。これらは Forzath​​on ショップに時々出現するので、注目してください。",
+        "ko": "시리즈 8의 시즌 독점 상품입니다. 가끔 Forzathon 상점에 표시되므로 주의 깊게 살펴보세요.",
+        "de": "Saisonal exklusiv aus Serie 8. Diese erscheinen gelegentlich im Forzathon-Shop, also halten Sie die Augen offen.",
+        "es": "Exclusivo de temporada de la Serie 8. Aparecen ocasionalmente en la Tienda Forzathon, así que mantente atento.",
+        "fr": "Exclusivité saisonnière de la série 8. Ceux-ci apparaissent occasionnellement dans la boutique Forzathon, alors gardez l'œil ouvert.",
+        "pt": "Exclusivo sazonal da Série 8. Eles aparecem ocasionalmente na Loja Forzathon, então fique de olho."
+      }
+    },
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Super Wheelspin exclusive. The drop rate isn't great, but when it hits, it HITS.",
+        "zh": "超级车轮旋转独家。掉落率不是很高，但是一旦击中，就会击中。",
+        "ja": "スーパーホイールスピン専用。ドロップ率はあまり良くないですが、当たる時は当たります。",
+        "ko": "슈퍼 휠스핀 독점. 드랍률은 그리 높지 않지만, 맞으면 히트합니다.",
+        "de": "Exklusiv bei Super Wheelspin. Die Droprate ist nicht besonders hoch, aber wenn es trifft, trifft es.",
+        "es": "Exclusivo de Super Wheelspin. La tasa de caída no es muy buena, pero cuando golpea, lo hace.",
+        "fr": "Super Wheelspin exclusif. Le taux de chute n'est pas génial, mais quand il frappe, il FRAPPE.",
+        "pt": "Super Wheelspin exclusivo. A taxa de drop não é ótima, mas quando acerta, ACERTA."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing",
+        "zh": "公路赛车",
+        "ja": "ロードレース",
+        "ko": "로드 레이싱",
+        "de": "Straßenrennen",
+        "es": "carreras de carretera",
+        "fr": "Course sur route",
+        "pt": "Corrida de estrada"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The meta pick, and for good reason. Dominant in the right hands.",
+        "zh": "元选择，并且有充分的理由。掌握在右手手中。",
+        "ja": "メタピックには正当な理由があります。右手が利き手。",
+        "ko": "메타 선택에는 그럴 만한 이유가 있습니다. 오른손이 지배적입니다.",
+        "de": "Der Meta-Pick, und das aus gutem Grund. Dominant in den richtigen Händen.",
+        "es": "La meta elección, y por una buena razón. Dominante en las manos adecuadas.",
+        "fr": "Le méta-choix, et pour cause. Dominant entre les bonnes mains.",
+        "pt": "A meta escolha, e por um bom motivo. Dominante nas mãos direitas."
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene",
+        "zh": "街景",
+        "ja": "ストリートシーン",
+        "ko": "거리 풍경",
+        "de": "Straßenszene",
+        "es": "Escena callejera",
+        "fr": "Scène de rue",
+        "pt": "Cena de rua"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Does everything right. Not the flashiest pick, but it delivers lap after lap.",
+        "zh": "一切都做对了。这不是最华丽的选择，但它能跑一圈又一圈。",
+        "ja": "すべてを正しく実行します。最も派手なピックではありませんが、ラップごとにパフォーマンスを発揮します。",
+        "ko": "모든 것이 제대로 이루어집니다. 가장 화려한 선택은 아니지만 랩마다 랩을 제공합니다.",
+        "de": "Macht alles richtig. Nicht die auffälligste Wahl, aber es liefert Runde für Runde.",
+        "es": "Hace todo bien. No es la elección más llamativa, pero cumple vuelta tras vuelta.",
+        "fr": "Fait tout correctement. Ce n’est pas le choix le plus flashy, mais il livre tour après tour.",
+        "pt": "Faz tudo certo. Não é a escolha mais chamativa, mas oferece volta após volta."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The meta pick, and for good reason. Dominant in the right hands.",
+        "zh": "元选择，并且有充分的理由。掌握在右手手中。",
+        "ja": "メタピックには正当な理由があります。右手が利き手。",
+        "ko": "메타 선택에는 그럴 만한 이유가 있습니다. 오른손이 지배적입니다.",
+        "de": "Der Meta-Pick, und das aus gutem Grund. Dominant in den richtigen Händen.",
+        "es": "La meta elección, y por una buena razón. Dominante en las manos adecuadas.",
+        "fr": "Le méta-choix, et pour cause. Dominant entre les bonnes mains.",
+        "pt": "A meta escolha, e por um bom motivo. Dominante nas mãos direitas."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Genuinely one of the best cars in the game for this event type. Full stop.",
+        "zh": "确实是游戏中适合此类赛事的最佳汽车之一。句号。",
+        "ja": "まさに、このタイプのイベントではゲーム内で最高の車の 1 台です。フルストップ。",
+        "ko": "이 이벤트 유형에서는 게임 내 최고의 차량 중 하나입니다. 마침표.",
+        "de": "Wirklich eines der besten Autos im Spiel für diese Art von Veranstaltung. Punkt.",
+        "es": "Realmente uno de los mejores autos del juego para este tipo de evento. Punto final.",
+        "fr": "Véritablement l’une des meilleures voitures du jeu pour ce type d’événement. Arrêt complet.",
+        "pt": "Genuinamente um dos melhores carros do jogo para este tipo de evento. Ponto final."
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "C-Tier",
+        "zh": "C级",
+        "ja": "C層",
+        "ko": "C 계층",
+        "de": "C-Stufe",
+        "es": "Nivel C",
+        "fr": "Niveau C",
+        "pt": "Nível C"
+      },
+      "notes": {
+        "en": "Technically possible. You'll be fighting the car more than the competition.",
+        "zh": "技术上可行。你将更多地与汽车对抗，而不是与竞争对手对抗。",
+        "ja": "技術的には可能です。あなたは競争相手よりも車と戦うことになります。",
+        "ko": "기술적으로 가능합니다. 당신은 경쟁사보다 차와 더 많이 싸우게 될 것입니다.",
+        "de": "Technically possible. Sie werden mehr gegen das Auto kämpfen als gegen die Konkurrenz.",
+        "es": "Técnicamente posible. Estarás luchando contra el coche más que contra la competencia.",
+        "fr": "Techniquement possible. Vous vous battrez plus contre la voiture que contre la concurrence.",
+        "pt": "Tecnicamente possível. Você estará lutando mais contra o carro do que contra a concorrência."
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Wrong tool for the job. Like using a scalpel to chop firewood.",
+        "zh": "不适合这项工作的工具。就像用手术刀砍柴一样。",
+        "ja": "仕事には間違ったツールです。メスを使って薪を割るようなものです。",
+        "ko": "작업에 잘못된 도구입니다. 메스를 사용하여 장작을 자르는 것과 같습니다.",
+        "de": "Falsches Werkzeug für den Job. Als würde man mit einem Skalpell Brennholz hacken.",
+        "es": "Herramienta incorrecta para el trabajo. Como usar un bisturí para cortar leña.",
+        "fr": "Mauvais outil pour le travail. C'est comme utiliser un scalpel pour couper du bois de chauffage.",
+        "pt": "Ferramenta errada para o trabalho. É como usar um bisturi para cortar lenha."
+      }
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": {
+        "en": "Best Cars by Race Type",
+        "zh": "按比赛类型划分的最佳汽车",
+        "ja": "レースタイプ別のベストカー",
+        "ko": "경주 유형별 최고의 자동차",
+        "de": "Beste Autos nach Renntyp",
+        "es": "Los mejores coches por tipo de carrera",
+        "fr": "Meilleures voitures par type de course",
+        "pt": "Melhores carros por tipo de corrida"
+      },
+      "description": {
+        "en": "Which cars to use for every event category",
+        "zh": "每个活动类别使用哪些汽车",
+        "ja": "イベントカテゴリーごとにどの車両を使用するか",
+        "ko": "모든 이벤트 카테고리에 어떤 자동차를 사용할지",
+        "de": "Welche Autos für jede Veranstaltungskategorie geeignet sind",
+        "es": "Qué autos usar para cada categoría de evento",
+        "fr": "Quelles voitures utiliser pour chaque catégorie d'événement",
+        "pt": "Quais carros usar para cada categoria de evento"
+      },
+      "url": "../guides/best-cars-by-race-type"
+    },
+    {
+      "title": {
+        "en": "Complete FH6 Tuning Guide",
+        "zh": "完整的 FH6 调校指南",
+        "ja": "完全な FH6 チューニング ガイド",
+        "ko": "완전한 FH6 튜닝 가이드",
+        "de": "Vollständiger FH6-Tuning-Guide",
+        "es": "Guía completa de ajuste del FH6",
+        "fr": "Guide de réglage complet du FH6",
+        "pt": "Guia completo de ajuste do FH6"
+      },
+      "description": {
+        "en": "Everything you need to know about tuning in FH6",
+        "zh": "关于 FH6 调校您需要了解的一切",
+        "ja": "FH6 のチューニングについて知っておくべきことすべて",
+        "ko": "FH6 튜닝에 대해 알아야 할 모든 것",
+        "de": "Alles, was Sie über das Tuning in FH6 wissen müssen",
+        "es": "Todo lo que necesitas saber sobre la sintonización en FH6",
+        "fr": "Tout ce que vous devez savoir sur le réglage dans FH6",
+        "pt": "Tudo o que você precisa saber sobre como ajustar o FH6"
+      },
+      "url": "../guides/tuning-guide"
+    },
+    {
+      "title": {
+        "en": "Engine Swap Guide",
+        "zh": "发动机更换指南",
+        "ja": "エンジンスワップガイド",
+        "ko": "엔진 교체 안내",
+        "de": "Anleitung zum Motorwechsel",
+        "es": "Guía de cambio de motor",
+        "fr": "Guide d'échange de moteur",
+        "pt": "Guia de troca de motor"
+      },
+      "description": {
+        "en": "Which engine swaps are actually worth it",
+        "zh": "哪些引擎更换实际上是值得的",
+        "ja": "実際に価値のあるエンジン交換はどれですか",
+        "ko": "어떤 엔진 교체가 실제로 가치가 있나요",
+        "de": "Welcher Motortausch sich wirklich lohnt",
+        "es": "¿Qué cambios de motor realmente valen la pena?",
+        "fr": "Quels échanges de moteur valent vraiment la peine",
+        "pt": "Quais trocas de motor realmente valem a pena"
+      },
+      "url": "../guides/engine-swaps-guide"
+    }
+  ],
+  "mapLocations": [
+    {
+      "title": {
+        "en": "Coastal Highway",
+        "zh": "沿海公路",
+        "ja": "沿岸道路",
+        "ko": "해안 고속도로",
+        "de": "Küstenstraße",
+        "es": "Carretera Costera",
+        "fr": "Autoroute côtière",
+        "pt": "Rodovia Costeira"
+      },
+      "description": {
+        "en": "Long straights, beach roads, speed traps everywhere",
+        "zh": "长直道、海滩路、到处都是超速陷阱",
+        "ja": "長いストレート、ビーチロード、いたるところにあるスピード違反取り締まり",
+        "ko": "긴 직선 도로, 해변 도로, 도처에 과속 단속 구역",
+        "de": "Lange Geraden, Strandstraßen, überall Radarfallen",
+        "es": "Largas rectas, carreteras costeras, controles de velocidad por todas partes",
+        "fr": "De longues lignes droites, des routes de plage, des radars partout",
+        "pt": "Longas retas, estradas de praia, radares de velocidade por toda parte"
+      },
+      "url": "../map.html#coastal"
+    },
+    {
+      "title": {
+        "en": "Mountain Pass",
+        "zh": "山口",
+        "ja": "峠",
+        "ko": "산길",
+        "de": "Gebirgspass",
+        "es": "Paso de montaña",
+        "fr": "Col de montagne",
+        "pt": "Passo da Montanha"
+      },
+      "description": {
+        "en": "Tight switchbacks and the best drifting roads in FH6",
+        "zh": "FH6 中的急转弯和最佳漂移道路",
+        "ja": "FH6 のタイトなスイッチバックと最高のドリフトロード",
+        "ko": "FH6의 빡빡한 지그재그와 최고의 표류 도로",
+        "de": "Enge Serpentinen und die besten Driftstraßen in FH6",
+        "es": "Curvas estrechas y las mejores carreteras para derrapar en FH6",
+        "fr": "Des lacets serrés et les meilleures routes à la dérive dans FH6",
+        "pt": "Ziguezagues apertados e as melhores estradas à deriva em FH6"
+      },
+      "url": "../map.html#mountain"
+    }
+  ],
+  "history": [
+    {
+      "en": "The Bugatti Bolide is the most extreme vehicle ever conceived by the French manufacturer. Revealed in 2020 as a track-only concept, its 8.0L quad-turbo W16 produces 1,825 hp on 110-octane race fuel, in a carbon-fiber monocoque weighing just 1,240 kg dry. Bugatti claims a simulated Nurburgring lap of 5:23.1, shattering the record by over 30 seconds. Only 40 units will be produced at EUR4 million each. In FH6, the Bolide sits at the top of S2 — one of the fastest cars in the game, limited only by driver nerve.",
+      "zh": "布加迪 Bolide 是这家法国制造商设计的最极端的车辆。其 8.0 升四涡轮 W16 发动机于 2020 年作为赛道专用概念车推出，采用 110 辛烷值竞赛燃油，可产生 1,825 马力的动力，采用碳纤维单体壳，干重仅为 1,240 公斤。布加迪声称模拟纽博格林单圈成绩为 5 分 23.1 秒，比纪录快了 30 秒。限量生产 40 辆，每辆售价 400 万欧元。在 FH6 中，Bolide 位于 S2 的顶部——游戏中最快的赛车之一，仅受驾驶员神经的限制。",
+      "ja": "ブガッティ ボリードは、フランスのメーカーがこれまでに考案した最も極端な車両です。 2020 年にサーキット専用コンセプトとして発表された 8.0L クアッドターボ W16 は、乾燥重量わずか 1,240 kg のカーボンファイバー モノコックで、110 オクタン価のレース用燃料で 1,825 馬力を発生します。ブガッティは、ニュルブルクリンクのシミュレーションラップを5分23秒1で記録し、その記録を30秒以上破ったと主張した。生産台数は 40 台のみで、価格は 1 台あたり 400 万ユーロです。 FH6 では、ボリードは S2 の頂点に立っています。ゲーム内で最も速い車の 1 つであり、制限されるのはドライバーの神経だけです。",
+      "ko": "Bugatti Bolide는 프랑스 제조업체가 고안한 차량 중 가장 극단적인 차량입니다. 2020년 트랙 전용 컨셉으로 공개된 8.0L 쿼드 터보 W16은 건조 중량이 1,240kg에 불과한 탄소 섬유 모노코크에서 110옥탄 경주 연료로 1,825마력을 생산합니다. 부가티는 5분 23초 1의 시뮬레이션된 뉘르부르크링 랩을 주장하며 기록을 30초 넘게 깨뜨렸습니다. 각 400만 유로의 가격으로 40대만 생산됩니다. FH6에서 Bolide는 게임에서 가장 빠른 자동차 중 하나인 S2의 최상위에 위치하며 운전자의 용기에 의해서만 제한됩니다.",
+      "de": "Der Bugatti Bolide ist das extremste Fahrzeug, das der französische Hersteller jemals konzipiert hat. Der 2020 als reines Rennstreckenkonzept vorgestellte 8,0-Liter-Quadturbo-W16 leistet 1.825 PS mit 110-Oktan-Rennkraftstoff in einem Kohlefaser-Monocoque und wiegt nur 1.240 kg trocken. Bugatti schaffte eine simulierte Nürburgring-Runde von 5:23,1 und brach damit den Rekord um über 30 Sekunden. Es werden nur 40 Einheiten für jeweils 4 Millionen Euro produziert. In FH6 liegt der Bolide an der Spitze von S2 – eines der schnellsten Autos im Spiel, das nur durch die Nerven des Fahrers begrenzt ist.",
+      "es": "El Bugatti Bolide es el vehículo más extremo jamás concebido por el fabricante francés. Revelado en 2020 como un concepto exclusivo para pista, su W16 quad-turbo de 8.0L produce 1.825 hp con combustible de carrera de 110 octanos, en un monocasco de fibra de carbono que pesa solo 1.240 kg en seco. Bugatti logra una vuelta simulada en Nurburgring de 5:23,1, rompiendo el récord en más de 30 segundos. Sólo se producirán 40 unidades a 4 millones de euros cada una. En FH6, el Bolide se sitúa en la cima del S2, uno de los coches más rápidos del juego, limitado únicamente por el nervio del conductor.",
+      "fr": "La Bugatti Bolide est le véhicule le plus extrême jamais conçu par le constructeur français. Révélé en 2020 en tant que concept réservé à la piste, son W16 quad-turbo de 8,0 L produit 1 825 ch avec un carburant de course à indice d'octane de 110, dans une monocoque en fibre de carbone ne pesant que 1 240 kg à sec. Bugatti revendique un tour simulé du Nürburgring en 5:23.1, battant le record de plus de 30 secondes. Seules 40 unités seront produites à 4 millions d'euros chacune. Dans FH6, la Bolide se situe au sommet de la S2, l'une des voitures les plus rapides du jeu, limitée uniquement par le courage du conducteur.",
+      "pt": "O Bugatti Bolide é o veículo mais extremo alguma vez concebido pelo fabricante francês. Revelado em 2020 como um conceito exclusivo para pista, seu W16 quad-turbo de 8,0 litros produz 1.825 cv com combustível de corrida de 110 octanas, em um monocoque de fibra de carbono que pesa apenas 1.240 kg a seco. Bugatti reivindica uma volta simulada em Nurburgring de 5m23s1, quebrando o recorde em mais de 30 segundos. Apenas 40 unidades serão produzidas a 4 milhões de euros cada. No FH6, o Bolide está no topo do S2 – um dos carros mais rápidos do jogo, limitado apenas pela coragem do piloto."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "In the dry, Bugatti Bolide's AWD system hooks up early on corner exit — you can stand on the throttle a full beat before the RWD cars and just drive around the outside. Rain transforms the equation entirely. On the Forest Rally circuit during a downpour, the front axle digs into standing water and finds purchase where rear-drive cars are hydroplaning toward the barrier. You'll feel a gentle push on corner entry in fast sweepers like the Lake District esses, but a slight throttle lift shifts weight forward and the nose tucks back in. The car never snaps; it communicates through the wheel rim with a progressive lightening that says 'ease off' rather than screaming it.",
+      "zh": "在干燥的情况下，布加迪 Bolide 的 AWD 系统会在拐角出口处提前启动——您可以在 RWD 车辆之前踩下油门，然后在外面行驶。雨彻底改变了这个方程式。在倾盆大雨期间的森林拉力赛赛道上，前轴陷入积水并在后驱动汽车向障碍物打滑时找到支撑。在像 Lake District eses 这样的快速清扫车中，您会在弯道入口处感受到轻轻的推力，但轻微的油门提升会使重量向前移动，车头会向后收起。它通过轮辋与渐进式灯光进行通信，表示“放松”而不是尖叫。",
+      "ja": "ドライ路面では、ブガッティ ボリードの AWD システムはコーナー出口の早い段階で作動します。RWD 車よりも 1 ビート前にスロットルを踏み、外側を走行するだけで済みます。雨は方程式を完全に変えます。土砂降りのフォレストラリーサーキットでは、後輪駆動車がバリアに向かってハイドロプレーニング現象を起こしているところで、フロントアクスルがたまった水に食い込み、水没してしまう。湖水地方の車両のような高速スイーパーでは、コーナー進入時に穏やかな押し心地を感じるでしょうが、スロットルをわずかに持ち上げると体重が前方に移動し、ノーズが後ろに下がります。車は決してスナップしません。ホイールのリムを介して、叫び声ではなく「楽に外せ」という段階的な照明効果が伝わります。",
+      "ko": "건조한 도로에서는 Bugatti Bolide의 AWD 시스템이 코너 출구에 일찍 연결됩니다. RWD 차량보다 먼저 스로틀을 최대로 밟고 바깥쪽으로 운전할 수 있습니다. Rain은 방정식을 완전히 변형시킵니다. 폭우가 쏟아지는 포레스트 랠리 서킷에서 앞차축은 고인 물 속으로 파고들어 뒷바퀴굴림 차량이 장벽을 향해 수막현상을 일으키고 있는 곳을 찾습니다. 레이크 디스트릭트처럼 빠른 스위퍼를 타고 코너에 진입할 때 부드럽게 밀리는 느낌이 들지만, 스로틀을 살짝 들어올리면 무게가 앞으로 이동하고 노즈가 뒤로 들어가게 됩니다. 차는 절대로 찰칵 소리가 나지 않습니다. 비명을 지르는 대신 '꺼져'라고 말하는 점진적인 조명으로 휠 림을 통해 통신합니다.",
+      "de": "Im Trockenen schaltet sich das AWD-System des Bugatti Bolide schon früh am Kurvenausgang ein – Sie können eine ganze Weile vor den RWD-Fahrzeugen auf dem Gaspedal stehen und einfach außen herumfahren. Regen verändert die Gleichung völlig. Auf der Forest Rally-Strecke gräbt sich die Vorderachse während eines Regengusses in stehendes Wasser ein und findet dort Halt, wo Autos mit Heckantrieb Aquaplaning in Richtung der Barriere machen. Bei schnellen Kehrfahrzeugen wie den Lake District Esses spüren Sie beim Einfahren in die Kurve einen sanften Druck, aber ein leichter Gasanstieg verlagert das Gewicht nach vorne und die Nase zieht sich wieder ein. Das Auto bricht nie ein; Es kommuniziert durch die Felge mit einer progressiven Aufhellung, die „Ease Off“ sagt, anstatt es zu schreien.",
+      "es": "En seco, el sistema AWD del Bugatti Bolide se activa temprano al salir de la curva: puedes pisar el acelerador un poco antes que los autos RWD y simplemente conducir por el exterior. La lluvia transforma la ecuación por completo. En el circuito del Forest Rally, durante un aguacero, el eje delantero se hunde en el agua estancada y encuentra apoyo donde los autos con tracción trasera se deslizan hacia la barrera. Sentirás un suave empujón al entrar en las curvas en curvas rápidas como las esses de Lake District, pero un ligero impulso del acelerador desplaza el peso hacia adelante y el morro se pliega hacia atrás. El auto nunca se rompe; se comunica a través de la llanta de la rueda con un aligeramiento progresivo que dice \"afloja\" en lugar de gritarlo.",
+      "fr": "Sur le sec, le système AWD de Bugatti Bolide se connecte dès la sortie du virage - vous pouvez rester sur l'accélérateur un battement complet avant les voitures RWD et simplement conduire à l'extérieur. La pluie transforme complètement l’équation. Sur le circuit Forest Rally, lors d'une averse, l'essieu avant s'enfonce dans l'eau stagnante et trouve un appui là où les voitures à propulsion arrière font de l'aquaplanage en direction de la barrière. Vous ressentirez une légère poussée à l'entrée du virage dans les balayeuses rapides comme les esses de Lake District, mais une légère levée de l'accélérateur déplace le poids vers l'avant et le nez se rentre. La voiture ne casse jamais ; il communique à travers la jante avec un éclaircissement progressif qui dit « calmez-vous » plutôt que de le crier.",
+      "pt": "No seco, o sistema AWD do Bugatti Bolide é ativado cedo na saída da curva – você pode pisar no acelerador um pouco antes dos carros RWD e simplesmente dirigir pelo lado de fora. A chuva transforma totalmente a equação. No circuito Forest Rally, durante uma chuva torrencial, o eixo dianteiro afunda em água parada e encontra apoio onde os carros com tração traseira estão aquaplanando em direção à barreira. Você sentirá um leve empurrão na entrada da curva em varredores rápidos como os de Lake District, mas uma leve aceleração desloca o peso para a frente e o nariz se dobra para trás. ele se comunica através do aro da roda com uma iluminação progressiva que diz “acalmar” em vez de gritar."
+    },
+    {
+      "en": "The Bugatti Bolide won't dance like a RWD car. Accept that upfront and you'll appreciate what it does instead: it demolishes lap times through consistency. Every corner exit is identical. The front tires pull you through understeer moments that would have spun a rear-drive car two corners ago. In FH6's variable weather — where a dry race can turn wet mid-lap — that predictability converts to positions gained while others are pirouetting into the scenery. The tradeoff is feel. The steering filters out some of the chassis nuance that RWD competitors serve up raw. You won't get the delicate, fingertip balance of a car rotating around your hips. What you get in return is the confidence to push harder, brake later, and commit to corners with less mental overhead.",
+      "zh": "布加迪 Bolide 不会像后轮驱动汽车那样跳舞。提前接受这一点，你就会欣赏它的作用：它通过一致性缩短单圈时间。每个角落的出口都是相同的。前轮胎可以帮助您度过转向不足的时刻，而在两个弯道之前，后轮驱动的汽车就会发生旋转。在 FH6 多变的天气中——干燥的比赛可能会在中圈变得湿滑——这种可预测性会转化为在其他人在风景中旋转时获得的位置。权衡是感觉。转向系统过滤掉了后轮驱动竞争对手提供的一些底盘细微差别。你无法像汽车绕着你的臀部旋转那样获得微妙的、指尖的平衡。你得到的回报是更有信心更努力地推动、稍后刹车，并以更少的精神负担投入到弯道中。",
+      "ja": "ブガッティ ボリードは、RWD 車のように踊りません。それを事前に受け入れれば、その代わりにその効果を理解できるでしょう。一貫性によってラップタイムを破壊するのです。どの角の出口も同じです。後輪駆動車なら2コーナー前にスピンしてしまうようなアンダーステア​​の瞬間も、フロントタイヤが牽引してくれる。 FH6 の変わりやすい天候では、ドライなレースがラップの途中でウェットに変わることもありますが、その予測可能性は、他の選手が景色の中にピルエットしている間に獲得した順位に変換されます。トレードオフは感触です。ステアリングは、RWDの競合他社が生で提供するシャシーのニュアンスの一部を除去します。腰の周りで回転する車のような繊細な指先のバランスは得られません。その見返りとして得られるのは、より精神的なオーバーヘッドを少なくして、より強くプッシュし、後でブレーキをかけ、コーナーにコミットする自信です。",
+      "ko": "Bugatti Bolide는 RWD 자동차처럼 춤추지 않습니다. 이를 미리 받아들이면 그것이 무엇을 하는지 감사하게 될 것입니다. 즉, 일관성을 통해 랩 타임을 무너뜨립니다. 모든 코너 출구는 동일합니다. 앞 타이어는 코너 두 개 전만 해도 뒷바퀴굴림 차량이 회전했을 것 같은 언더스티어 순간을 헤쳐나갈 수 있도록 해줍니다. FH6의 변덕스러운 날씨(건조한 경주가 랩 중간에 젖어 있을 수 있음)에서 예측 가능성은 다른 사람들이 풍경 속으로 피루엣을 하는 동안 획득한 위치로 전환됩니다. 단점은 느낌입니다. 스티어링은 RWD 경쟁업체가 원시적으로 제공하는 섀시 뉘앙스 중 일부를 걸러냅니다. 엉덩이 주위를 회전하는 자동차의 섬세한 손끝 균형을 얻을 수 없습니다. 그 대가로 얻는 것은 더 세게 밀고, 나중에 브레이크를 밟고, 정신적 부담을 덜 느끼면서 코너에 전념할 수 있는 자신감입니다.",
+      "de": "Der Bugatti Bolide wird nicht wie ein RWD-Auto tanzen. Akzeptieren Sie das im Voraus und Sie werden zu schätzen wissen, was es stattdessen bewirkt: Es vernichtet die Rundenzeiten durch Konstanz. Jeder Eckausgang ist identisch. Die Vorderreifen ziehen Sie durch Untersteuermomente, die vor zwei Kurven ein Auto mit Heckantrieb zum Durchdrehen gebracht hätten. Bei wechselhaftem Wetter in FH6 – wo ein trockenes Rennen mitten in der Runde nass werden kann – verwandelt sich diese Vorhersehbarkeit in gewonnene Positionen, während andere Pirouetten in die Landschaft drehen. Der Kompromiss ist das Gefühl. Die Lenkung filtert einige der Fahrwerksnuancen heraus, die die RWD-Konkurrenz roh darbietet. Sie werden nicht die zarte Fingerspitzenbalance eines Autos hinbekommen, das sich um Ihre Hüften dreht. Was Sie im Gegenzug erhalten, ist das Selbstvertrauen, stärker zu pushen, später zu bremsen und sich mit weniger mentalem Aufwand auf Kurven einzulassen.",
+      "es": "El Bugatti Bolide no bailará como un auto con tracción trasera. Acéptalo desde el principio y apreciarás lo que hace: derriba los tiempos de vuelta a través de la consistencia. Cada salida de esquina es idéntica. Los neumáticos delanteros te ayudan a atravesar momentos de subviraje que habrían hecho girar a un auto con tracción trasera hace dos curvas. En el clima variable del FH6, donde una carrera seca puede volverse húmeda a mitad de vuelta, esa previsibilidad se convierte en posiciones ganadas mientras otros hacen piruetas en el escenario. La compensación es la sensación. La dirección filtra algunos de los matices del chasis que los competidores de tracción trasera presentan en bruto. No obtendrá el delicado equilibrio de un automóvil que gira alrededor de sus caderas. Lo que obtienes a cambio es la confianza para esforzarte más, frenar más tarde y comprometerte en las curvas con menos sobrecarga mental.",
+      "fr": "La Bugatti Bolide ne dansera pas comme une voiture RWD. Acceptez cela d’emblée et vous apprécierez ce qu’il fait à la place : il démolit les temps au tour grâce à la cohérence. Chaque sortie de coin est identique. Les pneus avant vous permettent de traverser des moments de sous-virage qui auraient fait tourner une voiture à propulsion arrière il y a deux virages. Dans les conditions météorologiques variables du FH6 – où une course sur sol sec peut devenir mouillée à mi-tour – cette prévisibilité se transforme en positions gagnées pendant que d'autres pirouettent dans le paysage. Le compromis est la sensation. La direction filtre certaines des nuances du châssis que les concurrents du RWD proposent brutes. Vous n’obtiendrez pas l’équilibre délicat du bout des doigts d’une voiture tournant autour de vos hanches. Ce que vous obtenez en retour, c'est la confiance nécessaire pour pousser plus fort, freiner plus tard et s'engager dans les virages avec moins de surcharge mentale.",
+      "pt": "O Bugatti Bolide não vai dançar como um carro RWD. Aceite isso antecipadamente e você apreciará o que ele faz: destrói os tempos de volta através da consistência. Cada saída de canto é idêntica. Os pneus dianteiros ajudam você em momentos de subviragem que teriam feito um carro com tração traseira girar há duas curvas. No clima variável do FH6 – onde uma corrida seca pode se tornar molhada no meio da volta – essa previsibilidade se converte em posições conquistadas enquanto outros fazem piruetas no cenário. A compensação é sentir. A direção filtra algumas das nuances do chassi que os concorrentes RWD apresentam cruas. Você não obterá o equilíbrio delicado de um carro girando em torno de seus quadris. O que você recebe em troca é a confiança para forçar mais, frear mais tarde e se comprometer com curvas com menos sobrecarga mental."
+    },
+    {
+      "en": "Move the brake bias rearward by 3-5% on the Bugatti Bolide. The factory setting is conservative, biased forward for safety. Shifting bias rearward helps the rear rotate under braking, which is exactly what an AWD car needs to avoid plowing into corners. The tradeoff: the rear can get loose on downhill braking zones, particularly on the Mountain Pass descent. Compensate by braking in a straighter line on steep sections. On flat tracks, the rearward bias unlocks a half-second advantage from the extra rotation alone. Combined with the AWD system's ability to pull you straight on exit, you get the best of both worlds — RWD-like turn-in, AWD traction out.",
+      "zh": "将 Bugatti Bolide 的制动偏置向后移动 3-5%。出厂设置是保守的，为了安全而偏向前方。向后移动偏置有助于后轮在制动时旋转，这正是全轮驱动汽车避免陷入弯道所需要的。代价是：在下坡制动区，尤其是在山口下坡时，后部可能会变得松散。通过在陡峭路段上以直线制动进行补偿。在平坦的轨道上，向后偏置仅通过额外的旋转就可以释放半秒的优势。结合 AWD 系统在出口处直接牵引您的能力，您将获得两全其美的效果 — 类似于 RWD 的转向，AWD 牵引力的输出。",
+      "ja": "Bugatti Bolide ではブレーキ バイアスを 3 ～ 5% 後方に移動します。工場出荷時の設定は保守的で、安全のために前方にバイアスされています。バイアスを後方にシフトすると、ブレーキング時にリアが回転しやすくなります。これはまさに AWD 車がコーナーへの突っ込みを避けるために必要なことです。その代償として、下り坂のブレーキングゾーン、特に峠の下りではリアが緩む可能性があります。急なセクションでは直線でブレーキをかけて補正してください。平坦なトラックでは、後方バイアスにより、余分な回転だけで 0.5 秒のアドバンテージが得られます。出口でまっすぐに牽引する AWD システムの能力と組み合わせることで、RWD のようなターンインと AWD のトラクションアウトという両方の長所を得ることができます。",
+      "ko": "Bugatti Bolide에서는 브레이크 바이어스를 뒤쪽으로 3~5% 이동합니다. 공장 설정은 보수적이며 안전을 위해 앞으로 편향되어 있습니다. 바이어스를 후방으로 변속하면 제동 시 후방이 회전하는 데 도움이 되며, 이는 바로 AWD 자동차가 코너로 돌진하는 것을 방지하는 데 필요한 것입니다. 단점: 내리막 제동 구역, 특히 Mountain Pass 내리막길에서 후방이 느슨해질 수 있습니다. 가파른 구간에서는 더 직선으로 제동하여 보상하십시오. 평평한 트랙에서는 후방 편향이 추가 회전만으로도 0.5초의 이점을 제공합니다. 출구에서 직선으로 끌어당길 수 있는 AWD 시스템의 기능과 결합되어 RWD와 같은 턴인과 AWD 견인력이라는 두 가지 장점을 모두 누릴 수 있습니다.",
+      "de": "Verschieben Sie die Bremsvorspannung beim Bugatti Bolide um 3–5 % nach hinten. Die Werkseinstellung ist konservativ und aus Sicherheitsgründen nach vorne ausgerichtet. Durch die Verschiebung der Vorspannung nach hinten hilft das Heck, sich beim Bremsen zu drehen, was genau das ist, was ein Auto mit Allradantrieb braucht, um nicht in Kurven zu pflügen. Der Nachteil: In Bergab-Bremszonen, insbesondere bei der Bergpass-Abfahrt, kann sich das Heck lockern. Kompensieren Sie dies, indem Sie auf steilen Abschnitten in einer geraden Linie bremsen. Auf flachen Strecken ermöglicht die Rückwärtsrichtung allein durch die zusätzliche Drehung einen Vorsprung von einer halben Sekunde. Kombiniert mit der Fähigkeit des AWD-Systems, Sie beim Ausfahren direkt zu ziehen, erhalten Sie das Beste aus beiden Welten: Einlenken wie beim RWD, AWD-Traktion beim Ausfahren.",
+      "es": "Mueva la inclinación del freno hacia atrás entre un 3 y un 5 % en el Bugatti Bolide. La configuración de fábrica es conservadora y está orientada hacia la seguridad. Cambiar la inclinación hacia atrás ayuda a que la parte trasera gire al frenar, que es exactamente lo que un automóvil AWD necesita para evitar entrar en las curvas. La desventaja: la parte trasera puede soltarse en las zonas de frenado cuesta abajo, especialmente en el descenso por Mountain Pass. Compense frenando en línea recta en tramos empinados. En pistas planas, la inclinación hacia atrás desbloquea una ventaja de medio segundo solo con la rotación adicional. Combinado con la capacidad del sistema AWD de llevarte derecho al salir, obtienes lo mejor de ambos mundos: entrada tipo RWD y tracción AWD hacia afuera.",
+      "fr": "Déplacez la polarisation des freins vers l'arrière de 3 à 5 % sur la Bugatti Bolide. Le réglage d'usine est conservateur, orienté vers l'avant pour des raisons de sécurité. Le déplacement de la pente vers l'arrière aide l'arrière à tourner au freinage, ce qui est exactement ce dont une voiture à traction intégrale a besoin pour éviter de s'enfoncer dans les virages. Le compromis : l'arrière peut se détacher dans les zones de freinage en descente, notamment dans la descente du Mountain Pass. Compensez en freinant en ligne droite dans les sections raides. Sur les pistes plates, la polarisation vers l'arrière débloque un avantage d'une demi-seconde grâce à la seule rotation supplémentaire. Combiné avec la capacité du système AWD à vous tirer tout droit à la sortie, vous obtenez le meilleur des deux mondes : un virage de type RWD et une traction AWD à la sortie.",
+      "pt": "Mova a inclinação do freio para trás em 3-5% no Bugatti Bolide. A configuração de fábrica é conservadora, voltada para a segurança. Mudar a inclinação para trás ajuda a traseira a girar durante a frenagem, que é exatamente o que um carro AWD precisa para evitar entrar nas curvas. A desvantagem: a traseira pode se soltar nas zonas de frenagem em declives, principalmente na descida do Mountain Pass. Compense freando em linha reta em trechos íngremes. Em pistas planas, a inclinação para trás desbloqueia uma vantagem de meio segundo apenas com a rotação extra. Combinado com a capacidade do sistema AWD de puxá-lo em linha reta na saída, você obtém o melhor dos dois mundos: entrada tipo RWD, tração AWD na saída."
+    },
+    {
+      "en": "On the Highway Drag, the Bugatti Bolide simply walks away from same-class competition — top-end pull is relentless and you'll cross the traps deep into the speedometer's upper reaches.",
+      "zh": "在高速公路阻力赛中，布加迪 Bolide 在同级比赛中脱颖而出——高端拉力是无情的，你将穿过陷阱深入到速度计的上游。",
+      "ja": "高速道路のドラッグでは、ブガッティ ボリードは同クラスの競争相手を簡単に引き離します。トップエンドの引っ張りは容赦なく、トラップを越えてスピードメーターの上流に深く到達します。",
+      "ko": "고속도로 드래그에서 Bugatti Bolide는 동급 경쟁에서 간단히 벗어날 수 있습니다. 최고 수준의 당김은 가차 없으며 속도계의 상류 깊숙한 곳까지 함정을 건너게 됩니다.",
+      "de": "Beim Highway Drag setzt sich der Bugatti Bolide einfach von der Konkurrenz seiner Klasse ab – der Top-End-Pull ist unerbittlich und Sie werden die Fallen bis weit in den oberen Bereich des Tachos überqueren.",
+      "es": "En Highway Drag, el Bugatti Bolide simplemente se aleja de la competencia de su misma clase: la tracción de gama alta es implacable y cruzarás las trampas hasta llegar a los tramos superiores del velocímetro.",
+      "fr": "Sur l'autoroute, la Bugatti Bolide s'éloigne tout simplement de la concurrence de même classe : la traction haut de gamme est implacable et vous traverserez les pièges profondément dans les parties supérieures du compteur de vitesse.",
+      "pt": "No Highway Drag, o Bugatti Bolide simplesmente se afasta da concorrência da mesma classe – a tração de ponta é implacável e você cruzará as armadilhas profundamente na parte superior do velocímetro."
+    },
+    {
+      "en": "Handling rates at 9.2/10 for good reason. Turn-in is immediate without being darty, and mid-corner grip holds long after you think the tires should have given up.",
+      "zh": "9.2/10 的处理率是有充分理由的。入弯很快，不会急躁，在您认为轮胎应该放弃的情况下，弯道中的抓地力仍能保持很长时间。",
+      "ja": "ハンドリングレートが 9.2/10 であるのには十分な理由があります。ターンインはダーティになることなく即座に行われ、タイヤが諦めたはずだと思った後もコーナー半ばのグリップは長く維持されます。",
+      "ko": "정당한 이유로 9.2/10의 처리율을 적용합니다. 코너링은 무리하지 않고 즉각적이며, 타이어가 포기했어야 한다고 생각한 후에도 코너 중앙 그립이 오랫동안 유지됩니다.",
+      "de": "Die Bearbeitungsraten liegen aus gutem Grund bei 9,2/10. Das Einlenken erfolgt sofort, ohne ruckartig zu sein, und der Grip in der Kurvenmitte bleibt erhalten, lange nachdem man denkt, die Reifen hätten aufgeben sollen.",
+      "es": "Tasas de manejo de 9,2/10 por una buena razón. El giro es inmediato sin ser rápido y el agarre en la mitad de la curva se mantiene mucho después de que crees que los neumáticos deberían haberse rendido.",
+      "fr": "Taux de traitement à 9,2/10 pour une bonne raison. Le virage est immédiat sans être dardant, et l'adhérence à mi-virage dure longtemps après que vous pensiez que les pneus auraient dû abandonner.",
+      "pt": "Lidando com taxas de 9,2/10 por um bom motivo. A entrada de curva é imediata, sem ser arriscada, e a aderência no meio da curva se mantém muito depois de você achar que os pneus deveriam ter desistido."
+    },
+    {
+      "en": "The brakes are a highlight — consistent, powerful, and fade-resistant even in extended 10+ lap races.",
+      "zh": "刹车是一大亮点——即使在 10 圈以上的比赛中，也能保持一致、强大且防褪色。",
+      "ja": "ブレーキはハイライトであり、10 周以上の長時間レースでも安定して強力でフェード耐性があります。",
+      "ko": "브레이크는 10회 이상의 랩 레이스에서도 일관되고 강력하며 퇴색 방지 기능이 특징입니다.",
+      "de": "Ein Highlight sind die Bremsen – gleichmäßig, kraftvoll und lichtbeständig, selbst bei längeren Rennen über 10 Runden.",
+      "es": "Los frenos son lo más destacado: consistentes, potentes y resistentes al desgaste incluso en carreras prolongadas de más de 10 vueltas.",
+      "fr": "Les freins sont un point fort : constants, puissants et résistants à l'évanouissement, même lors de courses prolongées de plus de 10 tours.",
+      "pt": "Os freios são um destaque – consistentes, potentes e resistentes ao desbotamento, mesmo em corridas prolongadas com mais de 10 voltas."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Building the Bugatti Bolide comes down to one question: grip or power? Pick one to prioritize with your first 100k, because trying to do both at once leaves you with a car that's mediocre at everything. Prioritize: At S2, aero is mandatory. Front splitter and rear wing before you touch the engine. Budget around 301,000 CR for this baseline.",
+      "zh": "打造布加迪 Bolide 归结为一个问题：抓地力还是动力？在你的第一个 10 万英里中选择一辆优先，因为试图同时做这两件事会让你的车在所有方面都很平庸。优先考虑：在 S2，空气动力学是强制性的。在接触发动机之前先检查前分离器和后翼子板。此基线的预算约为 301,000 CR。",
+      "ja": "ブガッティ ボリードの構築は、グリップかパワーかという 1 つの問題に帰着します。最初の 100k 走行で優先するのはどちらか 1 つを選択してください。両方を同時に実行しようとすると、すべてが平凡な車になってしまうからです。優先順位: S2 ではエアロは必須です。エンジンに触れる前のフロントスプリッターとリアウイング。このベースラインの予算は約 301,000 CR です。",
+      "ko": "Bugatti Bolide를 만드는 것은 하나의 질문으로 귀결됩니다: 그립력인가 아니면 힘인가? 처음 10만km에서 우선순위를 정하려면 하나를 선택하세요. 두 가지를 동시에 수행하려고 하면 모든 면에서 평범한 차가 남게 되기 때문입니다. 우선순위: S2에서는 에어로가 필수입니다. 엔진을 만지기 전의 프론트 스플리터와 리어 윙. 이 기준에 대해 약 301,000 CR의 예산을 책정합니다.",
+      "de": "Beim Bau des Bugatti Bolide kommt es auf eine Frage an: Grip oder Kraft? Wählen Sie eines aus, das Sie bei Ihren ersten 100 km priorisieren sollten, denn wenn Sie versuchen, beides gleichzeitig zu schaffen, erhalten Sie ein Auto, das in allem mittelmäßig ist. Priorisieren: Bei S2 ist Aero Pflicht. Frontsplitter und Heckflügel, bevor Sie den Motor berühren. Planen Sie für diese Basislinie etwa 301.000 CR ein.",
+      "es": "Construir el Bugatti Bolide se reduce a una pregunta: ¿agarre o potencia? Elige uno para priorizar con tus primeros 100k, porque intentar hacer ambas cosas a la vez te deja con un auto mediocre en todo. Priorizar: En S2, la aerodinámica es obligatoria. Splitter delantero y alerón trasero antes de tocar el motor. Presupuestar alrededor de 301.000 CR para esta línea de base.",
+      "fr": "Construire la Bugatti Bolide se résume à une seule question : adhérence ou puissance ? Choisissez-en une à prioriser lors de vos premiers 100 km, car essayer de faire les deux à la fois vous laisse avec une voiture médiocre en tout. Prioriser : Au S2, l’aéro est obligatoire. Séparateur avant et aile arrière avant de toucher le moteur. Prévoyez environ 301 000 CR pour cette référence.",
+      "pt": "Construir o Bugatti Bolide se resume a uma questão: aderência ou potência? Escolha um para priorizar seus primeiros 100k, porque tentar fazer as duas coisas ao mesmo tempo deixa você com um carro medíocre em tudo. Priorizar: No S2, aero é obrigatório. Splitter dianteiro e asa traseira antes de tocar no motor. Orçamente cerca de 301.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Momentum build —</strong> extreme weight reduction (all stages), lightweight wheels, carbon driveshaft, and only modest power adds (ECU + intake only). The idea: shed mass, sharpen response, and let the improved power-to-weight ratio do the work. This build sacrifices top speed for razor-sharp direction changes and late braking. PI ends around 993. Total roughly 200,000 CR. Works exceptionally well on tight circuits like the Urban Street track.",
+      "zh": "<strong>动力构建-</strong>极度减重（所有阶段）、轻质车轮、碳传动轴，并且仅增加适度的功率（仅 ECU + 进气）。其想法是：减轻质量、提高响应速度，并让改进的功率重量比发挥作用。这种结构牺牲了最高速度，以换取急剧的方向变化和延迟制动。 PI 结束于 993 左右。总计约 200,000 CR。在城市街道赛道等狭窄赛道上表现出色。",
+      "ja": "<strong>勢いのあるビルド —</strong> 極端な軽量化 (全ステージ)、軽量ホイール、カーボン ドライブシャフト、そして適度なパワー追加のみ (ECU + インテークのみ)。そのアイデアは、質量を減らし、レスポンスを鋭くし、改善されたパワーウェイトレシオに機能させることです。この構造では、鋭い方向転換と遅いブレーキングのために最高速度が犠牲になります。 PIは993あたりで終了。合計約20万CR。アーバンストリートトラックのような狭いサーキットで非常にうまく機能します。",
+      "ko": "<strong>모멘텀 구축 —</strong> 극도의 중량 감소(모든 단계), 경량 휠, 카본 구동축, 적당한 출력 추가(ECU + 흡기 전용). 아이디어: 질량을 줄이고, 반응을 날카롭게 하며, 향상된 중량 대 출력 비율로 작업을 수행하도록 하는 것입니다. 이 빌드는 날카로운 방향 전환과 늦은 제동을 위해 최고 속도를 희생합니다. PI는 약 993으로 끝납니다. 총계는 약 200,000 CR입니다. Urban Street 트랙과 같은 좁은 서킷에서 매우 잘 작동합니다.",
+      "de": "<strong>Momentum Build –</strong> extreme Gewichtsreduzierung (alle Stufen), leichte Räder, Carbon-Antriebswelle und nur bescheidene Leistungssteigerung (nur ECU + Einlass). Die Idee: Masse einsparen, Ansprechverhalten verbessern und das verbesserte Leistungsgewicht die Arbeit machen lassen. Dieser Aufbau opfert Höchstgeschwindigkeit für messerscharfe Richtungswechsel und spätes Bremsen. PI endet um 993. Insgesamt etwa 200.000 CR. Funktioniert außergewöhnlich gut auf engen Strecken wie der Urban Street-Strecke.",
+      "es": "<strong>Generación de impulso:</strong> reducción extrema de peso (todas las etapas), ruedas livianas, eje de transmisión de carbono y solo modestos aumentos de potencia (ECU + admisión solamente). La idea: perder masa, mejorar la respuesta y dejar que la relación potencia-peso mejorada haga el trabajo. Esta construcción sacrifica la velocidad máxima por cambios de dirección bruscos y frenadas tardías. PI termina alrededor de 993. Total aproximadamente 200.000 CR. Funciona excepcionalmente bien en circuitos estrechos como la pista de Urban Street.",
+      "fr": "<strong>Construction Momentum —</strong> réduction de poids extrême (toutes les étapes), roues légères, arbre de transmission en carbone et ajouts de puissance seulement modestes (ECU + admission uniquement). L’idée : perdre de la masse, affiner la réponse et laisser le rapport puissance/poids amélioré faire le travail. Cette construction sacrifie la vitesse de pointe pour des changements de direction précis et un freinage tardif. PI se termine vers 993. Total environ 200 000 CR. Fonctionne exceptionnellement bien sur des circuits étroits comme la piste Urban Street.",
+      "pt": "<strong>Construção de impulso —</strong> extrema redução de peso (todos os estágios), rodas leves, eixo de transmissão de carbono e apenas modestos acréscimos de potência (somente ECU + admissão). A ideia: perder massa, aguçar a resposta e deixar que a melhor relação potência-peso faça o trabalho. Esta construção sacrifica a velocidade máxima em troca de mudanças de direção bruscas e frenagens tardias. PI termina por volta de 993. Total de cerca de 200.000 CR. Funciona excepcionalmente bem em circuitos apertados como a pista Urban Street."
+    },
+    {
+      "en": "Drag setup: drag tires, full weight reduction (rear seats and interior stripped), longest final drive ratio, and anti-lag turbo if available. AWD launch traction gives you an edge over RWD drag builds at the tree.",
+      "zh": "阻力设置：阻力轮胎、完全减重（后排座椅和内饰剥离）、最长的最终传动比以及防滞后涡轮（如果有）。全轮驱动启动牵引力使您比在树上建立的后轮驱动阻力更具优势。",
+      "ja": "ドラッグセットアップ: ドラッグタイヤ、完全な軽量化 (リアシートと内装を取り除いた)、最長の最終ドライブレシオ、およびアンチラグターボ (利用可能な場合)。 AWD の発進トラクションにより、樹上での RWD のドラッグビルドよりも優位に立つことができます。",
+      "ko": "드래그 설정: 드래그 타이어, 전체 중량 감소(뒷좌석 및 내부 스트립 제거), 가장 긴 최종 주행 비율 및 지연 방지 터보(가능한 경우). AWD 출시 견인력은 트리에서 RWD 드래그 빌드보다 우위를 제공합니다.",
+      "de": "Drag-Setup: Drag-Reifen, vollständige Gewichtsreduzierung (Rücksitze und Innenausstattung entfernt), längste Achsübersetzung und Anti-Lag-Turbo, falls verfügbar. Die AWD-Starttraktion verschafft Ihnen einen Vorteil gegenüber RWD-Drag-Builds am Baum.",
+      "es": "Configuración de arrastre: neumáticos de arrastre, reducción total de peso (asientos traseros e interior despojados), relación de transmisión final más larga y turbo anti-retraso si está disponible. La tracción de lanzamiento AWD le brinda una ventaja sobre la resistencia de tracción RWD en el árbol.",
+      "fr": "Configuration drag : pneus drag, réduction totale du poids (sièges arrière et intérieur dépouillés), rapport de transmission final le plus long et turbo anti-lag si disponible. La traction de lancement AWD vous donne un avantage sur la traînée RWD au niveau de l'arbre.",
+      "pt": "Configuração de arrasto: pneus de arrasto, redução total de peso (bancos traseiros e interior despojados), relação de transmissão final mais longa e turbo anti-lag, se disponível. A tração de lançamento AWD oferece uma vantagem sobre as construções de arrasto RWD na árvore."
+    },
+    {
+      "en": "If you're set on a swap, the Racing V8 offers the best weight-to-power ratio. It's lighter than the V12 and the power delivery is more progressive, which matters when you're managing four contact patches. A fully maxed Bugatti Bolide — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "如果您打算更换，Racing V8 可提供最佳的重量功率比。它比 V12 更轻，动力输出也更先进，这在您处理四个接触面时很重要。一辆完全满载的布加迪 Bolide——每次升级，没有预算限制——运行大约 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "交換を検討している場合は、Racing V8 が最高の重量対パワー比を提供します。 V12 よりも軽量で、電力供給はより進歩的です。これは、4 つのコンタクト パッチを管理する場合に重要です。フルマックスのブガッティ ボリードは、すべてのアップグレード、予算制限なしで、交換の選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR で稼動します。",
+      "ko": "교체하려는 경우 Racing V8이 최고의 중량 대 출력 비율을 제공합니다. V12보다 가벼우며 전력 공급이 더 진보적이므로 4개의 접촉 패치를 관리할 때 중요합니다. 예산 제한 없이 업그레이드할 때마다 완전히 최대화된 Bugatti Bolide는 스왑 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Wenn Sie sich für einen Tausch entscheiden, bietet der Racing V8 das beste Gewichts-Leistungs-Verhältnis. Er ist leichter als der V12 und die Leistungsentfaltung ist progressiver, was wichtig ist, wenn Sie vier Aufstandsflächen bewältigen müssen. Ein voll ausgestatteter Bugatti Bolide – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Si está decidido a cambiar, el Racing V8 ofrece la mejor relación peso-potencia. Es más liviano que el V12 y la entrega de potencia es más progresiva, lo cual es importante cuando manejas cuatro zonas de contacto. Un Bugatti Bolide al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280.000 y 450.000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Si vous envisagez un échange, le Racing V8 offre le meilleur rapport poids/puissance. Il est plus léger que le V12 et la puissance délivrée est plus progressive, ce qui est important lorsque vous gérez quatre zones de contact. Une Bugatti Bolide au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "Se você estiver decidido a trocar, o Racing V8 oferece a melhor relação peso-potência. É mais leve que o V12 e a entrega de potência é mais progressiva, o que é importante quando você gerencia quatro áreas de contato. Um Bugatti Bolide totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "Set the differential to 65% rear bias for a more playful character. The tail will step out under power like a RWD car but the front axle pulls you straight.",
+      "zh": "将差速器设置为 65% 后偏置，以获得更有趣的角色。尾部会像后轮驱动汽车一样在动力作用下伸出，但前轴将您拉直。",
+      "ja": "より遊び心のあるキャラクターを表現するには、ディファレンシャルをリアバイアス 65% に設定します。 RWD車のようにパワーがかかるとテールが飛び出しますが、フロントアクスルが真っ直ぐに引っ張ります。",
+      "ko": "보다 재미있는 캐릭터를 위해 차동 장치를 65% 후방 바이어스로 설정하십시오. 꼬리는 RWD 자동차처럼 힘을 받아 앞으로 나오지만 앞 차축이 직선으로 끌어당깁니다.",
+      "de": "Stellen Sie das Differenzial auf 65 % Hinterradvorspannung ein, um einen verspielteren Charakter zu erzielen. Das Heck fährt unter Krafteinwirkung aus wie bei einem Auto mit Hinterradantrieb, aber die Vorderachse zieht Sie geradeaus.",
+      "es": "Establezca el diferencial en un 65 % de polarización trasera para obtener un carácter más divertido. La cola saldrá con potencia como un automóvil con tracción trasera, pero el eje delantero lo mantendrá recto.",
+      "fr": "Réglez le différentiel sur une polarisation arrière de 65 % pour un caractère plus ludique. La queue sortira sous la puissance comme une voiture RWD, mais l'essieu avant vous tire droit.",
+      "pt": "Defina o diferencial para 65% de inclinação traseira para um personagem mais divertido. A cauda sairá com força como um carro RWD, mas o eixo dianteiro o puxa em linha reta."
+    },
+    {
+      "en": "Stay on asphalt. FH6 has plenty of dirt connectors between roads, but this car's off-road rating means you'll lose more time in the dirt than you'd save with the shortcut.",
+      "zh": "留在沥青上。 FH6 在道路之间有大量泥土连接器，但这款车的越野等级意味着您在泥土中浪费的时间比通过捷径节省的时间还要多。",
+      "ja": "アスファルトの上にいてください。 FH6 には道路間にダートコネクターがたくさんありますが、この車のオフロード性能は、ショートカットで節約できるよりもダートでの時間を失うことを意味します。",
+      "ko": "아스팔트 위에 서세요. FH6에는 도로 사이에 더트 커넥터가 많이 있지만 이 차량의 오프로드 등급은 지름길로 절약하는 것보다 더트에서 더 많은 시간을 낭비하게 된다는 것을 의미합니다.",
+      "de": "Bleiben Sie auf Asphalt. Der FH6 verfügt über viele unbefestigte Verbindungen zwischen den Straßen, aber die Geländetauglichkeit dieses Autos bedeutet, dass Sie im Dreck mehr Zeit verlieren, als Sie mit der Abkürzung sparen würden.",
+      "es": "Manténgase sobre el asfalto. El FH6 tiene muchos conectores de tierra entre las carreteras, pero la calificación todoterreno de este auto significa que perderás más tiempo en la tierra del que ahorrarías con el atajo.",
+      "fr": "Restez sur l'asphalte. Le FH6 dispose de nombreux connecteurs de terre entre les routes, mais la cote tout-terrain de cette voiture signifie que vous perdrez plus de temps dans la terre que vous n'en gagneriez avec le raccourci.",
+      "pt": "Fique no asfalto. O FH6 tem muitos conectores de terra entre as estradas, mas a classificação off-road deste carro significa que você perderá mais tempo na terra do que economizaria com o atalho."
+    },
+    {
+      "en": "Exploit the AWD advantage: you can get on the power earlier than any RWD car. Be at 50% throttle before the apex; be at 100% before the exit curb.",
+      "zh": "利用全轮驱动的优势：您可以比任何后轮驱动汽车更早地获得动力。在到达顶点之前油门处于 50%；在出口路边之前达到 100%。",
+      "ja": "AWD の利点を活用して、どの RWD 車よりも早くパワーをオンにすることができます。頂点に達する前にスロットルを 50% にしてください。出口縁石の手前で 100% になること。",
+      "ko": "AWD의 장점을 활용하세요. 어떤 RWD 차량보다 먼저 전원을 공급받을 수 있습니다. 정점 앞에서 스로틀을 50%로 유지합니다. 출구 연석 전에 100% 도달해야 합니다.",
+      "de": "Nutzen Sie den Vorteil des Allradantriebs: Sie können den Antrieb früher nutzen als bei jedem anderen Fahrzeug mit Hinterradantrieb. Seien Sie vor dem Scheitelpunkt bei 50 % Gas; vor der Ausfahrt-Bordsteinkante 100 % betragen.",
+      "es": "Aproveche la ventaja de la tracción total: puede obtener potencia antes que cualquier automóvil con tracción trasera. Estar al 50% del acelerador antes del vértice; estar al 100% antes de la acera de salida.",
+      "fr": "Profitez de l’avantage de la traction intégrale : vous pouvez démarrer plus tôt que n’importe quelle voiture à traction intégrale. Soyez à 50 % des gaz avant le sommet ; être à 100% avant le trottoir de sortie.",
+      "pt": "Aproveite a vantagem do AWD: você pode ligar a potência mais cedo do que qualquer carro RWD. Estar com 50% de aceleração antes do ápice; estar em 100% antes do meio-fio de saída."
+    },
+    {
+      "en": "On the Coastal Highway speed trap, begin your run from 800 meters out. The Bugatti Bolide needs the full run-up to reach terminal velocity.",
+      "zh": "在沿海高速公路速度陷阱上，从 800 米外开始跑步。布加迪 Bolide 需要完全助跑才能达到最终速度。",
+      "ja": "コースタル ハイウェイのスピード トラップでは、800 メートル先から走り始めます。ブガッティ ボリードが最終速度に到達するには、完全な助走が必要です。",
+      "ko": "해안 고속도로 과속 트랩에서는 800m 밖에서 달리기를 시작하세요. Bugatti Bolide는 최종 속도에 도달하려면 전체 준비가 필요합니다.",
+      "de": "Beginnen Sie Ihren Lauf auf der Radarfalle des Coastal Highway aus einer Entfernung von 800 Metern. Der Bugatti Bolide benötigt den vollen Anlauf, um die Endgeschwindigkeit zu erreichen.",
+      "es": "En el control de velocidad de la autopista costera, comienza a correr desde 800 metros de distancia. El Bugatti Bolide necesita toda la aceleración para alcanzar la velocidad terminal.",
+      "fr": "Sur le radar de la Coastal Highway, commencez votre course à 800 mètres. La Bugatti Bolide a besoin d’un élan complet pour atteindre la vitesse terminale.",
+      "pt": "No radar de velocidade da Coastal Highway, comece sua corrida a 800 metros de distância. O Bugatti Bolide precisa de toda a aceleração para atingir a velocidade terminal."
+    },
+    {
+      "en": "Run tire pressure 1-2 PSI below default on the driven axle. The extra contact patch from pressure drop improves both launch traction and corner-exit grip.",
+      "zh": "使从动轴上的轮胎压力低于默认值 1-2 PSI。压降带来的额外接触面积提高了起步牵引力和出角抓地力。",
+      "ja": "ドリブンアクスルのタイヤ空気圧をデフォルトより 1 ～ 2 PSI 低くしてください。圧力降下による追加の接地面により、発進トラクションとコーナー出口のグリップの両方が向上します。",
+      "ko": "구동축의 타이어 공기압을 기본값보다 1-2 PSI 낮게 실행하십시오. 압력 강하로 인한 추가 접촉 패치는 발사 견인력과 코너 출구 그립을 모두 향상시킵니다.",
+      "de": "Lassen Sie den Reifendruck an der Antriebsachse 1–2 PSI unter dem Standardwert liegen. Die zusätzliche Kontaktfläche durch den Druckabfall verbessert sowohl die Starttraktion als auch den Kurvenausgangsgrip.",
+      "es": "Ejecute la presión de los neumáticos 1-2 PSI por debajo del valor predeterminado en el eje motriz. La zona de contacto adicional por la caída de presión mejora tanto la tracción de lanzamiento como el agarre en la salida de las curvas.",
+      "fr": "Exécutez la pression des pneus 1 à 2 PSI en dessous de la valeur par défaut sur l'essieu moteur. La zone de contact supplémentaire due à la chute de pression améliore à la fois la traction au lancement et l'adhérence en sortie de virage.",
+      "pt": "Execute a pressão dos pneus 1-2 PSI abaixo do padrão no eixo motor. A área de contato extra devido à queda de pressão melhora a tração no lançamento e a aderência na saída das curvas."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Pagani Huayra R",
+      "slug": "pagani-huayra-r",
+      "meta": "S2 · RWD · 850 hp"
+    },
+    {
+      "name": "Lamborghini Sian FKP 37",
+      "slug": "lamborghini-sian-fkp-37",
+      "meta": "S2 · AWD · 819 hp"
+    },
+    {
+      "name": "Koenigsegg Gemera",
+      "slug": "koenigsegg-gemera",
+      "meta": "S2 · AWD · 1,700 hp"
+    },
+    {
+      "name": "Aston Martin Valkyrie",
+      "slug": "aston-martin-valkyrie",
+      "meta": "S2 · RWD · 1,160 hp"
+    }
+  ]
+}

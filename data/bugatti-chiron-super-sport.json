@@ -1,0 +1,758 @@
+{
+  "slug": "bugatti-chiron-super-sport",
+  "name": {
+    "en": "Bugatti Chiron Super Sport",
+    "zh": "布加迪 Chiron Super Sport",
+    "ja": "ブガッティ シロン スーパー スポーツ",
+    "ko": "부가티 시론 슈퍼 스포츠",
+    "de": "Bugatti Chiron Super Sport",
+    "es": "Bugatti Chiron Súper Deporte",
+    "fr": "Bugatti Chiron Super Sport",
+    "pt": "Bugatti Chiron Super Esporte"
+  },
+  "description": {
+    "en": "The fastest production car in FH6 — 1,578 hp, 490 km/h top speed, and physics-defying acceleration.",
+    "zh": "FH6 中最快的量产车 — 1,578 马力、490 公里/小时的最高时速和颠覆物理的加速度。",
+    "ja": "FH6 の最速の量産車 — 1,578 馬力、最高速度 490 km/h、そして物理学を無視した加速。",
+    "ko": "FH6에서 가장 빠른 양산차 — 1,578마력, 최고 속도 490km/h, 물리학을 뛰어넘는 가속력.",
+    "de": "Das schnellste Serienauto im FH6 – 1.578 PS, 490 km/h Höchstgeschwindigkeit und physikalisch trotzende Beschleunigung.",
+    "es": "El FH6 es el coche de producción más rápido: 1.578 CV, 490 km/h de velocidad máxima y una aceleración que desafía la física.",
+    "fr": "La voiture de série la plus rapide du FH6 : 1 578 ch, une vitesse de pointe de 490 km/h et une accélération défiant la physique.",
+    "pt": "O carro de produção mais rápido do FH6 – 1.578 cv, velocidade máxima de 490 km/h e aceleração que desafia a física."
+  },
+  "class": "S2",
+  "drivetrain": "AWD",
+  "power": "1,578 hp",
+  "year": "2024",
+  "weight": "1,995 kg",
+  "engine": {
+    "en": "8.0L Quad-Turbo W16",
+    "zh": "8.0L 四涡轮 W16",
+    "ja": "8.0L クアッドターボ W16",
+    "ko": "8.0L 쿼드 터보 W16",
+    "de": "8,0 l Quad-Turbo W16",
+    "es": "8.0L Cuádruple Turbo W16",
+    "fr": "Moteur W16 quadri-turbo de 8,0 L",
+    "pt": "8.0L Quad-Turbo W16"
+  },
+  "image": "bugatti-chiron-super-sport.jpg",
+  "brand": "Bugatti",
+  "speed": "10",
+  "handling": "5.5",
+  "acceleration": "10",
+  "launch": "10",
+  "braking": "7.5",
+  "offroad": "2.0",
+  "pi": "980",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "10",
+      "notes": {
+        "en": "The absolute ceiling — nothing in FH6 is faster",
+        "zh": "绝对上限——FH6 没有比这更快的了",
+        "ja": "絶対的な上限 — FH6 にこれより速いものはない",
+        "ko": "절대적인 한계 - FH6의 어떤 것도 더 빠르지 않습니다",
+        "de": "Die absolute Obergrenze – nichts in FH6 ist schneller",
+        "es": "El techo absoluto: nada en el FH6 es más rápido",
+        "fr": "Le plafond absolu – rien dans FH6 n’est plus rapide",
+        "pt": "O teto absoluto – nada no FH6 é mais rápido"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "5.5",
+      "notes": {
+        "en": "Two tons don't change direction willingly",
+        "zh": "两吨不肯改变方向",
+        "ja": "2トンは進んで方向転換しない",
+        "ko": "2톤은 선뜻 방향을 바꾸지 않는다",
+        "de": "Zwei Tonnen ändern nicht freiwillig die Richtung",
+        "es": "Dos toneladas no cambian de dirección voluntariamente",
+        "fr": "Deux tonnes ne changent pas de direction volontairement",
+        "pt": "Duas toneladas não mudam de direção voluntariamente"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "10",
+      "notes": {
+        "en": "0-300 km/h faster than most cars hit 100",
+        "zh": "0-300 公里/小时，比大多数汽车达到 100 公里/小时快",
+        "ja": "0 ～ 300 km/h は、ほとんどの車が 100 km/h に達するよりも速い",
+        "ko": "0~300km/h는 대부분의 자동차가 100km에 도달하는 것보다 빠릅니다",
+        "de": "0-300 km/h schneller als die meisten Autos auf 100",
+        "es": "0-300 km/h más rápido que la mayoría de los coches alcanzan los 100",
+        "fr": "0 à 300 km/h plus rapide que la plupart des voitures n'atteignent 100",
+        "pt": "0-300 km/h mais rápido do que a maioria dos carros chega aos 100"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "10",
+      "notes": {
+        "en": "AWD + 1,600 Nm = physics-defying 0-100 in 2.4s",
+        "zh": "AWD + 1,600 Nm = 2.4 秒内从 0 加速到 100 英里",
+        "ja": "AWD + 1,600 Nm = 物理学を無視して 0-100 を 2.4 秒で達成",
+        "ko": "AWD + 1,600 Nm = 2.4초 만에 물리학을 뛰어넘는 0-100",
+        "de": "Allradantrieb + 1.600 Nm = physikwidrige Beschleunigung von 0 auf 100 in 2,4 Sekunden",
+        "es": "AWD + 1.600 Nm = 0-100 que desafía la física en 2,4 s",
+        "fr": "Transmission intégrale + 1 600 Nm = 0-100 défiant la physique en 2,4 s",
+        "pt": "AWD + 1.600 Nm = 0-100 que desafia a física em 2,4s"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "7.5",
+      "notes": {
+        "en": "Massive carbon ceramics, but fighting 2 tons",
+        "zh": "巨型碳陶瓷，却能战斗2吨",
+        "ja": "巨大なカーボンセラミックス、しかし2トンとの戦い",
+        "ko": "거대한 탄소 세라믹이지만 2톤에 달합니다",
+        "de": "Massive Carbon-Keramik, aber kampfstarke 2 Tonnen",
+        "es": "Cerámica de carbono masiva, pero luchando contra 2 toneladas.",
+        "fr": "Céramiques de carbone massives, mais combattant 2 tonnes",
+        "pt": "Cerâmica de carbono maciça, mas lutando contra 2 toneladas"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "2.0",
+      "notes": {
+        "en": "Absolutely not",
+        "zh": "绝对不是",
+        "ja": "絶対に違います",
+        "ko": "절대 그렇지 않아요",
+        "de": "Absolut nicht",
+        "es": "En absoluto",
+        "fr": "Absolument pas",
+        "pt": "Absolutamente não"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "980",
+      "notes": {
+        "en": "Near max PI, S2 class king",
+        "zh": "接近最大 PI，S2 级王",
+        "ja": "ほぼ最大PI、S2クラスキング",
+        "ko": "최대 PI 근처, S2 클래스 왕",
+        "de": "Nahezu maximaler PI, S2-Klassenkönig",
+        "es": "PI casi máximo, clase S2 rey",
+        "fr": "Près du PI maximum, roi de classe S2",
+        "pt": "Perto do PI máximo, rei da classe S2"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Uncontested top speed — wins every Speed Trap by default",
+      "zh": "无可争议的最高速度 — 默认赢得每个速度陷阱",
+      "ja": "誰もが認めるトップスピード — デフォルトですべてのスピードトラップに勝利します",
+      "ko": "경쟁하지 않는 최고 속도 — 기본적으로 모든 속도 트랩에서 승리합니다",
+      "de": "Unbestrittene Höchstgeschwindigkeit – gewinnt standardmäßig jede Radarfalle",
+      "es": "Velocidad máxima indiscutible: gana todas las trampas de velocidad de forma predeterminada",
+      "fr": "Vitesse maximale incontestée – gagne chaque Speed ​​​​Trap par défaut",
+      "pt": "Velocidade máxima incontestada – ganha todos os Speed ​​Trap por padrão"
+    },
+    {
+      "en": "Quad-turbo W16 delivers relentless, lag-free thrust at any RPM",
+      "zh": "四涡轮 W16 在任何转速下都能提供持续、无滞后的推力",
+      "ja": "クアッドターボ W16 は、あらゆる RPM で容赦なくラグのない推力を提供します。",
+      "ko": "쿼드 터보 W16은 모든 RPM에서 끊임없는 지연 없는 추력을 제공합니다.",
+      "de": "Der Quad-Turbo W16 liefert unermüdlichen, verzögerungsfreien Schub bei jeder Drehzahl",
+      "es": "El Quad-turbo W16 ofrece un empuje implacable y sin demoras a cualquier RPM",
+      "fr": "Le quad-turbo W16 offre une poussée implacable et sans décalage à n'importe quel régime",
+      "pt": "Quad-turbo W16 oferece impulso implacável e sem atrasos em qualquer RPM"
+    },
+    {
+      "en": "AWD puts all 1,578 hp to the ground without drama",
+      "zh": "AWD 将 1,578 马力全部推向地面，毫无戏剧性",
+      "ja": "AWD は 1,578 馬力を余すところなく発揮します",
+      "ko": "AWD는 드라마 없이 1,578마력을 모두 발휘합니다",
+      "de": "Der Allradantrieb bringt alle 1.578 PS ohne Drama auf den Boden",
+      "es": "AWD pone los 1.578 caballos de fuerza en el suelo sin dramatismo",
+      "fr": "La traction intégrale met les 1 578 chevaux au sol sans drame",
+      "pt": "AWD coloca todos os 1.578 cv no chão sem drama"
+    },
+    {
+      "en": "Surprisingly stable at 400+ km/h thanks to active aero",
+      "zh": "得益于主动式空气动力系统，时速超过 400 公里时出人意料地稳定",
+      "ja": "アクティブエアロのおかげで時速 400 km 以上でも驚くほど安定",
+      "ko": "액티브 에어로 덕분에 시속 400km 이상에서 놀라울 정도로 안정적",
+      "de": "Überraschend stabil bei über 400 km/h dank aktiver Aerodynamik",
+      "es": "Sorprendentemente estable a más de 400 km/h gracias a la aerodinámica activa",
+      "fr": "Étonnamment stable à plus de 400 km/h grâce à l'aérodynamique active",
+      "pt": "Surpreendentemente estável a mais de 400 km/h graças à aerodinâmica ativa"
+    },
+    {
+      "en": "Premium interior and road presence — the ultimate flex car",
+      "zh": "高级内饰和道路表现——终极灵活汽车",
+      "ja": "プレミアムなインテリアと道路での存在感 - 究極のフレックスカー",
+      "ko": "프리미엄 인테리어와 도로 존재감 — 궁극의 플렉스 카",
+      "de": "Erstklassiger Innenraum und Straßenpräsenz – das ultimative Flex-Auto",
+      "es": "Interior premium y presencia en la carretera: el automóvil flexible definitivo",
+      "fr": "Intérieur haut de gamme et présence sur la route : la voiture flexible ultime",
+      "pt": "Interior premium e presença na estrada – o carro flex definitivo"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Weighs nearly 2 tons — understeers like a freight train",
+      "zh": "重近 2 吨——像货运列车一样转向不足",
+      "ja": "重量はほぼ 2 トン - 貨物列車のようなアンダーステア",
+      "ko": "무게가 거의 2톤에 달합니다. 화물 열차처럼 언더스티어가 발생합니다",
+      "de": "Wiegt fast 2 Tonnen – untersteuert wie ein Güterzug",
+      "es": "Pesa casi 2 toneladas y subvira como un tren de mercancías.",
+      "fr": "Pèse près de 2 tonnes – sous-vire comme un train de marchandises",
+      "pt": "Pesa quase 2 toneladas – subvira como um trem de carga"
+    },
+    {
+      "en": "PI leaves almost no room for upgrades in S2 class",
+      "zh": "S2级PI几乎没有升级空间",
+      "ja": "PI は S2 クラスにアップグレードの余地をほとんど残さない",
+      "ko": "PI는 S2 클래스에서 업그레이드할 여지가 거의 없습니다",
+      "de": "PI lässt in der S2-Klasse fast keinen Raum für Upgrades",
+      "es": "PI casi no deja margen para mejoras en la clase S2",
+      "fr": "PI ne laisse presque aucune place aux mises à niveau en classe S2",
+      "pt": "PI quase não deixa espaço para atualizações na classe S2"
+    },
+    {
+      "en": "Terrible on technical circuits with tight corners",
+      "zh": "在急弯的技术赛道上表现很糟糕",
+      "ja": "タイトコーナーのあるテクニカルサーキットではひどい",
+      "ko": "코너가 좁은 기술 회로에서는 끔찍함",
+      "de": "Schrecklich auf technischen Strecken mit engen Kurven",
+      "es": "Pésimo en circuitos técnicos con curvas cerradas",
+      "fr": "Terrible sur les circuits techniques avec des virages serrés",
+      "pt": "Terrível em circuitos técnicos com curvas fechadas"
+    },
+    {
+      "en": "Fuel consumption is extreme on long Goliath runs",
+      "zh": "歌利亚长距离行驶时的油耗极高",
+      "ja": "ゴリアテの長距離走行では燃料消費量が極端に多くなる",
+      "ko": "장거리 골리앗 주행 시 연료 소모가 극심함",
+      "de": "Der Kraftstoffverbrauch ist auf langen Goliath-Fahrten extrem",
+      "es": "El consumo de combustible es extremo en recorridos largos de Goliath",
+      "fr": "La consommation de carburant est extrême sur les longs trajets du Goliath",
+      "pt": "O consumo de combustível é extremo em longas corridas do Golias"
+    },
+    {
+      "en": "Wheelspin-only acquisition makes it very rare",
+      "zh": "仅 Wheelspin 收购使其非常罕见",
+      "ja": "ホイールスピンのみでの入手は非常に稀です",
+      "ko": "휠스핀만으로 획득하는 경우는 매우 드뭅니다",
+      "de": "Der reine Wheelspin-Erwerb macht es sehr selten",
+      "es": "La adquisición solo con ruedas patinadas lo hace muy raro",
+      "fr": "L'acquisition uniquement en rotation des roues la rend très rare",
+      "pt": "A aquisição apenas do Wheelspin torna isso muito raro"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Exclusive Super Wheelspin reward. Drop rate is extremely low (~0.5%).",
+        "zh": "独家超级车轮旋转奖励。掉落率极低（~0.5%）。",
+        "ja": "特別なスーパーホイールスピン報酬。ドロップ率は非常に低いです (~0.5%)。",
+        "ko": "독점 슈퍼 휠스핀 보상. 드랍율은 매우 낮습니다(~0.5%).",
+        "de": "Exklusive Super Wheelspin-Belohnung. Die Droprate ist extrem niedrig (~0,5 %).",
+        "es": "Recompensa exclusiva de Super Wheelspin. La tasa de caída es extremadamente baja (~0,5%).",
+        "fr": "Récompense exclusive Super Wheelspin. Le taux d'abandon est extrêmement faible (~ 0,5 %).",
+        "pt": "Recompensa exclusiva do Super Wheelspin. A taxa de queda é extremamente baixa (~0,5%)."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The reason this car exists — hold throttle, win",
+        "zh": "这辆车存在的理由——踩油门，赢",
+        "ja": "この車が存在する理由 – スロットルを保持して勝利する",
+        "ko": "이 차가 존재하는 이유 — 스로틀을 누르고 승리",
+        "de": "Der Grund, warum dieses Auto existiert – Gas geben, gewinnen",
+        "es": "La razón por la que existe este auto: mantén el acelerador, gana",
+        "fr": "La raison pour laquelle cette voiture existe : maintenez l'accélérateur, gagnez",
+        "pt": "A razão pela qual este carro existe – segure o acelerador, vença"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Good speed, but weight limits corner exit",
+        "zh": "速度快，但重量限制了拐角出口",
+        "ja": "スピードは良いが、重量によりコーナー出口が制限される",
+        "ko": "속도는 좋지만 무게가 코너 출구를 제한합니다",
+        "de": "Gute Geschwindigkeit, aber das Gewicht schränkt den Kurvenausgang ein",
+        "es": "Buena velocidad, pero el peso limita la salida de las curvas.",
+        "fr": "Bonne vitesse, mais le poids limite la sortie de virage",
+        "pt": "Boa velocidade, mas o peso limita a saída da curva"
+      }
+    },
+    {
+      "type": {
+        "en": "Road Racing (S2)",
+        "zh": "公路赛车（S2）",
+        "ja": "ロードレース(S2)",
+        "ko": "로드 레이싱(S2)",
+        "de": "Straßenrennen (S2)",
+        "es": "Carreras en carretera (T2)",
+        "fr": "Course sur route (S2)",
+        "pt": "Corrida de estrada (S2)"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Dominates high-speed circuits, struggles on tight ones",
+        "zh": "统治高速赛道，在紧张赛道上挣扎",
+        "ja": "高速サーキットでは優位に立つが、タイトなサーキットでは苦戦する",
+        "ko": "고속 서킷을 장악하고 좁은 서킷에서는 어려움을 겪음",
+        "de": "Dominiert Hochgeschwindigkeitsstrecken, hat auf engen Strecken Probleme",
+        "es": "Domina los circuitos de alta velocidad, lucha en los estrechos.",
+        "fr": "Domine les circuits à grande vitesse, lutte sur les circuits serrés",
+        "pt": "Domina circuitos de alta velocidade, luta em circuitos apertados"
+      }
+    },
+    {
+      "type": {
+        "en": "Drag Racing",
+        "zh": "直线加速赛",
+        "ja": "ドラッグレース",
+        "ko": "드래그 레이싱",
+        "de": "Drag Racing",
+        "es": "carreras de resistencia",
+        "fr": "Courses de dragsters",
+        "pt": "Corrida de arrancada"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "AWD launch + 1,578 hp = unbeatable",
+        "zh": "全轮驱动启动 + 1,578 马力 = 无与伦比",
+        "ja": "AWD の起動 + 1,578 馬力 = 無敵",
+        "ko": "AWD 출시 + 1,578마력 = 타의 추종을 불허함",
+        "de": "AWD-Einführung + 1.578 PS = unschlagbar",
+        "es": "Lanzamiento AWD + 1.578 CV = inmejorable",
+        "fr": "Lancement de la traction intégrale + 1 578 ch = imbattable",
+        "pt": "Lançamento AWD + 1.578 cv = imbatível"
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Two tons, AWD, and 355mm rear tires do not drift",
+        "zh": "两吨、AWD、355mm 后轮胎不漂移",
+        "ja": "2トン、AWD、355mmリアタイヤはドリフトしない",
+        "ko": "2톤, AWD, 355mm 뒷타이어가 드리프트를 하지 않습니다",
+        "de": "Zwei Tonnen, Allradantrieb und 355-mm-Hinterreifen driften nicht",
+        "es": "Los neumáticos traseros de dos toneladas, AWD y 355 mm no se derrapan",
+        "fr": "Deux tonnes, traction intégrale et pneus arrière de 355 mm ne dérivent pas",
+        "pt": "Pneus traseiros de duas toneladas, AWD e 355 mm não derivam"
+      }
+    },
+    {
+      "type": {
+        "en": "Cross Country",
+        "zh": "越野",
+        "ja": "クロスカントリー",
+        "ko": "크로스 컨트리",
+        "de": "Langlauf",
+        "es": "A campo traviesa",
+        "fr": "Cross-country",
+        "pt": "Pelo país"
+      },
+      "rating": {
+        "en": "F-Tier",
+        "zh": "F级",
+        "ja": "F 層",
+        "ko": "F 계층",
+        "de": "F-Stufe",
+        "es": "Nivel F",
+        "fr": "Niveau F",
+        "pt": "Nível F"
+      },
+      "notes": {
+        "en": "It's a Bugatti. Don't.",
+        "zh": "这是一辆布加迪。不。",
+        "ja": "ブガッティです。やめてください。",
+        "ko": "부가티입니다. 하지 않다.",
+        "de": "Es ist ein Bugatti. Nicht.",
+        "es": "Es un Bugatti. No.",
+        "fr": "C'est une Bugatti. Ne le faites pas.",
+        "pt": "É um Bugatti. Não."
+      }
+    }
+  ],
+  "relatedGuides": [],
+  "mapLocations": [],
+  "history": [
+    {
+      "en": "The Bugatti Chiron Super Sport 300+ made history in 2019 when a modified prototype became the first production-derived car to break 300 mph (490 km/h). The production Super Sport 300+ was limited to 30 units, though the standard Super Sport variant is electronically limited to 'only' 273 mph. The 8.0L quad-turbo W16 was pushed to 1,578 hp, with elongated bodywork and a long-tail rear end for high-speed stability. At EUR3.5 million, it was one of the most expensive new cars on sale. Bugatti built just 500 Chirons in total across all variants. In FH6, the Chiron Super Sport is the definitive speed trap and highway pull king — nothing short of a Jesko Absolute or Venom F5 can keep up when the road straightens out. Its combination of speed and luxury is unmatched.",
+      "zh": "布加迪 Chiron Super Sport 300+ 在 2019 年创造了历史，改进后的原型车成为第一辆突破 300 英里/小时（490 公里/小时）的量产车。量产版 Super Sport 300+ 限量 30 辆，但标准 Super Sport 版本的电子限速“仅”273 英里/小时。 8.0 升四涡轮增压 W16 功率提升至 1,578 马力，具有细长的车身和长尾后端，可实现高速稳定性。它售价 350 万欧元，是在售最昂贵的新车之一。布加迪所有车型总共只生产了 500 辆 Chiron。在 FH6 中，Chiron Super Sport 是当之无愧的速度陷阱和高速公路拉力之王——当道路笔直时，没有什么比 Jesko Absolute 或 Venom F5 更能跟上。其速度与奢华的结合是无与伦比的。",
+      "ja": "ブガッティ シロン スーパー スポーツ 300+ は、2019 年に改良されたプロトタイプが時速 300 マイル (時速 490 km) を突破した最初の量産派生車となり、歴史に名を残しました。量産スーパー スポーツ 300+ は 30 台に限定されましたが、標準のスーパー スポーツ バージョンは電子的に時速「のみ」に制限されています。 8.0L クアッドターボ W16 は、高速安定性を高めるために延長されたボディワークとロングテールのリアエンドを備え、最高出力 1,578 馬力まで引き上げられました。 350万ユーロという価格は、販売されている新車の中で最も高価なものの1つだった。ブガッティが製造したシロンは、全バリエーション合わせてわずか 500 台のみです。 FH6 では、Chiron Super Sport がスピードトラップと高速道路の牽引の決定版です。道路がまっすぐになったときに追いつくことができるのは、Jesko Absolute または Venom F5 にほかなりません。スピードと高級感の組み合わせは比類のないものです。",
+      "ko": "Bugatti Chiron Super Sport 300+는 2019년에 수정된 프로토타입이 300mph(490km/h)를 돌파한 최초의 양산차가 되면서 역사를 만들었습니다. 생산 Super Sport 300+는 30대로 제한되었지만 표준 Super Sport 변형은 전자적으로 '단지' 273mph로 제한됩니다. 8.0L 쿼드 터보 W16은 고속 안정성을 위해 길쭉한 차체와 롱테일 후면 엔드를 적용해 1,578마력으로 밀려났습니다. 350만 유로로 판매되는 신차 중 가장 비싼 차량 중 하나였습니다. 부가티는 모든 모델에 걸쳐 총 500개의 시론을 제작했습니다. FH6에서 Chiron Super Sport는 최고의 속도 트랩 및 고속도로 견인력의 제왕입니다. 도로가 곧게 펴질 때 Jesko Absolute 또는 Venom F5 외에는 아무것도 따라잡을 수 없습니다. 속도와 럭셔리함의 조합은 타의 추종을 불허합니다.",
+      "de": "Der Bugatti Chiron Super Sport 300+ schrieb 2019 Geschichte, als ein modifizierter Prototyp als erstes Serienauto die Geschwindigkeit von 300 mph (490 km/h) erreichte. Der Serien-Super Sport 300+ war auf 30 Exemplare limitiert, obwohl die Standardvariante des Super Sport elektronisch auf „nur“ 273 Meilen pro Stunde begrenzt ist. Der 8,0-Liter-Quadturbo-W16 wurde auf 1.578 PS gesteigert, mit verlängerter Karosserie und einem langen Heck für Stabilität bei hohen Geschwindigkeiten. Mit 3,5 Millionen Euro war er einer der teuersten Neuwagen überhaupt. Bugatti baute in allen Varianten insgesamt nur 500 Chirons. In FH6 ist der Chiron Super Sport die ultimative Geschwindigkeitsfalle und der König der Autobahnzüge – nichts Geringeres als ein Jesko Absolute oder Venom F5 kann mithalten, wenn die Straße gerade wird. Die Kombination aus Geschwindigkeit und Luxus ist unübertroffen.",
+      "es": "El Bugatti Chiron Super Sport 300+ hizo historia en 2019 cuando un prototipo modificado se convirtió en el primer automóvil derivado de producción en alcanzar los 490 km/h (300 mph). La producción del Super Sport 300+ se limitó a 30 unidades, aunque la variante Super Sport estándar está limitada electrónicamente a \"sólo\" 273 mph. El W16 quad-turbo de 8.0L fue impulsado a 1,578 hp, con carrocería alargada y una parte trasera larga para estabilidad a alta velocidad. Con un precio de 3,5 millones de euros, era uno de los coches nuevos más caros a la venta. Bugatti construyó sólo 500 Chiron en total en todas las variantes. En el FH6, el Chiron Super Sport es el rey definitivo de la trampa de velocidad y del tirón en carretera: nada menos que un Jesko Absolute o un Venom F5 puede seguir el ritmo cuando la carretera se endereza. Su combinación de velocidad y lujo es inigualable.",
+      "fr": "La Bugatti Chiron Super Sport 300+ est entrée dans l'histoire en 2019 lorsqu'un prototype modifié est devenu la première voiture dérivée de série à dépasser les 300 mph (490 km/h). La production Super Sport 300+ était limitée à 30 unités, bien que la variante Super Sport standard soit limitée électroniquement à « seulement » 273 mph. Le W16 quadri-turbo de 8,0 L a été poussé à 1 578 ch, avec une carrosserie allongée et une partie arrière longue pour une stabilité à grande vitesse. Avec 3,5 millions d'euros, c'était l'une des voitures neuves les plus chères du marché. Bugatti n'a construit que 500 Chiron au total, toutes variantes confondues. Dans le FH6, la Chiron Super Sport est le piège de vitesse ultime et le roi de la traction sur autoroute – rien de moins qu'un Jesko Absolute ou un Venom F5 ne peut suivre lorsque la route se redresse. Sa combinaison de vitesse et de luxe est inégalée.",
+      "pt": "O Bugatti Chiron Super Sport 300+ fez história em 2019 quando um protótipo modificado se tornou o primeiro carro derivado de produção a atingir 300 mph (490 km/h). O Super Sport 300+ de produção foi limitado a 30 unidades, embora a variante Super Sport padrão seja limitada eletronicamente a “apenas” 273 mph. O 8.0L quad-turbo W16 foi aumentado para 1.578 cv, com carroceria alongada e traseira longa para estabilidade em alta velocidade. Com 3,5 milhões de euros, foi um dos carros novos mais caros à venda. A Bugatti construiu apenas 500 Chirons no total em todas as variantes. No FH6, o Chiron Super Sport é a armadilha de velocidade definitiva e o rei da tração nas estradas – nada menos que um Jesko Absolute ou Venom F5 pode acompanhar quando a estrada fica reta. Sua combinação de velocidade e luxo é incomparável."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "Pick your battles. The Bugatti Chiron Super Sport excels in FH6's Road Racing and Street Scene series, where the AWD launch advantage compounds across multiple corners per lap. In Drag Racing, it's competitive but not dominant — the AWD parasitic loss costs you top-end speed that pure RWD cars convert into trap speed. Dirt Racing is where expectations get interesting. The car's road-biased tuning means it understeers on loose surfaces unless you adjust your line: wider entries, later apexes, and patience with the throttle. Cross Country is its weakest discipline. The suspension lacks the travel for big jumps and rutted sections. Stick to asphalt-dominated playlists and you'll be in the mix for podiums.",
+      "zh": "选择你的战斗。布加迪 Chiron Super Sport 在 FH6 的公路赛车和街景系列赛中表现出色，其中 AWD 在每圈的多个弯道上推出优势化合物。在直线加速赛中，它具有竞争力，但并不占主导地位——全轮驱动寄生损失会让你失去纯后轮驱动汽车转化为陷阱速度的最高速度。泥土赛车是人们的期望变得有趣的地方。该车的偏向道路调校意味着它在松软的路面上会转向不足，除非你调整路线：更宽的入口、更晚的顶点以及对油门的耐心。越野赛是其最薄弱的项目。悬架缺乏大跳跃和车辙路段的行程。坚持以沥青为主的播放列表，你就会登上领奖台。",
+      "ja": "戦いを選択してください。ブガッティ シロン スーパー スポーツは、FH6 のロード レースおよびストリート シーン シリーズで優れており、AWD の発進利点が 1 周ごとに複数のコーナーにわたって複合化されます。ドラッグ レースでは、競争力はありますが、支配的ではありません。AWD の寄生損失により、純粋な RWD 車がトラップ速度に変換するトップエンドの速度が犠牲になります。ダートレースは期待が興味深いところです。この車は道路に偏ったチューニングを施しているため、ラインを調整しない限り、緩い路面ではアンダーステア​​になります。つまり、入口を広くし、頂点を遅くし、スロットルを忍耐強く操作する必要があります。クロスカントリーは最も弱い分野です。サスペンションには、大きなジャンプやわだちのセクションを走行するためのトラベルがありません。アスファルトを中心としたプレイリストに固執すれば、表彰台の候補に加わることができます。",
+      "ko": "전투를 선택하세요. Bugatti Chiron Super Sport는 FH6의 로드 레이싱 및 스트리트 씬 시리즈에서 탁월한 성능을 발휘합니다. 여기서 AWD는 랩당 여러 코너에서 장점을 결합합니다. 드래그 레이싱에서는 경쟁이 치열하지만 지배적이지는 않습니다. AWD 기생 손실로 인해 순수 RWD 자동차가 트랩 속도로 전환되는 최고 속도가 희생됩니다. Dirt Racing은 기대가 흥미로워지는 곳입니다. 자동차의 도로 편향 튜닝은 라인을 조정하지 않는 한 느슨한 노면에서 언더스티어된다는 것을 의미합니다. 즉, 입구가 더 넓어지고 정점이 늦어지며 스로틀에 대한 인내심이 생깁니다. 크로스 컨트리는 가장 약한 훈련입니다. 서스펜션에는 큰 점프와 바퀴 자국이 있는 구간에 대한 이동성이 부족합니다. 아스팔트 위주의 재생 목록을 고수하면 연단에 오르게 될 것입니다.",
+      "de": "Wähle deine Schlachten. Der Bugatti Chiron Super Sport zeichnet sich in der Road Racing- und Street Scene-Serie von FH6 aus, wo der AWD-Startvorteil in mehreren Kurven pro Runde zunimmt. Im Drag Racing ist es konkurrenzfähig, aber nicht dominant – der parasitäre AWD-Verlust kostet Sie Höchstgeschwindigkeit, die reine RWD-Autos in Geschwindigkeit umwandeln. Bei Dirt Racing werden die Erwartungen interessant. Die straßenorientierte Abstimmung des Autos bedeutet, dass es auf losem Untergrund untersteuert, es sei denn, Sie passen Ihre Linie an: breitere Eingänge, spätere Scheitelpunkte und Geduld mit dem Gashebel. Cross Country ist seine schwächste Disziplin. Der Federung fehlt der Federweg für große Sprünge und geriffelte Abschnitte. Bleiben Sie bei Asphalt-dominierten Playlists und Sie sind im Mix um Podestplätze dabei.",
+      "es": "Elige tus batallas. El Bugatti Chiron Super Sport sobresale en las series Road Racing y Street Scene del FH6, donde la ventaja de lanzamiento del AWD se acumula en múltiples curvas por vuelta. En Drag Racing, es competitivo pero no dominante: la pérdida parásita de AWD te cuesta la velocidad máxima que los autos con tracción trasera pura convierten en velocidad trampa. Dirt Racing es donde las expectativas se vuelven interesantes. La puesta a punto del automóvil orientada a la carretera significa que subvira en superficies sueltas a menos que ajuste su línea: entradas más anchas, vértices más tardíos y paciencia con el acelerador. El Cross Country es su disciplina más débil. La suspensión carece de recorrido para grandes saltos y secciones con baches. Cíñete a las listas de reproducción dominadas por el asfalto y estarás en la pelea por los podios.",
+      "fr": "Choisissez vos batailles. La Bugatti Chiron Super Sport excelle dans les séries Road Racing et Street Scene du FH6, où l'avantage du lancement de la traction intégrale s'étend sur plusieurs virages par tour. Dans Drag Racing, c'est compétitif mais pas dominant : la perte parasite de la traction intégrale vous coûte une vitesse de pointe que les voitures à traction intégrale pure convertissent en vitesse piège. Dirt Racing est l'endroit où les attentes deviennent intéressantes. Le réglage axé sur la route de la voiture signifie qu'elle sous-vire sur des surfaces meubles à moins que vous ajustiez votre ligne : entrées plus larges, sommets plus tardifs et patience avec l'accélérateur. Le cross-country est sa discipline la plus faible. La suspension n’a pas le débattement nécessaire pour les grands sauts et les sections défoncées. Tenez-vous-en aux listes de lecture dominées par l’asphalte et vous serez dans la course aux podiums.",
+      "pt": "Escolha suas batalhas. O Bugatti Chiron Super Sport se destaca nas séries Road Racing e Street Scene do FH6, onde a vantagem de lançamento do AWD é composta em várias curvas por volta. Em Drag Racing, é competitivo, mas não dominante – a perda parasita do AWD custa a você a velocidade máxima que os carros RWD puros convertem em velocidade de armadilha. Dirt Racing é onde as expectativas ficam interessantes. A afinação do carro voltada para a estrada significa que ele subvira em superfícies soltas, a menos que você ajuste sua linha: entradas mais largas, ápices posteriores e paciência com o acelerador. Cross Country é sua disciplina mais fraca. A suspensão não tem curso para grandes saltos e seções esburacadas. Atenha-se a playlists dominadas pelo asfalto e você estará no caminho dos pódios."
+    },
+    {
+      "en": "The Bugatti Chiron Super Sport launches like it's been rear-ended by a truck. The AWD system hooks up with zero wheelspin on asphalt, and you'll gap RWD competitors by three car lengths before the first corner. The technique: hold brake, build revs to 3,000-4,000 rpm (the sweet spot varies by surface grip level), release brake on green, and stay flat. No modulation, no feathering — the AWD system does the work. In FH6's drag racing mode, this consistent launch is a guaranteed advantage. Online, expect accusations of 'AWD crutch' in the post-race lobby. Ignore them. The rules allow AWD; the stopwatch doesn't care about drivetrain purity.",
+      "zh": "布加迪 Chiron Super Sport 启动时就像被卡车追尾一样。 AWD 系统可在沥青路面上实现零车轮打滑，在第一个弯道之前，您将与 RWD 竞争对手相差三辆车的长度。技术：按住刹车，将转速提高到 3,000-4,000 转/分钟（最佳点根据地面抓地力水平而变化），在果岭上松开刹车，并保持平稳。无需调制，无需羽化——全轮驱动系统即可完成工作。在FH6的飙车模式下，这种持续的启动是有保证的优势。在网上，预计赛后大厅会受到“全轮驱动拐杖”的指责。忽略他们。规则允许全轮驱动；秒表不关心传动系统的纯度。",
+      "ja": "ブガッティ シロン スーパー スポーツはトラックに追突されたかのように発進します。 AWD システムはアスファルト上でホイールスピンゼロで作動し、最初のコーナーの手前で RWD の競合他社と車長 3 台の差を付けることができます。テクニック: ブレーキを保持し、回転数を 3,000 ～ 4,000 rpm まで高め (スイート スポットは路面のグリップ レベルによって異なります)、グリーンでブレーキを解除し、フラットな状態を保ちます。変調やフェザリングはなく、AWD システムが機能します。 FH6 のドラッグ レーシング モードでは、この安定した発進が確実な利点となります。オンラインでは、レース後のロビーで「AWD松葉杖」についての非難が予想されます。無視してください。規則では AWD が許可されています。ストップウォッチはドライブトレインの純度を気にしません。",
+      "ko": "부가티 시론 슈퍼 스포츠(Bugatti Chiron Super Sport)는 트럭에 의해 후방에 장착된 것처럼 출시됩니다. AWD 시스템은 아스팔트 위에서 휠 스핀이 전혀 발생하지 않고 연결되며, 첫 번째 코너에 도달하기 전에 RWD 경쟁업체와 차량 세 대 간격을 벌게 됩니다. 기술: 브레이크를 잡고 회전수를 3,000-4,000rpm으로 만들고(스위트 스팟은 표면 그립 수준에 따라 다름) 그린에서 브레이크를 풀고 평평하게 유지합니다. 변조나 페더링이 없습니다. AWD 시스템이 모든 작업을 수행합니다. FH6의 드래그 레이싱 모드에서는 이러한 일관된 출시가 보장된 이점입니다. 온라인에서는 레이스 후 로비에서 'AWD 버팀목'이라는 비난이 나올 것으로 예상됩니다. 무시하세요. 규칙은 AWD를 허용합니다. 스톱워치는 구동계 순도에 관심이 없습니다.",
+      "de": "Der Bugatti Chiron Super Sport startet, als wäre er von einem Lastwagen angefahren worden. Das AWD-System schaltet sich ein, ohne dass die Räder auf Asphalt durchdrehen, und Sie haben vor der ersten Kurve drei Fahrzeuglängen Vorsprung auf die RWD-Konkurrenz. Die Technik: Bremse halten, Drehzahl auf 3.000–4.000 U/min erhöhen (der optimale Punkt variiert je nach Bodenhaftungsgrad), Bremse auf Grün loslassen und flach bleiben. Keine Modulation, kein Auslaufen – das AWD-System erledigt die Arbeit. Im Drag-Racing-Modus des FH6 ist dieser gleichmäßige Start ein garantierter Vorteil. Online ist mit Vorwürfen der „AWD-Krücke“ in der Lobby nach dem Rennen zu rechnen. Ignoriere sie. Die Regeln erlauben Allradantrieb; Die Stoppuhr kümmert sich nicht um die Reinheit des Antriebsstrangs.",
+      "es": "El Bugatti Chiron Super Sport se lanza como si lo hubiera chocado por detrás un camión. El sistema AWD se conecta sin que las ruedas patinen sobre asfalto, y tendrás una diferencia de tres autos entre los competidores de RWD antes de la primera curva. La técnica: mantener el freno, aumentar las revoluciones a 3000-4000 rpm (el punto óptimo varía según el nivel de agarre de la superficie), soltar el freno en verde y permanecer plano. Sin modulación ni fluctuación: el sistema AWD hace el trabajo. En el modo de carreras de aceleración del FH6, este lanzamiento constante es una ventaja garantizada. En línea, espere acusaciones de \"muleta AWD\" en el lobby posterior a la carrera. Ignoralos. Las reglas permiten AWD; Al cronómetro no le importa la pureza de la transmisión.",
+      "fr": "La Bugatti Chiron Super Sport démarre comme si elle avait été heurtée par l'arrière d'un camion. Le système AWD s'accroche sans patinage des roues sur l'asphalte, et vous écarterez les concurrents RWD de trois longueurs de voiture avant le premier virage. La technique : maintenir le frein, monter le régime jusqu'à 3 000-4 000 tr/min (le point idéal varie selon le niveau d'adhérence de la surface), relâcher le frein sur le green et rester à plat. Pas de modulation, pas de mise en drapeau : le système AWD fait le travail. Dans le mode course de dragsters du FH6, ce lancement constant est un avantage garanti. En ligne, attendez-vous à des accusations de « béquille AWD » dans le lobby d'après-course. Ignorez-les. Les règles autorisent la traction intégrale ; le chronomètre ne se soucie pas de la pureté de la transmission.",
+      "pt": "O Bugatti Chiron Super Sport é lançado como se tivesse sido atropelado por um caminhão. O sistema AWD funciona com zero patinação no asfalto, e você deixará os concorrentes RWD em três distâncias de carro antes da primeira curva. A técnica: segurar o freio, aumentar as rotações para 3.000-4.000 rpm (o ponto ideal varia de acordo com o nível de aderência da superfície), soltar o freio no verde e permanecer plano. Sem modulação, sem enevoamento – o sistema AWD faz o trabalho. No modo drag racing do FH6, esse lançamento consistente é uma vantagem garantida. Online, espere acusações de 'muleta AWD' no lobby pós-corrida. Ignore-os. As regras permitem AWD; o cronômetro não se preocupa com a pureza do sistema de transmissão."
+    },
+    {
+      "en": "Three corners define the Bugatti Chiron Super Sport experience in FH6. First, the Coastal Highway's fast left-right flick: the chassis takes a set instantly after each direction change, no float, no hesitation. Second, the Mountain Pass hairpin after the bridge: brake at the 100-meter board, trail to the apex, let the rear slide just enough to rotate the car, then bury the throttle. Third, the Urban Street track's underground section: the AWD system finds grip on the painted concrete where RWD cars spin helplessly. If you only drive this car on one track, make it the Lake District circuit — the mix of medium-speed sweepers and tight complexes plays to every strength the drivetrain offers.",
+      "zh": "三个角定义了 FH6 的布加迪 Chiron Super Sport 体验。一是沿海公路的快速左右甩动：每次变向后底盘立即走一组，不飘，不犹豫。二、过桥后的山口发夹弯：百米板刹车，拖到顶点，让车尾滑动刚好足以转动车子，然后埋油门。第三，城市街道轨道的地下部分：全轮驱动系统抓住了涂漆混凝土，后轮驱动汽车无助地旋转。如果你只在一条赛道上驾驶这辆车，那就选择湖区赛道——中速清扫车和紧凑的综合体的混合发挥了动力传动系统提供的每一个优势。",
+      "ja": "FH6 のブガッティ シロン スーパー スポーツ エクスペリエンスを定義する 3 つのコーナー。まず、コースタル ハイウェイの左右の高速フリックです。方向が変わるたびにシャーシが即座にセットされ、浮きやためらいはありません。 2 つ目は、橋の後の峠のヘアピンです。100 メートルの板でブレーキを踏み、頂上までトレイルします。車が回転する程度にリアをスライドさせてから、スロットルを押し込みます。第三に、アーバン ストリート トラックの地下セクションです。AWD システムは、RWD 車が無力に回転する塗装されたコンクリート上でグリップを見つけます。この車を 1 つのコースでのみ運転する場合は、湖水地方サーキットにしましょう。中速スイーパーと狭い複合施設の組み合わせにより、ドライブトレインが提供するあらゆる力が発揮されます。",
+      "ko": "세 개의 코너가 FH6의 Bugatti Chiron Super Sport 경험을 정의합니다. 첫째, 해안 고속도로의 빠른 좌우 플릭: 섀시는 각 방향 변경 후 부동, 주저 없이 즉시 세트를 가져옵니다. 둘째, 다리를 지나 마운틴 패스 헤어핀: 100m 보드에서 브레이크를 밟고 정점까지 트레일을 따라가며 차량이 회전할 만큼만 후방을 미끄러지게 한 다음 스로틀을 땅에 묻습니다. 세 번째, Urban Street 트랙의 지하 구간: AWD 시스템은 RWD 차량이 무기력하게 회전하는 페인트 칠한 콘크리트를 붙잡습니다. 이 차를 한 트랙에서만 운전한다면 레이크 디스트릭트 서킷으로 만드십시오. 중속 스위퍼와 좁은 복합 단지가 혼합되어 드라이브트레인이 제공하는 모든 강점을 발휘합니다.",
+      "de": "Drei Kurven definieren das Bugatti Chiron Super Sport-Erlebnis im FH6. Erstens der schnelle Links-Rechts-Wechsel des Coastal Highway: Das Fahrwerk nimmt nach jedem Richtungswechsel sofort einen Satz ein, kein Schweben, kein Zögern. Zweitens die Mountain Pass-Haarnadelkurve nach der Brücke: An der 100-Meter-Stufe bremsen, bis zum Scheitelpunkt radeln, das Heck gerade so weit rutschen lassen, dass sich das Auto dreht, dann Gas geben. Drittens der unterirdische Abschnitt der Urban Street-Strecke: Das AWD-System findet Halt auf dem lackierten Beton, wo die RWD-Autos hilflos durchdrehen. Wenn Sie dieses Auto nur auf einer Strecke fahren, entscheiden Sie sich für die Rennstrecke im Lake District – die Mischung aus mittelschnellen Kehrmaschinen und engen Komplexen spielt jede Stärke aus, die der Antriebsstrang bietet.",
+      "es": "Tres esquinas definen la experiencia Bugatti Chiron Super Sport en FH6. Primero, el rápido movimiento de izquierda a derecha de la Coastal Highway: el chasis gira instantáneamente después de cada cambio de dirección, sin flotar ni dudar. En segundo lugar, la horquilla de Mountain Pass después del puente: frene en la tabla de 100 metros, avance hasta el vértice, deje que la parte trasera se deslice lo suficiente para girar el automóvil y luego entierre el acelerador. En tercer lugar, la sección subterránea de la pista de Urban Street: el sistema AWD encuentra agarre en el concreto pintado donde los autos RWD giran impotentes. Si solo conduce este automóvil en una pista, conviértala en el circuito de Lake District: la combinación de barredoras de velocidad media y complejos estrechos aprovecha todos los puntos fuertes que ofrece la transmisión.",
+      "fr": "Trois virages définissent l'expérience Bugatti Chiron Super Sport dans FH6. Tout d'abord, le mouvement rapide gauche-droite de la Coastal Highway : le châssis prend un réglage instantanément après chaque changement de direction, sans flottement, sans hésitation. Deuxièmement, l'épingle à cheveux du Mountain Pass après le pont : freinez à la planche de 100 mètres, tracez jusqu'au sommet, laissez l'arrière glisser juste assez pour faire tourner la voiture, puis enterrez l'accélérateur. Troisièmement, la section souterraine de la voie Urban Street : le système AWD trouve adhérence sur le béton peint où les voitures RWD tournent impuissantes. Si vous ne conduisez cette voiture que sur une seule piste, faites-en le circuit du Lake District – le mélange de balayeuses à vitesse moyenne et de complexes étroits joue sur toutes les forces offertes par la transmission.",
+      "pt": "Três curvas definem a experiência do Bugatti Chiron Super Sport no FH6. Primeiro, o movimento rápido da esquerda para a direita da Coastal Highway: o chassi muda instantaneamente após cada mudança de direção, sem flutuação, sem hesitação. Em segundo lugar, o grampo de Mountain Pass depois da ponte: freie na prancha de 100 metros, siga até o ápice, deixe a traseira deslizar apenas o suficiente para girar o carro e depois afunde o acelerador. Terceiro, a seção subterrânea da pista Urban Street: o sistema AWD encontra aderência no concreto pintado onde os carros RWD giram impotentes. Se você dirigir este carro apenas em uma pista, vá para o circuito de Lake District – a mistura de varredores de velocidade média e complexos apertados usa todas as forças que o sistema de transmissão oferece."
+    },
+    {
+      "en": "On the Highway Drag, the Bugatti Chiron Super Sport simply walks away from same-class competition — top-end pull is relentless and you'll cross the traps deep into the speedometer's upper reaches.",
+      "zh": "在高速公路阻力赛中，布加迪 Chiron Super Sport 完全摆脱了同级比赛的束缚——高端拉力是无情的，你将越过陷阱深入到车速表的上游。",
+      "ja": "高速道路のドラッグでは、ブガッティ シロン スーパー スポーツは、同クラスの競争相手を簡単に引き離します。トップエンドの引っ張りは容赦なく、トラップを越えてスピードメーターの上流に深く到達します。",
+      "ko": "고속도로 드래그에서 Bugatti Chiron Super Sport는 동급 경쟁에서 간단히 벗어날 수 있습니다. 최고 수준의 당김은 가차 없으며 속도계의 상류 깊숙한 곳까지 함정을 건너게 됩니다.",
+      "de": "Auf dem Highway Drag lässt der Bugatti Chiron Super Sport die Konkurrenz seiner Klasse einfach hinter sich – der Zug im oberen Drehzahlbereich ist unerbittlich und Sie werden die Fallen bis tief in den oberen Bereich des Tachos durchqueren.",
+      "es": "En Highway Drag, el Bugatti Chiron Super Sport simplemente se aleja de la competencia de su misma clase: la tracción de gama alta es implacable y cruzarás las trampas hasta llegar a los tramos superiores del velocímetro.",
+      "fr": "Sur l'autoroute, la Bugatti Chiron Super Sport s'éloigne tout simplement de la concurrence de même classe : la traction haut de gamme est implacable et vous traverserez les pièges profondément dans les parties supérieures du compteur de vitesse.",
+      "pt": "No Highway Drag, o Bugatti Chiron Super Sport simplesmente se afasta da competição da mesma classe – a tração de ponta é implacável e você cruzará as armadilhas profundamente na parte superior do velocímetro."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Building the Bugatti Chiron Super Sport comes down to one question: grip or power? Pick one to prioritize with your first 100k, because trying to do both at once leaves you with a car that's mediocre at everything. Prioritize: Race slicks, full weight reduction, race ARBs, full aero, ECU + turbo upgrades. Budget around 310,000 CR for this baseline.",
+      "zh": "打造布加迪 Chiron Super Sport 归结为一个问题：抓地力还是动力？在你的第一个 10 万英里中选择一辆优先，因为试图同时做这两件事会让你的车在所有方面都很平庸。优先考虑：竞赛光头胎、全面减重、竞赛 ARB、完整空气动力、ECU + 涡轮升级。此基准的预算约为 310,000 CR。",
+      "ja": "ブガッティ シロン スーパー スポーツの構築は、グリップかパワーかという 1 つの問題に帰着します。最初の 100k 走行で優先するのはどちらか 1 つを選択してください。両方を同時に実行しようとすると、すべてが平凡な車になってしまうからです。優先順位: レース用スリックタイヤ、完全な軽量化、レース用 ARB、フルエアロ、ECU + ターボのアップグレード。このベースラインの予算は約 310,000 CR です。",
+      "ko": "Bugatti Chiron Super Sport를 만드는 것은 그립력인가 아니면 힘인가라는 한 가지 질문으로 귀결됩니다. 처음 10만km에서 우선순위를 정하려면 하나를 선택하세요. 두 가지를 동시에 수행하려고 하면 모든 면에서 평범한 차가 남게 되기 때문입니다. 우선순위: 레이스 슬릭, 전체 중량 감소, 레이스 ARB, 풀 에어로, ECU + 터보 업그레이드. 이 기준에 대해 약 310,000 CR의 예산을 책정합니다.",
+      "de": "Beim Bau des Bugatti Chiron Super Sport kommt es auf eine Frage an: Grip oder Power? Wählen Sie eines aus, das Sie bei Ihren ersten 100 km priorisieren sollten, denn wenn Sie versuchen, beides gleichzeitig zu schaffen, erhalten Sie ein Auto, das in allem mittelmäßig ist. Priorisieren: Rennslicks, vollständige Gewichtsreduzierung, Renn-ARBs, vollständige Aero-, ECU- und Turbo-Upgrades. Planen Sie für diese Basislinie etwa 310.000 CR ein.",
+      "es": "Construir el Bugatti Chiron Super Sport se reduce a una pregunta: ¿agarre o potencia? Elige uno para priorizar con tus primeros 100k, porque intentar hacer ambas cosas a la vez te deja con un auto mediocre en todo. Priorizar: neumáticos lisos de carrera, reducción total de peso, ARB de carrera, aerodinámica completa, actualizaciones de ECU + turbo. Presupuesta alrededor de 310.000 CR para esta línea de base.",
+      "fr": "Construire la Bugatti Chiron Super Sport se résume à une seule question : adhérence ou puissance ? Choisissez-en une à prioriser lors de vos premiers 100 km, car essayer de faire les deux à la fois vous laisse avec une voiture médiocre en tout. Prioriser : slicks de course, réduction complète du poids, ARB de course, aérodynamique complète, mises à niveau ECU + turbo. Prévoyez environ 310 000 CR pour cette référence.",
+      "pt": "Construir o Bugatti Chiron Super Sport se resume a uma questão: aderência ou potência? Escolha um para priorizar seus primeiros 100k, porque tentar fazer as duas coisas ao mesmo tempo deixa você com um carro medíocre em tudo. Priorizar: slicks de corrida, redução total de peso, ARBs de corrida, aerodinâmica total, atualizações de ECU + turbo. Orçamente cerca de 310.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Budget 100k CR build —</strong> Race Slick tires (35k), race suspension (28k), weight reduction stage 2 (22k), and a used sport turbo from the auction house (15k). Skip the aero initially — the PI jump isn't worth it until you've sorted the mechanical grip. This setup gets you 85% of the way to a full build for about half the cost. Add aero and engine internals later when credits permit.",
+      "zh": "<strong>预算 100k CR 构建 -</strong> 竞赛光头轮胎 (35k)、竞赛悬架 (28k)、减重阶段 2 (22k) 以及来自拍卖行的二手运动涡轮增压器 (15k)。最初跳过空气动力学——在你对机械握把进行排序之前，PI跳跃是不值得的。此设置可让您以大约一半的成本完成 85% 的完整构建。稍后在积分允许的情况下添加航空和发动机内部结构。",
+      "ja": "<strong>予算 100,000 CR ビルド —</strong> レース スリック タイヤ (35,000)、レース用サスペンション (28,000)、軽量化ステージ 2 (22,000)、オークションハウスの中古スポーツ ターボ (15,000)。最初はエアロをスキップしてください。メカニカルグリップを調整するまでは、PI ジャンプには価値がありません。このセットアップにより、約半分のコストで完全なビルドの 85% を達成できます。クレジットが許せば後でエアロとエンジン内部を追加します。",
+      "ko": "<strong>예산 100,000 CR 빌드 —</strong> 레이스 슬릭 타이어(35,000), 레이스 서스펜션(28,000), 경량화 2단계(22,000) 및 경매장의 중고 스포츠 터보(15,000). 처음에는 에어로를 건너뛰십시오. PI 점프는 기계식 그립을 분류하기 전까지는 가치가 없습니다. 이 설정을 사용하면 약 절반의 비용으로 전체 빌드의 85%를 얻을 수 있습니다. 나중에 크레딧이 허용되면 에어로 및 엔진 내부를 추가하세요.",
+      "de": "<strong>Budget 100.000 CR-Bau –</strong> Race Slick-Reifen (35.000), Rennfahrwerk (28.000), Gewichtsreduzierung Stufe 2 (22.000) und ein gebrauchter Sportturbo aus dem Auktionshaus (15.000). Überspringen Sie zunächst die Aerodynamik – der PI-Sprung lohnt sich erst, wenn Sie den mechanischen Griff geklärt haben. Mit diesem Setup erreichen Sie zu 85 % einen vollständigen Aufbau für etwa die Hälfte der Kosten. Fügen Sie später Aero- und Motoreinbauten hinzu, wenn die Kreditwürdigkeit dies zulässt.",
+      "es": "<strong>Construcción CR económica de 100 k:</strong> neumáticos Race Slick (35 k), suspensión de carrera (28 k), etapa 2 de reducción de peso (22 k) y un turbo deportivo usado de la casa de subastas (15 k). Salta el aero inicialmente: el salto PI no vale la pena hasta que hayas solucionado el agarre mecánico. Esta configuración le permite recorrer el 85% del camino hacia una construcción completa por aproximadamente la mitad del costo. Agregue elementos internos aerodinámicos y del motor más adelante, cuando los créditos lo permitan.",
+      "fr": "<strong>Construction CR à petit budget de 100 000 —</strong> Pneus Race Slick (35 000), suspension de course (28 000), étape de réduction de poids 2 (22 000) et un turbo sport d'occasion de la maison de vente aux enchères (15 000). Évitez l'aérodynamisme au départ - le saut PI n'en vaut pas la peine tant que vous n'avez pas réglé l'adhérence mécanique. Cette configuration vous permet d'atteindre 85 % du chemin vers une construction complète pour environ la moitié du coût. Ajoutez des éléments internes de l'aéro et du moteur plus tard lorsque les crédits le permettent.",
+      "pt": "<strong>Busca de construção CR de 100k -</strong> pneus Race Slick (35k), suspensão de corrida (28k), estágio 2 de redução de peso (22k) e um turbo esportivo usado da casa de leilões (15k). Ignore o aero inicialmente – o salto PI não vale a pena até que você resolva a aderência mecânica. Essa configuração permite que você complete 85% do caminho para uma construção completa por cerca de metade do custo. Adicione componentes internos aerodinâmicos e do motor mais tarde, quando os créditos permitirem."
+    },
+    {
+      "en": "Rally-cross conversion: rally suspension with raised ride height, off-road tires, and the center diff set to 70% rear bias. The AWD system plus dirt tires makes you competitive on any mixed-surface event without sacrificing too much asphalt pace.",
+      "zh": "拉力赛-交叉赛转换：提高行驶高度的拉力赛悬架、越野轮胎以及设置为 70% 后偏置的中央差速器。全轮驱动系统加上泥土轮胎使您在任何混合路面赛事中都具有竞争力，而无需牺牲太多的沥青速度。",
+      "ja": "ラリークロスコンバージョン：車高を上げたラリーサスペンション、オフロードタイヤ、リアバイアス70%に設定されたセンターデフ。 AWD システムとダート タイヤにより、アスファルトでのペースをあまり犠牲にすることなく、あらゆる混合路面イベントで競争力を発揮できます。",
+      "ko": "랠리-크로스 변환: 지상고가 높아진 랠리 서스펜션, 오프로드 타이어, 중앙 디퍼렌셜이 70% 후방 바이어스로 설정됨. AWD 시스템과 더트 타이어는 아스팔트 속도를 너무 많이 희생하지 않고도 혼합 표면 이벤트에서 경쟁력을 높여줍니다.",
+      "de": "Rallye-Cross-Umbau: Rallye-Fahrwerk mit erhöhter Fahrhöhe, Offroad-Reifen und auf 70 % Hinterachsvorspannung eingestelltes Mitteldifferenzial. Mit dem AWD-System und den Dirt-Reifen sind Sie bei jedem Event auf gemischtem Untergrund konkurrenzfähig, ohne dass Sie zu viel Geschwindigkeit auf dem Asphalt einbüßen müssen.",
+      "es": "Conversión de rally-cross: suspensión de rally con altura de manejo elevada, neumáticos todoterreno y diferencial central configurado al 70% de inclinación trasera. El sistema AWD más neumáticos de tierra te hacen competitivo en cualquier evento de superficie mixta sin sacrificar demasiado el ritmo del asfalto.",
+      "fr": "Conversion rallye-cross : suspension de rallye avec hauteur de caisse surélevée, pneus tout-terrain et différentiel central réglé à 70 % vers l'arrière. Le système AWD et les pneus tout-terrain vous rendent compétitif sur n'importe quel événement sur surface mixte sans sacrifier trop de rythme sur l'asphalte.",
+      "pt": "Conversão Rally-Cross: suspensão Rally com altura elevada, pneus off-road e diferencial central ajustado para 70% de inclinação traseira. O sistema AWD mais pneus de terra tornam você competitivo em qualquer evento de superfície mista sem sacrificar muito o ritmo do asfalto."
+    },
+    {
+      "en": "If you're set on a swap, the Racing V8 offers the best weight-to-power ratio. It's lighter than the V12 and the power delivery is more progressive, which matters when you're managing four contact patches. A fully maxed Bugatti Chiron Super Sport — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "如果您打算更换，Racing V8 可提供最佳的重量功率比。它比 V12 更轻，动力输出也更先进，这在您处理四个接触面时很重要。一辆完全满载的布加迪 Chiron Super Sport（每次升级，无预算限制）的价格约为 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "交換を検討している場合は、Racing V8 が最高の重量対パワー比を提供します。 V12 よりも軽量で、電力供給はより進歩的です。これは、4 つのコンタクト パッチを管理する場合に重要です。フルマックスのブガッティ シロン スーパー スポーツ - すべてのアップグレード、予算制限なし - は、交換の選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR で動作します。",
+      "ko": "교체하려는 경우 Racing V8이 최고의 중량 대 출력 비율을 제공합니다. V12보다 가벼우며 전력 공급이 더 진보적이므로 4개의 접촉 패치를 관리할 때 중요합니다. 모든 업그레이드가 가능하고 예산 제한이 없는 완전 최대치의 Bugatti Chiron Super Sport는 스왑 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Wenn Sie sich für einen Tausch entscheiden, bietet der Racing V8 das beste Gewichts-Leistungs-Verhältnis. Er ist leichter als der V12 und die Leistungsentfaltung ist progressiver, was wichtig ist, wenn Sie vier Aufstandsflächen bewältigen müssen. Ein voll ausgestatteter Bugatti Chiron Super Sport – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Si está decidido a cambiar, el Racing V8 ofrece la mejor relación peso-potencia. Es más liviano que el V12 y la entrega de potencia es más progresiva, lo cual es importante cuando manejas cuatro zonas de contacto. Un Bugatti Chiron Super Sport al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280.000 y 450.000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Si vous envisagez un échange, le Racing V8 offre le meilleur rapport poids/puissance. Il est plus léger que le V12 et la puissance délivrée est plus progressive, ce qui est important lorsque vous gérez quatre zones de contact. Une Bugatti Chiron Super Sport au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "Se você estiver decidido a trocar, o Racing V8 oferece a melhor relação peso-potência. É mais leve que o V12 e a entrega de potência é mais progressiva, o que é importante quando você gerencia quatro áreas de contato. Um Bugatti Chiron Super Sport totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "On the Coastal Highway speed trap, begin your run from 800 meters out. The Bugatti Chiron Super Sport needs the full run-up to reach terminal velocity.",
+      "zh": "在沿海高速公路速度陷阱上，从 800 米外开始跑步。布加迪 Chiron Super Sport 需要完全助跑才能达到最终速度。",
+      "ja": "コースタル ハイウェイのスピード トラップでは、800 メートル先から走り始めます。ブガッティ シロン スーパー スポーツは、最終速度に達するには完全な助走が必要です。",
+      "ko": "해안 고속도로 과속 트랩에서는 800m 밖에서 달리기를 시작하세요. Bugatti Chiron Super Sport는 최종 속도에 도달하려면 최대 준비가 필요합니다.",
+      "de": "Beginnen Sie Ihren Lauf auf der Radarfalle des Coastal Highway aus einer Entfernung von 800 Metern. Der Bugatti Chiron Super Sport benötigt den vollen Anlauf, um die Endgeschwindigkeit zu erreichen.",
+      "es": "En el control de velocidad de la autopista costera, comienza a correr desde 800 metros de distancia. El Bugatti Chiron Super Sport necesita toda la aceleración para alcanzar la velocidad terminal.",
+      "fr": "Sur le radar de la Coastal Highway, commencez votre course à 800 mètres. La Bugatti Chiron Super Sport a besoin d’un élan complet pour atteindre la vitesse terminale.",
+      "pt": "No radar de velocidade da Coastal Highway, comece sua corrida a 800 metros de distância. O Bugatti Chiron Super Sport precisa de toda a aceleração para atingir a velocidade terminal."
+    },
+    {
+      "en": "The car understeers on entry if you carry too much speed. Fix mid-corner with a brief throttle lift — the weight transfer tucks the nose back in without braking.",
+      "zh": "如果速度太快，汽车在进入时就会转向不足。通过短暂的油门提升来修复弯道中部——重量转移将机头收回，无需制动。",
+      "ja": "スピードが出すぎると、車は進入時にアンダーステア​​になります。コーナーの途中でスロットルを少し持ち上げて修正します。ブレーキをかけずに重量移動によりノーズが元の位置に戻ります。",
+      "ko": "속도를 너무 높이면 진입 시 차량이 언더스티어됩니다. 짧은 스로틀 리프트로 코너 중앙을 고정합니다. 체중 이동으로 인해 제동 없이 기수가 뒤로 들어가게 됩니다.",
+      "de": "Das Auto untersteuert beim Einfahren, wenn die Geschwindigkeit zu hoch ist. Fixieren Sie die Kurvenmitte mit einem kurzen Gashebel – die Gewichtsverlagerung zieht die Nase wieder nach innen, ohne zu bremsen.",
+      "es": "El coche subvira al entrar si lleva demasiada velocidad. Fije la mitad de la curva con un breve impulso del acelerador: la transferencia de peso mete el morro hacia adentro sin frenar.",
+      "fr": "La voiture sous-vire à l’entrée si vous roulez trop vite. Réparez le milieu du virage avec une brève levée de l'accélérateur - le transfert de poids rentre le nez sans freiner.",
+      "pt": "O carro subvira na entrada se você estiver com muita velocidade. Corrija o meio da curva com um breve levantamento do acelerador – a transferência de peso enfia o nariz de volta sem frear."
+    },
+    {
+      "en": "Download a top-100 rivals ghost and follow it for five laps. You'll spot braking points, lines, and throttle applications you never considered.",
+      "zh": "下载前 100 名对手 Ghost 并跟随它跑五圈。您将发现从未考虑过的制动点、制动线和油门应用。",
+      "ja": "トップ 100 のライバル ゴーストをダウンロードし、それを 5 周追跡します。これまで考えもしなかったブレーキ ポイント、ライン、スロットル アプリケーションを見つけることができます。",
+      "ko": "상위 100위권의 라이벌 유령을 다운로드하고 5바퀴 동안 따라가세요. 전혀 고려하지 않은 제동 지점, 라인 및 스로틀 적용을 발견하게 될 것입니다.",
+      "de": "Laden Sie den Geist eines Top-100-Rivalen herunter und folgen Sie ihm fünf Runden lang. Sie werden Bremspunkte, Linien und Gaspedalbetätigungen entdecken, an die Sie nie gedacht hätten.",
+      "es": "Descarga un fantasma de los 100 mejores rivales y síguelo durante cinco vueltas. Detectarás puntos de frenado, líneas y aplicaciones de aceleración que nunca habías considerado.",
+      "fr": "Téléchargez un fantôme du top 100 des rivaux et suivez-le pendant cinq tours. Vous repérerez des points de freinage, des lignes et des applications d'accélérateur que vous n'aviez jamais envisagées.",
+      "pt": "Baixe um fantasma dos 100 maiores rivais e siga-o por cinco voltas. Você identificará pontos de frenagem, linhas e aplicações de aceleração que nunca considerou."
+    },
+    {
+      "en": "Set the differential to 65% rear bias for a more playful character. The tail will step out under power like a RWD car but the front axle pulls you straight.",
+      "zh": "将差速器设置为 65% 后偏置，以获得更有趣的角色。尾部会像后轮驱动汽车一样在动力作用下伸出，但前轴将您拉直。",
+      "ja": "より遊び心のあるキャラクターを表現するには、ディファレンシャルをリアバイアス 65% に設定します。 RWD車のようにパワーがかかるとテールが飛び出しますが、フロントアクスルが真っ直ぐに引っ張ります。",
+      "ko": "보다 재미있는 캐릭터를 위해 차동 장치를 65% 후방 바이어스로 설정하십시오. 꼬리는 RWD 자동차처럼 힘을 받아 앞으로 나오지만 앞 차축이 직선으로 끌어당깁니다.",
+      "de": "Stellen Sie das Differenzial auf 65 % Hinterradvorspannung ein, um einen verspielteren Charakter zu erzielen. Das Heck fährt unter Krafteinwirkung aus wie bei einem Auto mit Hinterradantrieb, aber die Vorderachse zieht Sie geradeaus.",
+      "es": "Establezca el diferencial en un 65 % de polarización trasera para obtener un carácter más divertido. La cola saldrá con potencia como un automóvil con tracción trasera, pero el eje delantero lo mantendrá recto.",
+      "fr": "Réglez le différentiel sur une polarisation arrière de 65 % pour un caractère plus ludique. La queue sortira sous la puissance comme une voiture RWD, mais l'essieu avant vous tire droit.",
+      "pt": "Defina o diferencial para 65% de inclinação traseira para um personagem mais divertido. A cauda sairá com força como um carro RWD, mas o eixo dianteiro o puxa em linha reta."
+    },
+    {
+      "en": "For Speed Zones, approach from 200m further back than you think. Exit speed matters far more than entry speed on a timed zone.",
+      "zh": "对于速度区，请从比您想象的更远 200m 的地方接近。在时区中，退出速度比进入速度更重要。",
+      "ja": "スピードゾーンの場合は、思っているよりも200m奥からアプローチしてください。タイムゾーンでは、入場速度よりも退場速度の方がはるかに重要です。",
+      "ko": "스피드존의 경우 생각보다 200m 더 뒤쪽에서 접근하세요. 종료 속도는 특정 시간대의 진입 속도보다 훨씬 더 중요합니다.",
+      "de": "Bei Geschwindigkeitszonen sollten Sie sich 200 m weiter hinten nähern, als Sie denken. Die Ausgangsgeschwindigkeit ist in einer zeitgesteuerten Zone weitaus wichtiger als die Eintrittsgeschwindigkeit.",
+      "es": "Para las zonas de velocidad, acérquese desde 200 m más atrás de lo que cree. La velocidad de salida importa mucho más que la velocidad de entrada en una zona horaria.",
+      "fr": "Pour les zones de vitesse, approchez-vous 200 m plus loin que vous ne le pensez. La vitesse de sortie compte bien plus que la vitesse d’entrée sur une zone horaire.",
+      "pt": "Para zonas de velocidade, aproxime-se 200m mais atrás do que você imagina. A velocidade de saída é muito mais importante do que a velocidade de entrada em um fuso horário."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Koenigsegg Jesko",
+      "slug": "koenigsegg-jesko",
+      "meta": "S2 · RWD · The Chiron's closest speed rival"
+    },
+    {
+      "name": "Rimac Nevera",
+      "slug": "rimac-nevera",
+      "meta": "S2 · AWD · Electric hypercar, instant torque"
+    },
+    {
+      "name": "Bugatti Divo",
+      "slug": "bugatti-divo",
+      "meta": "S2 · AWD · Handling-focused Bugatti, less speed"
+    },
+    {
+      "name": "McLaren P1",
+      "slug": "mclaren-p1",
+      "meta": "S2 · RWD · Hybrid hypercar, lighter and sharper"
+    }
+  ]
+}

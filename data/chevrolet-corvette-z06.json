@@ -1,0 +1,748 @@
+{
+  "slug": "chevrolet-corvette-z06",
+  "name": {
+    "en": "Chevrolet Corvette Z06",
+    "zh": "雪佛兰克尔维特 Z06",
+    "ja": "シボレー コルベット Z06",
+    "ko": "쉐보레 콜벳 Z06",
+    "de": "Chevrolet Corvette Z06",
+    "es": "Chevrolet Corbeta Z06",
+    "fr": "Chevrolet Corvette Z06",
+    "pt": "Chevrolet Corveta Z06"
+  },
+  "description": {
+    "en": "Flat-plane crank V8 American revolution — 670 hp of naturally aspirated fury wrapped in a mid-engine chassis.",
+    "zh": "平面曲柄 V8 美国革命 — 670 马力的自然吸气式狂暴动力包裹在中置发动机底盘中。",
+    "ja": "フラットプレーン クランク V8 アメリカ革命 — ミッドエンジン シャーシに包まれた自然吸気の猛烈な 670 馬力。",
+    "ko": "평면형 크랭크 V8 American Revolution — 670마력의 자연 흡기 Fury가 미드 엔진 섀시에 담겨 있습니다.",
+    "de": "Amerikanische Revolution mit Flat-Plane-Kurbel-V8 – 670 PS Saugkraft, verpackt in einem Mittelmotor-Chassis.",
+    "es": "Revolución americana V8 de manivela plana: 670 hp de furia de aspiración natural envueltos en un chasis de motor central.",
+    "fr": "V8 à manivelle plate Révolution américaine – 670 ch de fureur atmosphérique enveloppée dans un châssis à moteur central.",
+    "pt": "V8 de manivela plana revolução americana - 670 cv de fúria naturalmente aspirada envolta em um chassi de motor central."
+  },
+  "class": "S1",
+  "drivetrain": "RWD",
+  "power": "670 hp",
+  "year": "2024",
+  "weight": "1,560 kg",
+  "engine": {
+    "en": "5.5L V8",
+    "zh": "5.5升V8",
+    "ja": "5.5L V8",
+    "ko": "5.5L V8",
+    "de": "5,5 l V8",
+    "es": "5.5L V8",
+    "fr": "V8 de 5,5 L",
+    "pt": "5,5L V8"
+  },
+  "image": "chevrolet-corvette-z06.jpg",
+  "brand": "Chevrolet",
+  "speed": "8.5",
+  "handling": "9.0",
+  "acceleration": "9.0",
+  "launch": "8.5",
+  "braking": "8.8",
+  "offroad": "2.5",
+  "pi": "860",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "8.5",
+      "notes": {
+        "en": "Strong top end, gearing optimized for 300+ km/h",
+        "zh": "强劲的顶端，针对 300+ km/h 的速度进行了优化的传动装置",
+        "ja": "強力なトップエンド、時速 300 km 以上に最適化されたギア",
+        "ko": "강력한 상단, 300km/h 이상에 최적화된 기어링",
+        "de": "Starkes oberes Ende, Übersetzung optimiert für 300+ km/h",
+        "es": "Extremo superior fuerte, engranaje optimizado para más de 300 km/h",
+        "fr": "Haut de gamme robuste, engrenage optimisé pour plus de 300 km/h",
+        "pt": "Extremidade superior robusta, marcha otimizada para mais de 300 km/h"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "9.0",
+      "notes": {
+        "en": "Mid-engine balance is transformative for Corvette",
+        "zh": "中置发动机平衡对克尔维特来说是变革性的",
+        "ja": "ミッドシップバランスはコルベットにとって変革をもたらす",
+        "ko": "미드 엔진 밸런스는 Corvette의 혁신적",
+        "de": "Die Balance des Mittelmotors verändert die Corvette",
+        "es": "El equilibrio del motor central es transformador para Corvette",
+        "fr": "L’équilibre du moteur central est transformateur pour la Corvette",
+        "pt": "O equilíbrio do motor central é transformador para o Corvette"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "9.0",
+      "notes": {
+        "en": "Flat-plane V8 revs to 8,600 rpm with fury",
+        "zh": "平面 V8 发动机转速高达 8,600 rpm，充满激情",
+        "ja": "フラットプレーン V8 は猛烈な勢いで 8,600 rpm まで回転します",
+        "ko": "평면 V8은 분노와 함께 8,600rpm으로 회전합니다",
+        "de": "Der Flat-Plane-V8 dreht mit Wucht auf 8.600 U/min",
+        "es": "El V8 plano acelera a 8.600 rpm con furia",
+        "fr": "Le V8 à plat monte à 8 600 tr/min avec fureur",
+        "pt": "V8 plano atinge 8.600 rpm com fúria"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "8.5",
+      "notes": {
+        "en": "Mid-engine weight over rear axle aids traction",
+        "zh": "后轴上的中置发动机重量有助于牵引",
+        "ja": "リアアクスルよりも中央のエンジン重量がトラクションを促進",
+        "ko": "후방 차축에 있는 중간 엔진 무게가 견인력을 높여줍니다",
+        "de": "Das Gewicht des Mittelmotors über der Hinterachse unterstützt die Traktion",
+        "es": "El peso del motor central sobre el eje trasero ayuda a la tracción",
+        "fr": "Le poids du moteur central sur l'essieu arrière facilite la traction",
+        "pt": "O peso central do motor sobre o eixo traseiro ajuda na tração"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "8.8",
+      "notes": {
+        "en": "Carbon ceramics standard — massive stopping power",
+        "zh": "碳陶瓷标准——强大的制动力",
+        "ja": "カーボンセラミック標準 — 強力な制動力",
+        "ko": "탄소 세라믹 표준 - 엄청난 제동력",
+        "de": "Carbon-Keramik-Standard – enorme Bremskraft",
+        "es": "Estándar de cerámica de carbono: enorme poder de frenado",
+        "fr": "Norme céramique carbone – pouvoir d’arrêt massif",
+        "pt": "Padrão de cerâmica de carbono – enorme poder de parada"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "2.5",
+      "notes": {
+        "en": "Too low and too wide for anything unpaved",
+        "zh": "对于任何未铺砌的东西来说太低太宽",
+        "ja": "未舗装のものには低すぎて広すぎます",
+        "ko": "포장되지 않은 곳에서는 너무 낮고 너무 넓어",
+        "de": "Zu niedrig und zu breit für alles, was unbefestigt ist",
+        "es": "Demasiado bajo y demasiado ancho para cualquier cosa sin pavimentar.",
+        "fr": "Trop bas et trop large pour tout ce qui n'est pas pavé",
+        "pt": "Muito baixo e muito largo para qualquer coisa não pavimentada"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "860",
+      "notes": {
+        "en": "High S1, a few upgrades push it into S2",
+        "zh": "高S1，一些升级将其推入S2",
+        "ja": "S1 が高く、いくつかのアップグレードにより S2 に押し上げられます",
+        "ko": "높은 S1, 몇 가지 업그레이드를 통해 S2로 확장",
+        "de": "Hohes S1, ein paar Upgrades bringen es auf S2",
+        "es": "Alto S1, algunas actualizaciones lo llevan al S2",
+        "fr": "High S1, quelques mises à niveau le poussent vers S2",
+        "pt": "Alto S1, algumas atualizações levam-no para S2"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Flat-plane crank LT6 engine sounds like a Ferrari, not a Corvette",
+      "zh": "平面曲柄 LT6 发动机听起来像法拉利，而不是克尔维特",
+      "ja": "フラットプレーンクランクLT6エンジンのサウンドはコルベットではなくフェラーリのようです",
+      "ko": "평면 크랭크 LT6 엔진은 콜벳이 아닌 페라리처럼 들린다",
+      "de": "Der LT6-Motor mit flacher Kurbelwelle klingt wie ein Ferrari, nicht wie eine Corvette",
+      "es": "El motor LT6 de manivela plana suena como un Ferrari, no como un Corvette",
+      "fr": "Le moteur LT6 à manivelle plate sonne comme une Ferrari, pas une Corvette",
+      "pt": "O motor LT6 com manivela plana parece uma Ferrari, não um Corvette"
+    },
+    {
+      "en": "Mid-engine layout transforms handling — finally rotates on throttle",
+      "zh": "中置发动机布局改变了操控性——最终在油门上旋转",
+      "ja": "ミッドエンジンレイアウトがハンドリングを変革 - 最終的にスロットルで回転",
+      "ko": "미드 엔진 레이아웃이 핸들링을 변화시켜 마침내 스로틀에서 회전",
+      "de": "Das Mittelmotor-Layout verändert das Handling – dreht sich endlich beim Gasgeben",
+      "es": "La disposición del motor central transforma el manejo: finalmente gira al acelerar",
+      "fr": "La configuration du moteur central transforme la maniabilité – tourne enfin sur l'accélérateur",
+      "pt": "O layout do motor central transforma o manuseio – finalmente gira no acelerador"
+    },
+    {
+      "en": "670 hp naturally aspirated — no turbo lag, instant response",
+      "zh": "670 马力自然吸气 — 无涡轮迟滞，即时响应",
+      "ja": "670 馬力の自然吸気 — ターボラグがなく、即時の応答",
+      "ko": "670마력 자연 흡기 — 터보 지연 없음, 즉각적인 반응",
+      "de": "670 PS Saugmotor – kein Turboloch, sofortige Reaktion",
+      "es": "670 hp de aspiración natural: sin retraso del turbo, respuesta instantánea",
+      "fr": "670 ch à aspiration naturelle – pas de décalage du turbo, réponse instantanée",
+      "pt": "670 cv de aspiração natural – sem turbo lag, resposta instantânea"
+    },
+    {
+      "en": "Massive carbon ceramic brakes pull you down from speed confidently",
+      "zh": "巨大的碳陶瓷制动器让您自信地从速度中拉下来",
+      "ja": "巨大なカーボンセラミックブレーキがスピードから自信を持って引き下げます。",
+      "ko": "거대한 카본 세라믹 브레이크가 속도를 자신있게 끌어내립니다",
+      "de": "Massive Carbon-Keramik-Bremsen ziehen Sie souverän von der Geschwindigkeit herunter",
+      "es": "Los enormes frenos cerámicos de carbono te reducen la velocidad con confianza",
+      "fr": "Les freins massifs en carbone-céramique vous font descendre de vitesse en toute confiance",
+      "pt": "Enormes freios de carbono-cerâmica puxam você para baixo da velocidade com confiança"
+    },
+    {
+      "en": "Excellent upgrade path — forced induction kit pushes past 850 hp",
+      "zh": "出色的升级路径 — 强制感应套件功率超过 850 马力",
+      "ja": "優れたアップグレード パス - 強制誘導キットにより 850 馬力を超える",
+      "ko": "뛰어난 업그레이드 경로 - 강제 유도 키트로 850마력을 넘었습니다",
+      "de": "Hervorragender Upgrade-Pfad – das Kit mit Zwangsansaugung erreicht eine Leistung von über 850 PS",
+      "es": "Excelente ruta de actualización: el kit de inducción forzada supera los 850 hp",
+      "fr": "Excellente voie de mise à niveau : le kit à admission forcée dépasse les 850 ch",
+      "pt": "Excelente caminho de atualização – kit de indução forçada ultrapassa 850 hp"
+    }
+  ],
+  "cons": [
+    {
+      "en": "RWD only — wet weather demands throttle discipline",
+      "zh": "仅后轮驱动 — 潮湿天气需要油门纪律",
+      "ja": "RWD のみ - 雨天ではスロットルの規律が求められます",
+      "ko": "RWD에만 해당 — 습한 날씨에는 스로틀 규율이 필요합니다",
+      "de": "Nur RWD – nasses Wetter erfordert Gasdisziplin",
+      "es": "Solo tracción trasera: el clima húmedo exige disciplina en el acelerador",
+      "fr": "RWD uniquement – ​​le temps pluvieux exige de la discipline à l’accélérateur",
+      "pt": "Apenas RWD – tempo chuvoso exige disciplina no acelerador"
+    },
+    {
+      "en": "Wide body makes tight street circuits challenging",
+      "zh": "宽大的车身使狭窄的街道赛道充满挑战",
+      "ja": "ワイドボディでタイトなストリートサーキットも挑戦可能",
+      "ko": "넓은 차체는 좁은 거리 서킷을 어렵게 만듭니다",
+      "de": "Die breite Karosserie macht enge Stadtkurse zu einer Herausforderung",
+      "es": "La carrocería ancha hace que los circuitos urbanos estrechos sean un desafío",
+      "fr": "La carrosserie large rend les circuits urbains étroits difficiles",
+      "pt": "Corpo largo torna os circuitos de rua apertados desafiadores"
+    },
+    {
+      "en": "No hybrid assist like the E-Ray variant",
+      "zh": "没有像 E-Ray 变体那样的混合辅助",
+      "ja": "E-Ray バリアントのようなハイブリッド アシストはありません",
+      "ko": "E-Ray 변형과 같은 하이브리드 지원이 없습니다",
+      "de": "Kein Hybrid-Assistent wie bei der E-Ray-Variante",
+      "es": "Sin asistencia híbrida como la variante E-Ray",
+      "fr": "Pas d'assistance hybride comme la variante E-Ray",
+      "pt": "Nenhum suporte híbrido como a variante E-Ray"
+    },
+    {
+      "en": "Stock tires are good but not great — upgrade to slicks quickly",
+      "zh": "库存轮胎很好，但不是很好——快速升级到光头胎",
+      "ja": "純正タイヤは良いですが、素晴らしいとは言えません - すぐにスリックタイヤにアップグレードしてください",
+      "ko": "재고 타이어는 좋지만 훌륭하지는 않습니다. 빠르게 슬릭으로 업그레이드하세요",
+      "de": "Serienreifen sind gut, aber nicht großartig – rüsten Sie schnell auf Slicks um",
+      "es": "Los neumáticos originales son buenos, pero no excelentes: actualice a neumáticos lisos rápidamente",
+      "fr": "Les pneus d'origine sont bons mais pas géniaux – passez rapidement aux slicks",
+      "pt": "Os pneus originais são bons, mas não ótimos – atualize para slicks rapidamente"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Buy for <strong>140,000 CR</strong>. Available from the start.",
+        "zh": "以 <strong>140,000 CR</strong> 的价格购买。从一开始就可用。",
+        "ja": "<strong>140,000 CR</strong>で購入します。最初からご利用いただけます。",
+        "ko": "<strong>140,000 CR</strong>에 구매하세요. 처음부터 사용 가능합니다.",
+        "de": "Kaufen Sie für <strong>140.000 CR</strong>. Von Anfang an verfügbar.",
+        "es": "Cómpralo por <strong>140.000 CR</strong>. Disponible desde el principio.",
+        "fr": "Achetez pour <strong>140 000 CR</strong>. Disponible dès le départ.",
+        "pt": "Compre por <strong>140.000 CR</strong>. Disponível desde o início."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing (S1)",
+        "zh": "公路赛车（S1）",
+        "ja": "ロードレース(S1)",
+        "ko": "로드 레이싱(S1)",
+        "de": "Straßenrennen (S1)",
+        "es": "Carreras en carretera (T1)",
+        "fr": "Course sur route (S1)",
+        "pt": "Corrida de estrada (S1)"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Mid-engine precision, one of the best circuit cars",
+        "zh": "中置发动机精度，最好的赛道赛车之一",
+        "ja": "ミッドシップエンジンの精度、最高のサーキットカーの 1 つ",
+        "ko": "미드엔진 정밀함, 최고의 서킷카 중 하나",
+        "de": "Mittelmotor-Präzision, eines der besten Rundstreckenautos",
+        "es": "Precisión del motor central, uno de los mejores coches de circuito",
+        "fr": "Précision à moteur central, l'une des meilleures voitures de circuit",
+        "pt": "Precisão do motor central, um dos melhores carros de circuito"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Carries enormous speed through corners",
+        "zh": "以极快的速度通过弯道",
+        "ja": "コーナーを通過する際に驚異的なスピードを発揮します",
+        "ko": "코너를 통과할 때 엄청난 속도를 냅니다",
+        "de": "Bringt enorme Geschwindigkeit durch Kurven",
+        "es": "Lleva una enorme velocidad en las curvas.",
+        "fr": "Transporte une vitesse énorme dans les virages",
+        "pt": "Carrega enorme velocidade nas curvas"
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene (S1)",
+        "zh": "街景（S1）",
+        "ja": "ストリートシーン(S1)",
+        "ko": "거리 풍경(S1)",
+        "de": "Straßenszene (S1)",
+        "es": "Escena callejera (T1)",
+        "fr": "Scène de rue (S1)",
+        "pt": "Cena de rua (S1)"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Wide body needs careful traffic navigation",
+        "zh": "宽大的车身需要谨慎的交通导航",
+        "ja": "ワイドボディのため交通注意が必要",
+        "ko": "넓은 차체에는 신중한 교통 탐색이 필요합니다",
+        "de": "Der breite Körper erfordert eine sorgfältige Verkehrsnavigation",
+        "es": "La carrocería ancha necesita una navegación cuidadosa en el tráfico",
+        "fr": "Le corps large nécessite une navigation prudente dans le trafic",
+        "pt": "Corpo largo precisa de navegação cuidadosa no trânsito"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Fast but not hypercar-fast",
+        "zh": "快但不是超级跑车快",
+        "ja": "速いがハイパーカーほどではない",
+        "ko": "빠르지만 하이퍼카처럼 빠르지는 않다",
+        "de": "Schnell, aber nicht hyperautoschnell",
+        "es": "Rápido pero no hipercoche",
+        "fr": "Rapide mais pas hyper-rapide",
+        "pt": "Rápido, mas não hipercarro rápido"
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "RWD helps but the chassis wants grip, not smoke",
+        "zh": "RWD 有帮助，但底盘需要抓地力，而不是冒烟",
+        "ja": "RWD は役に立ちますが、シャシーは煙ではなくグリップを求めます",
+        "ko": "RWD는 도움이 되지만 섀시는 연기가 아닌 접지력을 원합니다",
+        "de": "Der Hinterradantrieb hilft, aber das Fahrwerk will Grip, nicht Rauch",
+        "es": "La tracción trasera ayuda, pero el chasis quiere agarre, no humo.",
+        "fr": "RWD aide mais le châssis veut de l'adhérence, pas de la fumée",
+        "pt": "RWD ajuda, mas o chassi quer aderência, não fumaça"
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Too low, too wide, too stiff",
+        "zh": "太低、太宽、太僵硬",
+        "ja": "低すぎる、広すぎる、硬すぎる",
+        "ko": "너무 낮고, 너무 넓으며, 너무 뻣뻣함",
+        "de": "Zu niedrig, zu breit, zu steif",
+        "es": "Demasiado bajo, demasiado ancho, demasiado rígido",
+        "fr": "Trop bas, trop large, trop rigide",
+        "pt": "Muito baixo, muito largo, muito rígido"
+      }
+    }
+  ],
+  "relatedGuides": [],
+  "mapLocations": [],
+  "history": [
+    {
+      "en": "The C8 Corvette Z06, launched for the 2023 model year, is a radical departure from any previous Corvette. Its 5.5L LT6 flat-plane crank V8 is the most powerful naturally aspirated V8 ever fitted to a production car at 670 hp, revving to a dizzying 8,600 rpm. The mid-engine layout, first introduced on the base C8 Stingray, is paired with massive 345 mm rear tires and an available Z07 Performance Package with carbon fiber aero and carbon ceramic brakes. The Z06 was benchmarked against the Ferrari 458 Italia and Porsche 911 GT3 during development. In FH6, the C8 Z06 brings supercar-slaying performance to S1 class at a fraction of the price of its European rivals. The flat-plane V8 scream is addictive — it sounds more like a Ferrari than anything Detroit has ever produced.",
+      "zh": "C8 Corvette Z06 于 2023 年推出，与之前的任何 Corvette 车型截然不同。其 5.5 升 LT6 平面曲柄 V8 发动机是量产车中最强大的自然吸气 V8 发动机，功率为 670 马力，转速高达令人眼花缭乱的 8,600 转/分。中置发动机布局首次在 C8 Stingray 基础上引入，搭配 345 毫米厚的后轮胎以及带有碳纤维空气动力和碳陶瓷制动器的可用 Z07 性能套件。 Z06 在开发过程中以法拉利 458 Italia 和保时捷 911 GT3 为基准。在 FH6 中，C8 Z06 为 S1 级别带来了超级跑车的杀手级性能，而价格仅为其欧洲竞争对手的一小部分。平面 V8 发动机的尖叫声令人上瘾——它听起来比底特律生产的任何产品都更像法拉利。",
+      "ja": "2023 年モデルに発売された C8 コルベット Z06 は、これまでのコルベットとは大きく異なります。その 5.5L LT6 フラットプレーン クランク V8 は、これまで量産車に搭載された中で最も強力な自然吸気 V8 で、670 馬力を発生し、めまいのするような 8,600 rpm まで回転します。ベースの C8 スティングレーで初めて導入されたミッドシップ エンジン レイアウトは、巨大な 345 mm リア タイヤと、カーボンファイバー エアロとカーボン セラミック ブレーキを備えた利用可能な Z07 パフォーマンス パッケージと組み合わされています。 Z06 は開発中にフェラーリ 458 イタリアやポルシェ 911 GT3 と比較してベンチマークされました。 FH6 では、C8 Z06 はヨーロッパのライバル車の数分の 1 の価格で S1 クラスにスーパーカーを圧倒するパフォーマンスをもたらします。フラットプレーン V8 の叫び声は中毒性があり、デトロイトがこれまでに生み出したどの音よりもフェラーリに似ています。",
+      "ko": "2023년형 모델로 출시된 C8 Corvette Z06은 이전 Corvette와는 근본적으로 다릅니다. 5.5L LT6 평면 크랭크 V8은 670마력의 생산 차량에 장착된 가장 강력한 자연 흡기 V8이며 현기증나는 8,600rpm으로 회전합니다. 기본 C8 Stingray에 처음 도입된 미드 엔진 레이아웃은 거대한 345mm 후면 타이어와 탄소 섬유 에어로 및 탄소 세라믹 브레이크가 포함된 Z07 성능 패키지와 짝을 이룹니다. Z06은 개발 과정에서 Ferrari 458 Italia 및 Porsche 911 GT3에 대해 벤치마킹되었습니다. FH6에서 C8 Z06은 유럽 경쟁사보다 훨씬 저렴한 가격으로 S1 클래스에 슈퍼카를 압도하는 성능을 제공합니다. 평평한 V8의 비명은 중독성이 있습니다. 디트로이트가 지금까지 생산한 그 어떤 것보다 페라리처럼 들립니다.",
+      "de": "Die C8 Corvette Z06, die für das Modelljahr 2023 auf den Markt kommt, ist eine radikale Abkehr von allen bisherigen Corvettes. Sein 5,5-Liter-LT6-Flat-Plane-Kurbel-V8 ist mit 670 PS der leistungsstärkste V8-Saugmotor, der jemals in einem Serienauto eingebaut wurde, und dreht mit schwindelerregenden 8.600 U/min. Das Mittelmotor-Layout, das erstmals beim Basis-C8 Stingray eingeführt wurde, wird mit massiven 345-mm-Hinterreifen und einem verfügbaren Z07-Leistungspaket mit Carbonfaser-Aero- und Carbon-Keramik-Bremsen kombiniert. Der Z06 wurde während der Entwicklung mit dem Ferrari 458 Italia und dem Porsche 911 GT3 verglichen. Als FH6 bringt der C8 Z06 Supersportwagen-überragende Leistung in die S1-Klasse und das zu einem Bruchteil des Preises seiner europäischen Konkurrenten. Der flache V8-Schrei macht süchtig – er klingt mehr nach einem Ferrari als nach allem, was Detroit jemals hervorgebracht hat.",
+      "es": "El C8 Corvette Z06, lanzado para el año modelo 2023, supone un cambio radical con respecto a cualquier Corvette anterior. Su V8 de manivela plana LT6 de 5,5 L es el V8 de aspiración natural más potente jamás instalado en un automóvil de producción con 670 hp, acelerando a unas vertiginosas 8,600 rpm. El diseño del motor central, introducido por primera vez en el C8 Stingray básico, se combina con enormes neumáticos traseros de 345 mm y un paquete Z07 Performance disponible con frenos aerodinámicos de fibra de carbono y cerámicos de carbono. El Z06 se comparó con el Ferrari 458 Italia y el Porsche 911 GT3 durante el desarrollo. En FH6, el C8 Z06 ofrece un rendimiento de superdeportivo a la clase S1 a una fracción del precio de sus rivales europeos. El grito del V8 plano es adictivo: suena más a un Ferrari que a cualquier cosa que Detroit haya producido jamás.",
+      "fr": "La Corvette C8 Z06, lancée pour l’année modèle 2023, constitue un changement radical par rapport à toutes les Corvette précédentes. Son V8 à manivelle plate LT6 de 5,5 L est le V8 atmosphérique le plus puissant jamais monté sur une voiture de série avec 670 ch, atteignant un régime vertigineux de 8 600 tr/min. La configuration à moteur central, introduite pour la première fois sur la C8 Stingray de base, est associée à d'énormes pneus arrière de 345 mm et à un ensemble performance Z07 disponible avec des freins aérodynamiques en fibre de carbone et en carbone-céramique. La Z06 a été comparée à la Ferrari 458 Italia et à la Porsche 911 GT3 lors du développement. En FH6, la C8 Z06 apporte des performances de supercar à la classe S1 à une fraction du prix de ses rivales européennes. Le cri du V8 à plan plat crée une dépendance – il ressemble plus à une Ferrari qu'à tout ce que Détroit a jamais produit.",
+      "pt": "O C8 Corvette Z06, lançado para o ano modelo 2023, é uma mudança radical em relação a qualquer Corvette anterior. Seu V8 de manivela plana LT6 de 5,5 litros é o V8 de aspiração natural mais potente já instalado em um carro de produção, com 670 cv e atingindo estonteantes 8.600 rpm. O layout do motor central, introduzido pela primeira vez no C8 Stingray básico, é combinado com enormes pneus traseiros de 345 mm e um pacote de desempenho Z07 disponível com freios aerodinâmicos de fibra de carbono e cerâmica de carbono. O Z06 foi comparado com o Ferrari 458 Italia e o Porsche 911 GT3 durante o desenvolvimento. No FH6, o C8 Z06 traz um desempenho arrasador de supercarros para a classe S1 por uma fração do preço de seus rivais europeus. O grito do V8 plano é viciante – parece mais uma Ferrari do que qualquer coisa que Detroit já produziu."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "Slide the Chevrolet Corvette Z06 on purpose, not by accident. Initiate with a sharp lift on corner entry — no handbrake, no clutch kick — and the rear will step out progressively. Catch it with throttle, not steering. Counter-steering too aggressively sets up a pendulum that spits you out the other side. Instead, hold a small correction angle and modulate the slide with your right foot. More throttle = more angle, less = the rear tucks back in. FH6's tire smoke in photo mode looks spectacular from this car's rear three-quarter angle, so keep the replay saved.",
+      "zh": "故意滑动雪佛兰克尔维特 Z06，而不是偶然。在进入弯道时猛烈抬起——不拉手刹，不踩离合——后部将逐渐向外迈出。用油门来抓住它，而不是用方向盘。过于激进的反向转向会导致钟摆将你从另一侧甩出去。相反，保持一个小的校正角度并用右脚调节滑动。更多油门 = 更大角度，更少 = 后部缩回。 FH6 在照片模式下的轮胎烟雾从这辆车的后四分之三角度看起来非常壮观，因此请保存回放。",
+      "ja": "シボレー コルベット Z06 を滑らせたのは偶然ではなく、故意です。ハンドブレーキやクラッチキックを使わずに、コーナー進入時に鋭いリフトで開始すると、リアが徐々に飛び出していきます。ステアリングではなくスロットルで捉えてください。カウンターステアリングがあまりにも積極的すぎると、振り子が発生し、反対側に吐き出されてしまいます。代わりに、小さな修正角度を保持し、右足でスライドを調整します。スロットルが大きい = 角度が大きくなり、スロットルが小さい = リアが後ろに下がります。FH6 の写真モードでのタイヤスモークは、この車のリア 4 分の 3 の角度から見ると見事に見えるので、リプレイを保存しておいてください。",
+      "ko": "우연히가 아니라 의도적으로 Chevrolet Corvette Z06을 밀어보세요. 코너 입구에서 날카로운 리프트로 시작하면(핸드브레이크도 없고 클러치 킥도 없음) 후면이 점진적으로 나옵니다. 스티어링이 아닌 스로틀로 잡으십시오. 너무 공격적으로 카운터 스티어링을 하면 진자가 생겨 반대편으로 튀어나오게 됩니다. 대신 작은 교정 각도를 유지하고 오른발로 슬라이드를 조절하세요. 더 많은 스로틀 = 더 많은 각도, 더 적은 = 후면이 다시 안으로 들어갑니다. 사진 모드에서 FH6의 타이어 연기는 이 차량의 후면 3/4 각도에서 장관을 이루므로 리플레이를 저장해 두세요.",
+      "de": "Schieben Sie die Chevrolet Corvette Z06 absichtlich, nicht aus Versehen. Beginnen Sie mit einem kräftigen Anheben am Kurveneingang – keine Handbremse, kein Kupplungsdruck – und das Heck wird schrittweise ausfahren. Fangen Sie es mit dem Gashebel, nicht mit der Lenkung. Wenn Sie zu aggressiv gegensteuern, wird ein Pendel in Gang gesetzt, das Sie auf die andere Seite ausspuckt. Halten Sie stattdessen einen kleinen Korrekturwinkel und modulieren Sie die Bewegung mit Ihrem rechten Fuß. Mehr Gas = mehr Winkel, weniger = das Heck geht wieder ein. Der Reifenqualm des FH6 im Fotomodus sieht aus dem Dreiviertelwinkel des Hecks dieses Autos spektakulär aus, also bewahren Sie sich die Wiederholung auf.",
+      "es": "Desliza el Chevrolet Corvette Z06 a propósito, no por accidente. Comience con un levantamiento brusco al entrar en la curva (sin freno de mano ni patada de embrague) y la parte trasera saldrá progresivamente. Atrápalo con el acelerador, no con el volante. Contravirar demasiado agresivamente crea un péndulo que te escupe hacia el otro lado. En su lugar, mantenga un pequeño ángulo de corrección y module el deslizamiento con el pie derecho. Más aceleración = más ángulo, menos = la parte trasera se pliega. El humo de los neumáticos del FH6 en modo fotografía se ve espectacular desde el ángulo de tres cuartos trasero de este auto, así que guarde la repetición.",
+      "fr": "Faites glisser la Chevrolet Corvette Z06 volontairement, pas par accident. Commencez par une levée brusque à l’entrée du virage – pas de frein à main, pas de coup de pied d’embrayage – et l’arrière sortira progressivement. Attrapez-le avec l'accélérateur, pas avec la direction. Un contre-braquage trop agressif crée un pendule qui vous crache de l'autre côté. Maintenez plutôt un petit angle de correction et modulez le slide avec votre pied droit. Plus d'accélérateur = plus d'angle, moins = l'arrière se replie. La fumée des pneus du FH6 en mode photo est spectaculaire depuis l'angle de trois quarts arrière de cette voiture, alors gardez la rediffusion enregistrée.",
+      "pt": "Deslize o Chevrolet Corvette Z06 de propósito, não por acidente. Comece com uma subida brusca na entrada da curva – sem freio de mão, sem chute de embreagem – e a traseira sairá progressivamente. Pegue-o com o acelerador, não com a direção. A contradireção muito agressiva configura um pêndulo que te lança para o outro lado. Em vez disso, mantenha um pequeno ângulo de correção e modele o deslizamento com o pé direito. Mais aceleração = mais ângulo, menos = a traseira recua. A fumaça do pneu do FH6 no modo foto parece espetacular do ângulo traseiro de três quartos deste carro, então mantenha o replay salvo."
+    },
+    {
+      "en": "The Chevrolet Corvette Z06 comes alive three-tenths into a corner. Initial turn-in is clean but unremarkable; what follows is the magic. As weight transfers to the outside rear, the chassis takes a set and the steering weights up with granular, detailed feedback. From that point to the exit curb, you're in a continuous dialogue with the rear tires — a slight looseness under power that you modulate with your right foot. Too much throttle and the rear steps out progressively, giving you time to catch it. Too little and you leave speed on the table. Finding the sweet spot lap after lap is why this car exists in FH6.",
+      "zh": "雪佛兰科尔维特 Z06 在进入弯道时突然活跃起来。初次上交干净但不引人注目；接下来就是魔法了。当重量转移到外侧后部时，底盘会调整，转向重量也会增加，并提供细致的反馈。从这一点到出口路缘，您与后轮胎进行持续的对话 - 您用右脚调节动力时会出现轻微的松动。油门太大，后部逐渐向外迈出，给你时间去追赶它。太少了，你就会把速度留在桌面上。一圈又一圈地寻找最佳位置就是这辆车存在于 FH6 中的原因。",
+      "ja": "シボレー コルベット Z06 はコーナーに 10 分の 3 進入したところで復活します。最初のターンインはクリーンですが、目立ったものではありません。次に続くのは魔法です。重量が外側のリアに移動すると、シャシーがセットされ、粒度の細かい詳細なフィードバックによってステアリングの重量が増加します。そこから出口の縁石まで、リアタイヤと絶え間なく対話することになります。パワーが加わったときのわずかな緩みを右足で調整します。スロットルを上げすぎるとリアが徐々にアウトし、キャッチする時間が与えられます。少なすぎるとスピードが損なわれてしまいます。周回ごとにスイートスポットを見つけることが、このクルマが FH6 に存在する理由です。",
+      "ko": "Chevrolet Corvette Z06이 코너에서 10분의 3 지점에서 살아납니다. 초기 제출은 깨끗하지만 눈에 띄지 않습니다. 다음은 마법입니다. 무게가 뒤쪽 바깥쪽으로 이동함에 따라 섀시는 세트를 취하고 조향 무게는 세분화되고 상세한 피드백으로 증가합니다. 그 지점부터 출구 연석까지 뒷타이어와 계속해서 대화를 나누게 됩니다. 오른발로 힘을 조절하면 힘이 약간 느슨해집니다. 스로틀이 너무 많으면 뒤쪽이 점진적으로 물러나므로 이를 잡을 시간이 생깁니다. 너무 적으면 속도가 테이블 위에 남습니다. 랩마다 최적의 지점을 찾는 것이 이 차가 FH6에 존재하는 이유입니다.",
+      "de": "Die Chevrolet Corvette Z06 kommt in einer Kurve mit drei Zehntelsekunden zum Leben. Die erste Einlieferung ist sauber, aber unauffällig; Was folgt, ist die Magie. Während das Gewicht nach außen auf das Heck verlagert wird, nimmt das Fahrwerk einen Zug auf und die Lenkung wird mit granularer, detaillierter Rückmeldung belastet. Von diesem Punkt bis zur Ausfahrt stehen Sie in einem ständigen Dialog mit den Hinterreifen – eine leichte Lockerheit unter der Kraft, die Sie mit Ihrem rechten Fuß modulieren. Zu viel Gas führt dazu, dass das Heck zunehmend ausweicht und Sie Zeit haben, es zu fangen. Zu wenig und Sie lassen die Geschwindigkeit auf dem Tisch. Das Finden des optimalen Punkts Runde für Runde ist der Grund, warum dieses Auto in FH6 existiert.",
+      "es": "El Chevrolet Corvette Z06 cobra vida a tres décimas de una curva. La entrega inicial es limpia pero sin complicaciones; lo que sigue es la magia. A medida que el peso se transfiere a la parte trasera exterior, el chasis se ajusta y la dirección aumenta con información granular y detallada. Desde ese punto hasta la acera de salida, estás en un diálogo continuo con los neumáticos traseros: una ligera holgura bajo potencia que modulas con el pie derecho. Se acelera demasiado y la parte trasera se sale progresivamente, dándote tiempo para cogerlo. Demasiado poco y dejas velocidad sobre la mesa. Encontrar el punto óptimo vuelta tras vuelta es la razón por la que este auto existe en el FH6.",
+      "fr": "La Chevrolet Corvette Z06 prend vie aux trois dixièmes d'un virage. La remise initiale est propre mais banale ; ce qui suit est la magie. À mesure que le poids est transféré vers l'extérieur de l'arrière, le châssis prend un certain poids et les poids de direction augmentent avec un retour granulaire et détaillé. De là jusqu'au trottoir de sortie, vous êtes en dialogue continu avec les pneus arrière : un léger jeu sous puissance que vous modulez avec votre pied droit. Trop d'accélérateur et l'arrière sort progressivement, vous laissant le temps de le rattraper. Trop peu et vous laissez la vitesse de côté. Trouver le point idéal tour après tour est la raison pour laquelle cette voiture existe dans le FH6.",
+      "pt": "O Chevrolet Corvette Z06 ganha vida a três décimos de curva. A entrega inicial é limpa, mas normal; o que se segue é a magia. À medida que o peso é transferido para a parte traseira externa, o chassi recebe um ajuste e a direção aumenta o peso com feedback granular e detalhado. Desse ponto até o meio-fio de saída, você está em um diálogo contínuo com os pneus traseiros – uma leve folga sob a potência que você modula com o pé direito. Muita aceleração e a traseira sai progressivamente, dando-lhe tempo para agarrá-la. Muito pouco e você deixa a velocidade na mesa. Encontrar o ponto ideal volta após volta é a razão pela qual este carro existe no FH6."
+    },
+    {
+      "en": "Set your controller deadzones to 0/100 for steering and drop acceleration deadzone inside to 2. The Chevrolet Corvette Z06 needs the full resolution of your inputs — deadzone slop translates directly to imprecise corner entries. Throttle control on exit is the single biggest skill differentiator. Think of the trigger as having 100 distinct positions; you'll use the top 60 for normal driving and the bottom 40 for managing slip angle. When the rear steps out, don't lift completely — that unloads the rear tires and guarantees a spin. Instead, hold throttle steady and unwind steering. The car will gather itself. On the Coastal Highway's long-radius turns, you can hold a beautiful neutral drift at partial throttle for seconds at a time, the car balanced on the knife-edge between grip and slip.",
+      "zh": "将控制器死区设置为 0/100 以进行转向，并将内部加速度死区设置为 2。雪佛兰 Corvette Z06 需要输入的完整分辨率 - 死区斜率直接转化为不精确的拐角入口。退出时的油门控制是最大的技能区别。将触发器视为具有 100 个不同的位置；您将使用顶部 60 进行正常驾驶，使用底部 40 控制侧滑角。当后轮伸出时，不要完全抬起——这会减轻后轮胎的负载并保证空转。相反，保持油门稳定并放松转向。汽车会自行聚集。在沿海高速公路的长半径转弯上，您可以一次以部分油门保持漂亮的中立漂移几秒钟，车辆在抓地力和打滑之间的刀刃上保持平衡。",
+      "ja": "ステアリングのコントローラーのデッドゾーンを 0/100 に設定し、内側のドロップ加速デッドゾーンを 2 に設定します。シボレー コルベット Z06 は入力のフル解像度を必要とします。デッドゾーンのスロップは不正確なコーナー エントリーに直接変換されます。脱出時のスロットル制御は、唯一最大のスキルの差別化要因です。トリガーには 100 の異なる位置があると考えてください。通常の運転には上部 60 を使用し、スリップ アングルの管理には下部 40 を使用します。リアが踏み出すときは、完全に持ち上げないでください。リアタイヤの荷重が解除され、スピンが保証されます。代わりに、スロットルを安定した状態に保ち、ステアリングを緩めてください。車は勝手に集まります。コースタル・ハイウェイの半径の長いコーナーでは、部分スロットルで美しいニュートラルなドリフトを一度に数秒間維持でき、車はグリップとスリップの間のナイフエッジでバランスをとります。",
+      "ko": "조향을 위해 컨트롤러 데드존을 0/100으로 설정하고 내부의 가속 데드존을 2로 떨어뜨립니다. Chevrolet Corvette Z06에는 입력의 전체 해상도가 필요합니다. 데드존 슬롭은 부정확한 코너 항목으로 직접 변환됩니다. 출구에서의 스로틀 제어는 단일 기술의 가장 큰 차별화 요소입니다. 트리거에 100개의 서로 다른 위치가 있다고 생각해보세요. 일반 주행에는 상단 60도를 사용하고 미끄러짐 각도 관리에는 하단 40을 사용합니다. 뒷바퀴가 밖으로 나올 때 완전히 들어 올리지 마십시오. 그러면 뒷타이어가 풀리고 회전이 보장됩니다. 대신 스로틀을 안정적으로 잡고 스티어링을 푸십시오. 차가 저절로 모일 것입니다. 해안 고속도로의 긴 반경 회전에서는 한 번에 몇 초 동안 부분 스로틀로 아름다운 중립 드리프트를 유지할 수 있으며 차량은 그립과 미끄러짐 사이의 칼날에서 균형을 이룹니다.",
+      "de": "Stellen Sie die Totzonen Ihres Controllers für die Lenkung auf 0/100 ein und verringern Sie die Totzone der Beschleunigung im Inneren auf 2. Die Chevrolet Corvette Z06 benötigt die volle Auflösung Ihrer Eingaben – Totzonenneigung führt direkt zu ungenauen Kurveneinfahrten. Die Drosselklappensteuerung beim Verlassen ist das größte Unterscheidungsmerkmal der Fähigkeiten. Stellen Sie sich vor, dass der Auslöser 100 verschiedene Positionen hat; Sie verwenden die oberen 60 für normales Fahren und die unteren 40 für die Steuerung des Schräglaufwinkels. Wenn das Heck ausfällt, heben Sie es nicht vollständig an – das entlastet die Hinterreifen und führt zum Durchdrehen. Halten Sie stattdessen den Gashebel ruhig und drehen Sie die Lenkung zurück. Das Auto wird sich sammeln. Auf den langen Kurven des Coastal Highway können Sie sekundenlang einen schönen neutralen Drift bei Teilgas halten, wobei das Auto auf der Messerschneide zwischen Grip und Schlupf balanciert.",
+      "es": "Configure las zonas muertas de su controlador en 0/100 para la dirección y baje la zona muerta de aceleración interna a 2. El Chevrolet Corvette Z06 necesita la resolución completa de sus entradas: la pendiente de la zona muerta se traduce directamente en entradas imprecisas en las esquinas. El control del acelerador al salir es el mayor diferenciador de habilidades. Piense en el gatillo como si tuviera 100 posiciones distintas; Utilizará los 60 superiores para conducción normal y los 40 inferiores para gestionar el ángulo de deslizamiento. Cuando la parte trasera salga, no la levante por completo; eso descarga las llantas traseras y garantiza un giro. En su lugar, mantenga firme el acelerador y relaje la dirección. El coche se recuperará solo. En las curvas de largo radio de la Coastal Highway, puedes mantener un hermoso derrape neutral con aceleración parcial durante segundos a la vez, con el auto en equilibrio entre el agarre y el deslizamiento.",
+      "fr": "Réglez les zones mortes de votre contrôleur sur 0/100 pour la direction et réduisez la zone morte d'accélération à l'intérieur de 2. La Chevrolet Corvette Z06 a besoin de la pleine résolution de vos entrées - l'inclinaison de la zone morte se traduit directement par des entrées de virage imprécises. Le contrôle de l’accélérateur à la sortie est le plus grand différenciateur de compétences. Considérez le déclencheur comme ayant 100 positions distinctes ; vous utiliserez les 60 premiers pour la conduite normale et les 40 inférieurs pour gérer l'angle de dérapage. Lorsque l’arrière sort, ne le soulevez pas complètement – ​​cela décharge les pneus arrière et garantit une rotation. Au lieu de cela, maintenez l’accélérateur stable et détendez la direction. La voiture se rassemblera. Dans les virages à long rayon de la route côtière, vous pouvez maintenir une belle dérive neutre à régime partiel pendant quelques secondes à la fois, la voiture en équilibre sur le fil du couteau entre l'adhérence et le glissement.",
+      "pt": "Defina as zonas mortas do seu controlador para 0/100 para direção e reduza a zona morta de aceleração para 2. O Chevrolet Corvette Z06 precisa da resolução total de suas entradas - a inclinação da zona morta se traduz diretamente em entradas de curva imprecisas. O controle do acelerador na saída é o maior diferencial de habilidade. Pense no gatilho como tendo 100 posições distintas; você usará os 60 superiores para direção normal e os 40 inferiores para gerenciar o ângulo de escorregamento. Quando a traseira sair, não levante completamente – isso descarrega os pneus traseiros e garante um giro. Em vez disso, mantenha o acelerador firme e desenrole a direção. O carro vai se recompor. Nas curvas de longo raio da Coastal Highway, você pode manter uma bela derrapagem neutra com aceleração parcial por segundos de cada vez, o carro equilibrado no fio da faca entre a aderência e o deslizamento."
+    },
+    {
+      "en": "Handling rates at 9.0/10 for good reason. Turn-in is immediate without being darty, and mid-corner grip holds long after you think the tires should have given up.",
+      "zh": "9.0/10 的处理率是有充分理由的。入弯很快，不会急躁，在您认为轮胎应该放弃的情况下，弯道中的抓地力仍能保持很长时间。",
+      "ja": "ハンドリングレートが 9.0/10 であるのには十分な理由があります。ターンインはダーティになることなく即座に行われ、タイヤが諦めたはずだと思った後もコーナー半ばのグリップは長く維持されます。",
+      "ko": "정당한 이유로 9.0/10의 요금을 처리합니다. 코너링은 무리하지 않고 즉각적이며, 타이어가 포기했어야 한다고 생각한 후에도 코너 중앙 그립이 오랫동안 유지됩니다.",
+      "de": "Die Bearbeitungsraten liegen aus gutem Grund bei 9,0/10. Das Einlenken erfolgt sofort, ohne ruckartig zu sein, und der Grip in der Kurvenmitte bleibt erhalten, lange nachdem man denkt, die Reifen hätten aufgeben sollen.",
+      "es": "Manejando tarifas de 9.0/10 por una buena razón. El giro es inmediato sin ser rápido y el agarre en la mitad de la curva se mantiene mucho después de que crees que los neumáticos deberían haberse rendido.",
+      "fr": "Taux de traitement à 9,0/10 pour une bonne raison. Le virage est immédiat sans être dardant, et l'adhérence à mi-virage dure longtemps après que vous pensiez que les pneus auraient dû abandonner.",
+      "pt": "Lidando com taxas de 9,0/10 por um bom motivo. A entrada de curva é imediata, sem ser arriscada, e a aderência no meio da curva se mantém muito depois de você achar que os pneus deveriam ter desistido."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Most players ruin the Chevrolet Corvette Z06 by chasing horsepower. Resist. A RWD-layout car with 860 PI doesn't need more power — it needs the chassis to deploy what it already has. Prioritize: Aero first on high-speed tracks, weight reduction first on technical circuits — you need both eventually. Budget around 276,000 CR for this baseline.",
+      "zh": "大多数玩家都是因为追逐马力而毁了雪佛兰克尔维特 Z06。抵抗。具有 860 PI 的 RWD 布局汽车不需要更多动力 - 它需要底盘来部署其已有的动力。优先考虑：在高速赛道上首先考虑空气动力学，在技术赛道上首先考虑减重——最终两者都需要。此基准的预算约为 276,000 CR。",
+      "ja": "ほとんどのプレイヤーは馬力を追い求めてシボレー コルベット Z06 を台無しにします。抵抗する。 860 PI を搭載した RWD レイアウトの車には、それ以上のパワーは必要ありません。すでに備えているものを展開するためのシャーシが必要です。優先順位: 高速トラックではエアロを優先し、テクニカル サーキットでは軽量化を優先します。最終的には両方が必要になります。このベースラインの予算は約 276,000 CR です。",
+      "ko": "대부분의 플레이어는 마력을 쫓다가 Chevrolet Corvette Z06을 망칩니다. 저항하다. 860 PI가 장착된 RWD 레이아웃 차량에는 더 많은 전력이 필요하지 않습니다. 이미 보유한 전력을 배포하려면 섀시가 필요합니다. 우선순위: 고속 트랙에서는 Aero가 먼저, 기술 서킷에서는 무게 감소가 먼저입니다. 결국 둘 다 필요합니다. 이 기준에 대한 예산은 약 276,000 CR입니다.",
+      "de": "Die meisten Spieler ruinieren die Chevrolet Corvette Z06, indem sie PS nachjagen. Widerstehen. Ein Auto mit Hinterradantrieb und 860 PI braucht nicht mehr Leistung – es braucht das Fahrwerk, um das einzusetzen, was es bereits hat. Priorisieren Sie: Aero zuerst auf Hochgeschwindigkeitsstrecken, Gewichtsreduzierung zuerst auf technischen Strecken – irgendwann brauchen Sie beides. Planen Sie für diese Basislinie etwa 276.000 CR ein.",
+      "es": "La mayoría de los jugadores arruinan el Chevrolet Corvette Z06 persiguiendo caballos de fuerza. Resistir. Un automóvil con diseño RWD y 860 PI no necesita más potencia: necesita que el chasis despliegue la que ya tiene. Priorice: Aero primero en pistas de alta velocidad, reducción de peso primero en circuitos técnicos; eventualmente necesitará ambas cosas. Presupuesta alrededor de 276.000 CR para esta línea de base.",
+      "fr": "La plupart des joueurs ruinent la Chevrolet Corvette Z06 en recherchant la puissance. Résister. Une voiture à configuration RWD avec 860 PI n'a pas besoin de plus de puissance : elle a besoin du châssis pour déployer ce qu'elle possède déjà. Donnez la priorité : l'aérodynamisme d'abord sur les pistes à grande vitesse, la réduction de poids d'abord sur les circuits techniques : vous aurez éventuellement besoin des deux. Prévoyez environ 276 000 CR pour cette référence.",
+      "pt": "A maioria dos jogadores arruína o Chevrolet Corvette Z06 perseguindo cavalos de potência. Resistir. Um carro com layout RWD com 860 PI não precisa de mais potência – ele precisa do chassi para implantar o que já possui. Priorize: aerodinâmica primeiro em pistas de alta velocidade, redução de peso primeiro em circuitos técnicos – você precisará de ambos eventualmente. Orçamente cerca de 276.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Event-flexible build —</strong> Race tires, sport suspension (not race — you want some compliance for curbs and dirt sections), weight reduction stage 2, street aero, and full bolt-on engine mods short of turbo conversion. This car can enter any race type without feeling compromised. PI around 909. Budget 190,000 CR. The best choice if you want one car for road, street scene, and light off-road without swapping tunes.",
+      "zh": "<strong>灵活的赛事构建 -</strong> 竞赛轮胎、运动悬架（不是竞赛 - 您需要对路缘和泥土路段有一定的合规性）、减重阶段 2、街道空气动力学以及无需涡轮增压转换的完整螺栓固定式发动机模块。这辆车可以参加任何类型的比赛而不会感到妥协。 PI 909 左右。预算 190,000 CR。如果您想要一辆车用于公路、街景和轻型越野而不需要调换音调，那么这是最佳选择。",
+      "ja": "<strong>イベントに柔軟に対応できるビルド -</strong> レース タイヤ、スポーツ サスペンション (レースではありません - 縁石やダート セクションである程度のコンプライアンスが必要です)、軽量化ステージ 2、ストリート エアロ、ターボ変換を必要としない完全なボルトオン エンジン改造。この車はどんなタイプのレースにも妥協せずに参加できます。 PIは909くらい。予算は19万CR。チューニングを変えることなく、ロード、ストリートシーン、軽いオフロードに 1 台の車が必要な場合に最適です。",
+      "ko": "<strong>이벤트에 유연한 빌드 —</strong> 레이스 타이어, 스포츠 서스펜션(레이스가 아님 - 연석 및 비포장 도로에 대한 어느 정도 준수가 필요함), 중량 감소 2단계, 스트리트 에어로 및 터보 변환이 부족한 풀 볼트온 엔진 모드. 이 차는 타협을 느끼지 않고 어떤 경주 유형에도 참가할 수 있습니다. PI 약 909. 예산 190,000 CR. 음악을 바꾸지 않고도 도로, 거리 풍경, 가벼운 오프로드용 자동차를 원하는 경우 최고의 선택입니다.",
+      "de": "<strong>Eventflexible Konstruktion –</strong> Rennreifen, Sportfahrwerk (kein Rennfahrwerk – Sie benötigen eine gewisse Nachgiebigkeit für Bordsteine ​​und unbefestigte Abschnitte), Gewichtsreduzierung Stufe 2, Straßen-Aerodynamik und vollständig anschraubbare Motormodifikationen bis auf den Turboumbau. Dieses Auto kann an jedem Renntyp teilnehmen, ohne sich beeinträchtigt zu fühlen. PI um 909. Budget 190.000 CR. Die beste Wahl, wenn Sie ein Auto für die Straße, Straßenszenen und leichtes Gelände wollen, ohne die Musik zu wechseln.",
+      "es": "<strong>Construcción flexible para eventos:</strong> neumáticos de carrera, suspensión deportiva (no de carrera; desea cierto cumplimiento en bordillos y secciones de tierra), etapa 2 de reducción de peso, aerodinámica callejera y modificaciones de motor totalmente atornilladas sin conversión turbo. Este coche puede participar en cualquier tipo de carrera sin sentirse comprometido. PI alrededor de 909. Presupuesto 190.000 CR. La mejor opción si desea un automóvil para carretera, escena callejera y todoterreno ligero sin cambiar de melodía.",
+      "fr": "<strong>Construction flexible pour l'événement —</strong> Pneus de course, suspension sport (pas de course – vous voulez une certaine conformité pour les trottoirs et les sections de terre), étape 2 de réduction de poids, aérodynamique de rue et mods de moteur entièrement boulonnés sans conversion turbo. Cette voiture peut participer à n’importe quel type de course sans se sentir compromise. PI autour de 909. Budget 190 000 CR. Le meilleur choix si vous voulez une voiture pour la route, les scènes de rue et le tout-terrain léger sans changer de mélodie.",
+      "pt": "<strong>Construção flexível para eventos —</strong> Pneus de corrida, suspensão esportiva (não de corrida — você quer alguma conformidade para meio-fio e seções de terra), estágio 2 de redução de peso, aerodinâmica de rua e mods de motor totalmente aparafusados, sem conversão de turbo. Este carro pode entrar em qualquer tipo de corrida sem se sentir comprometido. PI por volta de 909. Orçamento 190.000 CR. A melhor escolha se você deseja um carro para estrada, cenário de rua e off-road leve sem trocar de música."
+    },
+    {
+      "en": "Drift build: drift suspension, drift tires, welded differential, and full angle kit. The RWD layout gives you the steering lock and throttle control to hold long, smoky drifts through FH6's mountain hairpins.",
+      "zh": "漂移构造：漂移悬架、漂移轮胎、焊接差速器和全角度套件。 RWD 布局为您提供了转向锁和油门控制，可让您在 FH6 的山地发夹弯中保持长时间、烟雾缭绕的漂移。",
+      "ja": "ドリフトビルド: ドリフトサスペンション、ドリフトタイヤ、溶接ディファレンシャル、フルアングルキット。 RWD レイアウトにより、ステアリング ロックとスロットル コントロールが可能になり、FH6 の山間のヘアピンを通る煙のような長いドリフトを維持できます。",
+      "ko": "드리프트 빌드: 드리프트 서스펜션, 드리프트 타이어, 용접된 차동 장치 및 풀 앵글 키트. RWD 레이아웃은 스티어링 잠금 장치와 스로틀 제어 기능을 제공하여 FH6의 산 머리핀을 통과하는 길고 연기가 자욱한 드리프트를 유지합니다.",
+      "de": "Drift-Aufbau: Drift-Federung, Drift-Reifen, geschweißtes Differential und Vollwinkel-Kit. Das RWD-Layout bietet Ihnen den Lenkeinschlag und die Gassteuerung, um lange, rauchige Drifts durch die Berghaarnadeln des FH6 zu meistern.",
+      "es": "Construcción para derrapes: suspensión para derrapes, neumáticos para derrapes, diferencial soldado y kit de ángulo completo. El diseño RWD te brinda el bloqueo de la dirección y el control del acelerador para realizar derrapes largos y llenos de humo a través de las curvas cerradas de montaña del FH6.",
+      "fr": "Construction Drift : suspension Drift, pneus Drift, différentiel soudé et kit d'angle complet. La configuration RWD vous offre le verrouillage de la direction et la commande des gaz pour effectuer de longues dérives enfumées à travers les épingles à cheveux de montagne du FH6.",
+      "pt": "Construção de drift: suspensão de drift, pneus de drift, diferencial soldado e kit de ângulo total. O layout RWD oferece trava de direção e controle do acelerador para segurar desvios longos e esfumaçados nas curvas montanhosas do FH6."
+    },
+    {
+      "en": "A Racing V8 swap turns this into a tire-shredding animal. Only recommended for drag builds or if you genuinely don't care about cornering. The weight penalty over the front axle ruins turn-in. A fully maxed Chevrolet Corvette Z06 — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "改装赛车 V8 后，它就变成了轮胎撕碎动物。仅推荐用于阻力构建或如果您真的不关心转弯。前轴上的重量损失会影响入弯。一辆完全满载的雪佛兰克尔维特 Z06（每次升级，没有预算限制）大约可以运行 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "Racing V8 に交換すると、これがタイヤを引き裂く動物に変わります。ドラッグビルド、またはコーナリングを本当に気にしない場合にのみお勧めします。フロントアクスルにかかる重量ペナルティにより、ターンインが台無しになります。フルマックスのシボレー コルベット Z06 は、すべてのアップグレード、予算制限なしで、交換の選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR で落札されます。",
+      "ko": "Racing V8 교체는 이것을 타이어를 찢는 동물로 바꿉니다. 드래그 빌드 또는 코너링에 전혀 신경 쓰지 않는 경우에만 권장됩니다. 앞 차축에 대한 중량 증가로 인해 회전이 방해됩니다. 최대치의 Chevrolet Corvette Z06(모든 업그레이드, 예산 제한 없음)은 교환 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Ein Racing-V8-Wechsel verwandelt ihn in ein reifenfressendes Tier. Nur für Drag-Builds empfohlen oder wenn Ihnen Kurvenfahrten wirklich egal sind. Der Gewichtsnachteil über der Vorderachse ruiniert das Einlenken. Eine voll ausgestattete Chevrolet Corvette Z06 – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Un cambio de Racing V8 lo convierte en un animal destrozador de neumáticos. Solo se recomienda para construcciones de arrastre o si realmente no te importan las curvas. La penalización de peso sobre el eje delantero arruina la entrada en curva. Un Chevrolet Corvette Z06 al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280,000 y 450,000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Un échange Racing V8 le transforme en un animal déchiqueteur de pneus. Recommandé uniquement pour les constructions de traînée ou si vous ne vous souciez vraiment pas des virages. La pénalité de poids sur l’essieu avant ruine le virage. Une Chevrolet Corvette Z06 au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "Uma troca do Racing V8 transforma isso em um animal destruidor de pneus. Recomendado apenas para construções de arrasto ou se você realmente não se importa com curvas. A penalidade de peso sobre o eixo dianteiro prejudica a curva. Um Chevrolet Corvette Z06 totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR, dependendo das opções de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "When the rear steps out, freeze the throttle position and unwind steering. Lifting completely unloads the rear tires and guarantees a spin.",
+      "zh": "当后轮退出时，冻结油门位置并放松转向。提升可以完全卸载后轮胎并保证旋转。",
+      "ja": "リアが踏み出すときは、スロットル位置を固定し、ステアリングを緩めます。持ち上げるとリアタイヤの荷重が完全に解除され、確実にスピンします。",
+      "ko": "뒤쪽이 나오면 스로틀 위치를 고정하고 스티어링을 푸십시오. 들어올리면 뒷타이어가 완전히 풀리고 스핀이 보장됩니다.",
+      "de": "Wenn das Heck aussteigt, frieren Sie die Gasstellung ein und drehen Sie die Lenkung zurück. Durch das Anheben werden die Hinterreifen vollständig entlastet und ein Durchdrehen ist garantiert.",
+      "es": "Cuando la parte trasera salga, congele la posición del acelerador y relaje la dirección. La elevación descarga completamente los neumáticos traseros y garantiza un giro.",
+      "fr": "Lorsque l'arrière sort, figez la position de l'accélérateur et détendez la direction. Le levage décharge complètement les pneus arrière et garantit un tête-à-queue.",
+      "pt": "Quando a traseira sair, congele a posição do acelerador e desenrole a direção. Levantar descarrega completamente os pneus traseiros e garante um giro."
+    },
+    {
+      "en": "For Speed Zones, approach from 200m further back than you think. Exit speed matters far more than entry speed on a timed zone.",
+      "zh": "对于速度区，请从比您想象的更远 200m 的地方接近。在时区中，退出速度比进入速度更重要。",
+      "ja": "スピードゾーンの場合は、思っているよりも200m奥からアプローチしてください。タイムゾーンでは、入場速度よりも退場速度の方がはるかに重要です。",
+      "ko": "스피드존의 경우 생각보다 200m 더 뒤쪽에서 접근하세요. 종료 속도는 특정 시간대의 진입 속도보다 훨씬 더 중요합니다.",
+      "de": "Bei Geschwindigkeitszonen sollten Sie sich 200 m weiter hinten nähern, als Sie denken. Die Ausgangsgeschwindigkeit ist in einer zeitgesteuerten Zone weitaus wichtiger als die Eintrittsgeschwindigkeit.",
+      "es": "Para las zonas de velocidad, acérquese desde 200 m más atrás de lo que cree. La velocidad de salida importa mucho más que la velocidad de entrada en una zona horaria.",
+      "fr": "Pour les zones de vitesse, approchez-vous 200 m plus loin que vous ne le pensez. La vitesse de sortie compte bien plus que la vitesse d’entrée sur une zone horaire.",
+      "pt": "Para zonas de velocidade, aproxime-se 200m mais atrás do que você imagina. A velocidade de saída é muito mais importante do que a velocidade de entrada em um fuso horário."
+    },
+    {
+      "en": "Download a top-100 rivals ghost and follow it for five laps. You'll spot braking points, lines, and throttle applications you never considered.",
+      "zh": "下载前 100 名对手 Ghost 并跟随它跑五圈。您将发现从未考虑过的制动点、制动线和油门应用。",
+      "ja": "トップ 100 のライバル ゴーストをダウンロードし、それを 5 周追跡します。これまで考えもしなかったブレーキ ポイント、ライン、スロットル アプリケーションを見つけることができます。",
+      "ko": "상위 100위권의 라이벌 유령을 다운로드하고 5바퀴 동안 따라가세요. 전혀 고려하지 않은 제동 지점, 라인 및 스로틀 적용을 발견하게 될 것입니다.",
+      "de": "Laden Sie den Geist eines Top-100-Rivalen herunter und folgen Sie ihm fünf Runden lang. Sie werden Bremspunkte, Linien und Gaspedalbetätigungen entdecken, an die Sie nie gedacht hätten.",
+      "es": "Descarga un fantasma de los 100 mejores rivales y síguelo durante cinco vueltas. Detectarás puntos de frenado, líneas y aplicaciones de aceleración que nunca habías considerado.",
+      "fr": "Téléchargez un fantôme du top 100 des rivaux et suivez-le pendant cinq tours. Vous repérerez des points de freinage, des lignes et des applications d'accélérateur que vous n'aviez jamais envisagées.",
+      "pt": "Baixe um fantasma dos 100 maiores rivais e siga-o por cinco voltas. Você identificará pontos de frenagem, linhas e aplicações de aceleração que nunca considerou."
+    },
+    {
+      "en": "The car rewards smooth hands. Jerky steering inputs upset the rear; think 'guide' rather than 'turn' and you'll go faster with less drama.",
+      "zh": "汽车奖励光滑的双手。转向输入不稳定会扰乱后部；考虑“引导”而不是“转弯”，你会走得更快，而且不会那么戏剧化。",
+      "ja": "車は滑らかな手に報います。ぎくしゃくしたステアリング入力がリアを混乱させます。 「方向転換」ではなく「ガイド」と考えれば、ドラマを少なくしてより速く進むことができます。",
+      "ko": "차는 부드러운 손에 보답합니다. 변덕스러운 스티어링 입력이 후면을 뒤흔들었습니다. '회전'보다는 '안내'를 생각하면 적은 드라마로도 더 빠르게 갈 수 있습니다.",
+      "de": "Das Auto belohnt geschmeidige Hände. Ruckartige Lenkeingaben bringen das Heck durcheinander; Denken Sie eher an „Führen“ als an „Umdrehen“, und Sie werden schneller und mit weniger Drama vorankommen.",
+      "es": "El coche premia las manos suaves. Los movimientos bruscos de la dirección alteraban la parte trasera; piense en \"guiar\" en lugar de \"girar\" e irá más rápido con menos dramatismo.",
+      "fr": "La voiture récompense les mains douces. Des commandes de direction saccadées ont bouleversé l'arrière ; pensez à « guider » plutôt qu'à « tourner » et vous irez plus vite avec moins de drames.",
+      "pt": "O carro recompensa mãos suaves. Entradas de direção bruscas perturbaram a traseira; pense em 'guiar' em vez de 'virar' e você irá mais rápido com menos drama."
+    },
+    {
+      "en": "This car has the chassis to handle more speed than the stock engine provides. Once you've mastered the stock setup, add 30-40 hp — the suspension can cope with the extra pace.",
+      "zh": "这辆车的底盘能够比普通发动机提供更高的速度。一旦您掌握了库存设置，就可以增加 30-40 马力——悬架可以应对额外的速度。",
+      "ja": "この車は、純正エンジンが提供するよりも高速に対応できるシャーシを備えています。純正セットアップをマスターしたら、30 ～ 40 馬力を追加します。サスペンションは追加のペースに対応できます。",
+      "ko": "이 자동차에는 기본 엔진이 제공하는 것보다 더 많은 속도를 처리할 수 있는 섀시가 있습니다. 기본 설정을 마스터한 후에는 30~40마력을 추가하세요. 서스펜션이 추가 속도를 감당할 수 있습니다.",
+      "de": "Dieses Auto verfügt über ein Fahrwerk, das höhere Geschwindigkeiten bewältigen kann, als der Serienmotor bietet. Sobald Sie das serienmäßige Setup beherrschen, fügen Sie 30–40 PS hinzu – die Federung kann das zusätzliche Tempo bewältigen.",
+      "es": "Este automóvil tiene el chasis para manejar más velocidad que la que proporciona el motor original. Una vez que haya dominado la configuración original, agregue entre 30 y 40 hp; la suspensión puede soportar el ritmo adicional.",
+      "fr": "Cette voiture a le châssis pour gérer plus de vitesse que celle fournie par le moteur d'origine. Une fois que vous maîtrisez la configuration d'origine, ajoutez 30 à 40 ch : la suspension peut supporter le rythme supplémentaire.",
+      "pt": "Este carro tem o chassi para lidar com mais velocidade do que o motor padrão oferece. Depois de dominar a configuração original, adicione 30-40 cv – a suspensão pode lidar com o ritmo extra."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Ferrari 296 GTB",
+      "slug": "ferrari-296-gtb",
+      "meta": "S1 · RWD · Mid-engine rival from Maranello"
+    },
+    {
+      "name": "Ford GT",
+      "slug": "ford-gt",
+      "meta": "S1 · RWD · American mid-engine counterpart"
+    },
+    {
+      "name": "Porsche 911 GT3 RS",
+      "slug": "porsche-911-gt3-rs",
+      "meta": "S1 · RWD · Rear-engine precision alternative"
+    },
+    {
+      "name": "McLaren Artura",
+      "slug": "mclaren-artura",
+      "meta": "S1 · RWD · Hybrid mid-engine competitor"
+    }
+  ]
+}

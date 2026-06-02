@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-page="tuning">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://fh6wiki.com/tuning-calculator">
+  <meta name="description" content="Free FH6 tuning calculator for all 60 cars. Adjust tire pressure, gearing, suspension, and aero with 6 built-in presets. See real-time PI changes on a radar chart.">
+  <title>Free FH6 Tuning Calculator — 60 Cars, 6 Presets &amp; Live PI Preview</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" as="style" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Free FH6 Tuning Calculator","url":"https://fh6wiki.com/tuning-calculator","description":"Free FH6 tuning calculator for all 60 cars with 6 built-in presets. Adjust tire pressure, gearing, suspension and aero to see live PI changes on a radar chart.","applicationCategory":"GameApplication","operatingSystem":"All"}
+  </script>
+  <meta property="og:title" content="Free FH6 Tuning Calculator — 60 Cars, 6 Presets &amp; Live PI Preview">
+  <meta property="og:description" content="Select any FH6 car and tune it in real-time. Adjust tire pressure, gearing, suspension, diff, and aero. See live radar chart updates.">
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/tuning-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Tuning Calculator — Live Performance Radar | FH6 Wiki">
+  <meta name="twitter:description" content="Real-time FH6 tuning calculator. Radar chart updates live as you adjust settings.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <style>
+    .tune-layout { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:20px 0; }
+    .car-select { width:100%; padding:10px 14px; border-radius:8px; border:1px solid #2a2a3a; background:#1a1a2a; color:#e0e0e0; font-size:15px; outline:none; }
+    .car-select:focus { border-color:#ff6b35; }
+    .tune-panel { background:#1a1a2a; border-radius:12px; padding:24px; border:1px solid #2a2a3a; }
+    .tune-panel h3 { margin:0 0 16px; font-size:16px; color:#fff; }
+    .slider-group { margin-bottom:18px; }
+    .slider-group label { display:flex; justify-content:space-between; font-size:13px; color:#888; margin-bottom:4px; }
+    .slider-group label span { color:#ccc; font-weight:600; }
+    .slider-group input[type=range] { width:100%; accent-color:#ff6b35; }
+    .slider-group .slider-hint { font-size:11px; color:#555; margin-top:2px; }
+    .chart-wrap { background:#1a1a2a; border-radius:12px; padding:20px; border:1px solid #2a2a3a; display:flex; flex-direction:column; align-items:center; }
+    .chart-wrap h3 { margin:0 0 8px; font-size:16px; color:#fff; text-align:center; }
+    .chart-wrap canvas { max-height:380px; }
+    .pi-display { text-align:center; margin-top:12px; }
+    .pi-value { font-size:36px; font-weight:800; }
+    .pi-value.up { color:#2ecc71; } .pi-value.down { color:#e74c3c; } .pi-value.same { color:#fff; }
+    .pi-label { font-size:12px; color:#666; }
+    .pi-delta { font-size:14px; font-weight:600; margin-left:8px; }
+    .car-info { display:flex; gap:16px; align-items:center; margin-bottom:16px; padding:14px 18px; background:#1a1a2a; border-radius:10px; border:1px solid #2a2a3a; }
+    .car-info .ci-class { padding:4px 12px; border-radius:6px; font-size:12px; font-weight:700; }
+    .ci-class.S2 { background:rgba(231,76,60,0.2); color:#e74c3c; }
+    .ci-class.S1 { background:rgba(243,156,18,0.2); color:#f39c12; }
+    .ci-class.A { background:rgba(46,204,113,0.2); color:#2ecc71; }
+    .ci-class.B { background:rgba(52,152,219,0.2); color:#3498db; }
+    .car-info .ci-detail { font-size:13px; color:#888; }
+    .car-info .ci-detail strong { color:#ccc; }
+    .preset-btns { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
+    .preset-btn { padding:6px 14px; border-radius:6px; border:1px solid #2a2a3a; background:#1a1a2a; color:#888; cursor:pointer; font-size:12px; font-weight:500; }
+    .preset-btn:hover,.preset-btn.active { color:#fff; border-color:#ff6b35; }
+    .reset-all-btn { padding:8px 20px; border-radius:6px; border:1px solid #444; background:transparent; color:#888; cursor:pointer; font-size:13px; display:block; margin:0 auto; }
+    .reset-all-btn:hover { border-color:#ff6b35; color:#ff6b35; }
+    @media (max-width:768px) { .tune-layout { grid-template-columns:1fr; } }
+  </style>
+  <script defer src="js/analytics.js"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home">Home</a><a href="cars" data-nav="cars">Car List</a>
+    <a href="map" data-nav="map">Map</a><a href="beginner-guide" data-nav="beginner">Beginner Guide</a>
+    <a href="guides" data-nav="guides">Guides</a><a href="compare-cars" data-nav="compare">Compare Cars</a>
+    <a href="download" data-nav="download">Download</a><a href="requirements" data-nav="requirements">Requirements</a>
+    <a href="tools" data-nav="tools">Tools</a><a href="speed-zones" data-nav="speedzones">Speed Zones</a>
+    <a href="tuning-calculator" data-nav="tuning" style="color:#ff6b35">Tuning</a>
+    <a href="faq" data-nav="faq">FAQ</a><a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+  </div>
+</nav>
+<section class="hero stunts-hero">
+  <div class="hero-badge">Interactive Tool</div>
+  <h1>FH6 Tuning Calculator</h1>
+  <p>Select any car and adjust tuning parameters in real-time. Watch the performance radar update live as you tweak each setting.</p>
+</section>
+<div class="content" id="content">
+  <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="tools">Tools</a> &rsaquo; <span>Tuning Calculator</span></div>
+  <div class="car-info" id="carInfo"><span style="color:#666">Loading cars...</span></div>
+  <select class="car-select" id="carSelect" onchange="selectCar()"><option>Loading cars...</option></select>
+  <div class="preset-btns">
+    <span style="color:#666;font-size:12px;line-height:30px;margin-right:4px">Presets:</span>
+    <button class="preset-btn active" onclick="loadPreset('balanced')">Balanced</button>
+    <button class="preset-btn" onclick="loadPreset('speed')">Top Speed</button>
+    <button class="preset-btn" onclick="loadPreset('grip')">Max Grip</button>
+    <button class="preset-btn" onclick="loadPreset('drift')">Drift Setup</button>
+    <button class="preset-btn" onclick="loadPreset('offroad')">Off-Road</button>
+    <button class="preset-btn" onclick="loadPreset('drag')">Drag Strip</button>
+  </div>
+  <div class="tune-layout">
+    <div class="tune-panel">
+      <h3>Tuning Settings</h3>
+      <div class="slider-group"><label>Tire Pressure (PSI) <span id="tireVal">32</span></label><input type="range" id="tirePressure" min="24" max="42" value="32" oninput="onSlider()"><div class="slider-hint">Lower = more grip, less top speed. Higher = less grip, more speed.</div></div>
+      <div class="slider-group"><label>Final Drive Ratio <span id="gearVal">3.50</span></label><input type="range" id="finalDrive" min="2.5" max="5.5" value="3.5" step="0.1" oninput="onSlider()"><div class="slider-hint">Lower = higher top speed, slower accel. Higher = quicker accel, lower top speed.</div></div>
+      <div class="slider-group"><label>Spring Stiffness (kgf/mm) <span id="springVal">8.0</span></label><input type="range" id="springStiff" min="4" max="14" value="8" step="0.1" oninput="onSlider()"><div class="slider-hint">Lower = softer ride, better off-road. Higher = stiffer, better cornering.</div></div>
+      <div class="slider-group"><label>Anti-Roll Bar <span id="arbVal">20</span></label><input type="range" id="antiroll" min="8" max="32" value="20" oninput="onSlider()"><div class="slider-hint">Lower = more body roll, better drift. Higher = less roll, sharper turn-in.</div></div>
+      <div class="slider-group"><label>Downforce (lbs) <span id="aeroVal">150</span></label><input type="range" id="downforce" min="50" max="400" value="150" step="10" oninput="onSlider()"><div class="slider-hint">Lower = less drag, higher top speed. Higher = more grip in corners, less speed.</div></div>
+      <button class="reset-all-btn" onclick="resetTune()">Reset to Default</button>
+    </div>
+    <div class="chart-wrap">
+      <h3>Performance Radar</h3>
+      <canvas id="radarChart"></canvas>
+      <div class="pi-display">
+        <div class="pi-label">Estimated Performance Index</div>
+        <span class="pi-value same" id="piValue">--</span>
+        <span class="pi-delta" id="piDelta"></span>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><h3>FH6<span style="color:#ff6b35">Wiki</span></h3><p>Your complete Forza Horizon 6 guide, database, and tools hub.</p></div>
+    <div class="footer-col"><h4>Database</h4><a href="cars">Car List</a><a href="map">Map & Locations</a><a href="speed-zones">Speed Zones</a><a href="compare-cars">Compare Cars</a></div>
+    <div class="footer-col"><h4>Tools</h4><a href="tools">All Tools</a><a href="tuning-calculator">Tuning Calculator</a><a href="compare-cars">Compare Cars</a></div>
+    <div class="footer-col"><h4>Explore</h4><a href="faq">FAQ</a><a href="privacy-policy">Privacy</a><a href="contact">Contact</a></div>
+  </div>
+  <div class="footer-bottom"><p>FH6Wiki is a fan-made resource. Not affiliated with Playground Games or Microsoft.</p></div>
+</footer>
+<script defer src="js/i18n.js"></script>
+<script defer src="js/ui.js?v=2"></script>
+<script>
+const DIMS = ["Speed","Handling","Acceleration","Launch","Braking","Offroad"];
+const PRESETS = {
+  balanced:   {tirePressure:32,finalDrive:3.5,springStiff:8,antiroll:20,downforce:150},
+  speed:      {tirePressure:40,finalDrive:2.8,springStiff:9,antiroll:24,downforce:80},
+  grip:       {tirePressure:26,finalDrive:3.8,springStiff:12,antiroll:28,downforce:320},
+  drift:      {tirePressure:36,finalDrive:4.2,springStiff:6,antiroll:10,downforce:90},
+  offroad:    {tirePressure:24,finalDrive:4.8,springStiff:4.5,antiroll:10,downforce:60},
+  drag:       {tirePressure:28,finalDrive:2.5,springStiff:7,antiroll:10,downforce:70}
+};
+let cars = [];
+let chart = null;
+let currentCar = null;
+let currentBase = {speed:0,handling:0,acceleration:0,launch:0,braking:0,offroad:0,pi:0};
+
+const ctx = document.getElementById("radarChart").getContext("2d");
+chart = new Chart(ctx, {
+  type: "radar",
+  data: {
+    labels: DIMS,
+    datasets: [{
+      label: "Stock", data: [5,5,5,5,5,5],
+      backgroundColor: "rgba(255,107,53,0.08)", borderColor: "rgba(255,107,53,0.5)", borderWidth: 2, pointRadius: 3, pointBackgroundColor: "#ff6b35",
+    },{
+      label: "Tuned", data: [5,5,5,5,5,5],
+      backgroundColor: "rgba(46,204,113,0.12)", borderColor: "rgba(46,204,113,0.8)", borderWidth: 2.5, pointRadius: 4, pointBackgroundColor: "#2ecc71",
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: true,
+    scales: { r: { min:0, max:10, ticks: { stepSize:2, color:"#555", backdropColor:"transparent" }, grid: { color:"rgba(255,255,255,0.06)" }, angleLines: { color:"rgba(255,255,255,0.06)" }, pointLabels: { color:"#999", font:{size:12} } } },
+    plugins: { legend: { labels: { color:"#888", font:{size:12}, usePointStyle:true, pointStyle:"circle" } } }
+  }
+});
+
+fetch("/js/car-summary.json").then(r => r.json()).then(data => {
+  cars = data;
+  const sel = document.getElementById("carSelect");
+  sel.innerHTML = "";
+  for (let i = 0; i < cars.length; i++) {
+    sel.innerHTML += '<option value="'+i+'">'+cars[i].name+' ('+cars[i].class+' · '+cars[i].power+')</option>';
+  }
+  selectCar();
+});
+
+function selectCar() {
+  const i = +document.getElementById("carSelect").value;
+  currentCar = cars[i];
+  const c = currentCar;
+  currentBase = {speed:+c.speed,handling:+c.handling,acceleration:+c.acceleration,launch:+c.launch,braking:+c.braking,offroad:+c.offroad,pi:+c.pi};
+  const cls = c.class || "";
+  document.getElementById("carInfo").innerHTML = '<span class="ci-class '+cls+'">'+cls+'</span><span class="ci-detail"><strong>'+c.power+'</strong> &middot; '+c.weight+' &middot; '+c.drivetrain+' &middot; '+c.engine+'</span>';
+  document.getElementById("piValue").textContent = currentBase.pi;
+  document.getElementById("piValue").className = "pi-value same";
+  document.getElementById("piDelta").textContent = "";
+  chart.data.datasets[0].data = [currentBase.speed,currentBase.handling,currentBase.acceleration,currentBase.launch,currentBase.braking,currentBase.offroad];
+  loadPreset("balanced");
+}
+
+function onSlider() {
+  document.getElementById("tireVal").textContent = document.getElementById("tirePressure").value;
+  document.getElementById("gearVal").textContent = parseFloat(document.getElementById("finalDrive").value).toFixed(2);
+  document.getElementById("springVal").textContent = parseFloat(document.getElementById("springStiff").value).toFixed(1);
+  document.getElementById("arbVal").textContent = document.getElementById("antiroll").value;
+  document.getElementById("aeroVal").textContent = document.getElementById("downforce").value;
+  updateRadar();
+}
+
+function updateRadar() {
+  if (!currentCar) return;
+  const tire = +document.getElementById("tirePressure").value;
+  const gear = +document.getElementById("finalDrive").value;
+  const spring = +document.getElementById("springStiff").value;
+  const arb = +document.getElementById("antiroll").value;
+  const aero = +document.getElementById("downforce").value;
+  const base = currentBase;
+
+  const tireFactor = (tire - 32) * 0.015;
+  const gearFactor = (3.5 - gear) * 0.25;
+  const springFactor = (spring - 8) * 0.03;
+  const arbFactor = (arb - 20) * 0.01;
+  const aeroFactor = (aero - 150) * 0.008;
+
+  let spd = base.speed - tireFactor*0.5 + gearFactor*0.8 - aeroFactor*0.6 + springFactor*0.2;
+  let hnd = base.handling - tireFactor*0.3 - gearFactor*0.3 + springFactor*0.5 + arbFactor*0.6 + aeroFactor*0.4;
+  let acc = base.acceleration + gearFactor*0.6 - aeroFactor*0.3 - springFactor*0.1;
+  let lch = base.launch + gearFactor*0.7 + tireFactor*0.4;
+  let brk = base.braking + tireFactor*0.5 + aeroFactor*0.2;
+  let off = base.offroad + springFactor*0.3 - aeroFactor*0.1 + tireFactor*0.2;
+
+  const clamp = v => Math.max(0.5, Math.min(10, v));
+  const tuned = [clamp(spd),clamp(hnd),clamp(acc),clamp(lch),clamp(brk),clamp(off)];
+
+  chart.data.datasets[0].data = [base.speed,base.handling,base.acceleration,base.launch,base.braking,base.offroad];
+  chart.data.datasets[1].data = tuned;
+  chart.update("none");
+
+  const baseAvg = (base.speed+base.handling+base.acceleration+base.launch+base.braking+base.offroad)/6;
+  const tunedAvg = tuned.reduce((a,b)=>a+b)/6;
+  const delta = (tunedAvg - baseAvg) * (currentBase.pi / baseAvg);
+  const newPI = Math.round(currentBase.pi + delta);
+
+  const piEl = document.getElementById("piValue");
+  const deltaEl = document.getElementById("piDelta");
+  piEl.textContent = newPI;
+  if (newPI > currentBase.pi) { piEl.className = "pi-value up"; deltaEl.innerHTML = '+'+Math.abs(newPI-currentBase.pi)+' PI'; deltaEl.style.color="#2ecc71"; }
+  else if (newPI < currentBase.pi) { piEl.className = "pi-value down"; deltaEl.innerHTML = '-'+Math.abs(newPI-currentBase.pi)+' PI'; deltaEl.style.color="#e74c3c"; }
+  else { piEl.className = "pi-value same"; deltaEl.innerHTML = ""; }
+}
+
+function loadPreset(name) {
+  const p = PRESETS[name];
+  document.getElementById("tirePressure").value = p.tirePressure;
+  document.getElementById("finalDrive").value = p.finalDrive;
+  document.getElementById("springStiff").value = p.springStiff;
+  document.getElementById("antiroll").value = p.antiroll;
+  document.getElementById("downforce").value = p.downforce;
+  document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+  event.target.classList.add("active");
+  onSlider();
+}
+
+function resetTune() { loadPreset("balanced"); }
+
+document.addEventListener("DOMContentLoaded", () => {});
+</script>
+</body>
+</html>

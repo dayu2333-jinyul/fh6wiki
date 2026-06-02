@@ -1,0 +1,927 @@
+{
+  "slug": "pagani-huayra-r",
+  "name": {
+    "en": "Pagani Huayra R",
+    "zh": "帕加尼 Huayra R",
+    "ja": "パガーニ ウアイラ R",
+    "ko": "파가니 와이라 R",
+    "de": "Pagani Huayra R",
+    "es": "Pagani Huayra R",
+    "fr": "Pagani Huayra R",
+    "pt": "Pagani Huayra R"
+  },
+  "description": {
+    "en": "850 hp and 1,050 kg make for an interesting power-to-weight ratio. This is the kind of car that makes you look for the long way home.",
+    "zh": "850 马力和 1,050 公斤的功率重量比非常有趣。这就是那种让你寻找远方回家的车。",
+    "ja": "850 馬力と 1,050 kg という興味深いパワーウェイトレシオが得られます。家までの長い道のりを探したくなるような車です。",
+    "ko": "850마력과 1,050kg의 출력 대 중량 비율은 흥미로운 수준입니다. 집으로 가는 먼 길을 찾게 만드는 종류의 차입니다.",
+    "de": "850 PS und 1.050 kg sorgen für ein interessantes Leistungsgewicht. Dies ist die Art von Auto, bei dem Sie sich auf den langen Weg nach Hause freuen.",
+    "es": "850 CV y ​​1.050 kg conforman una interesante relación potencia-peso. Este es el tipo de coche que te hace buscar el camino más largo a casa.",
+    "fr": "850 ch et 1 050 kg offrent un rapport puissance/poids intéressant. C’est le genre de voiture qui vous fait chercher à faire un long chemin pour rentrer chez vous.",
+    "pt": "850 cv e 1.050 kg proporcionam uma relação potência-peso interessante. Esse é o tipo de carro que faz você procurar o caminho mais longo para casa."
+  },
+  "class": "S2",
+  "drivetrain": "RWD",
+  "power": "850 hp",
+  "year": "2024",
+  "weight": "1,050 kg",
+  "engine": {
+    "en": "6.0L Naturally Aspirated V12 (HWA)",
+    "zh": "6.0L 自然吸气 V12 (HWA)",
+    "ja": "6.0L 自然吸気 V12 (HWA)",
+    "ko": "6.0L 자연흡기 V12(HWA)",
+    "de": "6,0 l V12-Saugmotor (HWA)",
+    "es": "V12 de aspiración natural de 6,0 L (HWA)",
+    "fr": "V12 atmosphérique de 6,0 L (HWA)",
+    "pt": "6.0L V12 naturalmente aspirado (HWA)"
+  },
+  "image": "pagani-huayra-r.jpg",
+  "brand": "Pagani",
+  "speed": "9.3",
+  "handling": "9.8",
+  "acceleration": "9.2",
+  "launch": "7.8",
+  "braking": "9.5",
+  "offroad": "1.5",
+  "pi": "985",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "速度",
+        "ja": "スピード",
+        "ko": "속도",
+        "de": "Geschwindigkeit",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "pt": "Velocidade"
+      },
+      "value": "9.3",
+      "notes": {
+        "en": "Monster on the straights, will walk most cars in its class",
+        "zh": "直道上的怪物，可以行驶同级别中的大多数汽车",
+        "ja": "ストレートではモンスター、このクラスのほとんどの車を歩き回ります",
+        "ko": "직선 도로의 괴물은 동급 차량 대부분을 걸을 것입니다",
+        "de": "Monster auf den Geraden, wird die meisten Autos seiner Klasse bewältigen",
+        "es": "Monster en las rectas, caminará con la mayoría de los coches de su clase",
+        "fr": "Monstre en ligne droite, marchera avec la plupart des voitures de sa catégorie",
+        "pt": "Monstro nas retas, vai andar com a maioria dos carros da sua classe"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "处理",
+        "ja": "取り扱い",
+        "ko": "처리 중",
+        "de": "Handhabung",
+        "es": "Manejo",
+        "fr": "Manutention",
+        "pt": "Manuseio"
+      },
+      "value": "9.8",
+      "notes": {
+        "en": "Rear end gets a little loose if you're too aggressive on throttle",
+        "zh": "如果你猛踩油门，后端会有点松",
+        "ja": "アクセルを強く踏みすぎるとリアエンドが少し緩んでしまいます",
+        "ko": "스로틀을 너무 공격적으로 사용하면 뒷부분이 약간 느슨해집니다",
+        "de": "Das Heck wird etwas locker, wenn man zu aggressiv Gas gibt",
+        "es": "La parte trasera se afloja un poco si eres demasiado agresivo al acelerar",
+        "fr": "L'arrière se détache un peu si vous êtes trop agressif sur l'accélérateur",
+        "pt": "A traseira fica um pouco solta se você for muito agressivo no acelerador"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "加速",
+        "ja": "加速度",
+        "ko": "가속",
+        "de": "Beschleunigung",
+        "es": "Aceleración",
+        "fr": "Accélération",
+        "pt": "Aceleração"
+      },
+      "value": "9.2",
+      "notes": {
+        "en": "Launches hard out of slow corners, the kind of pull that pins you to the seat",
+        "zh": "从缓慢的弯道中猛烈地起步，这种拉力会将您固定在座位上",
+        "ja": "低速コーナーからの立ち上がりが激しく、シートに固定されるような引っ張り心地",
+        "ko": "느린 모퉁이에서 세게 달려가서 좌석에 고정될 정도",
+        "de": "Springt hart aus langsamen Kurven heraus, die Art von Sog, die einen am Sitz festhält",
+        "es": "Se lanza con fuerza al salir de curvas lentas, el tipo de tirón que te inmoviliza al asiento",
+        "fr": "Lance fort dans les virages lents, le genre de traction qui vous cloue au siège",
+        "pt": "Lança com força em curvas lentas, o tipo de puxão que prende você ao assento"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "发射",
+        "ja": "打ち上げ",
+        "ko": "발사",
+        "de": "Starten Sie",
+        "es": "Lanzamiento",
+        "fr": "Lancement",
+        "pt": "Lançar"
+      },
+      "value": "7.8",
+      "notes": {
+        "en": "Mid-engine balance pays off here. Weight shifts rearward and the tires hook up immediately",
+        "zh": "中置引擎平衡在这里得到了回报。重量向后移动，轮胎立即挂起",
+        "ja": "ここではミッドシップのバランスが功を奏します。体重が後方に移動し、タイヤがすぐに接続されます",
+        "ko": "미드엔진 밸런스는 여기서 성과를 냅니다. 무게가 뒤쪽으로 이동하고 타이어가 즉시 연결됩니다.",
+        "de": "Hier zahlt sich die Mittelmotor-Balance aus. Das Gewicht verlagert sich nach hinten und die Reifen verhaken sich sofort",
+        "es": "El equilibrio del motor central aquí da sus frutos. El peso se desplaza hacia atrás y los neumáticos se enganchan inmediatamente",
+        "fr": "L’équilibre du moteur central est payant ici. Le poids se déplace vers l'arrière et les pneus s'accrochent immédiatement",
+        "pt": "O equilíbrio do motor central compensa aqui. O peso muda para trás e os pneus engatam imediatamente"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "制动",
+        "ja": "制動",
+        "ko": "제동",
+        "de": "Bremsen",
+        "es": "Frenado",
+        "fr": "Freinage",
+        "pt": "Frenagem"
+      },
+      "value": "9.5",
+      "notes": {
+        "en": "Stopping power is good, not great. Upgrading pads helps a lot",
+        "zh": "制动力是好的，但不是很好。升级垫有很大帮助",
+        "ja": "制動力は優れているが、優れているわけではない。パッドのアップグレードは非常に役立ちます",
+        "ko": "제동력은 좋지만 좋지는 않습니다. 패드를 업그레이드하면 많은 도움이 됩니다",
+        "de": "Die Bremskraft ist gut, nicht großartig. Das Aufrüsten der Pads hilft sehr",
+        "es": "El poder de frenado es bueno, no excelente. Actualizar las almohadillas ayuda mucho",
+        "fr": "Le pouvoir d’arrêt est bon, mais pas génial. La mise à niveau des pads aide beaucoup",
+        "pt": "O poder de parada é bom, não ótimo. Atualizar pads ajuda muito"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "越野",
+        "ja": "未舗装道路",
+        "ko": "오프로드",
+        "de": "Offroad",
+        "es": "Fuera de la carretera",
+        "fr": "Hors route",
+        "pt": "Fora da estrada"
+      },
+      "value": "1.5",
+      "notes": {
+        "en": "Actually fun on gravel with the right tires. Who knew?",
+        "zh": "使用合适的轮胎在砾石路上行驶实际上很有趣。谁知道？",
+        "ja": "適切なタイヤを履けば、グラベルでも本当に楽しいです。誰が知っていましたか？",
+        "ko": "올바른 타이어를 사용하면 자갈길에서 실제로 재미를 느낄 수 있습니다. 누가 알았나요?",
+        "de": "Mit den richtigen Reifen macht es auf Schotter tatsächlich Spaß. Wer wusste?",
+        "es": "Realmente divertido sobre grava con los neumáticos adecuados. ¿Quién lo sabía?",
+        "fr": "Vraiment amusant sur gravier avec les bons pneus. Qui savait ?",
+        "pt": "Realmente divertido em cascalho com os pneus certos. Quem sabia?"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI（股票）",
+        "ja": "PI（株式）",
+        "ko": "PI(주식)",
+        "de": "PI (Aktie)",
+        "es": "PI (acciones)",
+        "fr": "IP (Stock)",
+        "pt": "PI (estoque)"
+      },
+      "value": "985",
+      "notes": {
+        "en": "Borderline X-class. One of the highest PI cars in the game",
+        "zh": "边缘X级。游戏中 PI 最高的汽车之一",
+        "ja": "ボーダーラインのXクラス。ゲーム内で最も高いPI車の1つ",
+        "ko": "경계선 X급. 게임에서 가장 높은 PI 자동차 중 하나",
+        "de": "Grenzreiche X-Klasse. Eines der Autos mit dem höchsten PI im Spiel",
+        "es": "Clase X límite. Uno de los coches con PI más alto del juego.",
+        "fr": "Classe X limite. L'une des voitures PI les plus élevées du jeu",
+        "pt": "Classe X limítrofe. Um dos carros com PI mais alto do jogo"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Gearing is spot-on out of the box. No awkward gaps in the powerband",
+      "zh": "传动装置开箱即用。功率带中没有尴尬的间隙",
+      "ja": "ギアは箱から出してすぐに使えます。パワーバンドに厄介なギャップはありません",
+      "ko": "기어링은 기본적으로 정확합니다. 파워밴드에 어색한 틈이 없습니다",
+      "de": "Das Getriebe ist sofort einsatzbereit. Keine unangenehmen Lücken im Leistungsband",
+      "es": "El engranaje es perfecto desde el primer momento. Sin espacios incómodos en la banda de potencia",
+      "fr": "L'engrenage est parfait dès la sortie de la boîte. Pas de lacunes gênantes dans la bande de puissance",
+      "pt": "A engrenagem está pronta para uso. Sem lacunas estranhas na faixa de potência"
+    },
+    {
+      "en": "Power delivery is smooth and predictable, making it easy to drive fast",
+      "zh": "动力传输平稳且可预测，让您轻松快速驾驶",
+      "ja": "電力供給はスムーズで予測可能であり、高速運転が容易になります。",
+      "ko": "동력 전달이 원활하고 예측 가능하여 빠르게 운전하기가 쉽습니다",
+      "de": "Die Leistungsabgabe erfolgt gleichmäßig und vorhersehbar, sodass Sie problemlos schnell fahren können",
+      "es": "La entrega de potencia es suave y predecible, lo que facilita conducir rápido",
+      "fr": "La fourniture de puissance est fluide et prévisible, ce qui facilite une conduite rapide",
+      "pt": "A entrega de potência é suave e previsível, facilitando a condução rápida"
+    },
+    {
+      "en": "Sounds like motorsport. The audio team earned their paycheck on this one",
+      "zh": "听起来像赛车运动。音频团队靠这个赚到了薪水",
+      "ja": "モータースポーツっぽいですね。オーディオチームはこれで給料を稼いだ",
+      "ko": "모터스포츠 같군요. 오디오 팀은 이것으로 월급을 받았습니다",
+      "de": "Klingt nach Motorsport. Das Audio-Team hat sich damit seinen Lohn verdient",
+      "es": "Suena a deporte de motor. El equipo de audio ganó su sueldo con este",
+      "fr": "Cela ressemble à du sport automobile. L'équipe audio a gagné son salaire sur celui-ci",
+      "pt": "Parece automobilismo. A equipe de áudio ganhou seu salário com isso"
+    },
+    {
+      "en": "Engine note is intoxicating — one of the best sounding cars in the game",
+      "zh": "引擎声令人陶醉——游戏中声音最好的汽车之一",
+      "ja": "エンジン音は人を魅了する - ゲーム内で最高のサウンドを誇る車の 1 つ",
+      "ko": "엔진 소리는 중독성이 있습니다. 게임에서 가장 좋은 소리를 내는 자동차 중 하나입니다",
+      "de": "Der Motorsound ist berauschend – eines der am besten klingenden Autos im Spiel",
+      "es": "La nota del motor es embriagadora: uno de los autos con mejor sonido del juego",
+      "fr": "La sonorité du moteur est enivrante : l'une des meilleures voitures du jeu",
+      "pt": "A nota do motor é inebriante – um dos carros com melhor som do jogo"
+    },
+    {
+      "en": "Weight distribution is near perfect. The car does exactly what you ask of it",
+      "zh": "重量分布近乎完美。汽车完全按照您的要求行事",
+      "ja": "重量配分はほぼ完璧です。車はあなたが求めたことを正確に実行します",
+      "ko": "무게 배분은 거의 완벽합니다. 자동차는 당신이 요구하는 대로 정확하게 작동합니다",
+      "de": "Die Gewichtsverteilung ist nahezu perfekt. Das Auto macht genau das, was Sie von ihm verlangen",
+      "es": "La distribución del peso es casi perfecta. El coche hace exactamente lo que le pides.",
+      "fr": "La répartition du poids est presque parfaite. La voiture fait exactement ce que vous lui demandez",
+      "pt": "A distribuição de peso é quase perfeita. O carro faz exatamente o que você pede"
+    },
+    {
+      "en": "Rarity factor in-game means you'll stand out in online lobbies",
+      "zh": "游戏中的稀有因素意味着您将在在线大厅中脱颖而出",
+      "ja": "ゲーム内のレアリティ要素により、オンライン ロビーで目立つことができます",
+      "ko": "게임 내 희귀성 요소는 온라인 로비에서 눈에 띌 수 있다는 것을 의미합니다",
+      "de": "Der Seltenheitsfaktor im Spiel bedeutet, dass Sie in Online-Lobbys auffallen",
+      "es": "El factor de rareza en el juego significa que destacarás en los lobbys en línea",
+      "fr": "Le facteur de rareté dans le jeu signifie que vous vous démarquerez dans les lobbies en ligne",
+      "pt": "O fator raridade no jogo significa que você se destacará nos lobbies online"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Feels heavy in transition. Quick direction changes upset the chassis more than they should",
+      "zh": "过渡时感觉沉重。快速方向改变对底盘的干扰超出了应有的范围",
+      "ja": "移行時に重く感じます。素早い方向転換は必要以上にシャーシを混乱させる",
+      "ko": "전환시 무거운 느낌이 듭니다. 빠른 방향 전환은 예상보다 섀시를 더 혼란스럽게 만듭니다",
+      "de": "Fühlt sich im Übergang schwer an. Schnelle Richtungswechsel bringen das Fahrwerk mehr durcheinander, als es sollte",
+      "es": "Se siente pesado en transición. Los cambios rápidos de dirección alteran el chasis más de lo debido",
+      "fr": "Cela semble lourd en transition. Des changements de direction rapides perturbent le châssis plus qu'ils ne le devraient",
+      "pt": "Parece pesado na transição. Mudanças rápidas de direção perturbam o chassi mais do que deveriam"
+    },
+    {
+      "en": "Wheelspin prone in 1st and 2nd. Short-shifting helps but it's annoying to manage",
+      "zh": "第一和第二处车轮容易打滑。短班有帮助，但管理起来很烦人",
+      "ja": "1速と2速でホイールスピンしやすい。短いシフトは便利ですが、管理するのが面倒です",
+      "ko": "1차와 2차에서는 휠스핀이 발생하기 쉽습니다. 짧은 변속은 도움이 되지만 관리하기가 귀찮습니다",
+      "de": "Neigung zum Durchdrehen der Räder im 1. und 2. Gang. Kurzes Schalten hilft, aber es ist nervig, damit umzugehen",
+      "es": "Las ruedas son propensas a patinar en 1.ª y 2.ª. Los cambios cortos ayudan pero es molesto manejarlos",
+      "fr": "Les roues sont sujettes au patinage en 1ère et 2ème. Les changements de vitesse courts aident mais c'est ennuyeux à gérer",
+      "pt": "Wheelspin propenso em 1º e 2º. Mudanças curtas ajudam, mas é chato de gerenciar"
+    },
+    {
+      "en": "Stock tires are a letdown. Budget for a tire upgrade before you take it online",
+      "zh": "库存轮胎令人失望。在网上进行轮胎升级之前先做好预算",
+      "ja": "純正タイヤは残念です。オンラインでタイヤをアップグレードする前に、タイヤのアップグレードの予算を立てましょう",
+      "ko": "재고 타이어는 실망 스럽습니다. 온라인으로 구매하기 전에 타이어 업그레이드 예산을 책정하세요",
+      "de": "Serienreifen sind eine Enttäuschung. Planen Sie ein Reifen-Upgrade ein, bevor Sie es online in Anspruch nehmen",
+      "es": "Los neumáticos originales son una decepción. Haga un presupuesto para una actualización de llantas antes de ponerla en línea",
+      "fr": "Les pneus d'origine sont une déception. Budget pour une mise à niveau de pneu avant de le mettre en ligne",
+      "pt": "Os pneus originais são uma decepção. Orçamento para uma atualização de pneu antes de colocá-lo online"
+    },
+    {
+      "en": "Understeer on corner entry when you carry too much speed. Trail braking helps but doesn't cure it",
+      "zh": "当您速度过快时，入弯时会出现转向不足。循迹制动有帮助，但不能解决问题",
+      "ja": "スピードが出すぎるとコーナー進入時にアンダーステア​​になります。トレイルブレーキングは助けにはなりますが、治療にはなりません",
+      "ko": "속도를 너무 높이면 코너 진입 시 언더스티어를 하게 됩니다. 트레일 제동은 도움이 되지만 치료하지는 않습니다",
+      "de": "Untersteuern Sie am Kurveneingang, wenn Sie zu schnell fahren. Trail-Bremsen helfen, heilen es aber nicht",
+      "es": "Subviraje al entrar en una curva cuando llevas demasiada velocidad. El frenado en pista ayuda pero no lo cura",
+      "fr": "Sous-virez en entrée de virage lorsque vous conduisez trop de vitesse. Le freinage sur sentier aide mais ne guérit pas",
+      "pt": "Subviragem na entrada da curva quando você carrega muita velocidade. A frenagem na trilha ajuda, mas não cura"
+    },
+    {
+      "en": "Rear tires give up if you're not smooth with the throttle. Punishes ham-fisted driving",
+      "zh": "如果油门不平稳，后轮胎就会失效。严惩粗暴驾驶",
+      "ja": "スロットル操作がスムーズでないとリアタイヤがギブアップしてしまいます。いたずら運転を処罰する",
+      "ko": "스로틀이 부드럽지 않으면 뒷 타이어가 포기합니다. 서투른 운전을 처벌",
+      "de": "Die Hinterreifen geben auf, wenn Sie nicht sanft Gas geben. Bestraft ungeschicktes Fahren",
+      "es": "Los neumáticos traseros se rinden si no se acelera con suavidad. Castiga la conducción torpe",
+      "fr": "Les pneus arrière abandonnent si vous n'êtes pas souple avec l'accélérateur. Punit la conduite maladroite",
+      "pt": "Os pneus traseiros desistem se você não for suave com o acelerador. Pune direção desajeitada"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Straight from the Autoshow at 3,100,000 CR. Price is a bit steep but it holds value well.",
+        "zh": "直接来自车展，售价 3,100,000 CR。价格有点贵，但保值性很好。",
+        "ja": "3,100,000 CRのオートショーから直接。価格は少し高めですが、価値は十分にあります。",
+        "ko": "Autoshow에서 3,100,000 CR로 바로 구매하세요. 가격은 조금 가파르지만 가치를 잘 유지합니다.",
+        "de": "Direkt von der Autoshow für 3.100.000 CR. Der Preis ist etwas hoch, aber der Wert ist gut.",
+        "es": "Directamente desde el Autoshow a 3.100.000 CR. El precio es un poco elevado pero mantiene bien el valor.",
+        "fr": "Directement du salon de l'auto à 3 100 000 CR. Le prix est un peu élevé mais il tient bien la valeur.",
+        "pt": "Direto do Autoshow por 3.100.000 CR. O preço é um pouco alto, mas mantém o valor bem."
+      }
+    },
+    {
+      "title": {
+        "en": "Seasonal",
+        "zh": "季节性",
+        "ja": "季節限定",
+        "ko": "계절별",
+        "de": "Saisonal",
+        "es": "Estacional",
+        "fr": "Saisonnier",
+        "pt": "Sazonal"
+      },
+      "body": {
+        "en": "Dropped as a seasonal championship prize. Worth the grind if it comes back around.",
+        "zh": "作为赛季冠军奖品被放弃。如果它回来了，值得磨练。",
+        "ja": "シーズンチャンピオンシップ賞としてドロップされました。それが戻ってきたら、苦労する価値があります。",
+        "ko": "시즌 챔피언십 상금으로 삭제되었습니다. 그것이 다시 돌아 오면 갈 가치가 있습니다.",
+        "de": "Als saisonaler Meisterschaftspreis entfallen. Die Mühe lohnt sich, wenn es wieder kommt.",
+        "es": "Eliminado como premio de campeonato de temporada. Vale la pena esforzarse si vuelve.",
+        "fr": "Abandonné comme prix de championnat saisonnier. Ça vaut le coup si ça revient.",
+        "pt": "Caiu como prêmio do campeonato sazonal. Vale a pena se ele voltar."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Road Racing",
+        "zh": "公路赛车",
+        "ja": "ロードレース",
+        "ko": "로드 레이싱",
+        "de": "Straßenrennen",
+        "es": "carreras de carretera",
+        "fr": "Course sur route",
+        "pt": "Corrida de estrada"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The meta pick, and for good reason. Dominant in the right hands.",
+        "zh": "元选择，并且有充分的理由。掌握在右手手中。",
+        "ja": "メタピックには正当な理由があります。右手が利き手。",
+        "ko": "메타 선택에는 그럴 만한 이유가 있습니다. 오른손이 지배적입니다.",
+        "de": "Der Meta-Pick, und das aus gutem Grund. Dominant in den richtigen Händen.",
+        "es": "La meta elección, y por una buena razón. Dominante en las manos adecuadas.",
+        "fr": "Le méta-choix, et pour cause. Dominant entre les bonnes mains.",
+        "pt": "A meta escolha, e por um bom motivo. Dominante nas mãos direitas."
+      }
+    },
+    {
+      "type": {
+        "en": "Street Scene",
+        "zh": "街景",
+        "ja": "ストリートシーン",
+        "ko": "거리 풍경",
+        "de": "Straßenszene",
+        "es": "Escena callejera",
+        "fr": "Scène de rue",
+        "pt": "Cena de rua"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Very capable. A few setup tweaks away from being truly elite.",
+        "zh": "非常有能力。一些设置调整远离真正的精英。",
+        "ja": "非常に有能です。セットアップを少し調整するだけで、真のエリートになれます。",
+        "ko": "매우 유능합니다. 진정한 엘리트가 되기 위해서는 몇 가지 설정 조정이 필요합니다.",
+        "de": "Sehr fähig. Ein paar Setup-Verbesserungen, um wirklich elitär zu sein.",
+        "es": "Muy capaz. Unos pocos ajustes en la configuración lo alejan de ser verdaderamente de élite.",
+        "fr": "Très capable. Quelques ajustements de configuration pour être vraiment une élite.",
+        "pt": "Muito capaz. Alguns ajustes de configuração para ser verdadeiramente elite."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Zones",
+        "zh": "速度区",
+        "ja": "スピードゾーン",
+        "ko": "속도 구역",
+        "de": "Geschwindigkeitszonen",
+        "es": "Zonas de velocidad",
+        "fr": "Zones de vitesse",
+        "pt": "Zonas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "The meta pick, and for good reason. Dominant in the right hands.",
+        "zh": "元选择，并且有充分的理由。掌握在右手手中。",
+        "ja": "メタピックには正当な理由があります。右手が利き手。",
+        "ko": "메타 선택에는 그럴 만한 이유가 있습니다. 오른손이 지배적입니다.",
+        "de": "Der Meta-Pick, und das aus gutem Grund. Dominant in den richtigen Händen.",
+        "es": "La meta elección, y por una buena razón. Dominante en las manos adecuadas.",
+        "fr": "Le méta-choix, et pour cause. Dominant entre les bonnes mains.",
+        "pt": "A meta escolha, e por um bom motivo. Dominante nas mãos direitas."
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Genuinely one of the best cars in the game for this event type. Full stop.",
+        "zh": "确实是游戏中适合此类赛事的最佳汽车之一。句号。",
+        "ja": "まさに、このタイプのイベントではゲーム内で最高の車の 1 台です。フルストップ。",
+        "ko": "이 이벤트 유형에서는 게임 내 최고의 차량 중 하나입니다. 마침표.",
+        "de": "Wirklich eines der besten Autos im Spiel für diese Art von Veranstaltung. Punkt.",
+        "es": "Realmente uno de los mejores autos del juego para este tipo de evento. Punto final.",
+        "fr": "Véritablement l’une des meilleures voitures du jeu pour ce type d’événement. Arrêt complet.",
+        "pt": "Genuinamente um dos melhores carros do jogo para este tipo de evento. Ponto final."
+      }
+    },
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "This is where the car lives. If you're not using it for this, you're leaving time on the table.",
+        "zh": "这就是汽车居住的地方。如果您不使用它来完成此任务，那么您就浪费了时间。",
+        "ja": "ここが車の生きる場所です。これに時間を使わなければ、時間を無駄にしてしまうことになります。",
+        "ko": "이곳은 차가 사는 곳입니다. 이를 위해 사용하지 않으면 테이블 위에 시간을 남겨 두는 것입니다.",
+        "de": "Hier lebt das Auto. Wenn Sie es nicht dafür verwenden, bleibt Zeit auf dem Tisch.",
+        "es": "Aquí es donde vive el coche. Si no lo utilizas para esto, estás dejando tiempo sobre la mesa.",
+        "fr": "C'est là que vit la voiture. Si vous ne l’utilisez pas à cette fin, vous perdez du temps.",
+        "pt": "É aqui que mora o carro. Se você não o estiver usando para isso, estará deixando tempo de sobra."
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "Painful experience. Bring a different car and save yourself the frustration.",
+        "zh": "痛苦的经历。带一辆不同的车，以免给自己带来挫败感。",
+        "ja": "痛い経験。別の車を持ち込んで、イライラを解消し​​ましょう。",
+        "ko": "고통스러운 경험. 다른 차를 가져와서 좌절감을 피하세요.",
+        "de": "Schmerzhafte Erfahrung. Bringen Sie ein anderes Auto mit und ersparen Sie sich den Frust.",
+        "es": "Experiencia dolorosa. Trae un coche diferente y ahórrate la frustración.",
+        "fr": "Expérience douloureuse. Apportez une voiture différente et évitez la frustration.",
+        "pt": "Experiência dolorosa. Traga um carro diferente e evite a frustração."
+      }
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": {
+        "en": "Money Farming Guide",
+        "zh": "赚钱指南",
+        "ja": "マネー・ファーミング・ガイド",
+        "ko": "돈농사 가이드",
+        "de": "Money-Farming-Leitfaden",
+        "es": "Guía de cultivo de dinero",
+        "fr": "Guide de l'agriculture monétaire",
+        "pt": "Guia de cultivo de dinheiro"
+      },
+      "description": {
+        "en": "How to afford the expensive stuff without grinding your life away",
+        "zh": "如何买得起昂贵的东西而不耗尽你的生活",
+        "ja": "人生を犠牲にせずに高価なものを買う方法",
+        "ko": "인생을 망치지 않고 비싼 물건을 살 수 있는 방법",
+        "de": "Wie Sie sich die teuren Sachen leisten können, ohne Ihr Leben zu ruinieren",
+        "es": "Cómo permitirse cosas caras sin arruinar su vida",
+        "fr": "Comment se permettre des choses chères sans gâcher sa vie",
+        "pt": "Como comprar coisas caras sem destruir sua vida"
+      },
+      "url": "../guides/money-farming"
+    },
+    {
+      "title": {
+        "en": "Hidden & Rare Cars",
+        "zh": "隐藏和稀有汽车",
+        "ja": "隠された希少な車",
+        "ko": "숨겨진 자동차 및 희귀 자동차",
+        "de": "Versteckte und seltene Autos",
+        "es": "Coches ocultos y raros",
+        "fr": "Voitures cachées et rares",
+        "pt": "Carros escondidos e raros"
+      },
+      "description": {
+        "en": "All the cars you can't just buy from the Autoshow",
+        "zh": "所有你不能从车展上购买的汽车",
+        "ja": "オートショーだけでは購入できないすべての車",
+        "ko": "오토쇼에서 그냥 살 수 없는 모든 자동차",
+        "de": "Alle Autos, die man nicht einfach auf der Autoshow kaufen kann",
+        "es": "Todos los coches que no puedes comprar simplemente en el Autoshow",
+        "fr": "Toutes les voitures que vous ne pouvez pas acheter simplement au Salon de l'auto",
+        "pt": "Todos os carros que você não pode simplesmente comprar no Autoshow"
+      },
+      "url": "../guides/hidden-cars"
+    },
+    {
+      "title": {
+        "en": "Best Cars by Race Type",
+        "zh": "按比赛类型划分的最佳汽车",
+        "ja": "レースタイプ別のベストカー",
+        "ko": "경주 유형별 최고의 자동차",
+        "de": "Beste Autos nach Renntyp",
+        "es": "Los mejores coches por tipo de carrera",
+        "fr": "Meilleures voitures par type de course",
+        "pt": "Melhores carros por tipo de corrida"
+      },
+      "description": {
+        "en": "Which cars to use for every event category",
+        "zh": "每个活动类别使用哪些汽车",
+        "ja": "イベントカテゴリーごとにどの車両を使用するか",
+        "ko": "모든 이벤트 카테고리에 어떤 자동차를 사용할지",
+        "de": "Welche Autos für jede Veranstaltungskategorie geeignet sind",
+        "es": "Qué autos usar para cada categoría de evento",
+        "fr": "Quelles voitures utiliser pour chaque catégorie d'événement",
+        "pt": "Quais carros usar para cada categoria de evento"
+      },
+      "url": "../guides/best-cars-by-race-type"
+    }
+  ],
+  "mapLocations": [
+    {
+      "title": {
+        "en": "Festival Hub",
+        "zh": "节日中心",
+        "ja": "フェスティバルハブ",
+        "ko": "페스티벌 허브",
+        "de": "Festivalzentrum",
+        "es": "Centro de festivales",
+        "fr": "Centre des festivals",
+        "pt": "Centro de Festivais"
+      },
+      "description": {
+        "en": "Central hub: garage, auction house, all customization shops",
+        "zh": "中心枢纽：车库、拍卖行、所有定制商店",
+        "ja": "中心ハブ: ガレージ、オークションハウス、すべてのカスタマイズショップ",
+        "ko": "중앙 허브: 차고, 경매장, 모든 맞춤 상점",
+        "de": "Zentraler Knotenpunkt: Garage, Auktionshaus, alle Customization-Shops",
+        "es": "Eje central: garaje, casa de subastas, todas las tiendas de personalización.",
+        "fr": "Hub central : garage, maison de vente aux enchères, toutes les boutiques de personnalisation",
+        "pt": "Hub central: garagem, casa de leilões, todas as lojas de personalização"
+      },
+      "url": "../map.html#hub"
+    },
+    {
+      "title": {
+        "en": "Desert Basin",
+        "zh": "沙漠盆地",
+        "ja": "砂漠盆地",
+        "ko": "사막 분지",
+        "de": "Wüstenbecken",
+        "es": "Cuenca del Desierto",
+        "fr": "Bassin désertique",
+        "pt": "Bacia do Deserto"
+      },
+      "description": {
+        "en": "Dunes, dry riverbeds, and the most brutal off-road events",
+        "zh": "沙丘、干涸的河床和最残酷的越野赛事",
+        "ja": "砂丘、乾いた河川敷、そして最も過酷なオフロード イベント",
+        "ko": "모래 언덕, 마른 강바닥, 그리고 가장 잔인한 오프로드 이벤트",
+        "de": "Dünen, ausgetrocknete Flussbetten und die brutalsten Offroad-Events",
+        "es": "Dunas, cauces secos y las pruebas todoterreno más brutales",
+        "fr": "Dunes, lits de rivières asséchés et événements tout-terrain les plus brutaux",
+        "pt": "Dunas, leitos de rios secos e os eventos off-road mais brutais"
+      },
+      "url": "../map.html#desert"
+    }
+  ],
+  "history": [
+    {
+      "en": "The Pagani Huayra R, unveiled in 2021, is a track-only evolution that abandons the road car's AMG twin-turbo V12 for a bespoke 6.0L naturally aspirated V12 developed with HWA AG. The V12-R engine produces 838 hp and revs to 9,000 rpm. The carbanium (carbon-titanium) monocoque is 40% stiffer than the road car. Only 30 units were built at EUR2.6 million each. The Huayra R's design features a massive rear wing, roof snorkel, and open rear bodywork exposing the Inconel exhaust. In FH6, the Huayra R is the ultimate S2 track day weapon — that V12 screaming to 9,000 rpm through Inconel pipes is arguably the best sound in the entire game.",
+      "zh": "帕加尼 Huayra R 于 2021 年推出，是一款赛道专用车型，放弃了公路车的 AMG 双涡轮增压 V12 发动机，转而采用与 HWA AG 开发的定制 6.0L 自然吸气 V12 发动机。 V12-R 发动机可产生 838 马力的功率和 9,000 转/分钟的转速。碳（碳钛）硬壳式车身比公路车硬 40%。仅建造了 30 套，每套造价 260 万欧元。 Huayra R 的设计具有巨大的尾翼、车顶通气管和开放式后车身，暴露出铬镍铁合金排气管。在《FH6》中，Huayra R 是 S2 赛道日的终极武器——V12 通过 Inconel 管子发出的高达 9,000 rpm 的声音可以说是整个游戏中最好的声音。",
+      "ja": "2021年に発表されたパガーニ・ウアイラRは、ロードカーのAMGツインターボV12を放棄し、HWA AGと開発した特注の6.0L自然吸気V12を搭載したサーキット専用の進化版である。 V12-R エンジンは 838 馬力を発生し、9,000 rpm まで回転します。カルバニウム (カーボンチタン) モノコックは、ロードカーよりも 40% 硬いです。 1台あたり260万ユーロで30台のみ製造されました。 Huayra R のデザインは、巨大なリアウイング、ルーフシュノーケル、インコネルエキゾーストを露出させるオープンリアボディワークを特徴としています。 FH6 では、ウアイラ R は S2 トラックデーの究極の武器です。インコネル パイプを通して 9,000 rpm まで鳴る V12 のサウンドは、間違いなくゲーム全体で最高のサウンドです。",
+      "ko": "2021년에 공개된 Pagani Huayra R은 로드카의 AMG 트윈 터보 V12를 버리고 HWA AG와 함께 개발한 맞춤형 6.0L 자연 흡기 V12를 탑재한 트랙 전용 진화입니다. V12-R 엔진은 838마력을 생산하고 9,000rpm까지 회전합니다. 카르바늄(탄소-티타늄) 모노코크는 일반 도로용 자동차보다 40% 더 단단합니다. 각각 260만 유로의 비용으로 30대만 제작되었습니다. Huayra R의 디자인은 거대한 후면 윙, 루프 스노클, 인코넬 배기 장치를 노출하는 개방형 후면 차체를 특징으로 합니다. FH6에서 Huayra R은 궁극적인 S2 트랙 데이 무기입니다. V12가 인코넬 파이프를 통해 9,000rpm으로 비명을 지르는 것은 틀림없이 전체 게임에서 최고의 사운드입니다.",
+      "de": "Der 2021 vorgestellte Pagani Huayra R ist eine Weiterentwicklung nur für die Rennstrecke, bei der der AMG-Twin-Turbo-V12 des Straßenautos durch einen maßgeschneiderten 6,0-Liter-V12-Saugmotor ersetzt wird, der gemeinsam mit der HWA AG entwickelt wurde. Der V12-R-Motor leistet 838 PS und dreht bis zu 9.000 U/min. Das Carbanium-Monocoque (Carbon-Titan) ist 40 % steifer als das Straßenauto. Es wurden nur 30 Einheiten für jeweils 2,6 Millionen Euro gebaut. Das Design des Huayra R zeichnet sich durch einen massiven Heckflügel, einen Dachschnorchel und eine offene Heckkarosserie aus, die den Inconel-Auspuff freigibt. In FH6 ist der Huayra R die ultimative S2-Trackday-Waffe – der V12, der durch Inconel-Rohre bis zu 9.000 U/min schreit, ist wohl der beste Sound im gesamten Spiel.",
+      "es": "El Pagani Huayra R, presentado en 2021, es una evolución exclusiva de pista que abandona el V12 biturbo AMG del automóvil de calle por un V12 atmosférico de 6.0 L hecho a medida desarrollado con HWA AG. El motor V12-R produce 838 caballos de fuerza y ​​alcanza las 9.000 rpm. El monocasco de carbanio (carbono-titanio) es un 40% más rígido que el de carretera. Sólo se construyeron 30 unidades por 2,6 millones de euros cada una. El diseño del Huayra R presenta un enorme alerón trasero, un respiradero en el techo y una carrocería trasera abierta que deja al descubierto el escape Inconel. En FH6, el Huayra R es el arma definitiva del S2 para los días de pista: ese V12 que grita a 9.000 rpm a través de tubos de Inconel es posiblemente el mejor sonido de todo el juego.",
+      "fr": "La Pagani Huayra R, dévoilée en 2021, est une évolution réservée à la piste qui abandonne le V12 biturbo AMG de la voiture de route pour un V12 atmosphérique de 6,0 L sur mesure développé avec HWA AG. Le moteur V12-R produit 838 ch et tourne à 9 000 tr/min. La monocoque en carbanium (carbone-titane) est 40 % plus rigide que la voiture de route. Seules 30 unités ont été construites pour 2,6 millions d'euros chacune. La conception de la Huayra R comprend un aileron arrière massif, un tuba de toit et une carrosserie arrière ouverte exposant l'échappement en Inconel. Dans FH6, la Huayra R est l'arme ultime du S2 sur piste : ce V12 hurlant à 9 000 tr/min à travers des tuyaux en Inconel est sans doute le meilleur son de tout le jeu.",
+      "pt": "O Pagani Huayra R, lançado em 2021, é uma evolução exclusiva para pista que abandona o V12 biturbo AMG do carro de estrada por um V12 naturalmente aspirado de 6,0 litros sob medida, desenvolvido com a HWA AG. O motor V12-R produz 838 cv e gira até 9.000 rpm. O monocoque de carbânio (carbono-titânio) é 40% mais rígido que o carro de estrada. Apenas 30 unidades foram construídas a 2,6 milhões de euros cada. O design do Huayra R apresenta uma enorme asa traseira, snorkel no teto e carroceria traseira aberta expondo o escapamento Inconel. No FH6, o Huayra R é a arma definitiva do track day do S2 – aquele V12 gritando a 9.000 rpm através de tubos Inconel é sem dúvida o melhor som de todo o jogo."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "The Pagani Huayra R rewards preparation above all else. You can't improvise a fast lap in this car the way you can in an AWD competitor. Each corner demands a plan: where you'll brake, where you'll turn in, when you'll get back to power. Execute that plan cleanly and the lap time comes. Deviate by even a few meters on the braking point and you're either wide and slow or sideways and slower. FH6's rewind feature is your coach here — nail a corner, rewind to the entry, and try it five different ways to find what the chassis wants. Once muscle memory takes over, the car becomes an instrument for carving lap times rather than an opponent you're wrestling.",
+      "zh": "帕加尼 Huayra R 奖励准备工作高于一切。你无法像在全轮驱动竞争对手中那样，在这辆车上即兴跑出快圈。每个弯道都需要一个计划：在哪里刹车、在哪里转弯、何时恢复动力。干净利落地执行该计划，单圈时间就会到来。在制动点上即使偏离几米，你要么车宽且速度慢，要么侧向且速度慢。 FH6 的倒带功能是您的教练 - 钉住一个角落，倒带到入口，并尝试五种不同的方式来找到底盘想要的东西。一旦肌肉记忆占据主导地位，汽车就成为了赢得单圈时间的工具，而不是你正在摔跤的对手。",
+      "ja": "パガーニ ウアイラ R は、何よりも準備を大切にします。この車では、AWD の競合他社のように即興で速いラップを刻むことはできません。各コーナーでは、どこでブレーキをかけるか、どこでターンインするか、いつパワーを取り戻すかなどの計画が必要です。その計画をきれいに実行すれば、ラップタイムが生まれます。ブレーキングポイントで数メートルでも逸れると、幅が広くて遅いか、横に寄って遅くなるかのどちらかです。 FH6 の巻き戻し機能は、ここでのコーチです。コーナーを曲がり、エントリーまで巻き戻し、シャーシが求めるものを見つけるために 5 つの異なる方法を試してください。筋肉の記憶が引き継がれると、車は格闘する相手ではなく、ラップタイムを刻むための道具になります。",
+      "ko": "Pagani Huayra R은 무엇보다도 준비에 대한 보상을 제공합니다. AWD 경쟁사에서 할 수 있는 방식으로 이 차에서는 즉흥적으로 빠른 랩을 할 수 없습니다. 코너마다 계획이 필요합니다. 브레이크를 밟을 곳, 방향을 바꿀 곳, 다시 힘을 얻을 때. 그 계획을 깔끔하게 실행하면 랩타임이 온다. 제동 지점에서 몇 미터만 벗어나도 폭이 넓고 느리거나 옆으로 느려집니다. FH6의 되감기 기능은 여기에서 여러분의 코치입니다. 코너를 통과하고, 입구로 되감고, 섀시가 원하는 것을 찾기 위한 5가지 다른 방법을 시도해보세요. 일단 근육 기억이 장악되면 자동차는 당신이 씨름하는 상대가 아니라 랩 타임을 기록하는 도구가 됩니다.",
+      "de": "Der Pagani Huayra R belohnt vor allem die Vorbereitung. In diesem Auto kann man eine schnelle Runde nicht so improvisieren wie in einem AWD-Konkurrenten. Jede Kurve erfordert einen Plan: wo Sie bremsen, wo Sie einlenken und wann Sie wieder an die Macht kommen. Führen Sie diesen Plan sauber aus und die Rundenzeit kommt. Wenn Sie am Bremspunkt nur um ein paar Meter abweichen, sind Sie entweder breit und langsam oder seitwärts und langsamer. Die Rückspulfunktion des FH6 ist hier Ihr Coach: Finden Sie eine Kurve, spulen Sie zum Eingang zurück und probieren Sie fünf verschiedene Möglichkeiten aus, um herauszufinden, was das Chassis will. Sobald das Muskelgedächtnis die Oberhand gewinnt, wird das Auto zu einem Instrument zum Erzielen von Rundenzeiten und nicht mehr zu einem Gegner, mit dem man ringt.",
+      "es": "El Pagani Huayra R premia la preparación por encima de todo. No puedes improvisar una vuelta rápida en este auto de la misma manera que lo haces en un competidor AWD. Cada curva exige un plan: dónde frenarás, dónde girarás, cuándo volverás a la potencia. Ejecute ese plan limpiamente y llegará el tiempo de vuelta. Si te desvías aunque sea unos pocos metros en el punto de frenado, te irás ancho y lento o de lado y más lento. La función de rebobinado del FH6 es tu entrenador aquí: clava una esquina, rebobina hasta la entrada y pruébalo de cinco maneras diferentes para encontrar lo que quiere el chasis. Una vez que la memoria muscular toma el control, el auto se convierte en un instrumento para marcar tiempos de vuelta en lugar de un oponente con el que estás luchando.",
+      "fr": "La Pagani Huayra R récompense avant tout la préparation. Vous ne pouvez pas improviser un tour rapide dans cette voiture comme vous le pouvez dans une concurrente à traction intégrale. Chaque virage exige un plan : où vous freinerez, où vous tournerez, quand vous reviendrez au pouvoir. Exécutez ce plan proprement et le temps au tour arrive. Déviez même de quelques mètres au point de freinage et vous êtes soit large et lent, soit latéralement et plus lent. La fonction de rembobinage du FH6 est votre coach ici : fixez un virage, revenez en arrière jusqu'à l'entrée et essayez cinq manières différentes pour trouver ce que veut le châssis. Une fois que la mémoire musculaire prend le dessus, la voiture devient un instrument pour réaliser des temps au tour plutôt qu'un adversaire contre lequel vous luttez.",
+      "pt": "O Pagani Huayra R recompensa a preparação acima de tudo. Você não pode improvisar uma volta rápida neste carro da mesma forma que em um concorrente AWD. Cada curva exige um plano: onde você vai frear, onde vai virar, quando vai voltar à potência. Execute esse plano de forma limpa e o tempo da volta chegará. Desvie-se mesmo alguns metros no ponto de frenagem e você estará largo e lento ou lateralmente e mais lento. O recurso de retrocesso do FH6 é o seu treinador aqui - acerte uma curva, retroceda até a entrada e experimente cinco maneiras diferentes de encontrar o que o chassi deseja. Uma vez que a memória muscular assume o controle, o carro se torna um instrumento para registrar tempos de volta, em vez de um oponente contra o qual você está lutando."
+    },
+    {
+      "en": "No one buys a Pagani Huayra R for dirt racing. But FH6's Cross Country series will put you on mixed surfaces whether you like it or not. When the pavement ends, drive it like a rally car: brake early on the loose stuff, turn in with a Scandinavian flick, and use the throttle to rotate. The rear will slide more than you expect on gravel — that's good, use it. As soon as you're back on asphalt, the grip returns instantly. Don't let the transition catch you out. Many crashes happen not in the dirt but in the first corner after it, when the driver forgets the car has rear grip again and under-drives the corner.",
+      "zh": "没有人会为了越野赛车而购买帕加尼 Huayra R。但无论您喜欢与否，FH6 的越野系列都会让您体验混合路面。当人行道结束时，像拉力赛车一样驾驶它：在松散的东西上尽早刹车，以斯堪的纳维亚式的轻弹转向，然后使用油门旋转。后部在碎石路上的滑动会比你想象的要大——这很好，用它吧。一旦您回到沥青路面，抓地力就会立即恢复。不要让转变让你陷入困境。许多碰撞事故不是发生在泥土中，而是发生在之后的第一个弯道中，当时驾驶员忘记了汽车再次具有后抓地力并在弯道中驱动不足。",
+      "ja": "ダートレースのためにパガーニ ウアイラ R を買う人はいません。しかし、FH6 の Cross Country シリーズでは、好むと好まざるにかかわらず、さまざまな路面を走ることになります。舗装路が終わったら、ラリーカーのように運転してください。緩んでいる路面で早めにブレーキをかけ、スカンジナビアンフリックでターンインし、スロットルを使って回転します。グラベルの上ではリアが予想以上に滑ります。それは良いことです。使ってください。アスファルトに戻るとすぐにグリップが戻ります。移行に巻き込まれないようにしてください。クラッシュの多くはダートではなく、ダートの後の最初のコーナーで起こり、ドライバーが車が再びリアグリップを持つことを忘れてコーナーをアンダードライブしてしまいます。",
+      "ko": "더트 경주를 위해 Pagani Huayra R을 구입하는 사람은 없습니다. 그러나 FH6의 Cross Country 시리즈는 당신이 원하든 원하지 않든 혼합된 표면에 당신을 데려갈 것입니다. 포장도로가 끝나면 랠리카처럼 운전하세요. 느슨한 도로에서는 일찍 브레이크를 밟고, 스칸디나비아식 방향으로 회전하고, 스로틀을 사용하여 회전하세요. 후면은 자갈길에서 예상보다 더 많이 미끄러집니다. 좋습니다. 사용하세요. 아스팔트로 돌아오자마자 그립이 즉시 돌아옵니다. 전환이 당신을 붙잡도록 두지 마십시오. 많은 충돌 사고는 흙길에서 발생하는 것이 아니라 그 후 첫 번째 코너에서 발생합니다. 운전자가 차량에 다시 후방 그립이 있다는 사실을 잊어버리고 코너를 덜 주행하는 경우입니다.",
+      "de": "Niemand kauft einen Pagani Huayra R für Dirt-Rennen. Aber die Cross Country-Serie des FH6 bringt Sie auf gemischte Untergründe, ob Sie wollen oder nicht. Wenn der Asphalt zu Ende ist, fahren Sie ihn wie ein Rallyeauto: Bremsen Sie früh auf losem Untergrund, lenken Sie mit einem skandinavischen Schwung ein und betätigen Sie den Gashebel, um zu drehen. Das Heck rutscht auf Schotter mehr als erwartet – das ist gut, nutzen Sie es. Sobald Sie wieder auf Asphalt sind, ist der Grip sofort wiederhergestellt. Lassen Sie sich von der Umstellung nicht überraschen. Viele Unfälle ereignen sich nicht im Dreck, sondern in der ersten Kurve danach, wenn der Fahrer vergisst, dass das Auto wieder Bodenhaftung hat, und die Kurve langsamer fährt.",
+      "es": "Nadie compra un Pagani Huayra R para carreras de tierra. Pero la serie Cross Country del FH6 te pondrá en superficies mixtas, te guste o no. Cuando termine el pavimento, condúcelo como un coche de rally: frena temprano cuando haya material suelto, gira con un movimiento escandinavo y usa el acelerador para girar. La parte trasera se deslizará más de lo esperado sobre grava; eso es bueno, úsala. En cuanto vuelves al asfalto, el agarre vuelve instantáneamente. No dejes que la transición te pille. Muchos choques no ocurren en la tierra sino en la primera curva posterior, cuando el conductor olvida que el auto tiene agarre trasero nuevamente y toma la curva a baja velocidad.",
+      "fr": "Personne n'achète une Pagani Huayra R pour les courses sur terre. Mais la série Cross Country du FH6 vous mettra sur des surfaces mixtes, que cela vous plaise ou non. Lorsque le trottoir se termine, conduisez-le comme une voiture de rallye : freinez tôt sur les objets meubles, tournez avec un coup scandinave et utilisez l'accélérateur pour tourner. L’arrière glissera plus que prévu sur le gravier – c’est bien, utilisez-le. Dès votre retour sur l'asphalte, l'adhérence revient instantanément. Ne laissez pas la transition vous surprendre. De nombreux accidents ne se produisent pas dans la terre mais dans le premier virage qui suit, lorsque le conducteur oublie que la voiture a à nouveau de l'adhérence arrière et sous-pilote le virage.",
+      "pt": "Ninguém compra um Pagani Huayra R para corridas de terra. Mas a série Cross Country do FH6 irá colocá-lo em superfícies mistas, quer você goste ou não. Quando a calçada terminar, dirija-o como um carro de rali: freie cedo nas coisas soltas, vire com um movimento escandinavo e use o acelerador para girar. A traseira deslizará mais do que você espera em cascalho – isso é bom, use-o. Assim que você volta ao asfalto, a aderência retorna instantaneamente. Não deixe a transição te surpreender. Muitas batidas acontecem não na terra, mas na primeira curva depois dela, quando o piloto esquece que o carro tem aderência traseira novamente e faz a curva de forma insuficiente."
+    },
+    {
+      "en": "Launching the Pagani Huayra R is a negotiation, not a command. Too many revs and the tires vaporize. Too few and you bog. The technique: hold revs at 3,000-3,500 rpm (varies by surface), feed the clutch progressively on green, and wait a full beat before flooring it. You'll lose the first 20 meters to the AWD cars every time. By the 100-meter mark, you'll be reeling them in. The Pagani Huayra R makes its time from 100-250 km/h, not 0-100. Build your drag tune's gearing to exploit that mid-range pull rather than chasing a launch number you'll never hit.",
+      "zh": "推出帕加尼 Huayra R 是一次谈判，而不是命令。转速过高，轮胎会蒸发。太少了你就会陷入困境。技术：将转速保持在 3,000-3,500 rpm（因路面而异），在果岭上逐渐踩下离合器，等待完整节拍后再踩踏。每次您都会在前 20 米内落后于 AWD 车辆。到了 100 米时，您就会将它们卷入其中。帕加尼 Huayra R 的时速范围是 100-250 公里/小时，而不是 0-100 公里/小时。构建你的阻力曲调的传动装置以利用中档拉力，而不是追逐你永远不会达到的发射数字。",
+      "ja": "パガーニ ウアイラ R の発売は命令ではなく交渉です。回転数が多すぎるとタイヤが蒸発します。少なすぎると泥沼になってしまいます。テクニック: 回転数を 3,000 ～ 3,500 rpm (路面によって異なります) に保ち、グリーンで徐々にクラッチを動かし、床に着くまで 1 ビート待ちます。最初の20メートルは毎回AWD車に負けてしまいます。パガーニ ウアイラ R は、0 ～ 100 km/h ではなく、100 ～ 250 km/h でタイムを出します。決してヒットしない発射数を追いかけるのではなく、ミッドレンジのプルを活用するようにドラッグチューンのギアを構築してください。",
+      "ko": "Pagani Huayra R을 출시하는 것은 명령이 아니라 협상입니다. 회전수가 너무 많으면 타이어가 증발합니다. 너무 적으면 늪지입니다. 기술: 회전수를 3,000~3,500rpm(표면에 따라 다름)으로 유지하고 클러치를 녹색으로 점진적으로 공급한 다음 바닥에 닿기 전에 최대 비트를 기다립니다. AWD 자동차는 매번 처음 20미터를 잃게 됩니다. 100미터 지점에 이르면 속도가 빨라질 것입니다. Pagani Huayra R은 0-100km/h가 아닌 100-250km/h에서 시간을 보냅니다. 결코 도달하지 못할 발사 번호를 쫓기보다는 중간 범위 당김을 활용하기 위해 드래그 곡의 기어링을 구축하십시오.",
+      "de": "Die Markteinführung des Pagani Huayra R ist eine Verhandlung, kein Befehl. Bei zu hoher Drehzahl verdunsten die Reifen. Zu wenig, und man versinkt. Die Technik: Halten Sie die Drehzahl bei 3.000–3.500 U/min (variiert je nach Untergrund), betätigen Sie die Kupplung schrittweise auf Grün und warten Sie einen vollen Takt, bevor Sie durchtreten. Die ersten 20 Meter verlieren Sie jedes Mal an die Allradfahrzeuge. Bei der 100-Meter-Marke werden Sie sie eingeholt haben. Der Pagani Huayra R schafft seine Zeit von 100 bis 250 km/h, nicht von 0 bis 100. Bauen Sie das Getriebe Ihres Drag-Tunes so auf, dass es die Anziehungskraft im mittleren Bereich ausnutzt, anstatt einer Startnummer nachzujagen, die Sie nie erreichen werden.",
+      "es": "Lanzar el Pagani Huayra R es una negociación, no una orden. Demasiadas revoluciones y los neumáticos se vaporizan. Muy pocos y te atascas. La técnica: mantener las revoluciones a 3000-3500 rpm (varía según la superficie), alimentar el embrague progresivamente en verde y esperar un latido completo antes de pisarlo. Siempre perderás los primeros 20 metros ante los coches AWD. En la marca de los 100 metros, los estarás recuperando. El Pagani Huayra R hace su tiempo de 100 a 250 km/h, no de 0 a 100. Desarrolla el engranaje de tu melodía de arrastre para explotar ese tirón de rango medio en lugar de perseguir un número de lanzamiento que nunca alcanzarás.",
+      "fr": "Le lancement de la Pagani Huayra R est une négociation, pas une commande. Trop de régimes et les pneus se vaporisent. Trop peu et vous vous enlisez. La technique : maintenir le régime à 3 000-3 500 tr/min (varie selon la surface), alimenter progressivement l'embrayage sur le vert et attendre un battement complet avant de le mettre au sol. Vous perdrez à chaque fois les 20 premiers mètres au profit des voitures à traction intégrale. Au bout de 100 mètres, vous les retrouverez. La Pagani Huayra R atteint son chrono de 100 à 250 km/h, et non de 0 à 100. Construisez l'équipement de votre drag tune pour exploiter cette traction à mi-portée plutôt que de courir après un numéro de lancement que vous n'atteindrez jamais.",
+      "pt": "O lançamento do Pagani Huayra R é uma negociação, não uma ordem. Muitas rotações e os pneus vaporizam. Muito poucos e você fica atolado. A técnica: manter as rotações entre 3.000 e 3.500 rpm (varia de acordo com a superfície), alimentar a embreagem progressivamente no verde e esperar uma batida completa antes de acelerá-la. Você sempre perderá os primeiros 20 metros para os carros AWD. Na marca dos 100 metros, você os estará puxando. O Pagani Huayra R faz seu tempo de 100-250 km/h, não de 0-100. Construa a engrenagem da sua música de arrasto para explorar aquela atração intermediária em vez de perseguir um número de lançamento que você nunca alcançará."
+    },
+    {
+      "en": "On the Highway Drag, the Pagani Huayra R simply walks away from same-class competition — top-end pull is relentless and you'll cross the traps deep into the speedometer's upper reaches.",
+      "zh": "在高速公路阻力赛中，帕加尼 Huayra R 完全摆脱了同级比赛的束缚——高端拉力是无情的，你将穿过陷阱深入到速度计的上游。",
+      "ja": "高速道路のドラッグでは、パガーニ ウアイラ R は同クラスの競争相手をあっさりと引き離します。トップエンドの引っ張りは容赦なく、トラップを乗り越えてスピードメーターの上流に深く到達します。",
+      "ko": "고속도로 드래그에서 Pagani Huayra R은 동급 경쟁에서 간단히 벗어났습니다. 최고 수준의 당김은 가차 없으며 속도계의 상류 깊숙한 곳까지 함정을 건너게 됩니다.",
+      "de": "Beim Highway Drag setzt sich der Pagani Huayra R einfach von der Konkurrenz seiner Klasse ab – der Zug im oberen Drehzahlbereich ist unerbittlich und Sie werden die Fallen bis tief in die oberen Bereiche des Tachos durchqueren.",
+      "es": "En Highway Drag, el Pagani Huayra R simplemente se aleja de la competencia de su misma clase: la tracción de gama alta es implacable y cruzarás las trampas hasta llegar a los tramos superiores del velocímetro.",
+      "fr": "Sur l'autoroute, la Pagani Huayra R s'éloigne tout simplement de la concurrence de même classe : la traction haut de gamme est implacable et vous traverserez les pièges profondément dans les parties supérieures du compteur de vitesse.",
+      "pt": "No Highway Drag, o Pagani Huayra R simplesmente se afasta da concorrência da mesma classe – a tração de ponta é implacável e você cruzará as armadilhas profundamente na parte superior do velocímetro."
+    },
+    {
+      "en": "Handling rates at 9.8/10 for good reason. Turn-in is immediate without being darty, and mid-corner grip holds long after you think the tires should have given up.",
+      "zh": "9.8/10 的处理率是有充分理由的。入弯很快，不会急躁，在您认为轮胎应该放弃的情况下，弯道中的抓地力仍能保持很长时间。",
+      "ja": "ハンドリングレートが 9.8/10 であるのには十分な理由があります。ターンインはダーティになることなく即座に行われ、タイヤが諦めたはずだと思った後もコーナー半ばのグリップは長く維持されます。",
+      "ko": "정당한 이유로 9.8/10의 요금을 처리합니다. 코너링은 무리하지 않고 즉각적이며, 타이어가 포기했어야 한다고 생각한 후에도 코너 중앙 그립이 오랫동안 유지됩니다.",
+      "de": "Die Bearbeitungsraten liegen aus gutem Grund bei 9,8/10. Das Einlenken erfolgt sofort, ohne ruckartig zu sein, und der Grip in der Kurvenmitte bleibt erhalten, lange nachdem man denkt, die Reifen hätten aufgeben sollen.",
+      "es": "Manejando tarifas de 9.8/10 por una buena razón. El giro es inmediato sin ser rápido y el agarre en la mitad de la curva se mantiene mucho después de que crees que los neumáticos deberían haberse rendido.",
+      "fr": "Des taux de traitement à 9,8/10 pour une bonne raison. Le virage est immédiat sans être dardant, et l'adhérence à mi-virage dure longtemps après que vous pensiez que les pneus auraient dû abandonner.",
+      "pt": "Lidando com taxas de 9,8/10 por um bom motivo. A entrada de curva é imediata, sem ser arriscada, e a aderência no meio da curva se mantém muito depois de você achar que os pneus deveriam ter desistido."
+    },
+    {
+      "en": "The brakes are a highlight — consistent, powerful, and fade-resistant even in extended 10+ lap races.",
+      "zh": "刹车是一大亮点——即使在 10 圈以上的比赛中，也能保持一致、强大且防褪色。",
+      "ja": "ブレーキはハイライトであり、10 周以上の長時間レースでも安定して強力でフェード耐性があります。",
+      "ko": "브레이크는 10회 이상의 랩 레이스에서도 일관되고 강력하며 퇴색 방지 기능이 특징입니다.",
+      "de": "Ein Highlight sind die Bremsen – gleichmäßig, kraftvoll und lichtbeständig, selbst bei längeren Rennen über 10 Runden.",
+      "es": "Los frenos son lo más destacado: consistentes, potentes y resistentes al desgaste incluso en carreras prolongadas de más de 10 vueltas.",
+      "fr": "Les freins sont un point fort : constants, puissants et résistants à l'évanouissement, même lors de courses prolongées de plus de 10 tours.",
+      "pt": "Os freios são um destaque – consistentes, potentes e resistentes ao desbotamento, mesmo em corridas prolongadas com mais de 10 voltas."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "The Pagani Huayra R's upgrade path is straightforward but not cheap. Start with the chassis — power means nothing if you can't put it down — then layer in engine work as credits allow. Prioritize: Race slicks, full weight reduction, race ARBs, full aero, ECU + turbo upgrades. Budget around 277,000 CR for this baseline.",
+      "zh": "帕加尼 Huayra R 的升级路径很简单，但并不便宜。从底盘开始——如果你爱不释手的话，动力就毫无意义——然后在片尾字幕允许的情况下分层进行引擎工作。优先考虑：竞赛光头胎、全面减重、竞赛 ARB、完整空气动力、ECU + 涡轮升级。此基线的预算约为 277,000 CR。",
+      "ja": "パガーニ ウアイラ R のアップグレード パスは簡単ですが、安くはありません。まずはシャーシから始めます。パワーを落とせなければ何の意味もありません。次に、クレジットが許す限り、エンジンの作業を重ねていきます。優先順位: レース用スリックタイヤ、完全な軽量化、レース用 ARB、フルエアロ、ECU + ターボのアップグレード。このベースラインの予算は約 277,000 CR です。",
+      "ko": "Pagani Huayra R의 업그레이드 경로는 간단하지만 저렴하지는 않습니다. 섀시부터 시작하십시오. 전원을 내려놓을 수 없다면 출력은 아무 의미가 없습니다. 그런 다음 크레딧이 허용하는 한 엔진 작업을 계층화하십시오. 우선순위: 레이스 슬릭, 전체 중량 감소, 레이스 ARB, 풀 에어로, ECU + 터보 업그레이드. 이 기준에 대한 예산은 약 277,000 CR입니다.",
+      "de": "Der Upgrade-Pfad für den Pagani Huayra R ist unkompliziert, aber nicht billig. Beginnen Sie mit dem Fahrwerk – Leistung bedeutet nichts, wenn Sie sie nicht ablegen können – und fügen Sie dann die Motorarbeit hinzu, wenn die Credits es zulassen. Priorisieren: Rennslicks, vollständige Gewichtsreduzierung, Renn-ARBs, vollständige Aero-, ECU- und Turbo-Upgrades. Planen Sie für diese Basislinie etwa 277.000 CR ein.",
+      "es": "El camino de actualización del Pagani Huayra R es sencillo pero no barato. Comience con el chasis (la potencia no significa nada si no puede dejarla) y luego agregue trabajo al motor según lo permitan los créditos. Priorizar: neumáticos lisos de carrera, reducción total de peso, ARB de carrera, aerodinámica completa, actualizaciones de ECU + turbo. Presupuesta alrededor de 277.000 CR para esta línea de base.",
+      "fr": "Le chemin de mise à niveau de la Pagani Huayra R est simple mais pas bon marché. Commencez par le châssis – la puissance ne signifie rien si vous ne pouvez pas le poser – puis ajoutez le travail du moteur selon les crédits le permettent. Prioriser : slicks de course, réduction complète du poids, ARB de course, aérodynamique complète, mises à niveau ECU + turbo. Prévoyez environ 277 000 CR pour cette référence.",
+      "pt": "O caminho de atualização do Pagani Huayra R é simples, mas não é barato. Comece com o chassi - a potência não significa nada se você não conseguir largá-lo - e depois acrescente o trabalho do motor conforme os créditos permitirem. Priorizar: slicks de corrida, redução total de peso, ARBs de corrida, aerodinâmica total, atualizações de ECU + turbo. Orçamente cerca de 277.000 CR para esta linha de base."
+    },
+    {
+      "en": "<strong>Maximum grip build —</strong> Forza aero front and rear at max downforce, Race Slick tires with widest possible fitment, race suspension set stiff with aggressive camber (-2.5 front, -2.0 rear), and full weight reduction. Engine stays close to stock — the speed comes from carrying momentum. This build generates cornering Gs that embarrass cars 50 PI higher. Final PI around 995. Total 210,000 CR. Best on technical circuits; avoid the highway.",
+      "zh": "<strong>最大抓地力构建 -</strong> Forza 空气动力学前部和后部最大下压力，具有尽可能宽的装配的 Race Slick 轮胎，具有激进外倾角的刚性竞赛悬架（前 -2.5，后 -2.0），并且完全减轻重量。发动机保持接近库存——速度来自承载动力。这种构建产生的转弯 G 值使汽车难堪 50 PI 高。最终PI约为995。总计210,000 CR。最好的技术电路；避开高速公路。",
+      "ja": "<strong>最大のグリップ力 -</strong> 最大ダウンフォースの Forza エアロ フロントとリア、可能な限り幅広い装備を備えた Race Slick タイヤ、アグレッシブ キャンバー (フロント -2.5、リア -2.0) で硬めに設定されたレース サスペンション、および完全な軽量化。エンジンはストックに近い状態を維持します。速度は推進力から生まれます。このビルドは、50PI 高い車を当惑させるコーナリング G を生成します。最終PI995くらい。トータル21万CR。テクニカルサーキットで最高。高速道路を避けてください。",
+      "ko": "<strong>최대 그립 빌드 —</strong> 최대 다운포스의 Forza 에어로 전면 및 후면, 가능한 가장 넓은 장착력을 갖춘 Race Slick 타이어, 공격적인 캠버(-2.5 전면, -2.0 후면)로 견고하게 설정된 레이스 서스펜션 및 전체 중량 감소. 엔진은 재고에 가깝게 유지됩니다. 속도는 추진력을 유지하는 데서 비롯됩니다. 이 빌드는 자동차를 50PI 이상 당황하게 만드는 코너링 G를 생성합니다. 최종 PI 약 995. 총 210,000 CR. 기술 회로에 가장 적합합니다. 고속도로를 피하세요.",
+      "de": "<strong>Maximaler Gripaufbau –</strong> Forza Aero vorne und hinten bei maximalem Abtrieb, Race Slick-Reifen mit größtmöglicher Breite, steif eingestellte Rennaufhängung mit aggressivem Sturz (-2,5 vorne, -2,0 hinten) und volle Gewichtsreduzierung. Der Motor bleibt nahezu auf dem Niveau des Originals – die Geschwindigkeit entsteht durch den Schwung. Dieser Build erzeugt Kurven-Gs, die Autos mit 50 PI höheren Werten in Verlegenheit bringen. Endgültiger PI um 995. Insgesamt 210.000 CR. Am besten auf technischen Strecken; Vermeiden Sie die Autobahn.",
+      "es": "<strong>Construcción de agarre máximo:</strong> Forza aero delantero y trasero con carga aerodinámica máxima, neumáticos Race Slick con el ajuste más ancho posible, suspensión de carrera rígida con inclinación agresiva (-2,5 delante, -2,0 detrás) y reducción de peso total. El motor se mantiene cerca del original: la velocidad proviene del impulso. Esta construcción genera G en las curvas que avergüenzan a los autos 50 PI más altos. PI final alrededor de 995. Total 210.000 CR. Lo mejor en circuitos técnicos; Evite la carretera.",
+      "fr": "<strong>Adhérence maximale —</strong> Forza aero à l'avant et à l'arrière avec force d'appui maximale, pneus Race Slick avec montage le plus large possible, suspension de course rigide avec carrossage agressif (-2,5 à l'avant, -2,0 à l'arrière) et réduction totale du poids. Le moteur reste proche du stock – la vitesse vient de l’élan. Cette version génère des G dans les virages qui embarrassent les voitures 50 PI plus haut. PI final autour de 995. Total 210 000 CR. Meilleur sur les circuits techniques ; éviter l'autoroute.",
+      "pt": "<strong>Aderência máxima —</strong> Forza aero dianteiro e traseiro com força descendente máxima, pneus Race Slick com ajuste mais largo possível, suspensão de corrida rígida com curvatura agressiva (-2,5 na frente, -2,0 na traseira) e redução total de peso. O motor permanece próximo do estoque – a velocidade vem do impulso. Esta construção gera Gs nas curvas que embaraçam os carros 50 PI mais altos. PI final em torno de 995. Total 210.000 CR. Melhor em circuitos técnicos; evite a rodovia."
+    },
+    {
+      "en": "Drift build: drift suspension, drift tires, welded differential, and full angle kit. The RWD layout gives you the steering lock and throttle control to hold long, smoky drifts through FH6's mountain hairpins.",
+      "zh": "漂移构造：漂移悬架、漂移轮胎、焊接差速器和全角度套件。 RWD 布局为您提供了转向锁和油门控制，可让您在 FH6 的山地发夹弯中保持长时间、烟雾缭绕的漂移。",
+      "ja": "ドリフトビルド: ドリフトサスペンション、ドリフトタイヤ、溶接ディファレンシャル、フルアングルキット。 RWD レイアウトにより、ステアリング ロックとスロットル コントロールが可能になり、FH6 の山間のヘアピンを通る煙のような長いドリフトを維持できます。",
+      "ko": "드리프트 빌드: 드리프트 서스펜션, 드리프트 타이어, 용접된 차동 장치 및 풀 앵글 키트. RWD 레이아웃은 스티어링 잠금 장치와 스로틀 제어 기능을 제공하여 FH6의 산 머리핀을 통과하는 길고 연기가 자욱한 드리프트를 유지합니다.",
+      "de": "Drift-Aufbau: Drift-Federung, Drift-Reifen, geschweißtes Differential und Vollwinkel-Kit. Das RWD-Layout bietet Ihnen den Lenkeinschlag und die Gassteuerung, um lange, rauchige Drifts durch die Berghaarnadeln des FH6 zu meistern.",
+      "es": "Construcción para derrapes: suspensión para derrapes, neumáticos para derrapes, diferencial soldado y kit de ángulo completo. El diseño RWD te brinda el bloqueo de la dirección y el control del acelerador para realizar derrapes largos y llenos de humo a través de las curvas cerradas de montaña del FH6.",
+      "fr": "Construction Drift : suspension Drift, pneus Drift, différentiel soudé et kit d'angle complet. La configuration RWD vous offre le verrouillage de la direction et la commande des gaz pour effectuer de longues dérives enfumées à travers les épingles à cheveux de montagne du FH6.",
+      "pt": "Construção de drift: suspensão de drift, pneus de drift, diferencial soldado e kit de ângulo total. O layout RWD oferece trava de direção e controle do acelerador para segurar desvios longos e esfumaçados nas curvas montanhosas do FH6."
+    },
+    {
+      "en": "Skip the engine swap unless you're building a dedicated drag car. The Racing V8 conversion adds 300+ hp but destroys the chassis balance that makes this car special. Stock motor with bolt-ons is the smart choice for circuit work. A fully maxed Pagani Huayra R — every upgrade, no budget limit — runs roughly 280,000-450,000 CR depending on swap choices and auction house luck.",
+      "zh": "除非您正在建造专用的牵引车，否则请跳过发动机更换。 Racing V8 改装增加了 300 多马力，但破坏了使这款车与众不同的底盘平衡。带螺栓连接的库存电机是电路工作的明智选择。一台完全满载的帕加尼 Huayra R——每次升级，没有预算限制——大约可以运行 280,000-450,000 CR，具体取决于交换选择和拍卖行的运气。",
+      "ja": "専用のドラッグカーを構築しない限り、エンジンの交換はスキップしてください。 Racing V8 への変換により 300 馬力以上の馬力が追加されますが、この車を特別なものにするシャーシ バランスは破壊されます。ボルトオンのストックモーターはサーキット走行に最適です。フルマックスのパガーニ ウアイラ R (すべてのアップグレード、予算制限なし) は、スワップの選択とオークションハウスの運に応じて、およそ 280,000 ～ 450,000 CR になります。",
+      "ko": "전용 드래그카를 제작하는 경우가 아니라면 엔진 교체를 건너뛰세요. Racing V8 변환은 300마력 이상을 추가하지만 이 차를 특별하게 만드는 섀시 균형을 파괴합니다. 볼트온이 있는 기본 모터는 서킷 작업을 위한 현명한 선택입니다. 모든 업그레이드, 예산 제한 없이 완전히 최대화된 Pagani Huayra R은 스왑 선택 및 경매장 행운에 따라 대략 280,000-450,000 CR을 실행합니다.",
+      "de": "Überspringen Sie den Motortausch, es sei denn, Sie bauen ein spezielles Drag-Car. Der Racing-V8-Umbau leistet mehr als 300 PS, zerstört aber die Fahrwerksbalance, die dieses Auto so besonders macht. Der serienmäßige Motor mit Anschraubteilen ist die kluge Wahl für Schaltungsarbeiten. Ein voll ausgelasteter Pagani Huayra R – jedes Upgrade, kein Budgetlimit – kostet etwa 280.000 bis 450.000 CR, abhängig von der Tauschauswahl und dem Glück des Auktionshauses.",
+      "es": "Omite el cambio de motor a menos que estés construyendo un auto de arrastre exclusivo. La conversión Racing V8 agrega más de 300 hp pero destruye el equilibrio del chasis que hace que este auto sea especial. El motor original con pernos es la opción inteligente para el trabajo de circuitos. Un Pagani Huayra R al máximo (con cada actualización, sin límite de presupuesto) cuesta aproximadamente entre 280.000 y 450.000 CR, dependiendo de las opciones de intercambio y la suerte de la casa de subastas.",
+      "fr": "Évitez l'échange de moteur, sauf si vous construisez une voiture de dragster dédiée. La conversion Racing V8 ajoute plus de 300 ch mais détruit l'équilibre du châssis qui rend cette voiture spéciale. Le moteur d'origine avec boulons est le choix intelligent pour le travail sur circuit. Une Pagani Huayra R au maximum – chaque mise à niveau, sans limite de budget – coûte environ 280 000 à 450 000 CR en fonction des choix d'échange et de la chance de la maison de vente aux enchères.",
+      "pt": "Ignore a troca de motor, a menos que você esteja construindo um carro de arrasto dedicado. A conversão do Racing V8 adiciona mais de 300 cv, mas destrói o equilíbrio do chassi que torna este carro especial. O motor padrão com parafusos é a escolha inteligente para trabalhos de circuito. Um Pagani Huayra R totalmente maximizado – cada atualização, sem limite de orçamento – custa cerca de 280.000-450.000 CR dependendo das escolhas de troca e da sorte da casa de leilões."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "Stay on asphalt. FH6 has plenty of dirt connectors between roads, but this car's off-road rating means you'll lose more time in the dirt than you'd save with the shortcut.",
+      "zh": "留在沥青上。 FH6 在道路之间有大量泥土连接器，但这款车的越野等级意味着您在泥土中浪费的时间比通过捷径节省的时间还要多。",
+      "ja": "アスファルトの上にいてください。 FH6 には道路間にダートコネクターがたくさんありますが、この車のオフロード性能は、ショートカットで節約できるよりもダートでの時間を失うことを意味します。",
+      "ko": "아스팔트 위에 서세요. FH6에는 도로 사이에 더트 커넥터가 많이 있지만 이 차량의 오프로드 등급은 지름길로 절약하는 것보다 더트에서 더 많은 시간을 낭비하게 된다는 것을 의미합니다.",
+      "de": "Bleiben Sie auf Asphalt. Der FH6 verfügt über viele unbefestigte Verbindungen zwischen den Straßen, aber die Geländetauglichkeit dieses Autos bedeutet, dass Sie im Dreck mehr Zeit verlieren, als Sie mit der Abkürzung sparen würden.",
+      "es": "Manténgase sobre el asfalto. El FH6 tiene muchos conectores de tierra entre las carreteras, pero la calificación todoterreno de este auto significa que perderás más tiempo en la tierra del que ahorrarías con el atajo.",
+      "fr": "Restez sur l'asphalte. Le FH6 dispose de nombreux connecteurs de terre entre les routes, mais la cote tout-terrain de cette voiture signifie que vous perdrez plus de temps dans la terre que vous n'en gagneriez avec le raccourci.",
+      "pt": "Fique no asfalto. O FH6 tem muitos conectores de terra entre as estradas, mas a classificação off-road deste carro significa que você perderá mais tempo na terra do que economizaria com o atalho."
+    },
+    {
+      "en": "On the Coastal Highway speed trap, begin your run from 800 meters out. The Pagani Huayra R needs the full run-up to reach terminal velocity.",
+      "zh": "在沿海高速公路速度陷阱上，从 800 米外开始跑步。帕加尼 Huayra R 需要完全助跑才能达到最终速度。",
+      "ja": "コースタル ハイウェイのスピード トラップでは、800 メートル先から走り始めます。パガーニ ウアイラ R は、最終速度に達するには完全な助走が必要です。",
+      "ko": "해안 고속도로 과속 트랩에서는 800m 밖에서 달리기를 시작하세요. Pagani Huayra R은 최종 속도에 도달하려면 전체 준비가 필요합니다.",
+      "de": "Beginnen Sie Ihren Lauf auf der Radarfalle des Coastal Highway aus einer Entfernung von 800 Metern. Der Pagani Huayra R benötigt den vollen Anlauf, um die Endgeschwindigkeit zu erreichen.",
+      "es": "En el control de velocidad de la autopista costera, comienza a correr desde 800 metros de distancia. El Pagani Huayra R necesita toda la aceleración para alcanzar la velocidad terminal.",
+      "fr": "Sur le radar de la Coastal Highway, commencez votre course à 800 mètres. La Pagani Huayra R a besoin d’un point fixe complet pour atteindre la vitesse terminale.",
+      "pt": "No radar de velocidade da Coastal Highway, comece sua corrida a 800 metros de distância. O Pagani Huayra R precisa de toda a aceleração para atingir a velocidade terminal."
+    },
+    {
+      "en": "Download a top-100 rivals ghost and follow it for five laps. You'll spot braking points, lines, and throttle applications you never considered.",
+      "zh": "下载前 100 名对手 Ghost 并跟随它跑五圈。您将发现从未考虑过的制动点、制动线和油门应用。",
+      "ja": "トップ 100 のライバル ゴーストをダウンロードし、それを 5 周追跡します。これまで考えもしなかったブレーキ ポイント、ライン、スロットル アプリケーションを見つけることができます。",
+      "ko": "상위 100위권의 라이벌 유령을 다운로드하고 5바퀴 동안 따라가세요. 전혀 고려하지 않은 제동 지점, 라인 및 스로틀 적용을 발견하게 될 것입니다.",
+      "de": "Laden Sie den Geist eines Top-100-Rivalen herunter und folgen Sie ihm fünf Runden lang. Sie werden Bremspunkte, Linien und Gaspedalbetätigungen entdecken, an die Sie nie gedacht hätten.",
+      "es": "Descarga un fantasma de los 100 mejores rivales y síguelo durante cinco vueltas. Detectarás puntos de frenado, líneas y aplicaciones de aceleración que nunca habías considerado.",
+      "fr": "Téléchargez un fantôme du top 100 des rivaux et suivez-le pendant cinq tours. Vous repérerez des points de freinage, des lignes et des applications d'accélérateur que vous n'aviez jamais envisagées.",
+      "pt": "Baixe um fantasma dos 100 maiores rivais e siga-o por cinco voltas. Você identificará pontos de frenagem, linhas e aplicações de aceleração que nunca considerou."
+    },
+    {
+      "en": "Turn off the racing line assist once you know the track. The suggested line is conservative — it brakes earlier and turns in later than the car's actual limit.",
+      "zh": "一旦您了解赛道，请关闭赛车线路辅助。建议的路线是保守的——它比汽车的实际极限更早刹车、更晚转弯。",
+      "ja": "コースがわかったらレーシングラインアシストをオフにしてください。提案されたラインは保守的で、車の実際の限界よりも早くブレーキをかけ、遅くターンインします。",
+      "ko": "트랙을 알게 되면 레이싱 라인 어시스트를 끄십시오. 제안된 라인은 보수적입니다. 즉, 차량의 실제 한계보다 더 일찍 브레이크를 밟고 나중에 회전합니다.",
+      "de": "Schalten Sie den Ideallinienassistenten aus, sobald Sie die Strecke kennen. Die vorgeschlagene Linie ist konservativ – das Fahrzeug bremst früher und lenkt später ein als die tatsächliche Grenze des Fahrzeugs.",
+      "es": "Desactiva la asistencia de línea de carrera una vez que conozcas la pista. La línea sugerida es conservadora: frena antes y gira más tarde que el límite real del automóvil.",
+      "fr": "Désactivez l'assistance de ligne de course une fois que vous connaissez la piste. La ligne suggérée est prudente : elle freine plus tôt et tourne plus tard que la limite réelle de la voiture.",
+      "pt": "Desligue o assistente de linha de corrida assim que conhecer a pista. A linha sugerida é conservadora – ele freia mais cedo e vira depois do limite real do carro."
+    },
+    {
+      "en": "When the rear steps out, freeze the throttle position and unwind steering. Lifting completely unloads the rear tires and guarantees a spin.",
+      "zh": "当后轮退出时，冻结油门位置并放松转向。提升可以完全卸载后轮胎并保证旋转。",
+      "ja": "リアが踏み出すときは、スロットル位置を固定し、ステアリングを緩めます。持ち上げるとリアタイヤの荷重が完全に解除され、確実にスピンします。",
+      "ko": "뒤쪽이 나오면 스로틀 위치를 고정하고 스티어링을 푸십시오. 들어올리면 뒷타이어가 완전히 풀리고 스핀이 보장됩니다.",
+      "de": "Wenn das Heck aussteigt, frieren Sie die Gasstellung ein und drehen Sie die Lenkung zurück. Durch das Anheben werden die Hinterreifen vollständig entlastet und ein Durchdrehen ist garantiert.",
+      "es": "Cuando la parte trasera salga, congele la posición del acelerador y relaje la dirección. La elevación descarga completamente los neumáticos traseros y garantiza un giro.",
+      "fr": "Lorsque l'arrière sort, figez la position de l'accélérateur et détendez la direction. Le levage décharge complètement les pneus arrière et garantit un tête-à-queue.",
+      "pt": "Quando a traseira sair, congele a posição do acelerador e desenrole a direção. Levantar descarrega completamente os pneus traseiros e garante um giro."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Ferrari LaFerrari",
+      "slug": "ferrari-laferrari",
+      "meta": "S2 · RWD · 950 hp"
+    },
+    {
+      "name": "Ferrari FXX-K Evo",
+      "slug": "ferrari-fxx-k-evo",
+      "meta": "S2 · RWD · 1,036 hp"
+    },
+    {
+      "name": "McLaren 720S",
+      "slug": "mclaren-720s",
+      "meta": "S2 · RWD · 710 hp"
+    },
+    {
+      "name": "Bugatti Bolide",
+      "slug": "bugatti-bolide",
+      "meta": "S2 · AWD · 1,825 hp"
+    }
+  ]
+}

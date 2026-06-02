@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" data-page="cars">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://fh6wiki.com/cars">
+  <meta name="description" content="Complete Forza Horizon 6 car list with 60 vehicles. Filter by manufacturer, drivetrain, class, and performance. Compare stats, top speed, and handling side by side.">
+  <title>FH6 Car List — 60 Vehicles with Stats, Speed &amp; Handling</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" as="style" href="css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+	<link rel="preload" as="fetch" href="js/car-data.json" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+  <style>
+    :root {
+      --bg-deep: #0a0a14;
+      --bg-card: #0f0f1e;
+      --bg-surface: #141428;
+      --border: #1e1e36;
+      --border-hover: #2a2a48;
+      --text-dim: #6b6b80;
+      --text-body: #b0b0c0;
+      --text-bright: #e8e8f0;
+      --accent: #ff6b35;
+      --accent-glow: rgba(255,107,53,.15);
+    }
+    .toolbar { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin: 20px 0; }
+    .toolbar-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .toolbar-row + .toolbar-row { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+    .search-box { flex: 1; min-width: 200px; position: relative; }
+    .search-box input { width: 100%; padding: 10px 14px 10px 38px; background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-bright); border-radius: 8px; font-size: 14px; transition: border-color .2s; box-sizing: border-box; }
+    .search-box input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px var(--accent-glow); }
+    .search-box .search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-dim); font-size: 15px; pointer-events: none; }
+    .sort-select { padding: 10px 14px; background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-bright); border-radius: 8px; font-size: 14px; cursor: pointer; min-width: 170px; }
+    .sort-select:focus { border-color: var(--accent); outline: none; }
+    .view-toggle { display: flex; background: var(--bg-surface); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+    .view-btn { padding: 8px 14px; font-size: 13px; cursor: pointer; border: none; background: transparent; color: var(--text-dim); transition: all .15s; }
+    .view-btn.active { background: var(--accent); color: #fff; }
+    .view-btn:not(.active):hover { color: var(--text-bright); }
+    .result-badge { margin-left: auto; font-size: 13px; color: var(--text-dim); white-space: nowrap; background: var(--bg-surface); padding: 6px 12px; border-radius: 6px; }
+    .result-badge strong { color: var(--accent); }
+    .chip-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .chip-label { font-size: 12px; color: var(--text-dim); margin-right: 6px; text-transform: uppercase; letter-spacing: .8px; font-weight: 600; }
+    .chip { padding: 6px 14px; border-radius: 20px; font-size: 13px; cursor: pointer; border: 1px solid var(--border); background: var(--bg-surface); color: var(--text-dim); user-select: none; transition: all .15s; }
+    .chip:hover { border-color: var(--accent); color: var(--text-bright); }
+    .chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .chip-all { font-size: 11px; padding: 5px 12px; border: 1px dashed var(--border); letter-spacing: .5px; }
+    .chip-all:hover { border-style: solid; }
+
+    /* Table view */
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .car-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 980px; }
+    .car-table th { text-align: left; padding: 9px 10px; background: var(--bg-surface); border-bottom: 2px solid var(--border); font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-dim); cursor: pointer; user-select: none; white-space: nowrap; }
+    .car-table th:hover { color: var(--text-bright); }
+    .car-table th.sorted { color: var(--accent); }
+    .car-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    .car-table tr:hover td { background: rgba(255,107,53,.04); }
+    .car-table a { color: var(--text-bright); text-decoration: none; font-weight: 600; transition: color .15s; }
+    .car-table a:hover { color: var(--accent); }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; min-width: 26px; text-align: center; letter-spacing: .3px; }
+    .badge-s2 { background: #c0392b; color: #fff; }
+    .badge-s1 { background: #e67e22; color: #fff; }
+    .badge-a { background: #2980b9; color: #fff; }
+    .badge-b { background: #27ae60; color: #fff; }
+    .badge-c { background: #7f8c8d; color: #fff; }
+    .bar-mini { width: 52px; height: 5px; border-radius: 3px; background: var(--bg-surface); display: inline-block; vertical-align: middle; margin-right: 5px; }
+    .bar-mini-fill { height: 100%; border-radius: 3px; transition: width .3s; }
+    .bar-fill-s { background: #2ecc71; }
+    .bar-fill-a { background: #f1c40f; }
+    .bar-fill-b { background: #e67e22; }
+    .bar-fill-c { background: #e74c3c; }
+    .pi-val { font-weight: 700; font-size: 14px; color: var(--accent); }
+
+    /* Card view */
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+    .car-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; transition: border-color .2s, transform .15s; cursor: pointer; }
+    .car-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .car-card .cc-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+    .car-card .cc-name { font-size: 16px; font-weight: 700; color: var(--text-bright); margin: 0; line-height: 1.3; }
+    .car-card .cc-brand { font-size: 12px; color: var(--accent); margin-top: 2px; }
+    .car-card .cc-specs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; font-size: 12px; color: var(--text-body); margin-bottom: 10px; }
+    .car-card .cc-specs span { color: var(--text-dim); }
+    .car-card .cc-ratings { display: flex; gap: 6px; }
+    .car-card .cc-ratings .ccr { flex: 1; text-align: center; }
+    .car-card .ccr-val { font-size: 14px; font-weight: 700; }
+    .car-card .ccr-label { font-size: 10px; color: var(--text-dim); text-transform: uppercase; }
+
+    .empty-state { text-align: center; padding: 80px 20px; color: var(--text-dim); display: none; }
+    .empty-state .empty-icon { font-size: 48px; margin-bottom: 12px; opacity: .4; }
+    .empty-state p { font-size: 15px; margin: 0; }
+
+    @media (max-width: 768px) {
+      .toolbar-row { flex-direction: column; }
+      .search-box { width: 100%; }
+      .sort-select { width: 100%; }
+      .result-badge { margin-left: 0; width: 100%; text-align: center; }
+      .card-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CollectionPage","name":"FH6 Full Car List & Database","description":"Complete catalog of every confirmed car in Forza Horizon 6, organized by manufacturer. Filter by class, drivetrain, or brand.","mainEntity":{"@type":"ItemList","numberOfItems":60}}
+  </script>
+  <meta property="og:title" content="FH6 Car List — 60 Vehicles with Stats, Speed &amp; Handling">
+  <meta property="og:description" content="Complete Forza Horizon 6 car list with 60 vehicles. Filter by manufacturer, drivetrain, class, and performance. Compare stats side by side.">
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/cars">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Car List — 60 Vehicles with Stats, Speed &amp; Handling">
+  <meta name="twitter:description" content="Complete Forza Horizon 6 car list with 60 vehicles. Filter by manufacturer, drivetrain, class, and performance. Compare stats side by side.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <script defer src="js/analytics.js"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+    <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
+    <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
+    <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
+    <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
+    <a href="compare-cars" data-nav="compare" data-i18n="nav_compare">Compare Cars</a>
+    <a href="download" data-nav="download" data-i18n="nav_download">Download</a>
+    <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
+    <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
+    <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
+    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+    <div class="lang-switcher">
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
+        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+      </button>
+      <div class="lang-dropdown" id="langDropdown">
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="section-banner cars">
+  <h1 data-i18n="cars_hero_title">FH6 Full Car List & Database</h1>
+  <p data-i18n="cars_hero_desc">60 vehicles across 26 manufacturers — filter by class, drivetrain, brand, or search. Click any column header to sort.</p>
+</section>
+
+<div class="content">
+  <div class="breadcrumb"><a href="/" data-i18n="breadcrumb_home">Home</a> &rsaquo; <span data-i18n="cars_breadcrumb">Car List</span></div>
+
+  <div id="app" style="display:none;">
+    <!-- Toolbar -->
+    <div class="toolbar glass-card reveal">
+      <div class="toolbar-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" data-i18n-placeholder="cars_search" placeholder="Search cars..." oninput="window._carsApplyFilters()">
+        </div>
+        <select id="sortSelect" class="sort-select" onchange="window._carsApplyFilters()"></select>
+        <div class="view-toggle">
+          <button class="view-btn active" data-view="table" onclick="window._carsSetView('table',this)">☰</button>
+          <button class="view-btn" data-view="cards" onclick="window._carsSetView('cards',this)">▦</button>
+        </div>
+        <div class="result-badge" id="resultBadge"></div>
+      </div>
+      <div class="toolbar-row">
+        <div class="chip-group" id="classChipGroup"><span class="chip-label" data-i18n="cars_filter_class">Class</span><span class="chip chip-all on" onclick="window._carsToggleAllChips('class')" data-i18n="cars_filter_all">All</span></div>
+      </div>
+      <div class="toolbar-row">
+        <div class="chip-group" id="driveChipGroup"><span class="chip-label" data-i18n="cars_filter_drivetrain">Drivetrain</span><span class="chip chip-all on" onclick="window._carsToggleAllChips('drive')" data-i18n="cars_filter_all">All</span></div>
+      </div>
+    </div>
+
+    <!-- Table View -->
+    <div class="table-wrap" id="tableView">
+      <table class="car-table">
+        <thead><tr></tr></thead>
+        <tbody id="carTableBody"></tbody>
+      </table>
+    </div>
+
+    <!-- Card View -->
+    <div class="card-grid" id="cardView" style="display:none;"></div>
+
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">🏎️</div>
+      <p data-i18n="cars_empty">No cars match. Try different filters.</p>
+    </div>
+  </div>
+
+  <noscript>
+    <h2 data-i18n="cars_confirmed_manufacturers">All Manufacturers</h2>
+    <h3><img src="images/brands/acura.svg" alt="Acura" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Acura</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/acura-nsx">Acura NSX</a></td><td>2024</td><td>S1</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/astonmartin.svg" alt="Aston Martin" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Aston Martin</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/aston-martin-valkyrie">Aston Martin Valkyrie</a></td><td>2024</td><td>S2</td><td>RWD</td></tr><tr><td><a href="vehicles/aston-martin-db11">Aston Martin DB11</a></td><td>2024</td><td>S1</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/audi.svg" alt="Audi" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Audi</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/audi-r8-v10-plus">Audi R8 V10 Plus</a></td><td>2024</td><td>S1</td><td>AWD</td></tr><tr><td><a href="vehicles/audi-rs-e-tron-gt">Audi RS e-tron GT</a></td><td>2024</td><td>S1</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/bmw.svg" alt="BMW" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> BMW</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/bmw-m3-gtr">BMW M3 GTR</a></td><td>2002</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/bmw-m4-competition">BMW M4 Competition</a></td><td>2024</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/bmw-m5-cs">BMW M5 CS</a></td><td>2024</td><td>S1</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/bugatti.svg" alt="Bugatti" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Bugatti</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/bugatti-chiron-super-sport">Bugatti Chiron Super Sport</a></td><td>2024</td><td>S2</td><td>AWD</td></tr><tr><td><a href="vehicles/bugatti-divo">Bugatti Divo</a></td><td>2024</td><td>S2</td><td>AWD</td></tr><tr><td><a href="vehicles/bugatti-bolide">Bugatti Bolide</a></td><td>2025</td><td>S2</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/chevrolet.svg" alt="Chevrolet" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Chevrolet</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/chevrolet-corvette-z06">Chevrolet Corvette Z06</a></td><td>2024</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/chevrolet-camaro-zl1">Chevrolet Camaro ZL1</a></td><td>2024</td><td>S1</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/dodge.svg" alt="Dodge" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Dodge</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/dodge-challenger-srt-demon">Dodge Challenger SRT Demon</a></td><td>2024</td><td>S1</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/ferrari.svg" alt="Ferrari" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Ferrari</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/ferrari-296-gtb">Ferrari 296 GTB</a></td><td>2024</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/ferrari-f40-competizione">Ferrari F40 Competizione</a></td><td>1989</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/ferrari-fxx-k-evo">Ferrari FXX-K Evo</a></td><td>2024</td><td>S2</td><td>RWD</td></tr><tr><td><a href="vehicles/ferrari-laferrari">Ferrari LaFerrari</a></td><td>2024</td><td>S2</td><td>RWD</td></tr><tr><td><a href="vehicles/ferrari-sf90-stradale">Ferrari SF90 Stradale</a></td><td>2024</td><td>S2</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/ford.svg" alt="Ford" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Ford</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/ford-bronco-raptor">Ford Bronco Raptor</a></td><td>2024</td><td>A</td><td>AWD</td></tr><tr><td><a href="vehicles/ford-f-150-raptor-r">Ford F-150 Raptor R</a></td><td>2024</td><td>A</td><td>AWD</td></tr><tr><td><a href="vehicles/ford-gt">Ford GT</a></td><td>2024</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/ford-mustang-dark-horse">Ford Mustang Dark Horse</a></td><td>2024</td><td>S1</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/hennessey.svg" alt="Hennessey" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Hennessey</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/hennessey-venom-f5">Hennessey Venom F5</a></td><td>2024</td><td>S2</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/honda.svg" alt="Honda" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Honda</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/honda-civic-type-r">Honda Civic Type R</a></td><td>2024</td><td>A</td><td>FWD</td></tr><tr><td><a href="vehicles/honda-nsx-r">Honda NSX-R</a></td><td>1992</td><td>A</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/jaguar.svg" alt="Jaguar" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Jaguar</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/jaguar-xj220">Jaguar XJ220</a></td><td>1993</td><td>S1</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/koenigsegg.svg" alt="Koenigsegg" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Koenigsegg</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/koenigsegg-gemera">Koenigsegg Gemera</a></td><td>2024</td><td>S2</td><td>AWD</td></tr><tr><td><a href="vehicles/koenigsegg-jesko">Koenigsegg Jesko</a></td><td>2024</td><td>S2</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/lamborghini.svg" alt="Lamborghini" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Lamborghini</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/lamborghini-aventador-svj">Lamborghini Aventador SVJ</a></td><td>2024</td><td>S2</td><td>AWD</td></tr><tr><td><a href="vehicles/lamborghini-countach-lpi-800-4">Lamborghini Countach LPI 800-4</a></td><td>2024</td><td>S2</td><td>AWD</td></tr><tr><td><a href="vehicles/lamborghini-huracan-tecnica">Lamborghini Huracán Tecnica</a></td><td>2023</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/lamborghini-revuelto">Lamborghini Revuelto</a></td><td>2024</td><td>S2</td><td>AWD</td></tr><tr><td><a href="vehicles/lamborghini-sian-fkp-37">Lamborghini Sian FKP 37</a></td><td>2024</td><td>S2</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/lotus.svg" alt="Lotus" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Lotus</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/lotus-evija">Lotus Evija</a></td><td>2025</td><td>S2</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/mazda.svg" alt="Mazda" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Mazda</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/mazda-rx-7-spirit-r">Mazda RX-7 Spirit R</a></td><td>2002</td><td>A</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/mclaren.svg" alt="McLaren" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> McLaren</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/mclaren-720s">McLaren 720S</a></td><td>2024</td><td>S2</td><td>RWD</td></tr><tr><td><a href="vehicles/mclaren-f1">McLaren F1</a></td><td>1993</td><td>S2</td><td>RWD</td></tr><tr><td><a href="vehicles/mclaren-p1">McLaren P1</a></td><td>2024</td><td>S2</td><td>RWD</td></tr><tr><td><a href="vehicles/mclaren-senna">McLaren Senna</a></td><td>2024</td><td>S2</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/mercedes.svg" alt="Mercedes" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Mercedes</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/mercedes-amg-one">Mercedes-AMG ONE</a></td><td>2024</td><td>S2</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/mitsubishi.svg" alt="Mitsubishi" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Mitsubishi</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/mitsubishi-lancer-evo-ix">Mitsubishi Lancer Evo IX</a></td><td>2006</td><td>A</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/nissan.svg" alt="Nissan" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Nissan</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/nissan-370z-nismo">Nissan 370Z Nismo</a></td><td>2020</td><td>A</td><td>RWD</td></tr><tr><td><a href="vehicles/nissan-gt-r-r34">Nissan GT-R R34</a></td><td>2002</td><td>A</td><td>AWD</td></tr><tr><td><a href="vehicles/nissan-gtr-nismo">Nissan GT-R Nismo</a></td><td>2024</td><td>S1</td><td>AWD</td></tr><tr><td><a href="vehicles/nissan-skyline-gtr-v-spec-ii">Nissan Skyline GT-R V-Spec II</a></td><td>1999</td><td>A</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/pagani.svg" alt="Pagani" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Pagani</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/pagani-huayra-r">Pagani Huayra R</a></td><td>2024</td><td>S2</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/porsche.svg" alt="Porsche" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Porsche</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/porsche-911-gt3-rs">Porsche 911 GT3 RS</a></td><td>2024</td><td>S1</td><td>RWD</td></tr><tr><td><a href="vehicles/porsche-911-turbo-s">Porsche 911 Turbo S</a></td><td>2024</td><td>S1</td><td>AWD</td></tr><tr><td><a href="vehicles/porsche-918-spyder">Porsche 918 Spyder</a></td><td>2015</td><td>S2</td><td>AWD</td></tr><tr><td><a href="vehicles/porsche-taycan-turbo-s">Porsche Taycan Turbo S</a></td><td>2024</td><td>S1</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/rimac.svg" alt="Rimac" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Rimac</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/rimac-nevera">Rimac Nevera</a></td><td>2024</td><td>S2</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/subaru.svg" alt="Subaru" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Subaru</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/subaru-brz">Subaru BRZ</a></td><td>2024</td><td>B</td><td>RWD</td></tr><tr><td><a href="vehicles/subaru-impreza-22b-sti">Subaru Impreza 22B STI</a></td><td>1998</td><td>B</td><td>AWD</td></tr><tr><td><a href="vehicles/subaru-wrx-sti-s209">Subaru WRX STI S209</a></td><td>2023</td><td>A</td><td>AWD</td></tr></table>
+    <h3><img src="images/brands/toyota.svg" alt="Toyota" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Toyota</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/toyota-gr-supra">Toyota GR Supra</a></td><td>2024</td><td>A</td><td>RWD</td></tr><tr><td><a href="vehicles/toyota-gr-yaris">Toyota GR Yaris</a></td><td>2024</td><td>A</td><td>AWD</td></tr><tr><td><a href="vehicles/toyota-sprinter-trueno-gt-apex">Toyota Sprinter Trueno GT Apex</a></td><td>1985</td><td>C</td><td>RWD</td></tr><tr><td><a href="vehicles/toyota-supra-mk4">Toyota Supra MK4</a></td><td>1998</td><td>A</td><td>RWD</td></tr></table>
+    <h3><img src="images/brands/volkswagen.svg" alt="Volkswagen" class="brand-logo" width="48" height="48" loading="lazy" decoding="async"> Volkswagen</h3>
+    <table><tr><th>Model</th><th>Year</th><th>Class</th><th>Drivetrain</th></tr><tr><td><a href="vehicles/volkswagen-golf-r">Volkswagen Golf R</a></td><td>2024</td><td>A</td><td>AWD</td></tr></table>
+    <p style="margin-top:32px;color:#888;font-size:14px;">60 vehicles &middot; 26 manufacturers &middot; Sorted alphabetically by brand</p>
+  </noscript>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><h3>FH6<span style="color:#ff6b35">Wiki</span></h3><p data-i18n="footer_tagline">Your complete Forza Horizon 6 guide, database, and tools hub.</p></div>
+    <div class="footer-col"><h4 data-i18n="footer_guides_heading">Guides</h4><a href="beginner-guide" data-i18n="nav_beginner_guide">Beginner Guide</a><a href="guides" data-i18n="footer_guides_complete">Complete Guides</a><a href="guides#tierlist" data-i18n="footer_guides_best_cars">Best Cars by Class</a><a href="guides#money" data-i18n="footer_guides_money">Money Farming</a></div>
+    <div class="footer-col"><h4 data-i18n="footer_db_heading">Database</h4><a href="cars" data-i18n="nav_car_list">Car List</a><a href="map" data-i18n="footer_db_map">Map & Locations</a><a href="compare-cars">Compare Cars</a><a href="compare" data-i18n="footer_db_compare">FH5 vs FH6</a><a href="requirements" data-i18n="nav_requirements">Requirements</a></div>
+    <div class="footer-col"><h4 data-i18n="footer_explore_heading">Explore</h4><a href="tools" data-i18n="nav_tools">Tools</a><a href="download" data-i18n="nav_download">Download</a><a href="faq" data-i18n="nav_faq">FAQ</a><a href="contact" data-i18n="footer_explore_contact">Contact</a></div>
+  </div>
+  <div class="footer-bottom"><p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p></div>
+</footer>
+
+<script defer src="js/i18n.js"></script>
+<script defer src="js/cars.js"></script>
+
+<p style="font-size:13px;color:#666;border-top:1px solid #2a2a3a;padding-top:16px;margin-top:32px;">
+<strong>Data sources:</strong> Xbox Game Studios / Playground Games — official Forza Horizon 6 announcements, trailers, and developer interviews; Forza Motorsport official blog; Xbox Wire; IGN, GameSpot, Eurogamer.
+</p>
+
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script defer src="js/ui.js?v=2"></script>
+<button class="fab-search" aria-label="Quick search">🔍</button>
+</body>
+</html>

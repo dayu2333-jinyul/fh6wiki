@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" data-page="compare">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://fh6wiki.com/compare-cars">
+  <meta name="description" content="Free FH6 car comparison tool — pick any 2 of 60 vehicles and compare specs, speed, handling, and performance side by side. See which car wins in each category.">
+  <title>Free FH6 Car Comparison — Compare Any 2 of 60 Cars Side by Side</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" as="style" href="css/style.css">
+<link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ── Comparison Tool Container ── */
+    .compare-section {
+      background: linear-gradient(145deg, #12122a 0%, #1a1a38 50%, #151530 100%);
+      border: 2px solid #3d3d60;
+      border-radius: 16px;
+      padding: 0;
+      margin: 28px 0;
+      overflow: hidden;
+      box-shadow: 0 0 40px rgba(255,107,53,0.08), 0 8px 32px rgba(0,0,0,0.4);
+    }
+    .compare-section:focus-within {
+      border-color: #ff6b35;
+      box-shadow: 0 0 48px rgba(255,107,53,0.15), 0 8px 32px rgba(0,0,0,0.4);
+    }
+
+    /* ── Tool Header ── */
+    .tool-header {
+      background: linear-gradient(135deg, rgba(255,107,53,0.12) 0%, rgba(255,107,53,0.03) 100%);
+      border-bottom: 1px solid #2a2a45;
+      padding: 20px 28px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .tool-icon {
+      font-size: 28px;
+      line-height: 1;
+    }
+    .tool-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0;
+    }
+    .tool-subtitle {
+      color: #8888aa;
+      font-size: 13px;
+      margin: 2px 0 0;
+    }
+
+    /* ── Comparison Body ── */
+    .compare-body { padding: 28px; }
+
+    /* ── Layout + VS Divider ── */
+    .compare-layout {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0;
+      align-items: start;
+    }
+    .vs-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      min-height: 100%;
+    }
+    .vs-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff6b35, #e55a2b);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      box-shadow: 0 0 20px rgba(255,107,53,0.35);
+      flex-shrink: 0;
+      margin-top: 36px;
+    }
+
+    /* ── Select Panel ── */
+    .car-select label.select-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #9999bb;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+    .car-select select {
+      width: 100%;
+      padding: 14px 40px 14px 16px;
+      background: #383868;
+      border: 2px solid #6e6ea0;
+      color: #ffffff;
+      border-radius: 10px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23bbb' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .car-select select:hover {
+      background: #404075;
+      border-color: #8888bb;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .car-select select:focus {
+      background: #404075;
+      border-color: #ff6b35;
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(255,107,53,0.25), 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .car-select select option {
+      background: #202040;
+      color: #ffffff;
+    }
+
+    /* ── Car Card ── */
+    .car-card {
+      background: #191938;
+      border: 1px solid #2e2e50;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 14px;
+    }
+    .car-card .car-name { font-size: 22px; font-weight: 700; margin: 0 0 4px; color: #fff; }
+    .car-card .car-brand { color: #ff6b35; font-size: 14px; margin-bottom: 12px; }
+    .car-card .car-desc { color: #b0b0b0; font-size: 13px; line-height: 1.5; margin-bottom: 16px; }
+    .car-card .quick-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .car-card .qs { background: #1e1e40; border-radius: 6px; padding: 10px 12px; border: 1px solid #2a2a48; }
+    .car-card .qs .qsv { font-size: 18px; font-weight: 700; color: #fff; }
+    .car-card .qs .qsl { font-size: 11px; color: #999; }
+
+    /* ── Comparison Result ── */
+    .spec-compare-table { width: 100%; border-collapse: collapse; margin: 24px 0; }
+    .spec-compare-table th { text-align: left; padding: 12px 16px; background: #1e1e38; border-bottom: 2px solid #3a3a55; font-size: 14px; color: #d0d0d0; }
+    .spec-compare-table td { padding: 12px 16px; border-bottom: 1px solid #252540; font-size: 15px; color: #e0e0e0; }
+    .bar-group { margin-bottom: 14px; }
+    .bar-group .bar-label { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+    .bar-group .bar-label span { color: #ccc; }
+    .bar-group .bar-label .val { color: #fff; font-weight: 600; }
+    .bar-track { display: flex; height: 22px; border-radius: 4px; overflow: hidden; background: #1a1a30; }
+    .bar-a { background: linear-gradient(90deg, #ff6b35, #ff8c5a); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; }
+    .bar-b { background: linear-gradient(90deg, #3498db, #2ecc71); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; }
+    .verdict-box { background: linear-gradient(135deg, #1e1e38, #161630); border: 1px solid #3a3a55; border-radius: 10px; padding: 24px; margin-top: 24px; }
+    .verdict-box h3 { color: #ff6b35; margin-top: 0; }
+    .verdict-box .win-count { display: flex; gap: 24px; font-size: 28px; font-weight: 700; justify-content: center; align-items: center; }
+    .verdict-box .win-count .big { font-size: 42px; }
+    .verdict-box .win-count .lbl { font-size: 13px; color: #aaa; }
+    .empty-state { text-align: center; color: #aaa; padding: 60px 20px; background: #12122a; border: 2px dashed #2e2e50; border-radius: 10px; }
+    .empty-state p { font-size: 16px; }
+
+    /* ── Popular Comparisons ── */
+    .popular-comparisons { margin-top: 32px; }
+    .popular-comparisons h3 { color: #fff; font-size: 18px; margin-bottom: 16px; }
+
+    /* ── Mobile ── */
+    @media (max-width: 768px) {
+      .compare-layout { grid-template-columns: 1fr; gap: 20px; }
+      .vs-divider { padding: 8px 0; }
+      .vs-badge { margin-top: 0; width: 40px; height: 40px; font-size: 13px; }
+      .tool-header { padding: 16px 20px; }
+      .compare-body { padding: 20px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "FH6 Car Comparison Tool",
+        "description": "Compare any two Forza Horizon 6 cars side by side — specs, performance ratings, and head-to-head analysis.",
+        "url": "https://fh6wiki.com/compare-cars.html",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "about": {"@type": "VideoGame", "name": "Forza Horizon 6"}
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "What is the fastest car in FH6?", "acceptedAnswer": {"@type": "Answer", "text": "Use the FH6 Car Comparison Tool to compare top speed ratings across all 60 vehicles. The highest Speed-rated cars include the Bugatti Chiron Super Sport, Koenigsegg Jesko, and Hennessey Venom F5."}},
+          {"@type": "Question", "name": "How do I compare two FH6 cars?", "acceptedAnswer": {"@type": "Answer", "text": "Select two vehicles from the dropdown menus above. The tool shows a side-by-side comparison of class, drivetrain, power, weight, engine, and all seven performance ratings."}},
+          {"@type": "Question", "name": "Which FH6 car has the best handling?", "acceptedAnswer": {"@type": "Answer", "text": "Compare Handling ratings using the FH6 Car Comparison Tool — select any two cars to see their Handling scores side by side, along with Speed, Acceleration, Launch, Braking, and Off-Road ratings."}}
+        ]
+      }
+    ]
+  }
+  </script>
+  <meta property="og:title" content="Free FH6 Car Comparison — Compare Any 2 of 60 Cars Side by Side">
+  <meta property="og:description" content="Free FH6 car comparison tool — pick any 2 of 60 vehicles and compare specs, speed, handling, and performance side by side.">
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/compare-cars">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free FH6 Car Comparison — Compare Any 2 of 60 Cars Side by Side">
+  <meta name="twitter:description" content="FH6 Car Comparison Tool — compare any two cars side by side. Specs, performance ratings, and head-to-head analysis for all 60 Forza Horizon 6 vehicles.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <script defer src="js/analytics.js"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+    <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
+    <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
+    <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
+    <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
+    <a href="compare-cars" data-nav="compare" data-i18n="nav_compare">Compare Cars</a>
+    <a href="download" data-nav="download" data-i18n="nav_download">Download</a>
+    <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
+    <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
+    <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
+    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+    <div class="lang-switcher">
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
+        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+      </button>
+      <div class="lang-dropdown" id="langDropdown">
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="section-banner cars">
+  <h1 data-i18n="compare_cars_title">FH6 Car Comparison Tool</h1>
+  <p data-i18n="compare_cars_desc">Select any two vehicles from the FH6 roster and compare specs, performance ratings, and class data side by side.</p>
+</section>
+
+<div class="content">
+  <div class="breadcrumb"><a href="/" data-i18n="nav_home">Home</a> &rsaquo; <a href="cars" data-i18n="nav_car_list">Car List</a> &rsaquo; <span data-i18n="compare_cars_breadcrumb">Compare Cars</span></div>
+
+  <div class="compare-section">
+  <div class="tool-header">
+    <span class="tool-icon">&#x1F3CE;&#xFE0F;</span>
+    <div>
+      <div class="tool-title">Car Comparison Tool</div>
+      <div class="tool-subtitle">Select two vehicles to compare specs, performance, and ratings</div>
+    </div>
+  </div>
+  <div class="compare-body">
+  <div class="compare-layout reveal">
+    <div class="car-select">
+      <label class="select-label" for="carA">Choose Vehicle 1</label>
+      <select id="carA" onchange="updateComparison()">
+        <option value="" data-i18n="compare_cars_select1">-- Select a car --</option>
+      </select>
+      <div id="cardA" class="car-card"></div>
+    </div>
+    <div class="vs-divider">
+      <div class="vs-badge">VS</div>
+    </div>
+    <div class="car-select">
+      <label class="select-label" for="carB">Choose Vehicle 2</label>
+      <select id="carB" onchange="updateComparison()">
+        <option value="" data-i18n="compare_cars_select2">-- Select a car --</option>
+      </select>
+      <div id="cardB" class="car-card"></div>
+    </div>
+  </div>
+
+  <div id="comparisonResult"></div>
+  </div><!-- .compare-body -->
+  </div>
+  <!-- end compare-section -->
+
+  <h2 data-i18n="compare_cars_howto_title">How to Use This Tool</h2>
+  <p data-i18n="compare_cars_howto_desc">Select two cars from the dropdown menus above. The tool instantly shows:</p>
+  <ul>
+    <li data-i18n-html="compare_cars_howto_item1"><strong>Side-by-side specs</strong> — class, drivetrain, power, weight, engine</li>
+    <li data-i18n-html="compare_cars_howto_item2"><strong>Performance bar charts</strong> — visual comparison of all 7 performance ratings (Speed, Handling, Acceleration, Launch, Braking, Off-Road, PI)</li>
+    <li data-i18n-html="compare_cars_howto_item3"><strong>Head-to-head verdict</strong> — which car wins more categories and by how much</li>
+  </ul>
+  <p data-i18n="compare_cars_howto_footer">All 60 FH6 vehicles are available. Data is drawn from individual vehicle guide pages.</p>
+
+  <h2 data-i18n="compare_cars_popular_title">Popular Comparisons</h2>
+  <div class="related-grid" style="margin-bottom:32px;">
+    <a href="#" onclick="quickCompare('porsche-911-gt3-rs','chevrolet-corvette-z06');return false;" class="related-card">
+      <h4>Porsche 911 GT3 RS vs Corvette Z06</h4>
+      <p>S1 · RWD · Track weapon showdown</p>
+    </a>
+    <a href="#" onclick="quickCompare('bugatti-chiron-super-sport','koenigsegg-jesko');return false;" class="related-card">
+      <h4>Bugatti Chiron Super Sport vs Koenigsegg Jesko</h4>
+      <p>S2 · Hypercar top speed battle</p>
+    </a>
+    <a href="#" onclick="quickCompare('nissan-gtr-nismo','porsche-911-turbo-s');return false;" class="related-card">
+      <h4>Nissan GT-R Nismo vs Porsche 911 Turbo S</h4>
+      <p>S1 · AWD · Japanese vs German engineering</p>
+    </a>
+    <a href="#" onclick="quickCompare('ford-mustang-dark-horse','chevrolet-camaro-zl1');return false;" class="related-card">
+      <h4>Ford Mustang Dark Horse vs Camaro ZL1</h4>
+      <p>S1 · RWD · American muscle rivalry</p>
+    </a>
+    <a href="#" onclick="quickCompare('ferrari-laferrari','mclaren-p1');return false;" class="related-card">
+      <h4>Ferrari LaFerrari vs McLaren P1</h4>
+      <p>S2 · Hybrid hypercar Holy Trinity</p>
+    </a>
+    <a href="#" onclick="quickCompare('lamborghini-revuelto','ferrari-sf90-stradale');return false;" class="related-card">
+      <h4>Lamborghini Revuelto vs Ferrari SF90 Stradale</h4>
+      <p>S1 · AWD · Italian hybrid supercar duel</p>
+    </a>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#ff6b35">Wiki</span></h3>
+      <p>Your complete Forza Horizon 6 guide, database, and tools hub.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Guides</h4>
+      <a href="beginner-guide">Beginner Guide</a>
+      <a href="guides">Complete Guides</a>
+      <a href="guides#tierlist">Best Cars by Class</a>
+    </div>
+    <div class="footer-col">
+      <h4>Database</h4>
+      <a href="cars">Car List</a>
+      <a href="map">Map & Locations</a>
+      <a href="compare-cars">Compare Cars</a>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="tools">Tools</a>
+      <a href="contact">Contact</a>
+      <a href="faq">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation.</p>
+  </div>
+</footer>
+
+<script>window.__debug1__=1;console.log('DEBUG: script block 1 ran');</script>
+<script>
+window.CARS = [];
+window.RATING_KEYS = ['speed','handling','acceleration','launch','braking','offroad','pi'];
+window.__scriptRan__ = 1;
+console.log('DEBUG: script block 2 ran, CARS initialized');
+function _t(key, fallback) {
+  var pack = window.fh6LangPack;
+  if (pack && pack[key] !== undefined) return pack[key];
+  return fallback || key;
+}
+
+function ratingLabel(key) {
+  var map = {speed:'Speed',handling:'Handling',acceleration:'Acceleration',launch:'Launch',braking:'Braking',offroad:'Off-Road',pi:'PI'};
+  return map[key] || key;
+}
+
+(function loadCars(){
+  var xhr = new XMLHttpRequest();
+  xhr.open('GET', 'js/car-data.json', false);
+  try { xhr.send(); } catch(e) { return; }
+  if(xhr.status < 200 || xhr.status >= 300) return;
+  try { window.CARS = JSON.parse(xhr.responseText); } catch(e) { return; }
+  window.CARS.sort(function(a,b){ return a.name.localeCompare(b.name); });
+  var opts = '';
+  for(var i=0; i<window.CARS.length; i++){
+    opts += '<option value="'+window.CARS[i].slug+'">'+window.CARS[i].brand+' '+window.CARS[i].name+' ['+window.CARS[i].class+']</option>';
+  }
+  document.getElementById('carA').innerHTML += opts;
+  document.getElementById('carB').innerHTML += opts;
+})();
+
+function carBySlug(slug){
+  for(var i=0; i<window.CARS.length; i++){
+    if(window.CARS[i].slug === slug) return window.CARS[i];
+  }
+  return null;
+}
+
+function updateComparison(){
+  var slugA = document.getElementById('carA').value;
+  var slugB = document.getElementById('carB').value;
+  var elA = document.getElementById('cardA');
+  var elB = document.getElementById('cardB');
+  var result = document.getElementById('comparisonResult');
+
+  if(!slugA){ elA.innerHTML = ''; } else { elA.innerHTML = renderCarCard(carBySlug(slugA)); }
+  if(!slugB){ elB.innerHTML = ''; } else { elB.innerHTML = renderCarCard(carBySlug(slugB)); }
+
+  if(!slugA || !slugB){ result.innerHTML = '<div class="empty-state"><p>'+_t('compare_cars_empty','Select two cars above to compare.')+'</p></div>'; return; }
+
+  var a = carBySlug(slugA);
+  var b = carBySlug(slugB);
+  result.innerHTML = renderComparison(a, b);
+}
+
+function renderCarCard(c){
+  if(!c) return '';
+  return '<div class="car-card">'+
+    '<div class="car-name">'+c.name+'</div>'+
+    '<div class="car-brand">'+c.brand+' &middot; '+c.year+'</div>'+
+    '<div class="car-desc">'+(c.description||'')+'</div>'+
+    '<div class="quick-stats">'+
+      '<div class="qs"><div class="qsv">'+c.class+'</div><div class="qsl">'+_t('compare_cars_class','Class')+'</div></div>'+
+      '<div class="qs"><div class="qsv">'+c.drivetrain+'</div><div class="qsl">'+_t('compare_cars_drivetrain','Drivetrain')+'</div></div>'+
+      '<div class="qs"><div class="qsv">'+c.power+'</div><div class="qsl">'+_t('compare_cars_power','Power')+'</div></div>'+
+      '<div class="qs"><div class="qsv">'+c.weight+'</div><div class="qsl">'+_t('compare_cars_weight','Weight')+'</div></div>'+
+      '<div class="qs"><div class="qsv">'+c.engine+'</div><div class="qsl">'+_t('compare_cars_engine','Engine')+'</div></div>'+
+      '<div class="qs"><div class="qsv">'+c.pi+'</div><div class="qsl">'+_t('compare_cars_pi','PI')+'</div></div>'+
+    '</div>'+
+  '</div>';
+}
+
+function renderComparison(a, b){
+  var winA = 0, winB = 0;
+  var bars = '';
+  for(var i=0; i<RATING_KEYS.length; i++){
+    var key = RATING_KEYS[i];
+    var va = parseFloat(a[key]) || 0;
+    var vb = parseFloat(b[key]) || 0;
+    var total = va + vb;
+    var pctA = total > 0 ? (va/total*100) : 50;
+    var pctB = total > 0 ? (vb/total*100) : 50;
+    if(va > vb) winA++;
+    else if(vb > va) winB++;
+    bars += '<div class="bar-group">'+
+      '<div class="bar-label"><span>'+ratingLabel(key)+'</span>'+
+        '<span>'+a.brand+' <b class="val">'+va+'</b> '+_t('compare_cars_vs','vs')+' '+b.brand+' <b class="val">'+vb+'</b></span></div>'+
+      '<div class="bar-track">'+
+        '<div class="bar-a bar-animated" style="--bar-width:'+pctA+'%">'+(va>vb ? '▲' : '')+'</div>'+
+        '<div class="bar-b bar-animated" style="--bar-width:'+pctB+'%">'+(vb>va ? '▲' : '')+'</div>'+
+      '</div>'+
+    '</div>';
+  }
+
+  var total = winA + winB;
+  var verdict = '';
+  if(winA > winB){
+    verdict = '<h3>'+_t('compare_cars_verdict_wins','{name} leads in {wins} of {total} categories.').replace('{name}',a.name).replace('{wins}',winA).replace('{total}',total)+'</h3><p>'+
+      (winB > 0 ? _t('compare_cars_verdict_takes','{name} takes {count} categor{ies}.').replace('{name}',b.name).replace('{count}',winB).replace('{ies}',winB>1?'ies':'y') : '')+'</p>';
+  } else if(winB > winA){
+    verdict = '<h3>'+_t('compare_cars_verdict_wins','{name} leads in {wins} of {total} categories.').replace('{name}',b.name).replace('{wins}',winB).replace('{total}',total)+'</h3><p>'+
+      (winA > 0 ? _t('compare_cars_verdict_takes','{name} takes {count} categor{ies}.').replace('{name}',a.name).replace('{count}',winA).replace('{ies}',winA>1?'ies':'y') : '')+'</p>';
+  } else {
+    verdict = '<h3>'+_t('compare_cars_too_close','Too close to call')+'</h3><p>'+_t('compare_cars_verdict_tie','{a} and {b} are tied at {wins} categories each.').replace('{a}',a.name).replace('{b}',b.name).replace('{wins}',winA)+'</p>';
+  }
+
+  var vsT = _t('compare_cars_vs','vs');
+  return '<h2 style="margin-top:32px;">'+_t('compare_cars_head2head','Head-to-Head')+': '+a.name+' '+vsT+' '+b.name+'</h2>'+
+    '<table class="spec-compare-table"><thead><tr><th>'+_t('compare_cars_spec','Spec')+'</th><th>'+a.name+'</th><th>'+b.name+'</th></tr></thead><tbody>'+
+    '<tr><td>'+_t('compare_cars_class','Class')+'</td><td>'+a.class+'</td><td>'+b.class+'</td></tr>'+
+    '<tr><td>'+_t('compare_cars_drivetrain','Drivetrain')+'</td><td>'+a.drivetrain+'</td><td>'+b.drivetrain+'</td></tr>'+
+    '<tr><td>'+_t('compare_cars_power','Power')+'</td><td>'+a.power+'</td><td>'+b.power+'</td></tr>'+
+    '<tr><td>'+_t('compare_cars_weight','Weight')+'</td><td>'+a.weight+'</td><td>'+b.weight+'</td></tr>'+
+    '<tr><td>'+_t('compare_cars_engine','Engine')+'</td><td>'+a.engine+'</td><td>'+b.engine+'</td></tr>'+
+    '<tr><td>'+_t('compare_cars_year','Year')+'</td><td>'+a.year+'</td><td>'+b.year+'</td></tr>'+
+    '</tbody></table>'+
+    '<h3>'+_t('compare_cars_perf_ratings','Performance Ratings')+'</h3>'+
+    bars +
+    '<div class="verdict-box reveal">'+
+      '<div class="win-count">'+
+        '<div><div class="big">'+winA+'</div><div class="lbl">'+a.name+'</div></div>'+
+        '<div style="color:#ff6b35;font-size:32px;line-height:1.5;">'+vsT+'</div>'+
+        '<div><div class="big">'+winB+'</div><div class="lbl">'+b.name+'</div></div>'+
+      '</div>'+
+      verdict +
+    '</div>';
+}
+
+// Re-render on language change
+window.fh6OnLangChange(function(){ updateComparison(); });
+
+function quickCompare(slugA, slugB){
+  document.getElementById('carA').value = slugA;
+  document.getElementById('carB').value = slugB;
+  updateComparison();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+</script>
+
+<script defer src="js/i18n.js"></script>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script defer src="js/ui.js?v=2"></script>
+<button class="fab-search" aria-label="Quick search">🔍</button>
+</body>
+</html>

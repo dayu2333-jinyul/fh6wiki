@@ -1,0 +1,44 @@
+# www → non-www redirect
+https://www.fh6wiki.com/* https://fh6wiki.com/:splat 301
+
+# Prevent redirect chain: /index.html → /index → /
+/index.html / 301
+
+# .html direct redirects — prevent double-hop with wildcard below
+/vehicles/nissan-z.html /vehicles/nissan-370z-nismo 301
+/vehicles/nissan-gt-r-nismo.html /vehicles/nissan-gtr-nismo 301
+/vehicles/toyota-gr86.html /vehicles/toyota-gr-yaris 301
+/vehicles/mitsubishi-lancer-evo-x.html /vehicles/mitsubishi-lancer-evo-ix 301
+/vehicles/jaguar-f-type-r.html /vehicles/jaguar-xj220 301
+/vehicles/subaru-wrx-sti.html /vehicles/subaru-wrx-sti-s209 301
+/vehicles/mercedes-amg-gt-black-series.html /vehicles/mercedes-amg-one 301
+/vehicles/lamborghini-huracan-sto.html /vehicles/lamborghini-huracan-tecnica 301
+/vehicles/toyota-supra-gr.html /vehicles/toyota-supra-mk4 301
+/vehicles/mclaren-artura.html /vehicles/mclaren-senna 301
+/vehicles/lotus-emira.html /vehicles/lotus-evija 301
+/vehicles/toyota-gr-corolla.html /vehicles/toyota-gr-supra 301
+/vehicles/ford-escort-rs-cosworth.html /vehicles/ford-bronco-raptor 301
+/vehicles/pagani-huayra-bc.html /vehicles/pagani-huayra-r 301
+/vehicles/mazda-mx-5-miata.html /vehicles/mazda-rx-7-spirit-r 301
+/brands/aston-martin.html /brands/astonmartin 301
+
+# 301 redirect .html URLs to clean URLs (Google indexing fix)
+/*.html /:splat 301
+
+# 404 recovery — old vehicle/brand slugs → relevant pages (2026-05-29 GSC fix)
+/vehicles/nissan-z /vehicles/nissan-370z-nismo 301
+/vehicles/nissan-gt-r-nismo /vehicles/nissan-gtr-nismo 301
+/vehicles/toyota-gr86 /vehicles/toyota-gr-yaris 301
+/vehicles/mitsubishi-lancer-evo-x /vehicles/mitsubishi-lancer-evo-ix 301
+/vehicles/jaguar-f-type-r /vehicles/jaguar-xj220 301
+/vehicles/subaru-wrx-sti /vehicles/subaru-wrx-sti-s209 301
+/vehicles/mercedes-amg-gt-black-series /vehicles/mercedes-amg-one 301
+/vehicles/lamborghini-huracan-sto /vehicles/lamborghini-huracan-tecnica 301
+/vehicles/toyota-supra-gr /vehicles/toyota-supra-mk4 301
+/vehicles/mclaren-artura /vehicles/mclaren-senna 301
+/vehicles/lotus-emira /vehicles/lotus-evija 301
+/vehicles/toyota-gr-corolla /vehicles/toyota-gr-supra 301
+/vehicles/ford-escort-rs-cosworth /vehicles/ford-bronco-raptor 301
+/vehicles/pagani-huayra-bc /vehicles/pagani-huayra-r 301
+/vehicles/mazda-mx-5-miata /vehicles/mazda-rx-7-spirit-r 301
+/brands/aston-martin /brands/astonmartin 301
