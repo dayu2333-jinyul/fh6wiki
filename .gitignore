@@ -8,3 +8,5 @@ Thumbs.db
 *.swo
 *~
 data/reddit_crawler/
+data/reddit_crawler/
+cars.json
