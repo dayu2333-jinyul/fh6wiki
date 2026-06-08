@@ -2,7 +2,7 @@
   {
     "slug": "acura-nsx",
     "name": "Acura NSX",
-    "description": "The spec sheet says 573 hp, but the way it delivers that power is what you'll remember. 3.5L Twin-Turbo V6 + 3 Electric Motors pushing 1,725 kg around — that math works out in your favor.",
+    "description": "The spec sheet says 573 hp, but the way it delivers that power is what you'll remember. 3.5L Twin-Turbo V6 + 3 Electric Motors pushing 1,725 kg around \u2014 that math works out in your favor.",
     "class": "S1",
     "drivetrain": "AWD",
     "power": "573 hp",
@@ -62,7 +62,7 @@
   {
     "slug": "audi-r8-v10-plus",
     "name": "Audi R8 V10 Plus",
-    "description": "The perfect S1 class all-rounder — track weapon and road cruiser in one package.",
+    "description": "The perfect S1 class all-rounder \u2014 track weapon and road cruiser in one package.",
     "class": "S1",
     "drivetrain": "AWD",
     "power": "610 hp",
@@ -102,7 +102,7 @@
   {
     "slug": "bmw-m3-gtr",
     "name": "BMW M3 GTR",
-    "description": "Need for Speed Most Wanted legend — the V8-powered M3 that defined a generation of racing games.",
+    "description": "Need for Speed Most Wanted legend \u2014 the V8-powered M3 that defined a generation of racing games.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "493 hp",
@@ -122,7 +122,7 @@
   {
     "slug": "bmw-m4-competition",
     "name": "BMW M4 Competition",
-    "description": "Twin-turbo precision tool — the M division's sharpest weapon for S1 class domination.",
+    "description": "Twin-turbo precision tool \u2014 the M division's sharpest weapon for S1 class domination.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "503 hp",
@@ -182,7 +182,7 @@
   {
     "slug": "bugatti-chiron-super-sport",
     "name": "Bugatti Chiron Super Sport",
-    "description": "The fastest production car in FH6 — 1,578 hp, 490 km/h top speed, and physics-defying acceleration.",
+    "description": "The fastest production car in FH6 \u2014 1,578 hp, 490 km/h top speed, and physics-defying acceleration.",
     "class": "S2",
     "drivetrain": "AWD",
     "power": "1,578 hp",
@@ -202,7 +202,7 @@
   {
     "slug": "bugatti-divo",
     "name": "Bugatti Divo",
-    "description": "The corner-carving Bugatti — same W16 heart, but tuned for lateral Gs instead of top speed records.",
+    "description": "The corner-carving Bugatti \u2014 same W16 heart, but tuned for lateral Gs instead of top speed records.",
     "class": "S2",
     "drivetrain": "AWD",
     "power": "1,479 hp",
@@ -242,7 +242,7 @@
   {
     "slug": "chevrolet-corvette-z06",
     "name": "Chevrolet Corvette Z06",
-    "description": "Flat-plane crank V8 American revolution — 670 hp of naturally aspirated fury wrapped in a mid-engine chassis.",
+    "description": "Flat-plane crank V8 American revolution \u2014 670 hp of naturally aspirated fury wrapped in a mid-engine chassis.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "670 hp",
@@ -282,7 +282,7 @@
   {
     "slug": "ferrari-296-gtb",
     "name": "Ferrari 296 GTB",
-    "description": "Maranello's hybrid masterpiece — a twin-turbo V6 with electric torque fill that redefines what a baby Ferrari can do.",
+    "description": "Maranello's hybrid masterpiece \u2014 a twin-turbo V6 with electric torque fill that redefines what a baby Ferrari can do.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "819 hp",
@@ -302,7 +302,7 @@
   {
     "slug": "ferrari-f40-competizione",
     "name": "Ferrari F40 Competizione",
-    "description": "The last car Enzo Ferrari personally approved — a twin-turbo, no-compromise racing legend stripped to 1,250 kg of pure adrenaline.",
+    "description": "The last car Enzo Ferrari personally approved \u2014 a twin-turbo, no-compromise racing legend stripped to 1,250 kg of pure adrenaline.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "700 hp",
@@ -342,7 +342,7 @@
   {
     "slug": "ferrari-laferrari",
     "name": "Ferrari LaFerrari",
-    "description": "The spec sheet says 950 hp, but the way it delivers that power is what you'll remember. 6.3L V12 + Electric Motor (HY-KERS) pushing 1,255 kg around — that math works out in your favor.",
+    "description": "The spec sheet says 950 hp, but the way it delivers that power is what you'll remember. 6.3L V12 + Electric Motor (HY-KERS) pushing 1,255 kg around \u2014 that math works out in your favor.",
     "class": "S2",
     "drivetrain": "RWD",
     "power": "950 hp",
@@ -362,7 +362,7 @@
   {
     "slug": "ferrari-sf90-stradale",
     "name": "Ferrari SF90 Stradale",
-    "description": "Ferrari's 986 hp hybrid AWD flagship — three electric motors plus a twin-turbo V8 rewrite the supercar rulebook.",
+    "description": "Ferrari's 986 hp hybrid AWD flagship \u2014 three electric motors plus a twin-turbo V8 rewrite the supercar rulebook.",
     "class": "S2",
     "drivetrain": "AWD",
     "power": "986 hp",
@@ -402,7 +402,7 @@
   {
     "slug": "ford-f-150-raptor-r",
     "name": "Ford F-150 Raptor R",
-    "description": "The spec sheet says 700 hp, but the way it delivers that power is what you'll remember. 5.2L Supercharged V8 pushing 2,720 kg around — that math works out in your favor.",
+    "description": "The spec sheet says 700 hp, but the way it delivers that power is what you'll remember. 5.2L Supercharged V8 pushing 2,720 kg around \u2014 that math works out in your favor.",
     "class": "A",
     "drivetrain": "AWD",
     "power": "700 hp",
@@ -422,7 +422,7 @@
   {
     "slug": "ford-gt",
     "name": "Ford GT",
-    "description": "Le Mans-winning DNA in a road car — twin-turbo EcoBoost V6, carbon fiber tub, and aerodynamics that belong on a racetrack.",
+    "description": "Le Mans-winning DNA in a road car \u2014 twin-turbo EcoBoost V6, carbon fiber tub, and aerodynamics that belong on a racetrack.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "660 hp",
@@ -442,7 +442,7 @@
   {
     "slug": "ford-mustang-dark-horse",
     "name": "Ford Mustang Dark Horse",
-    "description": "The most powerful naturally aspirated Mustang ever — 500 hp from a 5.0L Coyote V8 that revs to 7,500 rpm, with track-focused chassis tuning.",
+    "description": "The most powerful naturally aspirated Mustang ever \u2014 500 hp from a 5.0L Coyote V8 that revs to 7,500 rpm, with track-focused chassis tuning.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "500 hp",
@@ -520,6 +520,26 @@
     "image": "https://fh6wiki.com/images/vehicles/honda-nsx-r.jpg"
   },
   {
+    "slug": "hyundai-n-vision-74",
+    "name": "Hyundai N Vision 74",
+    "description": "Hyundai's retro-futuristic hydrogen hybrid \u2014 670 hp, RWD, and a design that channels the 1974 Pony Coupe concept into a rolling tribute to what the future could have been.",
+    "class": "S1",
+    "drivetrain": "RWD",
+    "power": "670 hp",
+    "year": "2025",
+    "weight": "1,490 kg",
+    "engine": "Hydrogen Fuel Cell + Dual Electric Motors",
+    "speed": "8.5",
+    "handling": "8.8",
+    "acceleration": "8.5",
+    "launch": "7.5",
+    "braking": "8.2",
+    "offroad": "3.0",
+    "pi": "855",
+    "brand": "Hyundai",
+    "image": "https://fh6wiki.com/images/vehicles/hyundai-n-vision-74.jpg"
+  },
+  {
     "slug": "jaguar-xj220",
     "name": "Jaguar XJ220",
     "description": "One of those cars where the numbers (542 hp, 1,370 kg) don't tell the full story. You need to drive it to get it.",
@@ -562,7 +582,7 @@
   {
     "slug": "koenigsegg-jesko",
     "name": "Koenigsegg Jesko",
-    "description": "Swedish engineering at its absolute limit — 1,600 hp, a 9-speed Light Speed Transmission, and a mission to break every speed record that exists.",
+    "description": "Swedish engineering at its absolute limit \u2014 1,600 hp, a 9-speed Light Speed Transmission, and a mission to break every speed record that exists.",
     "class": "S2",
     "drivetrain": "RWD",
     "power": "1,600 hp",
@@ -602,7 +622,7 @@
   {
     "slug": "lamborghini-countach-lpi-800-4",
     "name": "Lamborghini Countach LPI 800-4",
-    "description": "The poster car reborn — 802 hp hybrid V12 wrapped in retro-futuristic bodywork that honors the original wedge-shaped icon.",
+    "description": "The poster car reborn \u2014 802 hp hybrid V12 wrapped in retro-futuristic bodywork that honors the original wedge-shaped icon.",
     "class": "S2",
     "drivetrain": "AWD",
     "power": "802 hp",
@@ -621,8 +641,8 @@
   },
   {
     "slug": "lamborghini-huracan-tecnica",
-    "name": "Lamborghini Huracán Tecnica",
-    "description": "The final and finest naturally aspirated V10 Huracán — 631 hp, rear-wheel drive, and a chassis tuned for drivers who love to dance on the limit.",
+    "name": "Lamborghini Hurac\u00e1n Tecnica",
+    "description": "The final and finest naturally aspirated V10 Hurac\u00e1n \u2014 631 hp, rear-wheel drive, and a chassis tuned for drivers who love to dance on the limit.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "631 hp",
@@ -642,7 +662,7 @@
   {
     "slug": "lamborghini-revuelto",
     "name": "Lamborghini Revuelto",
-    "description": "Sant'Agata's first plug-in hybrid V12 flagship — 1,001 hp, three electric motors, and a naturally aspirated 6.5L V12 that screams to 9,500 rpm.",
+    "description": "Sant'Agata's first plug-in hybrid V12 flagship \u2014 1,001 hp, three electric motors, and a naturally aspirated 6.5L V12 that screams to 9,500 rpm.",
     "class": "S2",
     "drivetrain": "AWD",
     "power": "1,001 hp",
@@ -680,6 +700,26 @@
     "image": "https://fh6wiki.com/images/vehicles/lamborghini-sian-fkp-37.jpg"
   },
   {
+    "slug": "lotus-elise-gt1",
+    "name": "Lotus Elise GT1",
+    "description": "A homologation special that should have been a legend \u2014 580 hp, 1,100 kg, and a Chevrolet V8 shoehorned into a British sports car chassis that barely contained it.",
+    "class": "S1",
+    "drivetrain": "RWD",
+    "power": "580 hp",
+    "year": "1997",
+    "weight": "1,100 kg",
+    "engine": "3.5L Twin-Turbo V8 (Chevrolet LT5-derived)",
+    "speed": "8.8",
+    "handling": "9.3",
+    "acceleration": "8.5",
+    "launch": "7.8",
+    "braking": "8.8",
+    "offroad": "2.0",
+    "pi": "895",
+    "brand": "Lotus",
+    "image": "https://fh6wiki.com/images/vehicles/lotus-elise-gt1.jpg"
+  },
+  {
     "slug": "lotus-evija",
     "name": "Lotus Evija",
     "description": "The combination of Quad Electric Motors and AWD layout makes this one of the more unique driving experiences in FH6.",
@@ -698,6 +738,26 @@
     "pi": "988",
     "brand": "Lotus",
     "image": "https://fh6wiki.com/images/vehicles/lotus-evija.jpg"
+  },
+  {
+    "slug": "mazda-mx-5-miata",
+    "name": "Mazda MX-5 Miata",
+    "description": "The purest driving experience in Forza Horizon 6 \u2014 181 hp, 1,065 kg, and a chassis that talks to you in a way no supercar can.",
+    "class": "C",
+    "drivetrain": "RWD",
+    "power": "181 hp",
+    "year": "2024",
+    "weight": "1,065 kg",
+    "engine": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "speed": "5.0",
+    "handling": "8.5",
+    "acceleration": "4.8",
+    "launch": "5.0",
+    "braking": "6.0",
+    "offroad": "3.0",
+    "pi": "490",
+    "brand": "Mazda",
+    "image": "https://fh6wiki.com/images/vehicles/mazda-mx-5-miata.jpg"
   },
   {
     "slug": "mazda-rx-7-spirit-r",
@@ -742,7 +802,7 @@
   {
     "slug": "mclaren-f1",
     "name": "McLaren F1",
-    "description": "The greatest car ever made — Gordon Murray's 240 mph, central-seat, naturally aspirated V12 masterpiece that held the speed record for over a decade.",
+    "description": "The greatest car ever made \u2014 Gordon Murray's 240 mph, central-seat, naturally aspirated V12 masterpiece that held the speed record for over a decade.",
     "class": "S2",
     "drivetrain": "RWD",
     "power": "627 hp",
@@ -762,7 +822,7 @@
   {
     "slug": "mclaren-p1",
     "name": "McLaren P1",
-    "description": "The hybrid hypercar that changed everything — 903 hp, active aero that deploys in corners, and a twin-turbo V8 paired with Formula 1-derived electric boost.",
+    "description": "The hybrid hypercar that changed everything \u2014 903 hp, active aero that deploys in corners, and a twin-turbo V8 paired with Formula 1-derived electric boost.",
     "class": "S2",
     "drivetrain": "RWD",
     "power": "903 hp",
@@ -782,7 +842,7 @@
   {
     "slug": "mclaren-senna",
     "name": "McLaren Senna",
-    "description": "No compromise, no hybrid, no apologies — 789 hp of twin-turbo V8 fury wrapped in the most aggressive aero package ever fitted to a road car.",
+    "description": "No compromise, no hybrid, no apologies \u2014 789 hp of twin-turbo V8 fury wrapped in the most aggressive aero package ever fitted to a road car.",
     "class": "S2",
     "drivetrain": "RWD",
     "power": "789 hp",
@@ -860,6 +920,26 @@
     "image": "https://fh6wiki.com/images/vehicles/nissan-370z-nismo.jpg"
   },
   {
+    "slug": "nissan-gtr-nismo",
+    "name": "Nissan GT-R Nismo",
+    "description": "Godzilla \u2014 600 hp, twin-turbo V6, ATTESA E-TS AWD, and a reputation that has terrorized supercars for nearly two decades.",
+    "class": "S1",
+    "drivetrain": "AWD",
+    "power": "600 hp",
+    "year": "2024",
+    "weight": "1,740 kg",
+    "engine": "3.8L Twin-Turbo V6",
+    "speed": "8.2",
+    "handling": "7.5",
+    "acceleration": "9.0",
+    "launch": "9.2",
+    "braking": "7.8",
+    "offroad": "3.0",
+    "pi": "830",
+    "brand": "Nissan",
+    "image": "https://fh6wiki.com/images/vehicles/nissan-gtr-nismo.jpg"
+  },
+  {
     "slug": "nissan-gt-r-r34",
     "name": "Nissan GT-R R34",
     "description": "One of those cars where the numbers (330 hp, 1,540 kg) don't tell the full story. You need to drive it to get it.",
@@ -880,29 +960,9 @@
     "image": "https://fh6wiki.com/images/vehicles/nissan-gt-r-r34.jpg"
   },
   {
-    "slug": "nissan-gtr-nismo",
-    "name": "Nissan GT-R Nismo",
-    "description": "Godzilla — 600 hp, twin-turbo V6, ATTESA E-TS AWD, and a reputation that has terrorized supercars for nearly two decades.",
-    "class": "S1",
-    "drivetrain": "AWD",
-    "power": "600 hp",
-    "year": "2024",
-    "weight": "1,740 kg",
-    "engine": "3.8L Twin-Turbo V6",
-    "speed": "8.2",
-    "handling": "7.5",
-    "acceleration": "9.0",
-    "launch": "9.2",
-    "braking": "7.8",
-    "offroad": "3.0",
-    "pi": "830",
-    "brand": "Nissan",
-    "image": "https://fh6wiki.com/images/vehicles/nissan-gtr-nismo.jpg"
-  },
-  {
     "slug": "nissan-skyline-gtr-v-spec-ii",
     "name": "Nissan Skyline GT-R V-Spec II",
-    "description": "The original Godzilla — RB26DETT inline-6, ATTESA AWD, and a motorsport pedigree that dominated Group A racing and captured a generation of gamers.",
+    "description": "The original Godzilla \u2014 RB26DETT inline-6, ATTESA AWD, and a motorsport pedigree that dominated Group A racing and captured a generation of gamers.",
     "class": "A",
     "drivetrain": "AWD",
     "power": "276 hp",
@@ -942,7 +1002,7 @@
   {
     "slug": "porsche-911-gt3-rs",
     "name": "Porsche 911 GT3 RS",
-    "description": "The most extreme naturally aspirated 911 ever — 518 hp, 8,800 rpm redline, and a DRS rear wing from Porsche's GT3 racing program.",
+    "description": "The most extreme naturally aspirated 911 ever \u2014 518 hp, 8,800 rpm redline, and a DRS rear wing from Porsche's GT3 racing program.",
     "class": "S1",
     "drivetrain": "RWD",
     "power": "518 hp",
@@ -982,7 +1042,7 @@
   {
     "slug": "porsche-918-spyder",
     "name": "Porsche 918 Spyder",
-    "description": "The hybrid hypercar that rewrote the Nürburgring record — 875 hp, AWD, and a naturally aspirated V8 that screams to 9,150 rpm with electric torque fill.",
+    "description": "The hybrid hypercar that rewrote the N\u00fcrburgring record \u2014 875 hp, AWD, and a naturally aspirated V8 that screams to 9,150 rpm with electric torque fill.",
     "class": "S2",
     "drivetrain": "AWD",
     "power": "875 hp",
@@ -1002,7 +1062,7 @@
   {
     "slug": "porsche-taycan-turbo-s",
     "name": "Porsche Taycan Turbo S",
-    "description": "The spec sheet says 750 hp, but the way it delivers that power is what you'll remember. Dual Electric Motors pushing 2,305 kg around — that math works out in your favor.",
+    "description": "The spec sheet says 750 hp, but the way it delivers that power is what you'll remember. Dual Electric Motors pushing 2,305 kg around \u2014 that math works out in your favor.",
     "class": "S1",
     "drivetrain": "AWD",
     "power": "750 hp",
@@ -1022,7 +1082,7 @@
   {
     "slug": "rimac-nevera",
     "name": "Rimac Nevera",
-    "description": "Electric hypercar that broke 23 world records in a single day — 1,914 hp, four electric motors, and torque vectoring that makes physics optional.",
+    "description": "Electric hypercar that broke 23 world records in a single day \u2014 1,914 hp, four electric motors, and torque vectoring that makes physics optional.",
     "class": "S2",
     "drivetrain": "AWD",
     "power": "1,914 hp",
@@ -1062,7 +1122,7 @@
   {
     "slug": "subaru-impreza-22b-sti",
     "name": "Subaru Impreza 22B STI",
-    "description": "The Holy Grail of JDM rally cars — only 424 ever built, wide-body WRC homologation special with a 2.2L turbo boxer that defined a generation.",
+    "description": "The Holy Grail of JDM rally cars \u2014 only 424 ever built, wide-body WRC homologation special with a 2.2L turbo boxer that defined a generation.",
     "class": "B",
     "drivetrain": "AWD",
     "power": "276 hp",
@@ -1082,7 +1142,7 @@
   {
     "slug": "subaru-wrx-sti-s209",
     "name": "Subaru WRX STI S209",
-    "description": "The ultimate factory STI — 341 hp, widened bodywork, and the first S-line STI ever sold in America. A homologation special for the street.",
+    "description": "The ultimate factory STI \u2014 341 hp, widened bodywork, and the first S-line STI ever sold in America. A homologation special for the street.",
     "class": "A",
     "drivetrain": "AWD",
     "power": "341 hp",
@@ -1100,9 +1160,29 @@
     "image": "https://fh6wiki.com/images/vehicles/subaru-wrx-sti-s209.jpg"
   },
   {
+    "slug": "toyota-gr-gt-prototype",
+    "name": "Toyota GR GT Prototype",
+    "description": "Toyota's track-focused halo car \u2014 a front-engine, RWD coupe developed from the GR GT3 concept, with a twin-turbo inline-6 that redefines what a Toyota sports car can be.",
+    "class": "S2",
+    "drivetrain": "RWD",
+    "power": "700 hp",
+    "year": "2026",
+    "weight": "1,450 kg",
+    "engine": "3.0L Twin-Turbo Inline-6 (GR)",
+    "speed": "9.2",
+    "handling": "8.8",
+    "acceleration": "8.5",
+    "launch": "7.5",
+    "braking": "8.5",
+    "offroad": "2.5",
+    "pi": "950",
+    "brand": "Toyota",
+    "image": "https://fh6wiki.com/images/vehicles/toyota-gr-gt-prototype.jpg"
+  },
+  {
     "slug": "toyota-gr-supra",
     "name": "Toyota GR Supra",
-    "description": "The legend returns — BMW-sourced B58 inline-6, 382 hp, and a chassis so sharp it embarrassed cars costing twice as much on release.",
+    "description": "The legend returns \u2014 BMW-sourced B58 inline-6, 382 hp, and a chassis so sharp it embarrassed cars costing twice as much on release.",
     "class": "A",
     "drivetrain": "RWD",
     "power": "382 hp",
@@ -1140,9 +1220,29 @@
     "image": "https://fh6wiki.com/images/vehicles/toyota-gr-yaris.jpg"
   },
   {
+    "slug": "toyota-land-cruiser",
+    "name": "Toyota Land Cruiser",
+    "description": "The king of off-road \u2014 409 hp twin-turbo V6, body-on-frame construction, and 70 years of reputation that says it'll go anywhere and come back.",
+    "class": "A",
+    "drivetrain": "AWD",
+    "power": "409 hp",
+    "year": "2024",
+    "weight": "2,545 kg",
+    "engine": "3.4L Twin-Turbo V6 (V35A-FTS)",
+    "speed": "5.5",
+    "handling": "5.5",
+    "acceleration": "6.5",
+    "launch": "7.0",
+    "braking": "6.0",
+    "offroad": "9.8",
+    "pi": "710",
+    "brand": "Toyota",
+    "image": "https://fh6wiki.com/images/vehicles/toyota-land-cruiser.jpg"
+  },
+  {
     "slug": "toyota-sprinter-trueno-gt-apex",
     "name": "Toyota Sprinter Trueno GT Apex",
-    "description": "The AE86 that launched a thousand drift careers — Initial D's hero car, a lightweight RWD Corolla with a high-revving 4A-GE that teaches you everything about car control.",
+    "description": "The AE86 that launched a thousand drift careers \u2014 Initial D's hero car, a lightweight RWD Corolla with a high-revving 4A-GE that teaches you everything about car control.",
     "class": "C",
     "drivetrain": "RWD",
     "power": "128 hp",

@@ -145,6 +145,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://fh6wiki.com/vehicles/hyundai-n-vision-74</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
 <loc>https://fh6wiki.com/vehicles/honda-civic-type-r</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -211,8 +217,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://fh6wiki.com/vehicles/lotus-elise-gt1</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
 <loc>https://fh6wiki.com/vehicles/mazda-rx-7-spirit-r</loc>
     <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mazda-mx-5-miata</loc>
+    <lastmod>2026-06-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -331,6 +349,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-gr-gt-prototype</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 <loc>https://fh6wiki.com/vehicles/toyota-gr-supra</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -339,6 +363,12 @@
   <url>
 <loc>https://fh6wiki.com/vehicles/toyota-gr-yaris</loc>
     <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-land-cruiser</loc>
+    <lastmod>2026-06-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

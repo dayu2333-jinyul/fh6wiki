@@ -1,0 +1,610 @@
+{
+  "slug": "mazda-mx-5-miata",
+  "name": {
+    "en": "Mazda MX-5 Miata",
+    "zh": "Mazda MX-5 Miata",
+    "ja": "Mazda MX-5 Miata",
+    "ko": "Mazda MX-5 Miata",
+    "de": "Mazda MX-5 Miata",
+    "es": "Mazda MX-5 Miata",
+    "fr": "Mazda MX-5 Miata",
+    "pt": "Mazda MX-5 Miata"
+  },
+  "description": {
+    "en": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you.",
+    "zh": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you.",
+    "ja": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you.",
+    "ko": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you.",
+    "de": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you.",
+    "es": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you.",
+    "fr": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you.",
+    "pt": "The purest driving experience in Forza Horizon 6 — 181 hp, 1,065 kg, and a chassis that talks to you."
+  },
+  "class": "C",
+  "drivetrain": "RWD",
+  "power": "181 hp",
+  "year": "2024",
+  "weight": "1,065 kg",
+  "engine": {
+    "en": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "zh": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "ja": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "ko": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "de": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "es": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "fr": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)",
+    "pt": "2.0L Naturally Aspirated Inline-4 (Skyactiv-G)"
+  },
+  "image": "mazda-mx-5-miata.jpg",
+  "brand": "Mazda",
+  "speed": "5.0",
+  "handling": "8.5",
+  "acceleration": "4.8",
+  "launch": "5.0",
+  "braking": "6.0",
+  "offroad": "3.0",
+  "pi": "490",
+  "specs": [
+    {
+      "spec": {
+        "en": "Speed",
+        "zh": "Speed",
+        "ja": "Speed",
+        "ko": "Speed",
+        "de": "Speed",
+        "es": "Speed",
+        "fr": "Speed",
+        "pt": "Speed"
+      },
+      "value": "5.0",
+      "notes": {
+        "en": "Strong performance at high speeds",
+        "zh": "Strong performance at high speeds",
+        "ja": "Strong performance at high speeds",
+        "ko": "Strong performance at high speeds",
+        "de": "Strong performance at high speeds",
+        "es": "Strong performance at high speeds",
+        "fr": "Strong performance at high speeds",
+        "pt": "Strong performance at high speeds"
+      }
+    },
+    {
+      "spec": {
+        "en": "Handling",
+        "zh": "Handling",
+        "ja": "Handling",
+        "ko": "Handling",
+        "de": "Handling",
+        "es": "Handling",
+        "fr": "Handling",
+        "pt": "Handling"
+      },
+      "value": "8.5",
+      "notes": {
+        "en": "Responsive and predictable cornering",
+        "zh": "Responsive and predictable cornering",
+        "ja": "Responsive and predictable cornering",
+        "ko": "Responsive and predictable cornering",
+        "de": "Responsive and predictable cornering",
+        "es": "Responsive and predictable cornering",
+        "fr": "Responsive and predictable cornering",
+        "pt": "Responsive and predictable cornering"
+      }
+    },
+    {
+      "spec": {
+        "en": "Acceleration",
+        "zh": "Acceleration",
+        "ja": "Acceleration",
+        "ko": "Acceleration",
+        "de": "Acceleration",
+        "es": "Acceleration",
+        "fr": "Acceleration",
+        "pt": "Acceleration"
+      },
+      "value": "4.8",
+      "notes": {
+        "en": "Good power delivery through the rev range",
+        "zh": "Good power delivery through the rev range",
+        "ja": "Good power delivery through the rev range",
+        "ko": "Good power delivery through the rev range",
+        "de": "Good power delivery through the rev range",
+        "es": "Good power delivery through the rev range",
+        "fr": "Good power delivery through the rev range",
+        "pt": "Good power delivery through the rev range"
+      }
+    },
+    {
+      "spec": {
+        "en": "Launch",
+        "zh": "Launch",
+        "ja": "Launch",
+        "ko": "Launch",
+        "de": "Launch",
+        "es": "Launch",
+        "fr": "Launch",
+        "pt": "Launch"
+      },
+      "value": "5.0",
+      "notes": {
+        "en": "Consistent launch with proper technique",
+        "zh": "Consistent launch with proper technique",
+        "ja": "Consistent launch with proper technique",
+        "ko": "Consistent launch with proper technique",
+        "de": "Consistent launch with proper technique",
+        "es": "Consistent launch with proper technique",
+        "fr": "Consistent launch with proper technique",
+        "pt": "Consistent launch with proper technique"
+      }
+    },
+    {
+      "spec": {
+        "en": "Braking",
+        "zh": "Braking",
+        "ja": "Braking",
+        "ko": "Braking",
+        "de": "Braking",
+        "es": "Braking",
+        "fr": "Braking",
+        "pt": "Braking"
+      },
+      "value": "6.0",
+      "notes": {
+        "en": "Reliable stopping power",
+        "zh": "Reliable stopping power",
+        "ja": "Reliable stopping power",
+        "ko": "Reliable stopping power",
+        "de": "Reliable stopping power",
+        "es": "Reliable stopping power",
+        "fr": "Reliable stopping power",
+        "pt": "Reliable stopping power"
+      }
+    },
+    {
+      "spec": {
+        "en": "Off-Road",
+        "zh": "Off-Road",
+        "ja": "Off-Road",
+        "ko": "Off-Road",
+        "de": "Off-Road",
+        "es": "Off-Road",
+        "fr": "Off-Road",
+        "pt": "Off-Road"
+      },
+      "value": "3.0",
+      "notes": {
+        "en": "Capable off-road performance",
+        "zh": "Capable off-road performance",
+        "ja": "Capable off-road performance",
+        "ko": "Capable off-road performance",
+        "de": "Capable off-road performance",
+        "es": "Capable off-road performance",
+        "fr": "Capable off-road performance",
+        "pt": "Capable off-road performance"
+      }
+    },
+    {
+      "spec": {
+        "en": "PI (Stock)",
+        "zh": "PI (Stock)",
+        "ja": "PI (Stock)",
+        "ko": "PI (Stock)",
+        "de": "PI (Stock)",
+        "es": "PI (Stock)",
+        "fr": "PI (Stock)",
+        "pt": "PI (Stock)"
+      },
+      "value": "490",
+      "notes": {
+        "en": "Competitive C class rating",
+        "zh": "Competitive C class rating",
+        "ja": "Competitive C class rating",
+        "ko": "Competitive C class rating",
+        "de": "Competitive C class rating",
+        "es": "Competitive C class rating",
+        "fr": "Competitive C class rating",
+        "pt": "Competitive C class rating"
+      }
+    }
+  ],
+  "pros": [
+    {
+      "en": "Excellent handling (8.5/10) for its class",
+      "zh": "Excellent handling (8.5/10) for its class",
+      "ja": "Excellent handling (8.5/10) for its class",
+      "ko": "Excellent handling (8.5/10) for its class",
+      "de": "Excellent handling (8.5/10) for its class",
+      "es": "Excellent handling (8.5/10) for its class",
+      "fr": "Excellent handling (8.5/10) for its class",
+      "pt": "Excellent handling (8.5/10) for its class"
+    },
+    {
+      "en": "Good tuning potential with various build options",
+      "zh": "Good tuning potential with various build options",
+      "ja": "Good tuning potential with various build options",
+      "ko": "Good tuning potential with various build options",
+      "de": "Good tuning potential with various build options",
+      "es": "Good tuning potential with various build options",
+      "fr": "Good tuning potential with various build options",
+      "pt": "Good tuning potential with various build options"
+    },
+    {
+      "en": "Competitive C class performer",
+      "zh": "Competitive C class performer",
+      "ja": "Competitive C class performer",
+      "ko": "Competitive C class performer",
+      "de": "Competitive C class performer",
+      "es": "Competitive C class performer",
+      "fr": "Competitive C class performer",
+      "pt": "Competitive C class performer"
+    }
+  ],
+  "cons": [
+    {
+      "en": "Performance Index of 490 requires careful PI management",
+      "zh": "Performance Index of 490 requires careful PI management",
+      "ja": "Performance Index of 490 requires careful PI management",
+      "ko": "Performance Index of 490 requires careful PI management",
+      "de": "Performance Index of 490 requires careful PI management",
+      "es": "Performance Index of 490 requires careful PI management",
+      "fr": "Performance Index of 490 requires careful PI management",
+      "pt": "Performance Index of 490 requires careful PI management"
+    }
+  ],
+  "tuning": [
+    {
+      "title": {
+        "en": "Tires & Rims",
+        "zh": "轮胎和轮辋",
+        "ja": "タイヤとリム",
+        "ko": "타이어 및 림",
+        "de": "Reifen & Felgen",
+        "es": "Neumáticos y llantas",
+        "fr": "Pneus et jantes",
+        "pt": "Pneus e Jantes"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Drivetrain",
+        "zh": "传动系统",
+        "ja": "ドライブトレイン",
+        "ko": "구동계",
+        "de": "Antriebsstrang",
+        "es": "Transmisión",
+        "fr": "Transmission",
+        "pt": "Transmissão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Suspension",
+        "zh": "暂停",
+        "ja": "サスペンション",
+        "ko": "정지",
+        "de": "Aussetzung",
+        "es": "Suspensión",
+        "fr": "Suspension",
+        "pt": "Suspensão"
+      },
+      "rows": []
+    },
+    {
+      "title": {
+        "en": "Aero & Brakes",
+        "zh": "航空与刹车",
+        "ja": "エアロとブレーキ",
+        "ko": "에어로 및 브레이크",
+        "de": "Aero & Bremsen",
+        "es": "Aero y frenos",
+        "fr": "Aéro et freins",
+        "pt": "Aero e freios"
+      },
+      "rows": []
+    }
+  ],
+  "acquisition": [
+    {
+      "title": {
+        "en": "Autoshow",
+        "zh": "车展",
+        "ja": "自動表示",
+        "ko": "오토쇼",
+        "de": "Autoshow",
+        "es": "exhibición automática",
+        "fr": "Affichage automatique",
+        "pt": "Apresentação automática"
+      },
+      "body": {
+        "en": "Buy for <strong>20,000 CR</strong>. Available from the start — the best early-game driver's car.",
+        "zh": "以 <strong>20,000 CR</strong> 的价格购买。从一开始就可用——最好的游戏早期驾驶者的汽车。",
+        "ja": "<strong>20,000 CR</strong> で購入します。最初から利用可能 — 初期ゲームに最適なドライバーズカー。",
+        "ko": "<strong>20,000 CR</strong>에 구매하세요. 처음부터 사용할 수 있는 최고의 게임 초반 운전자용 차량입니다.",
+        "de": "Kaufen Sie für <strong>20.000 CR</strong>. Von Anfang an verfügbar – das beste Auto für frühe Spiele.",
+        "es": "Cómpralo por <strong>20.000 CR</strong>. Disponible desde el principio: el mejor coche para conductores al principio del juego.",
+        "fr": "Achetez pour <strong>20 000 CR</strong>. Disponible dès le départ : la meilleure voiture de pilote en début de partie.",
+        "pt": "Compre por <strong>20.000 CR</strong>. Disponível desde o início – o melhor carro para pilotos do início do jogo."
+      }
+    },
+    {
+      "title": {
+        "en": "Wheelspin",
+        "zh": "车轮空转",
+        "ja": "ホイールスピン",
+        "ko": "휠스핀",
+        "de": "Wheelspin",
+        "es": "Patinaje de ruedas",
+        "fr": "Patinage des roues",
+        "pt": "Patinação"
+      },
+      "body": {
+        "en": "Very common drop. You'll own five by accident.",
+        "zh": "很常见的掉落。一不小心你就会拥有五个。",
+        "ja": "非常に一般的なドロップです。偶然に5つ所有することになります。",
+        "ko": "매우 일반적인 드랍입니다. 당신은 우연히 5개를 갖게 될 것입니다.",
+        "de": "Sehr häufiger Tropfen. Du wirst zufällig fünf besitzen.",
+        "es": "Caída muy común. Tendrás cinco por accidente.",
+        "fr": "Chute très courante. Vous en posséderez cinq par accident.",
+        "pt": "Queda muito comum. Você terá cinco por acidente."
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": {
+        "en": "Drift Zones",
+        "zh": "漂移区",
+        "ja": "ドリフトゾーン",
+        "ko": "드리프트 존",
+        "de": "Driftzonen",
+        "es": "Zonas de deriva",
+        "fr": "Zones de dérive",
+        "pt": "Zonas de deriva"
+      },
+      "rating": {
+        "en": "A-Tier",
+        "zh": "A级",
+        "ja": "A層",
+        "ko": "A급",
+        "de": "A-Stufe",
+        "es": "Nivel A",
+        "fr": "Niveau A",
+        "pt": "Nível A"
+      },
+      "notes": {
+        "en": "Light RWD with LSD upgrade = drift machine",
+        "zh": "带 LSD 升级的轻型 RWD = 漂移机",
+        "ja": "LSDアップグレードを施した軽量RWD＝ドリフトマシン",
+        "ko": "LSD 업그레이드를 통한 경량 RWD = 드리프트 머신",
+        "de": "Leichter Hinterradantrieb mit LSD-Upgrade = Driftmaschine",
+        "es": "Light RWD con actualización LSD = máquina de deriva",
+        "fr": "Light RWD avec mise à niveau LSD = machine à dérive",
+        "pt": "Light RWD com atualização LSD = máquina de drift"
+      }
+    },
+    {
+      "type": {
+        "en": "Touge / Mountain Roads",
+        "zh": "土路/山路",
+        "ja": "峠・山道",
+        "ko": "토게 / 산길",
+        "de": "Touge / Bergstraßen",
+        "es": "Touge / Carreteras de montaña",
+        "fr": "Touge / Routes de Montagne",
+        "pt": "Touge / Estradas de montanha"
+      },
+      "rating": {
+        "en": "S-Tier",
+        "zh": "S级",
+        "ja": "S 層",
+        "ko": "S 계층",
+        "de": "S-Stufe",
+        "es": "Nivel S",
+        "fr": "Niveau S",
+        "pt": "Nível S"
+      },
+      "notes": {
+        "en": "Its natural habitat — tight downhill corners",
+        "zh": "它的自然栖息地——狭窄的下坡角落",
+        "ja": "自然の生息地 – 急な下り坂のコーナー",
+        "ko": "자연 서식지 — 좁은 내리막길",
+        "de": "Sein natürlicher Lebensraum – enge Abfahrtskurven",
+        "es": "Su hábitat natural: curvas cerradas cuesta abajo",
+        "fr": "Son habitat naturel — des virages serrés en descente",
+        "pt": "Seu habitat natural – curvas estreitas em declive"
+      }
+    },
+    {
+      "type": {
+        "en": "Road Racing (C/B)",
+        "zh": "公路赛车（C/B）",
+        "ja": "ロードレース(C/B)",
+        "ko": "로드 레이싱(C/B)",
+        "de": "Straßenrennen (C/B)",
+        "es": "Carreras en carretera (C/B)",
+        "fr": "Course sur route (C/B)",
+        "pt": "Corridas de Estrada (C/B)"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Competitive in low classes with the right tune",
+        "zh": "适当调整，在低级别比赛中具有竞争力",
+        "ja": "適切なチューニングで下位クラスでも競争力を発揮",
+        "ko": "올바른 조정으로 낮은 클래스에서 경쟁",
+        "de": "Wettbewerbsfähig in niedrigen Klassen mit der richtigen Abstimmung",
+        "es": "Competitivo en clases bajas con la sintonía adecuada",
+        "fr": "Compétitif dans les classes inférieures avec la bonne mélodie",
+        "pt": "Competitivo em classes baixas com a sintonia certa"
+      }
+    },
+    {
+      "type": {
+        "en": "Dirt Racing",
+        "zh": "泥土赛车",
+        "ja": "ダートレーシング",
+        "ko": "더트 레이싱",
+        "de": "Dirt Racing",
+        "es": "carreras de tierra",
+        "fr": "Course de saleté",
+        "pt": "Corrida de sujeira"
+      },
+      "rating": {
+        "en": "B-Tier",
+        "zh": "B级",
+        "ja": "B 層",
+        "ko": "B 계층",
+        "de": "B-Stufe",
+        "es": "Nivel B",
+        "fr": "Niveau B",
+        "pt": "Nível B"
+      },
+      "notes": {
+        "en": "Light enough to be genuinely fun on loose surfaces",
+        "zh": "足够轻，可以在松软的表面上真正有趣",
+        "ja": "軽いので緩い路面でも本当に楽しめる",
+        "ko": "느슨한 표면에서도 정말 재미있을 만큼 가볍습니다",
+        "de": "Leicht genug, um auf losem Untergrund richtig Spaß zu machen",
+        "es": "Lo suficientemente ligero como para ser realmente divertido en superficies sueltas.",
+        "fr": "Assez léger pour être vraiment amusant sur des surfaces meubles",
+        "pt": "Leve o suficiente para ser genuinamente divertido em superfícies soltas"
+      }
+    },
+    {
+      "type": {
+        "en": "Speed Traps",
+        "zh": "速度陷阱",
+        "ja": "スピード違反取締り",
+        "ko": "스피드 트랩",
+        "de": "Radarfallen",
+        "es": "Trampas de velocidad",
+        "fr": "Pièges rapides",
+        "pt": "Armadilhas de velocidade"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "128 hp. What did you expect?",
+        "zh": "128马力。你期待什么？",
+        "ja": "128馬力。何を期待していましたか？",
+        "ko": "128마력. 무엇을 기대했나요?",
+        "de": "128 PS. Was hast du erwartet?",
+        "es": "128 CV. ¿Qué esperabas?",
+        "fr": "128 ch. À quoi vous attendiez-vous ?",
+        "pt": "128 cv. O que você esperava?"
+      }
+    },
+    {
+      "type": {
+        "en": "Drag Racing",
+        "zh": "直线加速赛",
+        "ja": "ドラッグレース",
+        "ko": "드래그 레이싱",
+        "de": "Drag Racing",
+        "es": "carreras de resistencia",
+        "fr": "Courses de dragsters",
+        "pt": "Corrida de arrancada"
+      },
+      "rating": {
+        "en": "D-Tier",
+        "zh": "D级",
+        "ja": "D層",
+        "ko": "D 계층",
+        "de": "D-Stufe",
+        "es": "Nivel D",
+        "fr": "Niveau D",
+        "pt": "Nível D"
+      },
+      "notes": {
+        "en": "You're not serious, right?",
+        "zh": "你不是认真的吧？",
+        "ja": "本気じゃないですよね？",
+        "ko": "진지한 건 아니지, 그렇지?",
+        "de": "Das meinst du doch nicht ernst, oder?",
+        "es": "No lo dices en serio, ¿verdad?",
+        "fr": "Vous n'êtes pas sérieux, n'est-ce pas ?",
+        "pt": "Você não está falando sério, certo?"
+      }
+    }
+  ],
+  "relatedGuides": [],
+  "mapLocations": [],
+  "history": [
+    {
+      "en": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989.",
+      "zh": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989.",
+      "ja": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989.",
+      "ko": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989.",
+      "de": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989.",
+      "es": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989.",
+      "fr": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989.",
+      "pt": "The Mazda MX-5 (Miata) is the best-selling two-seat sports car in history, with over 1.1 million sold since 1989."
+    }
+  ],
+  "drivingImpressions": [
+    {
+      "en": "The Miata is a momentum car. It has the most communicative steering in FH6.",
+      "zh": "The Miata is a momentum car. It has the most communicative steering in FH6.",
+      "ja": "The Miata is a momentum car. It has the most communicative steering in FH6.",
+      "ko": "The Miata is a momentum car. It has the most communicative steering in FH6.",
+      "de": "The Miata is a momentum car. It has the most communicative steering in FH6.",
+      "es": "The Miata is a momentum car. It has the most communicative steering in FH6.",
+      "fr": "The Miata is a momentum car. It has the most communicative steering in FH6.",
+      "pt": "The Miata is a momentum car. It has the most communicative steering in FH6."
+    }
+  ],
+  "upgradeGuide": [
+    {
+      "en": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR.",
+      "zh": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR.",
+      "ja": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR.",
+      "ko": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR.",
+      "de": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR.",
+      "es": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR.",
+      "fr": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR.",
+      "pt": "Keep it light. NA tuning, sport exhaust, intake. Budget 60K-100K CR."
+    }
+  ],
+  "drivingTips": [
+    {
+      "en": "Manual with clutch is essential. Embrace momentum driving.",
+      "zh": "Manual with clutch is essential. Embrace momentum driving.",
+      "ja": "Manual with clutch is essential. Embrace momentum driving.",
+      "ko": "Manual with clutch is essential. Embrace momentum driving.",
+      "de": "Manual with clutch is essential. Embrace momentum driving.",
+      "es": "Manual with clutch is essential. Embrace momentum driving.",
+      "fr": "Manual with clutch is essential. Embrace momentum driving.",
+      "pt": "Manual with clutch is essential. Embrace momentum driving."
+    }
+  ],
+  "similarCars": [
+    {
+      "name": "Subaru BRZ",
+      "slug": "subaru-brz",
+      "meta": "B · RWD · 228 hp"
+    },
+    {
+      "name": "Toyota Sprinter Trueno GT Apex",
+      "slug": "toyota-sprinter-trueno-gt-apex",
+      "meta": "C · RWD · 128 hp"
+    }
+  ]
+}

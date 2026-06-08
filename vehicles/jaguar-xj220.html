@@ -22,6 +22,8 @@
         "name": "Jaguar XJ220",
         "brand": {"@type": "Brand", "name": "Jaguar"},
         "productionDate": "1993",
+        "image": "https://fh6wiki.com/images/vehicles/jaguar-xj220.jpg",
+        "vehicleModelDate": "1993",
         "vehicleConfiguration": "RWD",
         "vehicleEngine": {"@type": "EngineSpecification", "name": "3.5L Twin-Turbo V6"},
         "weight": {"@type": "QuantitativeValue", "value": "1370", "unitCode": "KGM"},
@@ -54,6 +56,8 @@
       "name": "Jaguar XJ220",
       "brand": {"@type": "Brand", "name": "Jaguar"},
       "productionDate": "1993",
+      "image": "https://fh6wiki.com/images/vehicles/jaguar-xj220.jpg",
+      "vehicleModelDate": "1993",
       "vehicleConfiguration": "RWD",
       "vehicleEngine": {"@type": "EngineSpecification", "name": "3.5L Twin-Turbo V6"},
       "weight": {"@type": "QuantitativeValue", "value": "1370", "unitCode": "KGM"},
@@ -116,7 +120,7 @@
     <a href="../requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
     <a href="../tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
     <a href="../faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
-    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+    <a href="../search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
       <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
         <span id="langFlag">&#x1F1FA;&#x1F1F8;</span> <span id="langLabel">English</span> <span class="arrow">&#x25BE;</span>
@@ -141,8 +145,8 @@
 
   
 <!-- data-prerendered: static fallback for search engines, JS updates for i18n -->
-<div id="breadcrumb" data-prerendered><a href="../index">Home</a> &rsaquo; <a href="../cars">Car List</a> &rsaquo; Jaguar &rsaquo; Jaguar XJ220</div>
-<div id="vehicle-hero" data-prerendered><div class="vehicle-hero-img">
+<div data-prerendered><a href="../index">Home</a> &rsaquo; <a href="../cars">Car List</a> &rsaquo; Jaguar &rsaquo; Jaguar XJ220</div>
+<div data-prerendered><div class="vehicle-hero-img">
       <picture><source srcset="../images/vehicles/jaguar-xj220.webp" type="image/webp">
       <img src="../images/vehicles/jaguar-xj220.jpg" alt="Jaguar XJ220" loading="lazy" decoding="async" width="1280" height="720"></picture>
     </div>
@@ -207,5 +211,16 @@ window.__i18nPreload = {"nav_home": "Home", "nav_car_list": "Car List", "nav_map
 <script defer src="../js/ui.js"></script>
 <script defer src="../js/vehicle-detail.js"></script>
 <button class="back-to-top" id="backToTop" aria-label="Back to top">&#x2191;</button>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://churnsense-lake.vercel.app/api/sdk" async></script>
 </body>
 </html>

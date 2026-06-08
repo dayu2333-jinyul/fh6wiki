@@ -46,7 +46,7 @@ fi
 if $DEPLOY; then
     echo "[4/4] 部署到 Cloudflare Pages..."
     # 优先用环境变量，cron 环境下自动 fallback 到硬编码 token
-    export CLOUDFLARE_API_TOKEN="${CLOUDFLARE_API_TOKEN:-cfut_MRPeEoxEvrRwdH2Wddf5iGIeuh7foQzcBdDWG8Li2ef2a8d5}"
+    export CLOUDFLARE_API_TOKEN="${CLOUDFLARE_API_TOKEN}"
     if [ -n "$CLOUDFLARE_API_TOKEN" ]; then
         npx wrangler pages deploy . --project-name fh6wiki-site --branch main --commit-dirty=true
         echo "  部署完成"
