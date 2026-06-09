@@ -85,19 +85,38 @@
 
   <!-- ── Quick Facts ── -->
   <h2 data-i18n="index_quick_facts">Quick Facts</h2>
-  <p class="quick-facts reveal">
-    <span data-i18n="index_fact_date_val">Late 2026</span>
-    &nbsp;·&nbsp;
-    <span data-i18n="index_fact_platforms_val">Xbox / PS5 / PC</span>
-    &nbsp;·&nbsp;
-    <span data-i18n="index_fact_cars_val">500+ Cars</span>
-    &nbsp;·&nbsp;
-    <span data-i18n="index_fact_map_val">Largest Ever</span>
-    &nbsp;·&nbsp;
-    <span data-i18n="index_fact_editions_val">3 Editions</span>
-    &nbsp;·&nbsp;
-    <span data-i18n="index_fact_dev_val">Playground Games</span>
-  </p>
+  <div class="quick-facts reveal">
+    <div class="fact-item">
+      <div class="fact-icon">📅</div>
+      <div class="fact-label" data-i18n="index_fact_date_label">Release Date</div>
+      <div class="fact-value" data-i18n="index_fact_date_val">Late 2026</div>
+    </div>
+    <div class="fact-item">
+      <div class="fact-icon">🎮</div>
+      <div class="fact-label" data-i18n="index_fact_platforms_label">Platforms</div>
+      <div class="fact-value" data-i18n="index_fact_platforms_val">Xbox / PS5 / PC</div>
+    </div>
+    <div class="fact-item">
+      <div class="fact-icon">🏎️</div>
+      <div class="fact-label" data-i18n="index_fact_cars_label">Confirmed Cars</div>
+      <div class="fact-value" data-i18n="index_fact_cars_val">500+ Cars</div>
+    </div>
+    <div class="fact-item">
+      <div class="fact-icon">🗺️</div>
+      <div class="fact-label" data-i18n="index_fact_map_label">Map Size</div>
+      <div class="fact-value" data-i18n="index_fact_map_val">Largest Ever</div>
+    </div>
+    <div class="fact-item">
+      <div class="fact-icon">📀</div>
+      <div class="fact-label" data-i18n="index_fact_editions_label">Editions</div>
+      <div class="fact-value" data-i18n="index_fact_editions_val">3 Editions</div>
+    </div>
+    <div class="fact-item">
+      <div class="fact-icon">🎯</div>
+      <div class="fact-label" data-i18n="index_fact_dev_label">Developer</div>
+      <div class="fact-value" data-i18n="index_fact_dev_val">Playground Games</div>
+    </div>
+  </div>
 
   <!-- ── Download Routes ── -->
   <div class="section-header">
@@ -355,7 +374,7 @@
   <h2 data-i18n="index_popular_heading">Popular Pages</h2>
   <p data-i18n="index_popular_sub">Jump to the most-used tools and guides on FH6 Wiki.</p>
 </div>
-<div class="download-grid reveal" style="grid-template-columns:repeat(auto-fill,minmax(180px,1fr));">
+<div class="download-grid reveal" style="grid-template-columns:repeat(auto-fill,minmax(180px,220px));justify-content:center;">
   <a href="map" class="dl-card">
     <div class="dl-icon">🗺️</div>
     <h4 data-i18n="index_popular_map_title">Interactive Map</h4>
