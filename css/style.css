@@ -14,18 +14,18 @@ body {
    ═════════════════════════════════════════════════════════════════════ */
 
 :root {
-  --color-bg:              var(--color-bg);
-  --color-surface:         var(--color-surface);
-  --color-surface-elevated:var(--color-surface-elevated);
-  --color-border:          var(--color-border);
-  --color-border-hover:    var(--color-primary);
-  --color-primary:         var(--color-primary);
-  --color-primary-hover:   var(--color-primary-hover);
+  --color-bg:              #0b0b14;
+  --color-surface:         #14142a;
+  --color-surface-elevated:#181835;
+  --color-border:          #2a2a3a;
+  --color-border-hover:    #ff6b35;
+  --color-primary:         #ff6b35;
+  --color-primary-hover:   #e85d2a;
   --color-primary-muted:   rgba(255,107,53,0.12);
-  --color-text:            var(--color-text);
-  --color-text-heading:    var(--color-text-heading);
-  --color-text-muted:      var(--color-text-muted);
-  --color-text-dim:        var(--color-text-dim);
+  --color-text:            #e0e0e0;
+  --color-text-heading:    #ffffff;
+  --color-text-muted:      #a0a0b0;
+  --color-text-dim:        #6a6a7a;
   --color-danger:          #ef4444;
   --color-warning:         #f59e0b;
   --color-success:         #22c55e;
@@ -262,9 +262,8 @@ a.card:hover { border-color: var(--color-primary); transform: translateY(-2px); 
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   padding: 18px;
-  text-align: center;
 }
-.fact-item .fact-icon { font-size: 24px; margin-bottom: 8px; width: 52px; height: 52px; border-radius: 50%; background: var(--color-primary-muted); display: flex; align-items: center; justify-content: center; margin-left: auto; margin-right: auto; }
+.fact-item .fact-icon { font-size: 24px; margin-bottom: 8px; width: 52px; height: 52px; border-radius: 50%; background: var(--color-primary-muted); display: flex; align-items: center; justify-content: center; }
 .fact-item .fact-label { font-size: 12px; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 1px; }
 .fact-item .fact-value { font-size: 18px; color: var(--color-text-heading); font-weight: 600; }
 

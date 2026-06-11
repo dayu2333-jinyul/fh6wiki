@@ -113,6 +113,68 @@
       </div>
     </div>
   </div>
+
+  <section class="tuning-guide-text" style="max-width:820px;margin:40px auto 0;padding:0 16px;">
+    <h2 style="color:#fff;font-size:22px;border-bottom:2px solid #2a2a40;padding-bottom:8px;margin-bottom:20px;">How the tuning calculator works</h2>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Pick a car from the dropdown, mess with the sliders, and the radar chart updates live. The PI number at the bottom is an estimate — it won't match the in-game PI exactly because Forza uses some black-box math, but it's usually within 5-10 points. Good enough to tell if your tune will bump you into the next class or not.</p>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">The six presets are what I use as starting points. Balanced works for most stuff. Top Speed preset is basically what you want for the highway speed trap leaderboard grind. Drift setup is looser in the rear — you'll need to pair it with the right tires and diff settings in-game to really make it work.</p>
+
+    <h2 style="color:#fff;font-size:22px;border-bottom:2px solid #2a2a40;padding-bottom:8px;margin:32px 0 20px;">What each slider actually does</h2>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Tire Pressure</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Dropping PSI gives you more grip mid-corner but kills your top end. I usually run 28-30 on most road cars, maybe 24-26 off-road. The in-game default (32) is a bit high for my taste. One thing the calculator doesn't show: low pressure also makes the tires heat up faster, which can actually <em>reduce</em> grip if you're pushing hard on a long race. Something to keep in mind.</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Final Drive Ratio</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">This is the one slider that makes the biggest difference. Drop it to 2.5-2.8 and you'll fly on the highway but feel sluggish coming out of slow corners. Push it past 4.5 and you'll launch like a rocket but top out at like 150 mph. For most circuit racing I stick around 3.2-3.6. Tune this <em>first</em> before touching anything else — the other settings are fine-tuning, this is the big knob.</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Spring Stiffness</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Softer springs eat bumps but the car leans more in corners. Stiffer springs keep the car flat but every curb feels like a kick. I run 8-9 on most road tunes, 5-6 for off-road. Had a Cross Country tune at 4.5 that felt like driving a waterbed — great over jumps, awful on pavement.</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Anti-Roll Bars</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">These control how much the car leans side-to-side. Lower = more body roll, which is actually good for drifting since you want that weight transfer. Higher = flatter cornering. The catch: too stiff and the inside wheel lifts, you lose all your grip, and the car understeers like crazy. 18-22 works for most road cars.</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Downforce</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">More downforce = glued to the road in fast corners. Costs a ton of PI though. On B and A class cars I keep it under 150 — the PI is better spent on power and weight reduction. S2 cars can push 300+ because they have the speed to actually use it. For drag builds, strip it to 50 — you don't need cornering grip in a straight line.</p>
+
+    <h2 style="color:#fff;font-size:22px;border-bottom:2px solid #2a2a40;padding-bottom:8px;margin:32px 0 20px;">Tuning cheatsheet by race type</h2>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px;">
+      <div style="background:#12122a;border:1px solid #252545;border-radius:10px;padding:18px;">
+        <h4 style="color:#ff6b35;margin:0 0 8px;">🏁 Road / Circuit</h4>
+        <p style="color:#b0b0b0;font-size:14px;line-height:1.7;margin:0;">Tire: 28-32 PSI<br>Final Drive: 3.2-3.8<br>Springs: 8-10<br>Anti-Roll: 20-24<br>Downforce: 200-300</p>
+      </div>
+      <div style="background:#12122a;border:1px solid #252545;border-radius:10px;padding:18px;">
+        <h4 style="color:#ff6b35;margin:0 0 8px;">🏔️ Off-Road / Cross Country</h4>
+        <p style="color:#b0b0b0;font-size:14px;line-height:1.7;margin:0;">Tire: 24-26 PSI<br>Final Drive: 4.0-4.8<br>Springs: 4-6<br>Anti-Roll: 10-14<br>Downforce: 60-100</p>
+      </div>
+      <div style="background:#12122a;border:1px solid #252545;border-radius:10px;padding:18px;">
+        <h4 style="color:#ff6b35;margin:0 0 8px;">💨 Top Speed / Highway</h4>
+        <p style="color:#b0b0b0;font-size:14px;line-height:1.7;margin:0;">Tire: 38-42 PSI<br>Final Drive: 2.5-2.8<br>Springs: 7-9<br>Anti-Roll: 20-24<br>Downforce: 50-80</p>
+      </div>
+      <div style="background:#12122a;border:1px solid #252545;border-radius:10px;padding:18px;">
+        <h4 style="color:#ff6b35;margin:0 0 8px;">🔥 Drift</h4>
+        <p style="color:#b0b0b0;font-size:14px;line-height:1.7;margin:0;">Tire: 36-40 PSI<br>Final Drive: 3.8-4.5<br>Springs: 5-7<br>Anti-Roll: 10-14<br>Downforce: 80-120</p>
+      </div>
+    </div>
+
+    <h2 style="color:#fff;font-size:22px;border-bottom:2px solid #2a2a40;padding-bottom:8px;margin:32px 0 20px;">Stuff people ask about FH6 tuning</h2>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">What's PI and why should I care?</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Performance Index. It's a number that tries to sum up how good your car is. The game rates cars across six things — speed, handling, acceleration, launch, braking, off-road — and spits out a PI. Classes: D (100-200), C (201-300), B (301-400), A (401-500), S1 (501-600), S2 (601+). If your car is at 502 PI for an A-class race, you can't enter. Thats where tuning matters — you can tweak the sliders to drop below the cap without actually making the car slower where it counts.</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">I'm new to tuning, where do I start?</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Honestly just lower the tire pressure 2-3 PSI from stock and call it a day. That alone makes most cars feel better. After that, play with the final drive — raise it if you're on a twisty track, lower it if there are long straights. Don't touch springs or ARBs until you can actually feel what the car is doing wrong. It took me about 20 hours of fiddling before I could reliably diagnose understeer vs just "the car feels bad."</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">How to stay under a PI cap?</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Downforce costs the most PI per point of actual performance gain. If you're 10 PI over the A-class cap, drop the downforce first. Next look at tire pressure — running lower pressure actually costs PI but gives you grip, so it's worth the trade. The calculator's PI estimate is approximate, so leave yourself 2-3 PI of headroom when you take the tune into the actual game.</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Download tunes vs make my own?</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Downloading tunes works fine for meta cars. But half the fun of Forza is building your own setup and seeing it work. Plus the popular tunes are all optimized for the same 10 cars — if you want to run something weird like an A-class muscle car on a handling track, you'll need to tune it yourself. Use this calculator to get a baseline, then tweak in-game.</p>
+
+    <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Same tune for road and dirt?</h3>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Nope. A stiff road tune on a dirt track feels like driving on ice. The rear end kicks out on every corner and you can't put power down. You need softer springs, lower tire pressure, and shorter gearing for dirt. I keep three profiles per car: road, dirt, and cross country. Cross country especially — the jumps will destroy a stiff suspension setup. You need the softest springs you can tolerate and enough ride height (set that in-game, not in this calculator) to not bottom out on landings.</p>
+  </section>
+
 </div>
 <footer class="site-footer">
   <div class="footer-grid">

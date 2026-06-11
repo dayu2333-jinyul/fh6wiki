@@ -34,15 +34,42 @@
 </nav>
 <main>
 <h1>Aerodynamics and Downforce Tuning</h1>
-<p>When it comes to how to balance front and rear downforce for optimal handling.</p>
-<p>To be real with you, How to balance front and rear downforce for optimal handling. This guide covers the essentials without the fluff.</p>
-<h2>Key Points</h2>
-<ul><li>More front downforce = sharper turn-in, less top speed</li><li>More rear downforce = better high-speed stability</li><li>FH6 aero model favors balanced setups for most tracks</li><li>Speed tracks: minimum downforce for maximum top speed</li><li>Technical circuits: add downforce for cornering confidence</li><li>Adjust based on the track — there's no universal best setup</li></ul>
-<h2>Going Deeper</h2>
-<p>Honestly, widen rear track a bit is something you'll hear a lot. top speed is wild when you get the setup dialed in, but it takes trial and error — needs tuning to really shine is normal while you're figuring things out.</p>
-<p>The best way to learn aerodynamics and downforce tuning is to pick one car and experiment. Make one change, test it, then adjust. Practice your launch timing as you go through the process.</p>
-<p><a href="tuning-guide-basics">&larr; Tuning Basics</a> | <a href="../cars">Browse Cars &rarr;</a></p>
-<p>That's the gist of it.</p></main>
+
+<p>Aero tuning in FH6 is the tradeoff between grip and speed. More downforce pushes the car into the road, giving you more cornering grip at high speed. But it also creates drag, which caps your top speed. Less downforce means you go faster in a straight line, but the car feels loose and floaty in fast corners. The question isn't "how much downforce should I run." The question is "what kind of track am I on and what does my car need to get through the fastest corners without giving up too much on the straights."</p>
+
+<p>Most people just max out both sliders and call it a day. That's almost always wrong. You're leaving speed on the table and the car probably handles worse than it would with a balanced setup.</p>
+
+<h2>What the Sliders Actually Do</h2>
+
+<p>Front downforce plants the front wheels under cornering. Higher front downforce means sharper turn-in and less understeer at speed. If the car pushes wide when you're trying to apex a fast sweeper, your front downforce is likely too low. But every bit of front downforce costs you top speed. The front splitter generates drag, and drag is the enemy of speed.</p>
+
+<p>Rear downforce plants the rear under cornering and acceleration. Higher rear downforce fights oversteer and keeps the back end from stepping out in high-speed sweepers. If the rear feels loose and unpredictable when you're carrying speed through a corner, add rear downforce. But rear wings produce significantly more drag per unit of downforce than front splitters do. A big rear wing can cost you 15-20 km/h off your top speed. You need to be sure it's worth it.</p>
+
+<p>The most important number on the aero tuning screen is Aero Balance, shown on the Performance panel as a decimal like 0.54. This is the ratio of front downforce to total downforce. A value of 0.50 means front and rear are roughly equal. Below 0.50 means front-biased. The front sticks harder than the rear at speed, which fights understeer but can make the rear feel light. Above 0.50 means rear-biased. The rear sticks harder, which adds stability under power and in fast corners but can introduce understeer. Get this number wrong and the car will fight you through every single corner.</p>
+
+<h2>Aero Balance Targets by Discipline</h2>
+
+<p>For road racing with AWD, aim for 0.40 to 0.45. Front-biased aero fights the inherent understeer that AWD cars suffer from. The front needs to bite harder because the front wheels are both steering and pulling. RWD road racing sits best around 0.50 to 0.55, neutral to slightly rear-biased. RWD cars rotate more naturally so they don't need as much front help, and a touch of rear bias keeps the back end planted when you're putting power down on corner exit. FWD road racing runs 0.45 to 0.55, slightly front-biased since the front tires are doing everything.</p>
+
+<p>Drift builds want 0.45 to 0.50. Slight front bias keeps the front tires gripping during big steering angles while leaving the rear free to break loose. You're not chasing lap times here, you're chasing angle. Drag is simple: minimum total downforce, both sliders all the way down. Aero balance barely matters when both values are near zero. For dirt and cross country, honestly, aero is a minor factor. The speeds are lower and the surfaces are loose. Set both sliders to medium-low and focus your tuning effort on suspension and differential instead.</p>
+
+<p>For Japan's mix of tight touge roads and highway expressways, moderate downforce is usually the sweet spot. Pure minimum-aero setups only work on the long highway straights where you never touch the brakes. On mountain passes, you need enough downforce to trust the car through the hairpins. I typically run 60-70% of max on both sliders for touge builds and adjust from there based on how the first few runs feel.</p>
+
+<h2>When to Install Race Aero Parts</h2>
+
+<p>You need a race front bumper to unlock the Front Downforce slider and a race rear wing to unlock the Rear Downforce slider. Without these parts installed, both sliders are locked and you're stuck with whatever the stock body provides. But here's the thing: race aero parts cost PI and add weight. A race front bumper and rear wing together can add 15-30 kg. On light cars, that offsets some of the benefit you got from race weight reduction.</p>
+
+<p>At B class and below, don't install race aero. Top speeds rarely exceed 200 km/h at that level, and downforce contribution is minimal at those speeds. The PI cost of both aero parts is almost always better spent on tires, brakes, or engine upgrades. At A class and above, race aero becomes worth considering, especially on cars that will see high-speed corners. S1 and S2 builds almost always benefit from adjustable aero because the cornering speeds are high enough that downforce makes a real difference.</p>
+
+<p>One more thing: the Aero Efficiency number on the Performance panel. Values above 0.85 are excellent. The car generates significant downforce without sacrificing much top speed. Values below 0.70 are poor. Either the chassis has bad aero characteristics or you've over-aero'd a slow build. Aero Efficiency is mostly determined by the car's base chassis. Some cars are aerodynamic, some aren't. You can't fix a bad aero efficiency number through tuning. You can only work around it by being more conservative with your downforce settings.</p>
+
+<h2>Common Aero Mistakes</h2>
+
+<p>Maxing both sliders is the most common one. The car feels planted, sure, but you're dragging an invisible parachute down every straight. On tracks with long straights, a max-downforce car will get walked by a lower-downforce build every time. Another mistake: ignoring Aero Balance entirely. If you set both sliders to the same number and the resulting balance is 0.55 on an AWD car that wants 0.40, the car will understeer through every corner no matter what else you do to the suspension. The balance number matters more than the absolute values.</p>
+
+<p>And look, sometimes the right move is no aero at all. If you're building a highway speed trap car or a drag car, adding downforce is actively hurting you. Pay attention to what the car actually does at speed. If the rear steps out in fast sweepers, add rear downforce. If the front washes wide, add front downforce. If neither of those things is happening, you probably don't need more aero. Test the same section of road before and after each adjustment. Don't change five things at once or you'll never know what actually helped.</p>
+
+<p><a href="tuning-guide-basics">&larr; Tuning Basics</a> | <a href="gearing-differential-setup">Gearing &amp; Differential Setup &rarr;</a></p></main>
 <footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p></footer>
 <script>
 window.CHURNSENSE_CONFIG = {
