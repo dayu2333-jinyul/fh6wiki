@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Running Forza Horizon 6 on Steam Deck? Here's the best settings for stable 40fps, battery life tips, SD card install notes, and what actually works on Valve's handheld.">
+<title>FH6 on Steam Deck — Best Settings, Performance & Battery Guide | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+
+<meta property="og:title" content="FH6 on Steam Deck — Best Settings, Performance & Battery Guide | FH6 Wiki">
+<meta property="og:description" content="Running FH6 on Steam Deck? Best settings for stable 40fps, battery tips, SD card notes, and what actually works.">
+<meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<meta property="og:url" content="https://fh6wiki.com/guides/steam-deck-guide">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+<link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 on Steam Deck — Best Settings, Performance & Battery Guide | FH6 Wiki">
+<meta name="twitter:description" content="Running FH6 on Steam Deck? Best settings for stable 40fps, battery tips, SD card notes, and what actually works.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/steam-deck-guide">
+<meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"FH6 on Steam Deck — Best Settings, Performance & Battery Guide","description":"Running Forza Horizon 6 on Steam Deck? Best settings for stable 40fps, battery life tips, SD card install notes, and what actually works on Valve's handheld.","datePublished":"2026-06-19"}</script>
+
+<script defer src="../js/analytics.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <a href="/cars">Car List</a>
+  <a href="/guides">Guides</a>
+  <a href="/map">Map</a>
+  <a href="/compare">Compare</a>
+  <a href="/requirements">Requirements</a>
+</nav>
+<div class="content">
+<h1>FH6 on Steam Deck — Best Settings, Performance & Battery Guide</h1>
+<p style="color:#86868b;margin-bottom:24px;">Published: June 19, 2026 · 5 min read</p>
+
+<p>I wasn't expecting FH6 to run on Steam Deck at all, honestly. The minimum specs list a GTX 1060 and the Deck's APU is closer to a GTX 1050. But after some tweaking, it's actually playable — not perfect, but good enough that I've put about 15 hours in on the couch.</p>
+
+<h2>First: Don't Install on SD Card</h2>
+
+<p>This is the one thing you really need to get right before anything else. FH6 uses DirectStorage for asset streaming and it does not play nice with SD card read speeds. I tried it on a Samsung Pro Plus — supposedly 160MB/s read — and got stuttering every 10-15 seconds as the game loaded new map chunks. Moved it to the internal NVMe and the stuttering went away.</p>
+
+<p>The install size is about 120GB so you'll need to clear some space. If you have a 64GB Deck, this is basically a non-starter unless you've upgraded the internal SSD.</p>
+
+<h2>Settings That Get You 40fps (Mostly)</h2>
+
+<p>Here's what I landed on after a lot of trial and error. The goal was a mostly stable 40fps with the Deck's 40Hz refresh rate cap — it's the sweet spot between 30fps smoothness and 60fps responsiveness:</p>
+
+<p><strong>Steam Deck Quick Access Menu:</strong></p>
+<p>- Frame limit: 40 FPS / 40 Hz</p>
+<p>- TDP limit: 12W — lets the GPU boost when it needs to without cooking the battery</p>
+<p>- GPU clock: 1200 MHz locked — the auto-scaling causes frame time spikes in this game</p>
+<p>- FSR: Off — use the in-game FSR 3.0 instead, it's just better</p>
+
+<p><strong>In-Game Settings:</strong></p>
+<p>- Resolution: 1152x720 (native 16:10 ratio)</p>
+<p>- Dynamic resolution: On, target 40fps</p>
+<p>- FSR 3.0: Balanced</p>
+<p>- Preset: Low, then bump textures to Medium</p>
+<p>- Texture quality: Medium — High causes VRAM stutter on the Deck's shared memory</p>
+<p>- Shadows: Low</p>
+<p>- Reflections: Low</p>
+<p>- World car detail: Medium — Low makes races feel empty with barely any AI cars</p>
+<p>- Motion blur: Off — costs frames and looks bad at 40fps anyway</p>
+
+<p>With these settings you'll hold 40fps about 90% of the time. Dips to 35 happen in dense Tokyo city races with rain effects. Desert and mountain areas are basically locked 40.</p>
+
+<h2>30fps Lock — The Battery Life Option</h2>
+
+<p>If you're on a flight or somewhere without an outlet, cap at 30fps/60Hz and drop TDP to 9W. You can get about 2 hours of playtime on an LCD Deck and almost 3 hours on OLED. The game still looks decent and the input lag is no worse than Quality mode on console. Just turn motion blur to Low instead of Off — at 30fps it actually helps smooth things out instead of making a mess.</p>
+
+<h2>What Doesn't Work Well</h2>
+
+<p>Online multiplayer is the big casualty. The Deck's WiFi chip struggles with FH6's netcode in 12-player lobbies — you'll get random disconnects and rubberbanding even on good internet. Solo and co-op with 2-4 players is fine, but The Trial and full Horizon Open lobbies are frustrating.</p>
+
+<p>The anti-cheat also means you can't sleep/resume mid-session without getting kicked offline. Every time you put the Deck to sleep, you'll need to reconnect to Horizon Life when you wake it up. Not a huge deal for free roam, but don't sleep mid-race and expect to pick up where you left off.</p>
+
+<h2>OLED Deck vs LCD Deck</h2>
+
+<p>The OLED model has a few advantages beyond the screen. The 90Hz panel means you can try a 45fps/90Hz cap which looks smoother than 40/40. The bigger battery gives you about 30% more playtime. And the WiFi chip seems slightly better for online play — still not great, but fewer disconnects than the LCD model in my testing.</p>
+
+<p>If you're on an LCD Deck, stick with 40/40. If you're on OLED, try 45/90 and see if your eyes prefer it. The frame time is the same at 22ms, but the faster refresh can feel nicer.</p>
+
+<h2>Quick Tips</h2>
+
+<p>- Proton Experimental works better than Proton 9.0 for FH6 right now. Switch in Properties → Compatibility.</p>
+<p>- Disable the Steam overlay for this game. It causes a weird input delay on the Deck specifically.</p>
+<p>- If you get audio crackling, switch the audio output from "Default" to "Built-in Speaker" in Steam settings. Known Proton bug.</p>
+<p>- The Deck's back buttons are great for manual shifting — map L4/R4 to gear down/up and keep your thumbs on the sticks.</p>
+</div>
+</body>
+</html>
