@@ -1,25 +1,26 @@
 User-agent: *
 Allow: /
 
-# AI Crawlers Block
+# AI Crawlers — Allowed for AI search visibility (ChatGPT, Claude, Perplexity, Google AI Overviews)
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
 User-agent: CCBot
-Disallow: /
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
 
 User-agent: anthropic-ai
-Disallow: /
+Allow: /
 
 User-agent: PerplexityBot
-Disallow: /
+Allow: /
 
 User-agent: Google-Extended
-Disallow: /
+Allow: /
 
+# Low-value crawlers — blocked
 User-agent: Bytespider
 Disallow: /
 
