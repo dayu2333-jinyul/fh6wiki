@@ -1,0 +1,43 @@
+{
+  "site": "fh6wiki.com",
+  "domain": "Forza Horizon 6 game wiki",
+  "version": "1.0.0",
+  "created": "2026-06-20",
+  "contracts": {
+    "must_cover": [
+      "车辆品牌、型号、年份",
+      "Performance Index (PI)",
+      "车辆等级 (Class)",
+      "驱动方式 (Drivetrain)",
+      "马力/功率 (Power)",
+      "六维属性值 (Speed/Handling/Acceleration/Launch/Braking/Offroad)",
+      "获取方式与价格",
+      "适用赛事与等级"
+    ],
+    "forbidden_zones": [
+      "与已发布数据矛盾的数值断言",
+      "未经验证的 DLC/更新传闻",
+      "跨品牌张冠李戴（A 品牌的车写成 B 品牌）"
+    ],
+    "fact_authority": {
+      "data/*.json": "唯一真源 — 车辆属性以 JSON 文件为准",
+      "brands/*.html": "品牌页派生 — 矛盾时以 data JSON 为准",
+      "vehicles/*.html": "车辆页派生 — 矛盾时以 data JSON 为准",
+      "guides/*.html": "攻略页 — 引用车辆属性时必须与 data JSON 一致"
+    }
+  },
+  "entity_types": {
+    "vehicle": { "id_field": "slug", "source": "data/*.json" },
+    "brand": { "id_field": "slug", "source": "data/*.json (brand 字段聚合)" },
+    "event_type": { "id_field": "type.en", "source": "data/*.json (events[].type.en)" },
+    "car_class": { "id_field": "name", "source": "data/*.json (class 字段)" }
+  },
+  "review_dimensions": [
+    {"name": "属性一致性", "check": "同一 vehicle 在不同页面的 PI/Class/Drivetrain/Power 是否一致", "severity": "critical"},
+    {"name": "品牌归属", "check": "vehicle 的 brand 字段与 brands 页面的车辆列表是否双向一致", "severity": "critical"},
+    {"name": "赛事等级", "check": "vehicle events 中的 rating 与 guides 中的赛事推荐是否匹配", "severity": "high"},
+    {"name": "价格一致性", "check": "acquisition 中的价格与 compare 页面、文本中提到的是否一致", "severity": "medium"},
+    {"name": "时效性", "check": "是否引用了未发布或已过时的 FH6 版本信息", "severity": "low"}
+  ],
+  "ponytail": "最小可行合同 — 只覆盖会出事实性 bug 的维度"
+}

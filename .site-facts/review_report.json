@@ -1,0 +1,17 @@
+{
+  "site": "fh6wiki.com",
+  "checked_at": "2026-06-20",
+  "total_entities": 65,
+  "html_checked": true,
+  "issues_count": 0,
+  "blocking_count": 0,
+  "has_blocking": false,
+  "issues": [],
+  "dimension_results": {
+    "属性一致性": "pass",
+    "品牌归属": "pass",
+    "赛事等级": "pass",
+    "价格一致性": "pass",
+    "时效性": "pass"
+  }
+}
