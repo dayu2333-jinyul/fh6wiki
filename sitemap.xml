@@ -235,4 +235,7 @@
   <url><loc>https://fh6wiki.com/guides/touge-battles</loc><lastmod>2026-06-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://fh6wiki.com/guides/tuning-share-codes</loc><lastmod>2026-06-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://fh6wiki.com/luna-tool</loc><lastmod>2026-06-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fh6wiki.com/seasonal-playlist</loc><priority>0.8</priority><changefreq>weekly</changefreq><lastmod>2026-06-25</lastmod></url>
+  <url><loc>https://fh6wiki.com/fh6-vs-fh5</loc><priority>0.8</priority><changefreq>monthly</changefreq><lastmod>2026-06-25</lastmod></url>
+  <url><loc>https://fh6wiki.com/tuning-setups-share-codes</loc><priority>0.8</priority><changefreq>weekly</changefreq><lastmod>2026-06-25</lastmod></url>
 </urlset>
