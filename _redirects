@@ -22,6 +22,9 @@ https://www.fh6wiki.com/* https://fh6wiki.com/:splat 301
 /vehicles/mazda-mx-5-miata.html /vehicles/mazda-rx-7-spirit-r 301
 /brands/aston-martin.html /brands/astonmartin 301
 
+# 404 page — serve directly, don't redirect
+/404.html /404 200
+
 # 301 redirect .html URLs to clean URLs (Google indexing fix)
 /*.html /:splat 301
 
