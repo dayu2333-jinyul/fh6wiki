@@ -43,6 +43,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+<loc>https://fh6wiki.com/guides/beginner-cars</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
 <loc>https://fh6wiki.com/guides/beginners-guide</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -261,6 +267,12 @@
   <url>
 <loc>https://fh6wiki.com/guides/mclaren-p1-vs-ferrari-laferrari</loc>
     <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+<loc>https://fh6wiki.com/guides/money-making-guide</loc>
+    <lastmod>2026-06-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
