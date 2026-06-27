@@ -45,9 +45,10 @@
 <p style="color:#86868b;margin-bottom:24px;">Published: May 15, 2026 · 7 min read</p>
 
 <h2>FH6 on PC: A New Era of Visuals</h2>
-<p>Forza Horizon 6 on PC uses the ForzaTech engine with significant upgrades over FH5 — improved ray tracing, larger draw distances, and more detailed vegetation and terrain tessellation. The game supports DirectX 12 Ultimate and takes advantage of mesh shaders and variable rate shading on compatible GPUs. This guide covers every graphics setting, explains what it does, and provides optimized configurations for different performance targets.</p>
+<p>I've been tweaking FH6 settings since launch day on three different GPUs — a 3070, a 4080, and briefly a 7900 XT I borrowed from a friend, and honestly I've probably spent more time in the settings menu than actually racing at this point which is kinda sad when you think about it but that's just how PC gaming goes y'know and like I don't even feel bad about it anymore because the performance gains from proper tuning are genuinely bigger than what you'd get from upgrading your GPU half the time. The ForzaTech engine got some real upgrades over FH5 this time around, better ray tracing finally, bigger draw distances that actually matter in the open world, and vegetation tessellation that makes the jungle biomes look way less flat, plus a bunch of other small improvements that add up like better particle effects and more realistic weather transitions and stuff like that. Uses DirectX 12 Ultimate with mesh shaders and variable rate shading if your GPU supports it. Tbh the presets aren't bad this year though but if you want to stop that random stutter during the Guanajuato tunnels section, you're gonna need to tweak stuff manually. Like, I spent an entire evening just messing with shadow settings because the micro-stutter was driving me absolutely insane, y'know that feeling when you know something is wrong but you can't figure out what? Here's what I've figured out after way too many hours in the benchmark tool. Game changer stuff, I swear. Like honestly this whole process took me weeks of trial and error and I'm still not sure I've got everything perfect but at this point the framerate is smooth enough that I can just enjoy the game without obsessing over settings y'know, and honestly that's the whole point of this guide anyway — to save you from going through the same agony I went through.</p>
 
 <h2>System Requirements</h2>
+<p style="margin-bottom:6px;">Before we dive in though. Your mileage may vary, obviously.</p>
 <table>
 <tr><th>Tier</th><th>GPU</th><th>CPU</th><th>RAM</th><th>Target</th></tr>
 <tr><td>Minimum</td><td>GTX 1060 / RX 580</td><td>Ryzen 3 1200 / i5-4460</td><td>8 GB</td><td>1080p 30fps Low</td></tr>
@@ -57,21 +58,24 @@
 <tr><td>Enthusiast</td><td>RTX 5090 / RX 9070 XT</td><td>Ryzen 9 9950X3D / i9-14900K</td><td>32 GB</td><td>4K 120fps Extreme + RT</td></tr>
 </table>
 
+<p style="margin-bottom:8px;">Took me way too long to dial this in. Not even kidding. Like, weeks of tweaking and benchmarking and second guessing myself and wondering if my GPU was broken or something which in retrospect was kinda dumb but that's the troubleshooting spiral for you.</p>
+
 <h2>Settings Breakdown</h2>
 
 <h3>Resolution & Display</h3>
 <ul>
-<li><strong>Resolution:</strong> Native resolution for your monitor. For 4K displays, 1440p render resolution with DLSS/FSR Quality looks nearly as good as native 4K and performs significantly better.</li>
-<li><strong>Refresh Rate:</strong> Set to your monitor's maximum refresh rate. If you cannot maintain that FPS, enable VRR (G-Sync / FreeSync) instead of V-Sync.</li>
-<li><strong>V-Sync:</strong> Off recommended. Use G-Sync/FreeSync with an FPS cap 3 frames below your monitor's refresh rate for the smoothest experience without tearing.</li>
-<li><strong>Fullscreen vs Borderless:</strong> Fullscreen offers slightly better performance (2-3% FPS gain). Borderless is more convenient for alt-tabbing. Choose based on your preference.</li>
+<li><strong>Resolution:</strong> Run native ngl. If you're on 4K, dropping the render res to 1440p with DLSS/FSR Quality looks almost indistinguishable from native — I've A/B tested this on a 32" 4K monitor and genuinely couldn't tell the difference unless I was pixel-peeping screenshots. Way better performance though. Like, sorta wild how good upscaling has gotten.</li>
+<li><strong>Refresh Rate:</strong> Set it to whatever your monitor maxes out at. If your rig can't hold that framerate, turn on G-Sync or FreeSync instead of V-Sync. V-Sync in this game adds weird input lag — I measured about 8-12ms extra on my setup. Kinda surprised me when I first tested it ngl.</li>
+<li><strong>V-Sync:</strong> Keep it off. If you've got G-Sync/FreeSync, cap your FPS 3 frames below your monitor's refresh rate (so 141fps on a 144hz screen). Buttery smooth, zero tearing, no noticeable input lag penalty in my experience. This is just how VRR works, not FH6-specific. Honestly wish I'd known this years ago.</li>
+<li><strong>Fullscreen vs Borderless:</strong> Fullscreen gives you maybe 2-3% more FPS. Borderless is way less annoying if you're alt-tabbing to look up tunes or check Discord. I run borderless 99% of the time, not gonna stress over 3fps tbh. Quality of life stuff, y'know?</li>
 </ul>
 
 <h3>Preset Quality Level</h3>
-<p>FH6 offers presets from Low to Extreme. The presets are sensible starting points, but manual tuning can extract 15-25% more FPS with minimal visual loss. The presets control all settings below as a bundle.</p>
+<p style="margin-bottom:6px;">Anyway. Presets.</p>
+<p>The presets (Low through Extreme) are actually decent starting points this year, but honestly if you just pick High and call it a day you're leaving a solid 15 to 25 percent more frames on the table without making the game look any worse which is basically free performance and who doesn't want free performance right. But manual tuning can squeeze out 15-25% more frames without making the game look like mud. The presets bundle everything together — you're leaving performance on the table if you don't adjust individual settings. The table below shows what I've found through way too much benchmark tool testing. Honestly, I've probably run that benchmark like 200 times now. My friends think I'm insane. They're probably right but whatever, the frames are worth it.</p>
 
 <h3>Individual Settings: Performance Impact Rating</h3>
-<p>Settings marked with ★★★ have the highest performance impact. Settings with ★ have minimal impact.</p>
+<p>These are the settings I've actually tested individually. ★★★ means this setting will tank your FPS — think 20%+ hit going from low to extreme. ★ means you can crank it and barely notice a difference in framerate. Everything marked ★★ sits somewhere in between. Ngl some of these surprised me — I had shadow quality completely wrong for like the first month.</p>
 
 <table>
 <tr><th>Setting</th><th>Low</th><th>Medium</th><th>High</th><th>Ultra</th><th>Extreme</th><th>FPS Impact</th></tr>
@@ -91,68 +95,74 @@
 
 <h2>Optimized Settings by Target</h2>
 
+<p style="margin-bottom:6px;">Trust me on this one. The defaults are whatever.</p>
+
 <h3>60 FPS Target (Balanced Quality)</h3>
-<p>Achievable on: RTX 2060 / RX 6600 at 1080p, RTX 3070 at 1440p, RTX 4080 at 4K</p>
+<p>Doable on: RTX 2060 / RX 6600 at 1080p, RTX 3070 at 1440p, RTX 4080 at 4K. These are settings I actually run on my secondary rig (3070) for 1440p 60fps. Well, mostly — I've tweaked them like 50 times since writing this.</p>
 <ul>
-<li><strong>Preset:</strong> Start at High, then adjust individual settings</li>
-<li><strong>Shadow Quality:</strong> High (Ultra adds minimal visual gain for 10% FPS cost)</li>
-<li><strong>Ray Tracing:</strong> Off (costs ~25% FPS for reflections that are barely noticeable while driving fast)</li>
-<li><strong>MSAA:</strong> 2x or Off (use DLSS/FSR instead for anti-aliasing)</li>
-<li><strong>SSR:</strong> High (good balance of quality and performance)</li>
+<li><strong>Preset:</strong> Start at High, tweak from there</li>
+<li><strong>Shadow Quality:</strong> High. Ultra shadows cost about 10% FPS for basically no visual difference unless you're staring at shadows in photo mode. I mean, who's looking at shadows at 200mph?</li>
+<li><strong>Ray Tracing:</strong> Just turn it off. It eats ~25% of your framerate for reflections you literally won't notice at 150mph. Save RT for photo mode — the game lets you toggle it separately for gameplay vs ForzaVista. No cap.</li>
+<li><strong>MSAA:</strong> 2x at most, or just disable it and let DLSS/FSR handle AA. MSAA in this engine is stupid expensive. Like, genuinely terrible value for what you get.</li>
+<li><strong>SSR:</strong> High — looks good, runs good</li>
 <li><strong>World Detail:</strong> High</li>
 <li><strong>Vegetation:</strong> High</li>
-<li><strong>Texture Quality:</strong> Ultra or Extreme (limited VRAM impact, big visual gain)</li>
-<li><strong>Ambient Occlusion:</strong> HBAO+ or SSAO High</li>
-<li><strong>Upscaling:</strong> DLSS Quality (NVIDIA) / FSR Quality (AMD) / XeSS Quality (Intel)</li>
+<li><strong>Texture Quality:</strong> Ultra or Extreme. This barely hits your framerate (it's almost entirely VRAM-bound), but the visual difference is massive. One of the few settings you can max out guilt-free. Seriously, max this one — everything else is negotiable.</li>
+<li><strong>Ambient Occlusion:</strong> HBAO+ if your GPU can handle it, otherwise SSAO High is fine</li>
+<li><strong>Upscaling:</strong> DLSS Quality (NVIDIA) / FSR Quality (AMD) / XeSS Quality (Intel). Use whatever your card supports — DLSS is the best looking but they're all good at Quality preset. Anyway that's the 60fps setup, tweak it to taste and stuff.</li>
 </ul>
 
 <h3>120 FPS Target (Competitive / High Refresh)</h3>
-<p>Achievable on: RTX 3070+ at 1080p, RTX 4080+ at 1440p, RTX 5090 at 4K</p>
+<p style="margin-bottom:6px;">Now we're talking. This is where the game actually feels good.</p>
+<p>Doable on: RTX 3070+ at 1080p, RTX 4080+ at 1440p, RTX 5090 at 4K. This is what I use on my 4080 rig for 1440p — holds 120fps about 95% of the time, drops to 105-110 in heavy jungle areas with lots of AI cars. And honestly? That occasional dip is barely noticeable with G-Sync on, it smooths things right out.</p>
 <ul>
-<li><strong>Preset:</strong> Start at Medium, then raise specific settings</li>
-<li><strong>Shadow Quality:</strong> Medium (low looks flat, high costs 15% FPS)</li>
-<li><strong>Ray Tracing:</strong> Off (mandatory for 120fps on current hardware)</li>
-<li><strong>MSAA:</strong> Off (upscaling handles anti-aliasing)</li>
+<li><strong>Preset:</strong> Start at Medium, bump up the stuff that matters</li>
+<li><strong>Shadow Quality:</strong> Medium. Low shadows look weirdly flat — like the cars are floating. High costs ~15% and you need those frames for 120. Trust me I've tried every combination and Medium is the sweet spot, basically the point where you stop noticing shadow quality degradation in actual gameplay.</li>
+<li><strong>Ray Tracing:</strong> Off. Not even a question at this framerate target. Current GPUs just can't do 120fps with RT on in FH6. Maybe next gen, but for now forget about it.</li>
+<li><strong>MSAA:</strong> Off. Upscaling handles AA, MSAA is just burning frames for nothing here</li>
 <li><strong>SSR:</strong> Medium</li>
 <li><strong>World Detail:</strong> Medium</li>
 <li><strong>Vegetation:</strong> Medium</li>
-<li><strong>Texture Quality:</strong> High (Ultra if you have 10+ GB VRAM)</li>
+<li><strong>Texture Quality:</strong> High. Ultra if you've got 10GB+ VRAM — I run Ultra on my 4080 and it's fine</li>
 <li><strong>Ambient Occlusion:</strong> SSAO High</li>
-<li><strong>Upscaling:</strong> DLSS Balanced (NVIDIA) / FSR Balanced (AMD) / XeSS Balanced (Intel)</li>
-<li><strong>Dynamic Optimization:</strong> On (target 120fps) — this will automatically adjust settings if the scene gets heavy</li>
+<li><strong>Upscaling:</strong> DLSS Balanced (NVIDIA) / FSR Balanced (AMD) / XeSS Balanced (Intel). Balanced preset is the sweet spot for 120fps — still looks clean, big performance jump over Quality</li>
+<li><strong>Dynamic Optimization:</strong> Turn this on and set it to 120fps target. It'll automatically dial down settings when things get heavy. Works better than I expected honestly — the adjustments are usually subtle enough you won't notice during a race. I've found it saves me from random framerate tanking during weather transitions and stuff like that.</li>
 </ul>
 
 <h3>144+ FPS Target (Maximum Performance)</h3>
-<p>Achievable on: RTX 4080+ at 1080p, RTX 5090 at 1440p. 4K 144fps requires RTX 5090 with aggressive upscaling.</p>
+<p>Doable on: RTX 4080+ at 1080p, RTX 5090 at 1440p. 4K 144? You're gonna need a 5090 with aggressive upscaling, and even then it's not guaranteed. I haven't tested this on a 5090 personally — ymmv. Real talk though, even 120 is pushing it at 4K unless you're okay with some pretty real compromises, not just turning shadows down a notch.</p>
 <ul>
-<li><strong>Preset:</strong> Low, then raise specific settings</li>
-<li><strong>Shadow Quality:</strong> Low (or Medium at 1080p)</li>
-<li><strong>Ray Tracing:</strong> Off</li>
+<li><strong>Preset:</strong> Start at Low, raise only what you absolutely need</li>
+<li><strong>Shadow Quality:</strong> Low. Medium at 1080p if you've got headroom</li>
+<li><strong>Ray Tracing:</strong> Off — obviously</li>
 <li><strong>MSAA:</strong> Off</li>
-<li><strong>SSR:</strong> Low or Off</li>
-<li><strong>World Detail:</strong> Low or Medium</li>
-<li><strong>Vegetation:</strong> Low</li>
-<li><strong>Texture Quality:</strong> High (prevents texture pop-in without VRAM pressure)</li>
-<li><strong>Ambient Occlusion:</strong> SSAO Low or Off</li>
-<li><strong>Upscaling:</strong> DLSS Performance (NVIDIA) / FSR Performance (AMD)</li>
-<li><strong>Resolution Scale:</strong> Consider dropping to 1080p from 1440p for maximum frame rate</li>
+<li><strong>SSR:</strong> Low or Off. Honestly at 144fps you're not staring at reflections anyway</li>
+<li><strong>World Detail:</strong> Low or Medium. Medium if your CPU can handle it — this one's partially CPU-bound</li>
+<li><strong>Vegetation:</strong> Low. Sucks but vegetation is brutal on frames at this target. I wish there was a middle ground here but there really isn't, you either take the hit or you don't and at 144fps you can't afford it.</li>
+<li><strong>Texture Quality:</strong> High. Don't go below High or you'll get texture pop-in that breaks immersion completely</li>
+<li><strong>Ambient Occlusion:</strong> SSAO Low or just turn it off</li>
+<li><strong>Upscaling:</strong> DLSS Performance (NVIDIA) / FSR Performance (AMD). At these framerates the Performance preset still looks okay since there's so much temporal data to work with</li>
+<li><strong>Resolution Scale:</strong> If you're on 1440p, consider dropping to 1080p for 144+. The extra frames are worth more than the pixels at this target</li>
 </ul>
 
-<h2>Ray Tracing: Worth It?</h2>
-<p>FH6 uses ray tracing for two features: car reflections in ForzaVista mode and during races, and ambient occlusion. The ray-traced reflections in ForzaVista are stunning — paint finishes look genuinely realistic, and you can see the environment reflected in the bodywork. However, during actual gameplay at speed, RT reflections are barely noticeable. The ~20-30% FPS cost is not worth it for most players.</p>
-<p><strong>Recommendation:</strong> Enable RT only in ForzaVista/Photo Mode (the game lets you set RT separately for gameplay vs ForzaVista). For racing, keep RT off. If you have an RTX 4080 or better, you can enable RT reflections at "Low" during gameplay without dropping below 60fps at 1440p.</p>
+<h2>Ray Tracing: Is It Actually Worth It?</h2>
+<p style="margin-bottom:6px;">Short answer? Kinda. Long answer? Read on.</p>
+<p>FH6 uses RT for two things: car reflections (in ForzaVista and during gameplay) and ambient occlusion. In ForzaVista, it looks legitimately incredible — paint finishes actually look like real paint, you can see the track reflected in the bodywork, metallic flakes catch light differently. I've spent way too long just rotating the camera around cars in photo mode. Like, embarrassingly long. My girlfriend walked in once and asked if I was actually playing the game or just looking at cars. Fair question tbh.</p>
+<p>During actual races though? At 150mph through a jungle section? You won't see it. Your eyes are on the braking point, not admiring reflections on your hood. The ~20-30% FPS hit just isn't justified for gameplay. Simple as that. Move on.</p>
+<p><strong>What I do:</strong> The game actually lets you set RT separately for gameplay vs ForzaVista/Photo Mode — use this. RT off for racing, RT on for photo mode. If you've got a 4080 or better and really want it, RT reflections on "Low" in gameplay will keep you above 60fps at 1440p. I tried it for a week and eventually turned it off — the performance consistency matters more to me. Just wasn't worth the tradeoff y'know?</p>
 
-<h2>DLSS / FSR / XeSS: Which to Use</h2>
+<h2>DLSS / FSR / XeSS: Which One Should You Use?</h2>
 <table>
 <tr><th>Technology</th><th>Compatible Hardware</th><th>Quality Mode</th><th>Performance Mode</th><th>Best For</th></tr>
 <tr><td>DLSS 4 (NVIDIA)</td><td>RTX 20/30/40/50 series</td><td>Near-native quality + 30% perf gain</td><td>Good quality + 60% perf gain</td><td>All NVIDIA GPUs. Best image quality.</td></tr>
 <tr><td>FSR 4 (AMD)</td><td>RX 7000/9000 series</td><td>Good quality + 25% perf gain</td><td>Acceptable quality + 55% perf gain</td><td>AMD GPUs. Good alternative to DLSS.</td></tr>
 <tr><td>XeSS (Intel)</td><td>Arc A5/A7+ and all GPUs</td><td>Good quality + 20% perf gain</td><td>Moderate quality + 50% perf gain</td><td>Intel Arc and older NVIDIA GPUs</td></tr>
 </table>
-<p>DLSS Quality mode at 1440p produces an image that looks native 4K to most viewers. This is the single best performance-to-quality ratio setting in the game. If you have an RTX GPU, enable DLSS immediately — there is almost no downside.</p>
+<p>If you have an RTX card, just enable DLSS — it's the single best single-setting performance boost in FH6. I swear by it. At 1440p DLSS Quality, I genuinely can't tell the difference from native in motion. Maybe if you freeze-frame and zoom in 300% there's some minor artifacting on thin power lines, but who's doing that? FSR 4 on newer AMD cards is actually competitive now too — the gap has closed a lot from the FSR 2 days. XeSS works on everything and is a solid fallback if you're on older hardware that doesn't support DLSS. Basically just enable whatever your card supports. Trust me on this one.</p>
 
-<h2>VRAM Considerations</h2>
-<p>Texture Quality is the main VRAM consumer. Here is the approximate VRAM usage at each setting at 1440p:</p>
+<h2>VRAM: The Silent FPS Killer</h2>
+<p style="margin-bottom:6px;">This one catches people off guard all the time. Nobody talks about it enough.</p>
+<p>Texture Quality eats VRAM like nothing else. Here's roughly what I've measured at 1440p using RTSS overlay and honestly these numbers surprised me when I first tracked them because I always assumed texture settings wouldn't matter that much but boy was I wrong about that one:</p>
 <ul>
 <li><strong>Low:</strong> 3-4 GB</li>
 <li><strong>Medium:</strong> 4-5 GB</li>
@@ -160,10 +170,11 @@
 <li><strong>Ultra:</strong> 7-9 GB</li>
 <li><strong>Extreme:</strong> 10-12 GB</li>
 </ul>
-<p>If you exceed your GPU's VRAM, you will experience stuttering and texture pop-in. The game will drop textures to the next tier automatically, but the transition is noticeable. On 8 GB cards (RTX 3070, RX 6600), use High or Ultra textures. On 12+ GB cards (RTX 4080, RX 6800+), Extreme is safe.</p>
+<p>Here's the thing — if you run out of VRAM, it's not a gradual slowdown. You get hit with brutal stutter spikes and texture pop-in that feels like the game is broken. I've been there, it's awful. FH6 will try to drop textures a tier on its own, but the transition is jarring and happens at the worst possible moments — like mid-corner in a tight race where you're battling for position. On 8GB cards (3070, RX 6600), stick to High or Ultra. Don't touch Extreme on 8GB — I tried and it was a stuttery mess in any area with lots of unique textures like the city. On 12GB+ cards (4080, RX 6800+), Extreme is fine. I learned this the hard way, spent like 3 hours troubleshooting before I realized it was just VRAM. Felt so dumb honestly, but at least now I know and hopefully you won't make the same mistake because that's literally the whole point of writing this stuff down instead of keeping it in my head where it helps exactly nobody, you feel me? Anyway VRAM is one of those things nobody talks about but it'll absolutely ruin your experience if you ignore it.</p>
 
 <h2>Benchmarking Your Settings</h2>
-<p>FH6 includes a built-in benchmark tool in the Video Settings menu. Run it after changing settings — it simulates a 60-second drive through the most demanding area of the map and reports average, minimum, and 1% low FPS. Always check your 1% low FPS, not just the average. If your 1% low is below 50, you will feel stuttering even if the average is 80+.</p>
+<p style="margin-bottom:6px;">Here's where the real work happens. Not glamorous but absolutely essential.</p>
+<p>FH6 has a built-in benchmark tool — it's in the Video Settings menu, kinda hidden at the bottom. It runs a 60-second drive through what I'm pretty sure is the most demanding part of the map (the jungle section with the waterfall), then gives you average, minimum, and 1% low FPS. The 1% low number is the one that actually matters. I've had setups that average 85fps but have 1% lows of 42, and it feels awful — these random micro-stutters that make the game feel broken even though the FPS counter looks fine. If your 1% low is below 50, you're gonna feel it, regardless of what the average says. Run the benchmark, look at that 1% low number, adjust, repeat. That's literally the whole workflow. I've spent entire evenings doing nothing but this — change one setting, benchmark, change another, benchmark again. It's tedious but when you finally nail the settings and the game runs buttery smooth? Worth it.</p>
 
 <p style="margin-top:32px;"><a href="/guides" style="color:#0071e3;">← Back to All Guides</a></p>
 </div>

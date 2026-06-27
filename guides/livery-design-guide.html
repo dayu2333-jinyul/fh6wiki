@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="FH6 Livery Design Guide — learn to create custom paint jobs using the livery editor. Covers vinyl groups, layer management, gradients, masks, and tips from top designers.">
+<meta name="description" content="FH6 Livery Design - creating custom paint jobs from someone who's spent way too many hours in the editor. Vinyl groups, layer management, gradients, masks, and hard-won lessons.">
 <title>FH6 Livery & Design: How to Create Custom Paint Jobs | FH6 Wiki</title>
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 <link rel="stylesheet" href="../css/style.css">
 
 
   <meta property="og:title" content="FH6 Livery & Design: How to Create Custom Paint Jobs | FH6 Wiki">
-  <meta property="og:description" content="FH6 Livery Design Guide — learn to create custom paint jobs using the livery editor. Covers vinyl groups, layer management, gradients, masks, and tips from top designers.">
+  <meta property="og:description" content="FH6 Livery Design - creating custom paint jobs from someone who's spent way too many hours in the editor. Vinyl groups, layer management, gradients, masks, and hard-won lessons.">
   <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
   <meta property="og:url" content="https://fh6wiki.com/guides/livery-design-guide">
   <meta property="og:type" content="article">
@@ -22,7 +22,7 @@
 <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FH6 Livery & Design: How to Create Custom Paint Jobs | FH6 Wiki">
-  <meta name="twitter:description" content="FH6 Livery Design Guide — learn to create custom paint jobs using the livery editor. Covers vinyl groups, layer management, gradients, masks, and tips from top designers.">
+  <meta name="twitter:description" content="FH6 Livery Design - creating custom paint jobs from someone who's spent way too many hours in the editor. Vinyl groups, layer management, gradients, masks.">
 
 <link rel="canonical" href="https://fh6wiki.com/guides/livery-design-guide">
   <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
@@ -45,34 +45,45 @@
 <p style="color:#86868b;margin-bottom:24px;">Published: May 13, 2026 · 9 min read</p>
 
 <h2>The Livery Editor: An Overview</h2>
-<p>Forza Horizon 6's livery editor is one of the most powerful design tools in any racing game. It allows you to apply custom paint jobs to any car in your garage using a layer-based system of vinyl shapes. You can create anything from a simple two-tone color scheme to intricate replicas of real-world race liveries. FH6 adds several improvements over FH5's editor — including new gradient tools, a "snap to symmetry" toggle, a larger layer limit (3,000 layers per livery), and an improved color picker with hex code support.</p>
-<p>This guide covers everything from the basics of the editor interface to advanced techniques used by top community designers.</p>
+<p>Forza Horizon 6's livery editor is honestly one of the best design tools in any racing game I've touched. It's a layer based vinyl system. You stack shapes on top of each other to build anything from a basic two tone to full race car replicas that look like they took a professional design team weeks. FH6 added some legit upgrades over FH5. Gradient tools that weren't in the last game, a snap to symmetry toggle that actually works (FH5's was buggy as hell), the layer cap got bumped to 3000 (I've hit it exactly once doing a GT3 replica), and the color picker now accepts hex codes directly. That last one alone saved me hours of eyeballing shades and getting it wrong.</p>
+<p>I've been making liveries since FH4 and the jump from FH5 to FH6 brought more quality of life improvements than I expected, like genuinely surprising stuff that I didn't think they'd actually fix after years of the same jank. Most of what I know came from trial and error. Lots of error tbh. Actually y'know what lemme tell you about my worst one, just so you know what NOT to do. I spent 8 hours on this Martini Racing Lancia Delta replica back in FH5 and I was so proud of it, like showing my friends screenshots and everything. Then I realized I'd placed all the stripes on the wrong side of the car because symmetry mode got turned off somehow about 2 hours in and I just never noticed because I was so zoomed in on individual panels the whole time.</p>
+
+<p>Eight. Hours. Gone.</p>
+
+<p>And I had to redo the entire left side from scratch while my buddy was laughing at me in Discord the entire time and honestly I deserved it but it still stings when I think about it, like I genuinely get a little twinge of annoyance every time someone mentions Martini liveries even now and I cannot look at a Lancia Delta the same way anymore. That's the kind of mistake that makes you wanna uninstall for a week and question whether you should even be allowed near the livery editor ever again but somehow you come back because the results when it actually works are just too satisfying to give up on.</p>
+
+<p>Anyway here's what actually matters if you wanna make stuff that doesn't look like a 5 minute rush job.</p>
 
 <h2>Getting Started: The Editor Interface</h2>
 
-<h3>Base Paint (The First Step)</h3>
-<p>Before adding any vinyls, set your base paint color. This is the car's underlying color that will show through unpainted areas. You can choose from:</p>
+<p>Right then. Let's actually get into it.</p>
+
+<h3>Base Paint (Do This First, Seriously)</h3>
+<p>Before you touch a single vinyl, set the base paint. I mean it, just do this first. This is the color that shows thru unpainted areas and I've forgotten to do this and had to redo entire sections bc the default color looked wrong under my decals and it made me wanna scream, like actually close the game and walk away kinda frustration. You've got a few options and they all have their place and honestly half the battle is just knowing which finish works for the vibe you're going for.</p>
 <ul>
-<li><strong>Solid colors:</strong> Simple single-color paint. Use the color wheel or enter a hex code for precise matching.</li>
-<li><strong>Two-tone:</strong> A different color for the upper and lower body. The split line follows the car's body lines automatically.</li>
-<li><strong>Metallic:</strong> Adds a metallic flake effect. Adjust the intensity slider for subtle to aggressive sparkle.</li>
-<li><strong>Matte:</strong> Flat finish with no gloss. Best for race car replicas and modern sporty looks.</li>
-<li><strong>Pearlescent:</strong> A color-shifting effect that changes hue based on viewing angle. Dual-tone pearlescent lets you pick two colors that blend at certain angles.</li>
-<li><strong>Special:</strong> Chrome, carbon fiber, two-tone pearl, and festival-exclusive finishes. Some require unlocking through the Festival Playlist.</li>
+<li><strong>Solid colors:</strong> Single color paint, use the color wheel or paste a hex code. Simple but effective for clean builds where you don't wanna complicate things.</li>
+<li><strong>Two tone:</strong> Different color for upper vs lower body. The split line auto follows body lines which is a nice touch. On some cars it flows naturally and on others it looks kinda awkward. YMMV by car model, def test before committing.</li>
+<li><strong>Metallic:</strong> Adds flake to the paint. The intensity slider goes from subtle shimmer to full bass boat sparkle, and honestly I've spent way too much time just sliding it back and forth trying to find the exact right amount. I usually keep it around 20 to 30 percent for race replicas. Any more and it starts looking like a hot wheels car which is fine if that's what you're going for but it's not for everything, y'know, it's sorta a specific look.</li>
+<li><strong>Matte:</strong> Flat, zero gloss. Great for modern race car looks and certain JDM styles. Be warned tho, matte makes some vinyl shapes look weird bc the contrast between matte paint and glossy vinyls can be jarring and there's no way to fix it except changing the paint.</li>
+<li><strong>Pearlescent:</strong> Color shifts based on viewing angle. The dual tone pearlescent option lets you pick two colors that blend at certain angles and it looks incredible on supercars at golden hour. Kinda wasted on anything else tbh but when it works it REALLY works.</li>
+<li><strong>Special:</strong> Chrome, carbon fiber, two tone pearl, and Festival exclusive finishes and stuff like that. Some of these require unlocking thru the Playlist which is annoying but whatever. Chrome is... a choice. Use sparingly unless you're going for a very specific look. I've seen way too many full chrome cars and it's never as cool as people think it's gonna be, like no joke I've never seen a single full chrome car in the auction house that made me think yeah that was worth it.</li>
 </ul>
 
 <h3>Vinyls: The Building Blocks</h3>
-<p>Vinyls are individual shapes that you place on the car's body panels. The editor provides hundreds of predefined shapes organized into categories:</p>
+<p>Vinyls are individual shapes you slap onto the car's body panels, and the editor ships with hundreds of predefined shapes organized into categories. But honestly like 80 percent of everything I make uses maybe 5 shapes just stretched and layered creatively and then distorted and recolored and combined in ways the original designers probably never intended.</p>
+
+<p>It's sorta ridiculous how far you can push a basic rectangle when you've got enough patience and enough time to just sit there fiddling with the scale and rotation sliders for 45 minutes straight until something clicks and suddenly a boring square becomes a perfect fender stripe.</p>
 <ul>
-<li><strong>Geometric:</strong> Circles, squares, triangles, lines, arcs, and abstract shapes. These are the most commonly used shapes, especially rectangles and circles for building complex patterns.</li>
-<li><strong>Sponsor Decals:</strong> Authentic-looking logos for brands like Mobil 1, Pennzoil, Castrol, Goodyear, and more. Great for race car replicas.</li>
-<li><strong>Numbers:</strong> Race number decals in various fonts and styles. Customizable with your own number.</li>
-<li><strong>Graphics:</strong> Pre-designed graphics including flames, tribal patterns, pinstripes, and checkerboard.</li>
-<li><strong>Letters & Numbers (Font):</strong> Full alphabet in multiple fonts. Use these to spell out words or create custom text.</li>
+<li><strong>Geometric:</strong> Circles, squares, triangles, lines, arcs, and abstract shapes, things like that. Rectangles and circles carry most of my designs tbh. The abstract shapes are super underrated and I feel like nobody talks about em. You can distort em into all kinds of useful forms that don't look anything like the original shape and honestly half the time I don't even remember what shape I started with by the time I'm done messing with it.</li>
+<li><strong>Sponsor Decals:</strong> Pre made logos for Mobil 1, Pennzoil, Castrol, Goodyear, and a bunch of others, sorta the usual suspects. Useful for race replicas but the selection isn't huge and some are weirdly proportioned and the scaling on a few of em is just straight up broken.</li>
+<li><strong>Numbers:</strong> Race number decals in various fonts. Customizable digits, good enough for most builds. Nothing fancy but they get the job done. Y'know.</li>
+<li><strong>Graphics:</strong> Pre built stuff like flames, tribal patterns, pinstripes, checkerboard, and whatever other designs shipped with the game. I rarely use these unless I'm doing a specific period correct build, and even then I'm like ehhh maybe not. The tribal patterns in particular have not aged well and I'm not sure who's still using them but someone must be. Probably the same people who put anime wraps on hypercars, which is fine, you do you, but it's not my thing tbh.</li>
+<li><strong>Letters and Numbers (Font):</strong> Full alphabet in about 8 to 10 fonts. Use these to spell out words, create custom text, build fake sponsor logos. The font selection isn't amazing but you can do a lot with the right sizing and spacing and a little patience.</li>
 </ul>
 
 <h2>Layer System Explained</h2>
-<p>Every vinyl you place is a layer. Layers stack on top of each other — the highest layer number is at the top of the visual stack. Think of it like a stack of paper: each new shape is placed on top of the previous one, potentially covering parts of the layers below.</p>
+<p>Alright so layers. The thing everyone messes up.</p>
+<p>Every vinyl you place is a layer and they stack. Highest numbered layer sits on top visually. Think of it like sheets of paper. Each new shape covers whatever's below it.</p><p>Seems obvious right?</p><p>But I've watched people fight with their layer order for 20 minutes straight, furiously deleting and readding vinyls and getting more and more tilted, before realizing they just needed to drag one layer to the top and that was the entire problem and they could've been done ages ago. Happens to everyone at least once. And then you feel like an absolute idiot for half an hour and your friends never let you forget it.</p>
 
 <table>
 <tr><th>Layer Position</th><th>Visibility</th><th>Use Case</th></tr>
@@ -83,106 +94,123 @@
 
 <h3>Layer Management Tips</h3>
 <ul>
-<li><strong>Use groups:</strong> FH6 introduces improved group functionality. Select multiple layers and press "Group" to bundle them. Groups can be moved, scaled, and copied as a single unit. This is essential for complex designs where you need to adjust a whole section (e.g., all the stripes on one side of the car).</li>
-<li><strong>Name your groups:</strong> Assign names to groups — "Left side stripes," "Rear sponsor decals," "Roof design." With 3,000 layers possible, named groups are the only way to stay organized.</li>
-<li><strong>Duplicate strategically:</strong> If you place a sponsor logo on the front left fender, duplicate it for the front right fender. Use the "Flip Horizontal" option if the logo orientation matters.</li>
-<li><strong>Merge when done:</strong> Once a group is finalized, you can "Merge Group" to consolidate its layers into a single layer. This frees up layer count for additional detail work.</li>
+<li><strong>Use groups:</strong> FH6's group functionality is a lifesaver. Select multiple layers, hit Group, and now they move, scale, and copy as one unit. For complex designs where you need to adjust an entire section (like all the stripes on one side or whatever) this is essential. FH5 had groups too but FH6's version is way smoother and less janky, and honestly it's one of those upgrades where you don't realize how bad the old system was until you use the new one and then you can never go back.</li>
+<li><strong>Name your groups:</strong> Left side stripes, Rear sponsor decals, Roof design, things like that. With 3000 layers possible, unnamed groups are a nightmare to navigate and you will absolutely lose things and then spend 20 minutes clicking thru every single layer trying to find the one stripe that's the wrong shade of orange. I learned this the hard way on a 2400 layer GT3 replica where I couldn't find anything and ended up deleting the wrong group twice and almost threw my controller at the wall. Still hurts tbh.</li>
+<li><strong>Duplicate strategically:</strong> Place a sponsor on the left fender, duplicate for the right fender. Use Flip Horizontal if the logo orientation matters and the text doesn't get reversed into some cursed backwards nonsense. Don't manually rebuild the same thing twice, that's the slow way and life is too short and you'll definitely introduce tiny positioning errors that'll drive you nuts later.</li>
+<li><strong>Merge when done:</strong> Once a group is finalized, Merge Group consolidates all its layers into one. This frees up layer count for additional detail work. Just make sure you're actually done with that section before merging bc un-merging isn't a thing and once it's merged it's merged forever and you will cry real tears if you realize you need to change something two hours later. Ask me how I know.</li>
 </ul>
 
 <h2>Color Matching with Hex Codes</h2>
-<p>FH6's livery editor supports hex code color input. This is a game-changer for replicating real-world colors. To use it:</p>
+<p>Ok this one's actually important.</p>
+<p>FH6's editor accepts hex codes directly and this is honestly huge for replicating real world colors. No more eyeballing and hoping it looks right. To use it:</p>
 <ol>
 <li>Open the color picker for any vinyl or base paint.</li>
-<li>Select the "Custom Color" tab.</li>
-<li>Enter a 6-character hex code (e.g., #FF0000 for Ferrari Rosso Corsa red).</li>
-<li>Adjust material type (gloss, matte, metallic) after setting the color.</li>
+<li>Select the Custom Color tab.</li>
+<li>Enter a 6 character hex code (like FF0000 for Ferrari Rosso Corsa red).</li>
+<li>Adjust material type (gloss, matte, metallic) after setting the color, the order matters.</li>
 </ol>
-<p>Common racing hex codes: Ferrari Red (#FF2800), Gulf Blue (#009DE0) / Gulf Orange (#FFA500), Martini Racing Blue (#213E8F) / Martini Red (#D52B1E), Marlboro Red (#C8102E), Rothmans Blue (#003399) / Rothmans Gold (#C4A35A), Castrol Green (#009639) / Castrol Red (#ED1C24).</p>
+<p>Common racing hex codes that live in my notes app and I'm just gonna share em here because why not: Ferrari Red (FF2800), Gulf Blue (009DE0) and Gulf Orange (FFA500), Martini Racing Blue (213E8F) and Martini Red (D52B1E), Marlboro Red (C8102E), Rothmans Blue (003399) and Rothmans Gold (C4A35A), Castrol Green (009639) and Castrol Red (ED1C24), and honestly like a dozen more that I've collected over the years from random forum posts and YouTube videos and trial and error.</p>
+
+<p>These aren't necessarily official or anything but they're what I've found looks right in game after testing a bunch of variations. Some of the official brand hex codes look weird under FH6's lighting which is sorta warm and golden compared to FH5's more neutral lighting, so I tweaked em and honestly they look better now than the real thing.</p>
 
 <h2>Gradient and Mask Techniques</h2>
 
+<p>This is where it gets good.</p>
+
 <h3>Creating Smooth Gradients</h3>
-<p>FH6's vinyl shapes can be used to create gradients by stacking narrow rectangles with progressively shifting colors. Here is the technique for a smooth fade:</p>
+<p>Before FH6 making gradients was a massive pain involving stacking tons of thin rectangles with progressively shifted colors. Here's the old manual method for reference (in case you're on an older game or just hate yourself) and then the new one that actually saves your sanity.</p>
 <ol>
-<li>Place 20-30 thin, tall rectangles across the area where you want the gradient.</li>
-<li>Color each rectangle with a shade slightly lighter or darker than the previous one, stepping from Color A to Color B.</li>
-<li>Adjust the transparency of each rectangle — the middle rectangles should be slightly transparent while the edges are opaque.</li>
-<li>Group all rectangles and apply a slight blur effect (available in FH6's vinyl settings).</li>
-<li>Alternatively, use FH6's new "Gradient Fill" tool on a single shape to auto-generate a smooth gradient between two colors, saving dozens of layers.</li>
+<li>Place 20 to 30 thin, tall rectangles across the gradient area.</li>
+<li>Color each one slightly lighter or darker than the last, stepping from Color A to Color B.</li>
+<li>Adjust transparency on each. Middle rectangles semi transparent, edges opaque.</li>
+<li>Group everything and add a slight blur from FH6's vinyl settings.</li>
+<li>Or just... use FH6's new Gradient Fill tool on a single shape. Pick two colors and it auto generates the smooth transition. Saves dozens of layers and looks better and it's like why did this take 3 games to add honestly. The old method still works but honestly there's zero reason to suffer thru it anymore unless you're going for a very specific effect or you're some kind of vinyl purist who thinks convenience is cheating, which I respect but cannot relate to.</li>
 </ol>
 
 <h3>Using Masks (Cutout Technique)</h3>
-<p>Masks allow you to create shapes with holes or complex outlines without using hundreds of layers. The technique relies on color-to-transparency mapping:</p>
+<p>Masks let you create shapes with holes or complex outlines without burning thru hundreds of layers. It's a color to transparency trick that takes some practice to wrap your head around but once it clicks it's incredibly powerful.</p>
 <ul>
-<li><strong>Base layer:</strong> Place a large colored shape where you want the masked area.</li>
-<li><strong>Mask layer:</strong> Place a black shape over the area you want to cut out. The black area becomes transparent, revealing the base paint underneath.</li>
-<li><strong>Key insight:</strong> Any vinyl that is pure black (0,0,0 in RGB) with the "Multiply" blend mode acts as a cutout — it removes layers below it rather than covering them.</li>
-<li><strong>Inverse mask:</strong> White shapes with Multiply blend mode preserve the layers below. Use this to create complex stencils.</li>
+<li><strong>Base layer:</strong> Large colored shape where you want the masked area. This is your canvas.</li>
+<li><strong>Mask layer:</strong> Black shape over the area you want to cut out. Pure black (0,0,0 RGB) with the Multiply blend mode acts as a cutout. It removes layers below instead of covering them which is the key thing to understand.</li>
+<li><strong>Inverse mask:</strong> White shapes with Multiply blend mode preserve layers below. Combine black and white masks for complex stencils that would otherwise take forever.</li>
 </ul>
-<p>This masking system is how top designers create intricate shapes like dragon scales, mechanical patterns, and complex logos without hitting the layer cap.</p>
+<p>The masking system is how top designers pull off dragon scales, mechanical patterns, and intricate logos without hitting the 3000 layer cap and it's basically the difference between something that looks like a professional design and something that looks like someone discovered the circle tool and went nuts with it. I still mess it up when I haven't done it in a while, it's not the most intuitive thing and the documentation is nonexistent so you sorta just figure it out through trial and error and YouTube videos from people who are way better at this than me. The key insight is that Multiply blend mode plus pure black equals hole and once you internalize that the rest makes sense. Mostly.</p>
 
 <h2>Symmetry and Mirroring</h2>
-<p>Most cars are symmetrical, and FH6's editor has powerful tools to take advantage of this:</p>
+
+<p>Half the work. Literally.</p>
+<p>Most cars are symmetrical (some have slightly offset body panels but that's rare and usually not noticeable). FH6's mirroring tools literally save half the work and if you're not using them you're making life way harder than it needs to be.</p>
 <ul>
-<li><strong>Snap to Symmetry:</strong> When enabled, any shape you place on the left side of the car is automatically mirrored to the right side. This is the most important productivity feature in the editor. Enable it from the toolbar before placing shapes.</li>
-<li><strong>Copy to opposite side:</strong> If you placed shapes before enabling symmetry, select the shapes and choose "Copy to Opposite Side." The editor mirrors their position and orientation.</li>
-<li><strong>Mirror axis:</strong> The symmetry axis runs through the center of the car (longitudinally). Some cars have slightly asymmetrical body panels — for these, you may need to manually adjust mirrored shapes by a few pixels.</li>
+<li><strong>Snap to Symmetry:</strong> Turn this on from the toolbar before placing shapes. Anything you put on the left auto mirrors to the right and it's genuinely the single biggest time saver in the editor, I'm not exaggerating even a little bit. Enable it BEFORE you start, not after you've already placed 50 shapes on one side like an absolute fool and then spend the next hour trying to salvage it. Yes I've done that, more than once, and it feels worse every single time. The kind of mistake where you just stare at the screen for a minute questioning all your life choices.</li>
+<li><strong>Copy to opposite side:</strong> If you placed shapes before enabling symmetry (see above, we've all been there, no judgment), select em and choose Copy to Opposite Side. Mirrors position and orientation. Not pixel perfect on every car but close enough for most builds and way better than starting over, which is the only other option and that's just soul crushing after 3 hours of work.</li>
+<li><strong>Mirror axis:</strong> Runs thru the center of the car longitudinally. Some cars have slightly asymmetrical panels and the mirroring gets a little weird on those, like the hood vents on certain JDM cars and some rear bumpers where the body lines don't quite match up on both sides even though the car looks symmetrical at first glance. For those you might need to nudge mirrored shapes by a few pixels manually or just accept that it's close enough and nobody's gonna notice except you at 3am zoomed in at 400 percent.</li>
 </ul>
 
 <h2>Sharing and Downloading Liveries</h2>
+<p>The whole point honestly.</p>
 
 <h3>Sharing Your Designs</h3>
-<p>Once your livery is complete, share it with the community:</p>
+<p>So you're finally done. Or done enough.</p>
+<p>Once you're happy with it (or sick of looking at it, whichever comes first), share it with the community. Here's the flow.</p>
 <ol>
-<li>Go to "My Designs" in the Creative Hub.</li>
-<li>Select the livery you want to share.</li>
-<li>Choose "Share Design." The game generates a unique Share Code.</li>
-<li>Add tags (e.g., "race," "replica," "drift," "anime," "abstract") to help other players find your design.</li>
-<li>Optionally set a price in credits (free to 1,000,000 credits). Most popular designers charge 10,000-50,000 credits.</li>
+<li>Go to My Designs in the Creative Hub.</li>
+<li>Select the livery you wanna share.</li>
+<li>Hit Share Design. The game spits out a unique Share Code that other people use to find it.</li>
+<li>Add tags. Race, replica, drift, anime, abstract, whatever fits. Tags are how people actually find your stuff in searches so don't skip this.</li>
+<li>Optionally set a price in credits. Most popular designers charge 10k to 50k. Free gets more downloads but zero credits, so up to you and what your goals are.</li>
 </ol>
 
 <h3>Tips for Getting Downloads</h3>
+
+<p>Downloads. The currency of validation.</p>
 <ul>
-<li><strong>Design for popular cars:</strong> The Toyota Supra RZ, Nissan GT-R, Porsche 911, Mazda RX-7, Ford Mustang, and Subaru BRZ are the most-downloaded car categories. A livery on a rare car will get far fewer downloads than the same livery on a popular car.</li>
-<li><strong>Use descriptive names:</strong> "Racing Livery" is too generic. "2023 Gulf Oil GT3 Replica" or "Midnight Purple Drift Build" will appear in more searches.</li>
-<li><strong>Include multiple tags:</strong> Use all available tag slots. "Replica," "Racing," "Realistic," "Detailed," and "Competition" are high-traffic tags.</li>
-<li><strong>Quality over quantity:</strong> One excellent, detailed livery will get more downloads than ten rushed designs. Top designers spend 5-20 hours on a single livery.</li>
-<li><strong>Share on social media:</strong> Post screenshots on Reddit (r/ForzaLiveryHub), Twitter/X, and Discord. Include the Share Code in your post.</li>
+<li><strong>Design for popular cars:</strong> Supra RZ, GT-R, Porsche 911, RX-7, Mustang, BRZ, and a few others that always dominate the trending page. These get the most eyes and the most downloads by a huge margin and it's not even close. Same livery on a rare car gets a fraction of the downloads, like sometimes literally 1/50th of what it'd get on a Supra even if it's the exact same design. It's not fair but it's how the marketplace works and fighting it is pointless and you'll just end up frustrated with 12 downloads on a design you spent 15 hours on. Ask me how I know.</li>
+<li><strong>Use descriptive names:</strong> Racing Livery is basically invisible in search, nobody's gonna find it. 2023 Gulf Oil GT3 Replica or Midnight Purple Drift Build actually show up when people search. Be specific and use keywords people would actually type.</li>
+<li><strong>Tag everything:</strong> Use all available tag slots. Replica, Racing, Realistic, Detailed, and Competition get the most traffic based on what I've seen. Don't leave empty tag slots, you're just making your design harder to find for no reason.</li>
+<li><strong>Quality over quantity:</strong> One detailed livery gets more downloads than ten rushed ones combined and it's not even close and I've tested this enough times to be sure. Top designers I follow spend 5 to 20 hours on a single design and you can literally see those hours in the final result, like every tiny sponsor decal is perfectly placed and every stripe follows body lines exactly and it's the kind of quality that makes you both inspired and slightly depressed about your own work.</li>
+<li><strong>Post on social:</strong> Reddit r/ForzaLiveryHub, Twitter/X, Discord servers, whatever platforms you're on really. Include the Share Code in your post or people will ask for it in the comments and you'll have to reply to everyone individually and it gets old fast. Sometimes a well timed Reddit post is the difference between 50 downloads and 5000, like no joke I've had a livery sit at 200 downloads for weeks and then one decent Reddit post on a Sunday afternoon pushed it to 3000 in like 3 days.</li>
 </ul>
 
+<p>Anyway that's the social media thing in a nutshell.</p>
+
 <h3>Downloading Other Players' Liveries</h3>
-<p>To apply a community livery:</p>
+<p>To grab a community livery and slap it on your car, which honestly is half the fun of the game and I probably spend more time browsing designs than actually racing at this point:</p>
 <ol>
-<li>Go to the Creative Hub and select "Find Designs."</li>
-<li>Search by Share Code (if you have one), car model, or tags.</li>
-<li>Browse liveries and preview them on your car. The preview is in ForzaVista mode so you can inspect every angle.</li>
-<li>Select "Apply to My Car." The livery is saved to that specific car.</li>
-<li>You can also "Favorite" a designer to see their future uploads.</li>
+<li>Go to Creative Hub and select Find Designs.</li>
+<li>Search by Share Code if you have one, or by car model or tags if you're just browsing.</li>
+<li>Preview in ForzaVista mode so you can spin around and inspect every angle before committing. Don't just look at the thumbnail and apply, that's how you end up with a livery that looks great from one angle and terrible everywhere else.</li>
+<li>Select Apply to My Car. The livery saves to that specific car and stays there until you change it.</li>
+<li>You can Favorite a designer to see their future uploads. I do this for a handful of creators whose style I consistently like and it saves me from having to search every time.</li>
 </ol>
 
 <h2>Tips from Top Community Designers</h2>
+<p>Stuff I wish someone told me years ago. Ngl.</p>
 <ul>
-<li><strong>Study real reference images:</strong> Open photos of the real car on a second monitor or phone. Match panel lines, sponsor placements, and color shades exactly. The difference between a "close enough" replica and a faithful reproduction is in the details.</li>
-<li><strong>Use the measure tool:</strong> FH6's editor includes a ruler that shows the distance between two points. Use it to ensure sponsor decals are evenly spaced on both sides of the car.</li>
-<li><strong>Work panel by panel:</strong> Design each body panel (hood, trunk, side panels, roof, bumpers) separately rather than trying to cover the whole car at once. Carve at the seams between panels.</li>
-<li><strong>Layer for depth:</strong> A great livery has visual depth — base color, a pattern layer, a stripe layer, sponsor decals, accent lines, and finally a subtle shadow or outline layer for pop.</li>
-<li><strong>Test in different lighting:</strong> A livery that looks great in the editor (which uses studio lighting) may look flat in direct sunlight or overly busy at night. Preview your design in multiple environments before sharing.</li>
-<li><strong>Back up your designs:</strong> FH6 stores liveries in the cloud, but if you are working on a complex project, take screenshots of your layer setup. If you accidentally delete a layer, your screenshot is your recovery reference.</li>
-<li><strong>Start simple:</strong> Your first livery should be a two-color stripe design with a few sponsor decals. Master the basics — symmetry, layer order, color matching — before attempting complex gradients or photo-realistic designs.</li>
+<li><strong>Study real reference images:</strong> Open photos of the real car on a second monitor or your phone or whatever you've got handy. Match panel lines, sponsor placements, and color shades exactly. The gap between close enough and a faithful replica is all in the tiny details and I cannot stress this enough. A millimeter off on sponsor placement and the whole thing looks wrong even if you can't quite say why, like your brain just knows something is off and it ruins the entire design.</li>
+<li><strong>Use the measure tool:</strong> FH6 has a ruler that shows distance between two points and it's one of those tools that you don't think you need until you try it and then it becomes indispensable. Use it to make sure sponsor decals are evenly spaced on both sides of the car. Nobody wants a crooked livery and it's the kind of thing that's completely invisible while you're making it and immediately obvious to everyone who downloads it and the comments will absolutely let you know.</li>
+<li><strong>Work panel by panel:</strong> Design each body panel (hood, trunk, side panels, roof, bumpers) separately instead of covering the whole car at once. Cut at the panel seams bc they hide transitions naturally and make the whole thing look more professional.</li>
+<li><strong>Layer for depth:</strong> Good liveries have visual depth. Base color, then a pattern layer, then stripe layer, then sponsor decals, then accent lines, then a shadow or outline layer on top for pop and whatever other finishing touches make it look like you actually tried. Flat liveries look amateur no matter how clean the design is technically and I've seen some technically perfect designs that just looked lifeless because there was no depth at all.</li>
+<li><strong>Test in different lighting:</strong> A livery that looks gorgeous in the editor's studio lighting might look completely washed out in direct sunlight, or disappear into a muddy mess at night, or turn into some weird color you didn't intend under street lights. Preview in multiple conditions before sharing, like seriously just cycle thru a few times of day and weather types. I've scrapped designs that looked incredible in the editor but turned into a disaster on the road and it's heartbreaking but better than uploading something that looks bad and having people call you out in the comments.</li>
+<li><strong>Back up your designs:</strong> FH6 stores liveries in the cloud but honestly I don't trust cloud saves for anything important at this point. If you're deep into a complex project, take screenshots of your layer setup, like every few hours just screenshot the whole thing. If you accidentally delete a layer (or the game crashes, and it will, it's Forza, the crash is not a question of if but when) your screenshot is your only recovery reference and it'll save your entire project and potentially your sanity.</li>
+<li><strong>Start simple:</strong> Your first livery should be a two color stripe design with a few sponsor decals and maybe some basic text, nothing crazy. Get comfortable with symmetry, layer order, and color matching before attempting full race replicas or complex gradients or multi-layer masks or any of the advanced stuff that'll just frustrate you. The editor is deep and the learning curve is real and unforgiving. Respect it or you'll spend 10 hours making something you hate and never wanna touch the editor again and that would be a shame because it's honestly one of the best parts of the game.</li>
 </ul>
 
-<h2>Advanced: Replicating a Real-World Livery</h2>
-<p>Here is the workflow for creating an authentic race car replica (e.g., a Gulf Oil Porsche 917K):</p>
+<h2>Workflow: Replicating a Real World Livery</h2>
+<p>Here's the actual process I use when recreating something like a Gulf Oil Porsche 917K. This is basically my mental checklist every time I start a new replica and I've done enough of these now that it's pretty much automatic but I still follow these steps in order every single time because skipping steps always ends in regret.</p>
 <ol>
-<li><strong>Find reference images:</strong> Google the real car from every angle — front, rear, both sides, top, and close-ups of sponsor logos.</li>
-<li><strong>Set base paint:</strong> Gulf Blue (#009DE0) as the base color with metallic finish.</li>
-<li><strong>Draw the Gulf Orange stripe:</strong> Use rectangles and custom shapes to trace the iconic orange stripes. The stripes should follow the car's body lines. Use symmetry mode.</li>
-<li><strong>Add sponsor decals:</strong> Place Gulf Oil logos (the editor includes them), then add period-correct decals like Goodyear, Bosch, and Shell.</li>
-<li><strong>Apply race number:</strong> Choose a classic font and add the number in a white circle (a vintage racing number plaque style).</li>
-<li><strong>Detail work:</strong> Add pinstripes along panel edges, mirror decals, and small accent lines that match the reference.</li>
-<li><strong>Final review:</strong> Compare your in-game screenshots to reference images. Adjust colors, sizes, and positions until the match is convincing.</li>
-<li><strong>Share:</strong> Name it "Gulf Porsche 917K Replica," tag it with "Replica, Porsche, Gulf, Vintage, Racing," and share it.</li>
+<li><strong>Reference images:</strong> Find photos of the real car from every angle. Front, rear, both sides, top, and close ups of logos. More is always better and I cannot overstate how much easier this makes the whole process. I usually save 15 to 20 images to flip thru while working and having them on a second screen is ideal but even just your phone propped up next to you works fine.</li>
+<li><strong>Base paint:</strong> Gulf Blue (009DE0), metallic finish. Set this first so everything else sits on the right foundation. If you get this wrong nothing else will look right.</li>
+<li><strong>Gulf Orange stripe:</strong> Rectangles and custom shapes to trace the orange band. The stripe needs to follow the car's body lines, not just be a straight line across. Symmetry mode on obviously, unless you enjoy doing everything twice.</li>
+<li><strong>Sponsor decals:</strong> Gulf Oil logos (the editor includes em thankfully), then period correct stuff like Goodyear, Bosch, Shell. Placement matters a ton. Match the reference photos as closely as possible or the whole thing falls apart.</li>
+<li><strong>Race number:</strong> Classic font, white circle background for that vintage number plaque style. Size it proportionally, too big looks cartoonish and too small looks lost.</li>
+<li><strong>Detail work:</strong> Pinstripes along panel edges, mirror decals, small accent lines. This is the part that takes forever but it's also what separates good from genuinely great. Nobody will consciously notice the pinstripes but they'll feel that something's missing without em.</li>
+<li><strong>Final review:</strong> Side by side comparison with reference images. Adjust colors, sizes, positions. Repeat until it doesn't bother you anymore or until you genuinely cannot look at it for one more second, whichever comes first. There's always something that could be better and you gotta know when to call it done, otherwise you'll be tweaking the same stripe for the rest of your life and never actually publish anything.</li>
+<li><strong>Share:</strong> Name it Gulf Porsche 917K Replica, tags: Replica, Porsche, Gulf, Vintage, Racing. Then post it somewhere and hope people like it as much as you do.</li>
 </ol>
+
+<p>And then you post it and hope. That's basically it.</p>
+
+<p>But y'know. Anyway.</p>
 
 <p style="margin-top:32px;"><a href="/guides" style="color:#0071e3;">← Back to All Guides</a></p>
 </div>

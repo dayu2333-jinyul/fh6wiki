@@ -21,4 +21,19 @@
   as.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_ID;
   as.crossOrigin = 'anonymous';
   document.head.appendChild(as);
+
+  // Churnsense
+  window.CHURNSENSE_CONFIG = {
+    apiHost: "https://churnsense-lake.vercel.app",
+    projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+    userId: (function() {
+      var id = localStorage.getItem("cs_uid");
+      if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+      return id;
+    })()
+  };
+  var cs = document.createElement('script');
+  cs.async = true;
+  cs.src = 'https://churnsense-lake.vercel.app/api/sdk';
+  document.head.appendChild(cs);
 })();
