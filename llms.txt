@@ -1,0 +1,50 @@
+# FH6 Wiki — Forza Horizon 6 Complete Reference
+> The complete Forza Horizon 6 wiki: 500+ cars, interactive map, tuning calculator, and 30+ guides. Updated daily.
+
+## Core Pages
+
+- [Home](https://fh6wiki.com/): Entry point with site overview and navigation cards
+- [Interactive Map](https://fh6wiki.com/map): All 119 marked locations across 6 regions, collectible checklist
+- [Car Database](https://fh6wiki.com/cars): 500+ vehicles with full specs, filterable by manufacturer and class
+- [Tuning Calculator & Tools](https://fh6wiki.com/tools): Free credits-per-hour calculator, tuning presets, PI radar chart
+- [Compare Cars](https://fh6wiki.com/compare-cars): Side-by-side car comparison tool
+- [Download Guide](https://fh6wiki.com/download): Where to buy FH6 on Xbox, PS5, Steam & PC
+- [System Requirements](https://fh6wiki.com/requirements): PC specs, storage, and performance settings
+- [FAQ](https://fh6wiki.com/faq): Frequently asked questions
+- [Search](https://fh6wiki.com/search): Full-text wiki search
+
+## Essential Guides
+
+- [Beginner Guide](https://fh6wiki.com/beginner-guide): Getting started — first cars, early credits, progression
+- [Money Making Guide](https://fh6wiki.com/guides/money-making-guide): 8 methods ranked by CR/hour, Goliath farming, auction house
+- [Tuning Guide](https://fh6wiki.com/guides/tuning-guide): Setups for road, dirt, drift, and drag racing
+- [Forzathon Points Guide](https://fh6wiki.com/guides/forzathon-points-guide): Fastest FP farm — Arcade, Weekly, Dailies
+- [Best Cars Tier List](https://fh6wiki.com/guides/best-cars-tier-list): Top cars by class (S2/S1/A)
+- [Drag Racing Guide](https://fh6wiki.com/guides/drag-racing): Builds, tuning, and launch technique
+- [Drift Tuning](https://fh6wiki.com/guides/drift-tuning-guide): Drift setups from A-class to S2
+- [Auction House Guide](https://fh6wiki.com/guides/auction-house-guide): Flipping, sniping, and market strategy
+- [Festival Playlist](https://fh6wiki.com/guides/festival-playlist): Weekly challenges, seasonal rewards
+- [Engine Swaps](https://fh6wiki.com/guides/engine-swaps-guide): Best swap candidates by class
+- [Best Graphics Settings](https://fh6wiki.com/guides/best-graphics-settings): PC performance optimization
+- [Photo Mode Guide](https://fh6wiki.com/guides/photo-mode-tips): Camera settings, spots, composition
+- [Livery Design Guide](https://fh6wiki.com/guides/livery-design-guide): Vinyl groups, layers, custom paint jobs
+- [Legendary Cars](https://fh6wiki.com/guides/legendary-cars): Rarest and most valuable vehicles
+
+## Top Vehicle Pages
+
+- [Bugatti Chiron Super Sport](https://fh6wiki.com/vehicles/bugatti-chiron-super-sport)
+- [Koenigsegg Jesko](https://fh6wiki.com/vehicles/koenigsegg-jesko)
+- [BMW M3 GTR](https://fh6wiki.com/vehicles/bmw-m3-gtr)
+- [Ferrari LaFerrari](https://fh6wiki.com/vehicles/ferrari-laferrari)
+- [Ford Bronco Raptor](https://fh6wiki.com/vehicles/ford-bronco-raptor)
+- [McLaren P1](https://fh6wiki.com/vehicles/mclaren-p1)
+- [Dodge Challenger SRT Demon](https://fh6wiki.com/vehicles/dodge-challenger-srt-demon)
+- [Porsche 918 Spyder](https://fh6wiki.com/vehicles/porsche-918-spyder)
+
+## Game Info
+
+- [FH6 Release Info](https://fh6wiki.com/guides/fh6-everything-we-know): Confirmed features, cars, map, release date
+- [Beginner Cars](https://fh6wiki.com/guides/beginner-cars): Best starter car picks
+- [Barn Finds](https://fh6wiki.com/guides/barn-finds): All barn find locations and restorations
+- [Fast Travel Guide](https://fh6wiki.com/guides/fast-travel): How to unlock and use fast travel
+- [Achievement Guide](https://fh6wiki.com/guides/achievement-guide): All achievements and how to earn them
