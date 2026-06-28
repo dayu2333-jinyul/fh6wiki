@@ -1,4 +1,5 @@
 // FH6Wiki — shared GA4 + AdSense (single source of truth)
+// Enhanced: scroll depth, time on page, tool interactions (2026-06-28)
 (function() {
   'use strict';
   var GA4_ID = 'G-3FCJB1YWCD';
@@ -36,4 +37,101 @@
   cs.async = true;
   cs.src = 'https://churnsense-lake.vercel.app/api/sdk';
   document.head.appendChild(cs);
+
+  // ── Scroll Depth Tracking ──
+  (function() {
+    var tracked = {25:false,50:false,75:false,100:false};
+    var timer = null;
+    function calcDepth() {
+      var h = document.documentElement;
+      var st = h.scrollTop || document.body.scrollTop;
+      var sh = h.scrollHeight || document.body.scrollHeight;
+      var ch = h.clientHeight;
+      if (sh <= ch) return; // no scroll needed
+      var pct = Math.round((st + ch) / sh * 100);
+      Object.keys(tracked).forEach(function(k) {
+        if (!tracked[k] && pct >= parseInt(k)) {
+          tracked[k] = true;
+          gtag('event', 'scroll_depth', {event_category:'engagement',event_label:k+'%',value:parseInt(k)});
+        }
+      });
+    }
+    window.addEventListener('scroll', function() {
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(calcDepth, 300);
+    }, {passive:true});
+    calcDepth(); // initial check
+  })();
+
+  // ── Time on Page Tracking ──
+  (function() {
+    var milestones = [30,60,120,300]; // seconds
+    var fired = {};
+    milestones.forEach(function(s) {
+      setTimeout(function() {
+        if (!fired[s]) {
+          fired[s] = true;
+          gtag('event', 'time_on_page', {event_category:'engagement',event_label:s+'s',value:s});
+        }
+      }, s * 1000);
+    });
+  })();
+
+  // ── Tool Interaction Tracking ──
+  // Credits calculator (tools.html)
+  document.addEventListener('DOMContentLoaded', function() {
+    var page = document.documentElement.getAttribute('data-page') || '';
+    
+    // Tuning preset dropdown
+    var presetSelect = document.getElementById('presetSelect');
+    if (presetSelect) {
+      presetSelect.addEventListener('change', function() {
+        gtag('event', 'tool_interact', {event_category:'tools',event_label:'tuning_preset',value:this.value});
+      });
+    }
+    
+    // Credits calculator
+    var creditsInput = document.getElementById('creditsInput');
+    if (creditsInput) {
+      var calcTimer = null;
+      creditsInput.addEventListener('input', function() {
+        if (calcTimer) clearTimeout(calcTimer);
+        calcTimer = setTimeout(function() {
+          gtag('event', 'tool_interact', {event_category:'tools',event_label:'credits_calc',value:parseInt(creditsInput.value)||0});
+        }, 2000);
+      });
+    }
+    
+    // Map marker clicks
+    if (page === 'map') {
+      document.addEventListener('click', function(e) {
+        var marker = e.target.closest('.leaflet-marker-icon,.marker,.map-marker,[data-marker]');
+        if (marker) {
+          gtag('event', 'tool_interact', {event_category:'map',event_label:'marker_click'});
+        }
+      });
+    }
+    
+    // Car comparison tool
+    if (page === 'compare') {
+      var compareBtn = document.querySelector('[data-action="compare"]');
+      if (compareBtn) {
+        compareBtn.addEventListener('click', function() {
+          gtag('event', 'tool_interact', {event_category:'tools',event_label:'compare_cars'});
+        });
+      }
+    }
+    
+    // Search usage
+    if (page === 'search') {
+      var searchInput = document.querySelector('input[type="search"],.search-box input');
+      if (searchInput) {
+        searchInput.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter') {
+            gtag('event', 'tool_interact', {event_category:'search',event_label:'search_query'});
+          }
+        });
+      }
+    }
+  });
 })();
