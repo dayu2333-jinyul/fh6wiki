@@ -55,10 +55,10 @@
 <p class="pub-date pub-date-mb">Published: May 15, 2026 - 7 min read</p>
 
 <h2>FH6 on PC - Settings That Actually Matter</h2>
-<p>I've been tweaking FH6 settings since launch day on three different GPUs, a 3070, a 4080, and honestly briefly a 7900 XT I borrowed from a friend, and honestly I've probably spent more time in the settings menu than actually racing at this point which is kinda sad when you think about it but that's just how PC gaming goes y'know and like I don't even feel bad about it anymore because the performance gains from proper tuning are genuinely bigger than what you'd get from upgrading your GPU half the time. The ForzaTech engine got some real upgrades over FH5 this time around, better ray tracing finally, bigger draw distances that actually matter in the open world, and vegetation tessellation that makes the jungle biomes look way less flat, plus a bunch of other small improvements that add up like better particle effects and more realistic weather transitions and stuff like that. Uses DirectX 12 Ultimate with mesh shaders and variable rate shading if your GPU supports it. Tbh the presets aren't bad this year though but if you want to stop that random stutter during the Guanajuato tunnels section, you're gonna need to tweak stuff manually. Like, I spent an entire evening just messing with shadow settings because the micro-stutter was driving me absolutely insane, y'know that feeling when you know something is wrong but you can't figure out what? Here's what I've figured out after way too many hours in the benchmark tool. Game changer stuff, I swear. No joke. Like honestly this whole process took me weeks of trial and error and I'm still not sure I've got everything perfect but at this point the framerate is smooth enough that I can just enjoy the game without obsessing over settings y'know, and honestly that's the whole point of this guide anyway, to save you from going through the same agony I went through.</p>
+<p>I've been tweaking FH6 settings since launch day on three different GPUs, a 3070, a 4080, and honestly briefly a 7900 XT I borrowed from a friend, and honestly I've probably spent more time in the settings menu than actually racing at this point which is kinda sad when I think about it but that's just how PC gaming goes y'know and like I don't even feel bad about it anymore because the performance gains from proper tuning are genuinely bigger than what I'd get from upgrading my GPU half the time. The ForzaTech engine got some real upgrades over FH5 this time around, better ray tracing finally, bigger draw distances that actually matter in the open world, and vegetation tessellation that makes the jungle biomes look way less flat, plus a bunch of other small improvements that add up like better particle effects and more realistic weather transitions and stuff like that. Uses DirectX 12 Ultimate with mesh shaders and variable rate shading if your GPU supports it. Tbh the presets aren't bad this year though but if you want to stop that random stutter during the Guanajuato tunnels section, you're gonna need to tweak stuff manually. Like, I spent an entire evening just messing with shadow settings because the micro-stutter was driving me absolutely insane, y'know that feeling when you know something is wrong but you can't figure out what? Here's what I've figured out after way too many hours in the benchmark tool. Game changer stuff, I swear. No joke. Like honestly this whole process took me weeks of trial and error and I'm still not sure I've got everything perfect but at this point the framerate is smooth enough that I can just enjoy the game without obsessing over settings y'know, and honestly that's the whole point of this guide anyway, to save you from going through the same agony I went through.</p>
 
 <h2>System Requirements</h2>
-<p class="tip-text">Before we dive in though. Your mileage may vary, obviously.</p>
+<p class="tip-text">Before I dive in though. Your mileage may vary, obviously. Mine certainly did.</p>
 <table>
 <tr><th>Tier</th><th>GPU</th><th>CPU</th><th>RAM</th><th>Target</th></tr>
 <tr><td>Minimum</td><td>GTX 1060 / RX 580</td><td>Ryzen 3 1200 / i5-4460</td><td>8 GB</td><td>1080p 30fps Low</td></tr>
@@ -123,7 +123,7 @@
 </ul>
 
 <h3>120 FPS Target (Competitive / High Refresh)</h3>
-<p class="tip-text">Now we're talking. This is where the game actually feels good.</p>
+<p class="tip-text">Now we're talking. This is where the game actually feels good to me.</p>
 <p>Doable on: RTX 3070+ at 1080p, RTX 4080+ at 1440p, RTX 5090 at though 4K. This is what I use on my 4080 rig for 1440p, holds 120fps about 95% of the time, drops to 105-110 in heavy jungle areas with lots of AI cars. And honestly? That occasional dip is barely noticeable with G-Sync on, it smooths things right out.</p>
 <ul>
 <li><strong>Preset:</strong> Start at Medium, bump up the stuff that matters</li>
@@ -135,7 +135,7 @@
 <li><strong>Vegetation:</strong> Medium</li>
 <li><strong>Texture Quality:</strong> High. Ultra if you've got 10GB+ VRAM, I run Ultra on my 4080 and honestly it's fine</li>
 <li><strong>Ambient Occlusion:</strong> SSAO High</li>
-<li><strong>Upscaling:</strong> DLSS Balanced (NVIDIA) / FSR Balanced (AMD) / XeSS Balanced (Intel). Kinda Balanced preset is the sweet spot for 120fps, still looks clean, big performance jump over Quality</li>
+<li><strong>Upscaling:</strong> DLSS Balanced (NVIDIA) / FSR Balanced (AMD) / XeSS Balanced (Intel). Balanced preset is kinda the sweet spot for 120fps, still looks clean, big performance jump over Quality</li>
 <li><strong>Dynamic Optimization:</strong> Turn this on and set it to 120fps target. It'll automatically dial down settings ngl when things get heavy. Works better than I expected honestly, the adjustments are usually subtle enough you won't notice during a race. I've found it saves me from random framerate tanking during weather transitions and stuff like that.</li>
 </ul>
 
@@ -168,7 +168,7 @@
 <tr><td>FSR 4 (AMD)</td><td>RX 7000/9000 series</td><td>Good quality + 25% perf gain</td><td>Acceptable quality + 55% perf gain</td><td>AMD GPUs. Good alternative to DLSS.</td></tr>
 <tr><td>XeSS (Intel)</td><td>Arc A5/A7+ and all GPUs</td><td>Good quality + 20% perf gain</td><td>Moderate quality + 50% perf gain</td><td>Intel Arc and older NVIDIA GPUs</td></tr>
 </table>
-<p>If you have an RTX card, just enable DLSS, y'know it's the single best single-setting performance boost in FH6. I swear by it. At 1440p DLSS Quality, I genuinely can't tell the difference from native in motion. Maybe if you freeze-frame and zoom in 300% there's some minor artifacting on thin power lines, but who's doing that? FSR 4 on newer AMD cards is actually competitive now too, the gap has closed a lot from the FSR 2 days. XeSS works on everything and is a solid fallback if you're on older hardware that doesn't support DLSS. Basically just enable whatever your card supports. Trust me on this one. I had DLSS off for like the first two weeks because I'm stubborn and thought native was always better, then I finally turned it on and gained like 35% more frames with zero visible quality loss and I just sat there staring at the framerate counter feeling like the biggest clown in the world, don't be like me, just turn it on and move on with your life y'know. Seriously just do it right now while you're thinking about it, open the settings menu and enable DLSS, I'll wait, okay you probably didn't do it but that's fine you do you and stuff.</p>
+<p>If you have an RTX card, just enable DLSS, y'know it's the single best performance boost in FH6. I swear by it. At 1440p DLSS Quality, I genuinely can't tell the difference from native in motion. Maybe if you freeze-frame and zoom in 300% there's some minor artifacting on thin power lines, but who's doing that? FSR 4 on newer AMD cards is actually competitive now too, the gap has closed a lot from the FSR 2 days. XeSS works on everything and is a solid fallback if you're on older hardware that doesn't support DLSS. Basically just enable whatever your card supports. Trust me on this one. I had DLSS off for like the first two weeks because I'm stubborn and thought native was always better, then I finally turned it on and gained like 35% more frames with zero visible quality loss and I just sat there staring at the framerate counter feeling like the biggest clown in the world, don't be like me, just turn it on and move on with your life y'know. Seriously just do it right now while you're thinking about it, open the settings menu and enable DLSS, I'll wait, okay you probably didn't do it but that's fine you do you and stuff.</p>
 
 <h2>VRAM: The Silent FPS Killer</h2>
 <p class="tip-text">This one catches people off guard all the time. Nobody talks about it enough.</p>
@@ -192,7 +192,7 @@
 <p style="margin-top:32px"><a href="/guides" class="link-blue">Back to All Guides</a></p>
 </div>
 
-</footer>
+
 <script>
 window.CHURNSENSE_CONFIG = {
   apiHost: "https://churnsense-lake.vercel.app",
