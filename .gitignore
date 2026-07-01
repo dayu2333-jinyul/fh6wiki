@@ -11,3 +11,4 @@ data/reddit_crawler/
 data/reddit_crawler/
 cars.json
 .codegraph/
+.gstack/
