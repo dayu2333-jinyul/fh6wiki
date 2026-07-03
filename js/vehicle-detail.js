@@ -201,24 +201,16 @@
   }
 
   function init() {
-    var path = window.location.pathname;
-    var slug = 'bugatti-bolide';
-    var m = path.match(/\/vehicles?\/([a-z0-9-]+)/i);
-    if (m) slug = m[1];
-
-    var xhr = new XMLHttpRequest();
-    xhr.open('GET', '../data/' + slug + '.json', true);
-    xhr.onload = function() {
-      if (xhr.status >= 200 && xhr.status < 300) {
-        try {
-          vehicleData = JSON.parse(xhr.responseText);
-          currentLang = window.fh6Lang || 'en';
-          renderAll();
-        } catch(e) { console.warn('Vehicle JSON parse error:', e); }
-      }
-    };
-    xhr.onerror = function() { console.warn('Failed to load vehicle data'); };
-    xhr.send();
+    var dataEl = document.getElementById('vehicle-data');
+    if (dataEl && dataEl.textContent) {
+      try {
+        vehicleData = JSON.parse(dataEl.textContent.trim());
+        currentLang = window.fh6Lang || 'en';
+        renderAll();
+      } catch(e) { console.warn('Vehicle inline JSON parse error:', e); }
+    } else {
+      console.warn('No inline vehicle data found');
+    }
 
     if (window.fh6OnLangChange) {
       window.fh6OnLangChange(function(lang) {
