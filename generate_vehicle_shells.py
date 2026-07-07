@@ -59,8 +59,8 @@ def gen_json_ld(v):
       }},
       "datePublished": "2025-06-15",
       "dateModified": "2025-06-15",
-      "author": {{"@type": "Organization", "name": "FH6 Wiki", "url": "https://fh6wiki.com"}},
-      "publisher": {{"@type": "Organization", "name": "FH6 Wiki", "url": "https://fh6wiki.com"}}
+      "author": {{"@type": "Person", "name": "Alex Chen", "url": "https://fh6wiki.com"}},
+      "publisher": {{"@type": "Organization", "name": "Alex Chen", "url": "https://fh6wiki.com"}}
     }},
     {{
       "@type": "Car",
@@ -139,7 +139,7 @@ def gen_html(v):
   <meta property="og:image" content="https://fh6wiki.com/images/vehicles/{image}">
   <meta property="og:url" content="https://fh6wiki.com/vehicles/{slug}">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="FH6 Wiki">
+  <meta property="og:site_name" content="Alex Chen">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{name} FH6 Guide — Specs, Tuning &amp; Review | FH6 Wiki">
   <meta name="twitter:description" content="Forza Horizon 6 {name} — {power}, {engine}, {drive} — complete guide with specs, tuning setup, best events, and in-game review.">

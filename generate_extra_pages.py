@@ -30,6 +30,7 @@ def head(title, desc="", schema_type="Article"):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(title)} | FH6 Wiki">
 <meta name="twitter:description" content="{html.escape(desc)}">
+<script defer src="../js/cookie-consent.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FCJB1YWCD"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-3FCJB1YWCD');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1316615621382189" crossorigin="anonymous"></script>
@@ -47,7 +48,9 @@ def head(title, desc="", schema_type="Article"):
 
 def footer():
     return '''</main>
-<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p></footer>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p>
+<p style="margin-top:8px;font-size:13px"><a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
+</footer>
 </body>
 </html>'''
 

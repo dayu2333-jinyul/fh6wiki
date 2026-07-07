@@ -96,7 +96,7 @@ def gen_stunt_html(stunt, stunt_type, icon_emoji):
     "description": "{meta_desc}",
     "about": {{ "@type": "Thing", "name": "{name}" }},
     "datePublished": "2025-06-20",
-    "author": {{ "@type": "Organization", "name": "FH6 Wiki" }}
+    "author": {{ "@type": "Person", "name": "Alex Chen" }}
   }}
   </script>
   <meta property="og:title" content="{name} {stunt_type} — {target} Target | FH6 Wiki">
@@ -104,7 +104,7 @@ def gen_stunt_html(stunt, stunt_type, icon_emoji):
   <meta property="og:image" content="https://fh6wiki.com/images/locations/{slug}.jpg">
   <meta property="og:url" content="https://fh6wiki.com/locations/{slug}.html">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="FH6 Wiki">
+  <meta property="og:site_name" content="Alex Chen">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{name} {stunt_type} — {target} Target | FH6 Wiki">
   <meta name="twitter:description" content="{meta_desc}">
@@ -217,7 +217,7 @@ def gen_track_html(track):
     "description": "{meta_desc}",
     "about": {{ "@type": "Thing", "name": "{name}" }},
     "datePublished": "2025-06-20",
-    "author": {{ "@type": "Organization", "name": "FH6 Wiki" }}
+    "author": {{ "@type": "Person", "name": "Alex Chen" }}
   }}
   </script>
   <meta property="og:title" content="{name} Track Guide — {length} | FH6 Wiki">
@@ -225,7 +225,7 @@ def gen_track_html(track):
   <meta property="og:image" content="https://fh6wiki.com/images/tracks/{slug}.jpg">
   <meta property="og:url" content="https://fh6wiki.com/locations/{slug}.html">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="FH6 Wiki">
+  <meta property="og:site_name" content="Alex Chen">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{name} Track Guide — {length} | FH6 Wiki">
   <meta name="twitter:description" content="{meta_desc}">

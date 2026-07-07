@@ -59,8 +59,8 @@ def build_schema(car):
       }},
       "datePublished": "2025-06-15",
       "dateModified": "2025-06-15",
-      "author": {{"@type": "Organization", "name": "FH6 Wiki", "url": "https://fh6wiki.com"}},
-      "publisher": {{"@type": "Organization", "name": "FH6 Wiki", "url": "https://fh6wiki.com"}}
+      "author": {{"@type": "Person", "name": "Alex Chen", "url": "https://fh6wiki.com"}},
+      "publisher": {{"@type": "Organization", "name": "Alex Chen", "url": "https://fh6wiki.com"}}
     }},
     {{
       "@type": "Car",

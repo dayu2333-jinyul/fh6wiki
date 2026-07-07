@@ -539,7 +539,7 @@ def generate_vehicle_html(car, all_cars):
     "description": "{meta_desc}",
     "about": {{ "@type": "Thing", "name": "{name}" }},
     "datePublished": "2025-06-15",
-    "author": {{ "@type": "Organization", "name": "FH6 Wiki" }}
+    "author": {{ "@type": "Person", "name": "Alex Chen" }}
   }}
   </script>
   <meta property="og:title" content="{name} FH6 Guide — Specs, Tuning &amp; Review | FH6 Wiki">
@@ -547,12 +547,13 @@ def generate_vehicle_html(car, all_cars):
   <meta property="og:image" content="https://fh6wiki.com/images/vehicles/{slug}.jpg">
   <meta property="og:url" content="https://fh6wiki.com/vehicles/{slug}.html">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="FH6 Wiki">
+  <meta property="og:site_name" content="Alex Chen">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{name} FH6 Guide — Specs, Tuning &amp; Review | FH6 Wiki">
   <meta name="twitter:description" content="{meta_desc}">
   <meta name="twitter:image" content="https://fh6wiki.com/images/vehicles/{slug}.jpg">
   <!-- Google tag (gtag.js) -->
+  <script defer src="../js/cookie-consent.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FCJB1YWCD"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -652,6 +653,7 @@ def generate_vehicle_html(car, all_cars):
 
 <footer>
   <p>FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft. All car specs based on available information.</p>
+  <p style="margin-top:8px;font-size:13px"><a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
 </footer>
 </body>
 </html>"""
