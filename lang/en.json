@@ -955,5 +955,7 @@
   "map_static_zone": "Speed Zones (6)",
   "map_static_drift": "Drift Zones (5)",
   "map_static_barn": "Barn Finds (5)",
-  "map_static_xp": "XP Boards (15)"
+  "map_static_xp": "XP Boards (15)",
+  "vehicle_sec_fh5": "FH5 vs FH6: What Changed",
+  "vehicle_fh5_changes": "Key Changes in FH6"
 }

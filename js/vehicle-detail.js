@@ -123,6 +123,38 @@
     return s;
   }
 
+  function renderFh5Comparison() {
+    var d = vehicleData;
+    if (!d.fh5Comparison) return '';
+    var comp = d.fh5Comparison;
+    if (!comp.inFH5) {
+      return '<h2 data-i18n="vehicle_sec_fh5">FH5 vs FH6 Comparison</h2>' +
+        '<div class="fh5-badge-new">New to Forza Horizon — debuts in FH6</div>' +
+        '<p class="fh5-verdict">' + t(comp.verdict) + '</p>';
+    }
+    var rows = '';
+    var specs = comp.specs || [];
+    for (var i = 0; i < specs.length; i++) {
+      var s = specs[i];
+      var changed = s.fh5 !== s.fh6;
+      rows += '<tr' + (changed ? ' class="fh5-changed"' : '') + '>' +
+        '<td>' + s.label + '</td>' +
+        '<td>' + s.fh5 + '</td>' +
+        '<td>' + s.fh6 + '</td></tr>';
+    }
+    var changes = '';
+    var items = comp.keyChanges || [];
+    for (var j = 0; j < items.length; j++) {
+      changes += '<li>' + items[j] + '</li>';
+    }
+    return '<h2 data-i18n="vehicle_sec_fh5">FH5 vs FH6: What Changed</h2>' +
+      '<table class="fh5-comparison-table">' +
+      '<tr><th></th><th>FH5</th><th>FH6</th></tr>' + rows + '</table>' +
+      '<div class="fh5-changes"><h3>Key Changes in FH6</h3>' +
+      '<ul>' + changes + '</ul></div>' +
+      '<p class="fh5-verdict">' + t(comp.verdict) + '</p>';
+  }
+
   function renderSimilar() {
     var cards = '';
     var similar = vehicleData.similarCars;
@@ -161,6 +193,7 @@
     el = document.getElementById('content-tuning'); if (el) el.innerHTML = renderTuning();
     el = document.getElementById('content-acquisition'); if (el) el.innerHTML = renderAcquisition();
     el = document.getElementById('content-events'); if (el) el.innerHTML = renderEvents();
+    el = document.getElementById('content-fh5'); if (el) el.innerHTML = renderFh5Comparison();
 
     el = document.getElementById('content-related');
     if (el) {
@@ -198,6 +231,9 @@
     }
 
     applyI18nLabels();
+    // ponytail: remove prerendered fallback after JS render to prevent duplication
+    var pr = document.querySelectorAll('[data-prerendered]');
+    for (var i = 0; i < pr.length; i++) pr[i].remove();
   }
 
   function init() {
