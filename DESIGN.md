@@ -1,3 +1,43 @@
+---
+version: alpha
+name: FH6 Wiki
+description: 赛车游戏 Wiki — 速度感、精准、机械美学
+colors:
+  primary: "#FF6B35"
+  secondary: "#A0A0B0"
+  tertiary: "#7C3AED"
+  neutral: "#0B0B14"
+  surface: "#14142A"
+  surface_elevated: "#181835"
+  border: "#2A2A3A"
+typography:
+  h1:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    fontSize: 2.25rem
+    fontWeight: 700
+  h2:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    fontSize: 1.625rem
+    fontWeight: 600
+  body:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    fontSize: 1rem
+    lineHeight: 1.7
+  caption:
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    fontSize: 0.875rem
+    lineHeight: 1.5
+rounded:
+  sm: 6px
+  md: 10px
+  lg: 14px
+spacing:
+  sm: 8px
+  md: 16px
+  lg: 24px
+  xl: 40px
+---
+
 # FH6 Wiki — 设计系统
 
 > 给 AI 编码 Agent 读的设计规范。每次生成或修改 UI 前，Agent 必须逐段理解本文件的约束。
