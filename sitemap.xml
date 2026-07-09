@@ -1,613 +1,967 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fh6wiki.com/</loc><lastmod>2026-07-04</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://fh6wiki.com/about</loc><lastmod>2026-07-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://fh6wiki.com/beginner-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/brands/acura</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/astonmartin</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/audi</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/bmw</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/bugatti</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/chevrolet</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/dodge</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/ferrari</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/ford</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/hennessey</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/honda</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/jaguar</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/koenigsegg</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/lamborghini</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/lotus</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/mazda</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/mclaren</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/mercedes</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/mitsubishi</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/nissan</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/pagani</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/porsche</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/rimac</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/subaru</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/toyota</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/ultima</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/brands/volkswagen</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/cars</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/community</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/compare</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://fh6wiki.com/compare-cars</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://fh6wiki.com/contact</loc><lastmod>2026-07-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://fh6wiki.com/data/_cars_list</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/download</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/faq</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/fh6-vs-fh5</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/guides/a-class</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/achievement-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/aerodynamics-downforce-tuning</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/auction-house-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/awd-vs-rwd-drag-racing</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/b-class</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/barn-finds</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/beginner-cars</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/beginners-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/best-cars-by-race-type</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/best-cars-tier-list</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/best-drag-cars</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/best-graphics-settings</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/best-starter-cars</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/bmw-m5-cs-vs-ford-mustang-dark-horse</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/bugatti-bolide-vs-hennessey-venom-f5</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/c-class</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/car-tier-list</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/casa-bella</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/castillo-del-sol</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/controller-wheel-settings</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/convoy-multiplayer</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/cross-country</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/d-class</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/drag-racing</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/drag-racing-tips</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/drag-racing-tuning-setups</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/drift-tuning-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/drifting</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/drifting-tips</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/drivetrain-swap-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/edition-comparison</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/el-lago-retreat</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/engine-swaps-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/fast-travel</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/ferrari-250-gto</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/ferrari-sf90-vs-lamborghini-revuelto</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/festival-playlist</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/fh6-everything-we-know</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/ford-mustang-boss-302</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/forzathon-points-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/gearing-differential-setup</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/hidden-cars</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/hidden-features-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/honda-civic-type-r-vs-toyota-supra-gr</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/hotel-castillo</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/houses</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/jaguar-e-type</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/la-granja</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/legendary-cars</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/livery-design-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/mclaren-p1-vs-ferrari-laferrari</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/money-farming</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/money-making-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/multiplayer-meta-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/nissan-gt-r-nismo-vs-porsche-911-gt3-rs</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/offroad-racing</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/online-multiplayer</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/pagani-huayra-bc-vs-astonmartin-valkyrie</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/photo-mode-tips</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/pi-performance-index-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/porsche-356-speedster</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/porsche-911-gt3-rs-vs-mclaren-f1</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/pr-stunts-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/ps5-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/rare-cars-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/rimac-nevera-vs-koenigsegg-jesko</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/road-racing</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/s1-class</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/s2-class</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/seasons-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/skill-points-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/sprint-racing</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/steam-deck-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/street-racing</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/suspension-tuning-deep-dive</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/the-hacienda</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/tire-wheel-optimization</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/touge-battles</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/toyota-2000gt</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/tuning-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/tuning-guide-basics</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/tuning-share-codes</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/wheel-settings-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/xp-leveling-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-alpine-leap</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-canyon-gap</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-city-rooftop-drop</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-coastal-cliff</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-dune-blaster</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-forest-canopy</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-rooftop-leap</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/danger-sign-volcano-launch</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/drift-zone-coastal-drift</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/drift-zone-desert-slide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/drift-zone-forest-trail</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/drift-zone-industrial-drift</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/drift-zone-mountain-hairpin</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-beachfront-radar</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-bridge-approach</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-coastal-highway</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-desert-straight</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-downtown</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-festival-gate</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-forest-run</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-trap-mountain-pass</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-zone-city-circuit</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-zone-coastal-sweep</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-zone-dune-twist</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-zone-forest-trail</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-zone-lakeside-sprint</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/speed-zone-mountain-descent</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-airfield-sprint</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-coastal-highway</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-cross-country</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-desert-rally</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-forest-rally</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-highway-drag</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-lake-district</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-mountain-downhill</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-mountain-pass</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/locations/track-urban-street</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/luna-tool</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://fh6wiki.com/map</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/news</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/privacy-policy</loc><lastmod>2026-07-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://fh6wiki.com/requirements</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/search</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/seasonal-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://fh6wiki.com/seasonal-playlist</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://fh6wiki.com/speed-zones</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://fh6wiki.com/templates/car-detail</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/terms-of-service</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/tools</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/tuning-calculator</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/tuning-guide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://fh6wiki.com/tuning-setups-share-codes</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/acura-nsx</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/aston-martin-db11</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/aston-martin-valkyrie</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/audi-r8-v10-plus</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/audi-rs-e-tron-gt</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/bmw-m3-gtr</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/bmw-m4-competition</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/bmw-m5-cs</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/bugatti-bolide</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/bugatti-chiron-super-sport</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/bugatti-divo</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/chevrolet-camaro-zl1</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/chevrolet-corvette-z06</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/dodge-challenger-srt-demon</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ferrari-296-gtb</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ferrari-f40-competizione</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ferrari-fxx-k-evo</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ferrari-laferrari</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ferrari-sf90-stradale</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ford-bronco-raptor</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ford-f-150-raptor-r</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ford-gt</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/ford-mustang-dark-horse</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/hennessey-venom-f5</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/honda-civic-type-r</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/honda-nsx-r</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/hyundai-n-vision-74</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/jaguar-xj220</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/koenigsegg-gemera</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/koenigsegg-jesko</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/lamborghini-aventador-svj</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/lamborghini-countach-lpi-800-4</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/lamborghini-huracan-tecnica</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/lamborghini-revuelto</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/lamborghini-sian-fkp-37</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/lotus-elise-gt1</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/lotus-evija</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mazda-mx-5-miata</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mazda-rx-7-spirit-r</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mclaren-720s</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mclaren-f1</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mclaren-p1</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mclaren-senna</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mercedes-amg-one</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/mitsubishi-lancer-evo-ix</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/nissan-370z-nismo</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/nissan-gt-r-r34</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/nissan-gtr-nismo</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/nissan-skyline-gtr-v-spec-ii</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/pagani-huayra-r</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/porsche-911-gt3-rs</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/porsche-911-turbo-s</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/porsche-918-spyder</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/porsche-taycan-turbo-s</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/rimac-nevera</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/subaru-brz</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/subaru-impreza-22b-sti</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/subaru-wrx-sti-s209</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/toyota-gr-gt-prototype</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/toyota-gr-supra</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/toyota-gr-yaris</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/toyota-land-cruiser</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/toyota-sprinter-trueno-gt-apex</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/toyota-supra-mk4</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/vehicles/volkswagen-golf-r</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://fh6wiki.com/guides/eliminator-guide</loc><lastmod>2026-07-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://fh6wiki.com/guides/wheelspin-guide</loc><lastmod>2026-07-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url>
-    <loc>https://fh6wiki.com/guides/a-class-meta</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/404.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/auction-house-strategy</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/about.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/b-class-meta</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/beginner-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/barn-finds-strategy</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/cars.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/bmw-m4-competition-vs-audi-r8-v10-plus</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/community.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/bugatti-chiron-super-sport-vs-koenigsegg-jesko</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/compare-cars.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/c-class-meta</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/compare.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/clutch-kick-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/contact.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/controller-settings-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/data/_cars_list.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/convoy-etiquette-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/download.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/corner-exit-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/faq.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/credit-farming-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/fh6-vs-fh5.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/d-class-meta</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/a-class-meta.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/dodge-challenger-srt-demon-vs-ford-mustang-dark-horse</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/a-class.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/drafting-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/achievement-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/eliminator-strategy-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/aerodynamics-downforce-tuning.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/eventlab-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/auction-house-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/ferrari-f40-competizione-vs-jaguar-xj220</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/auction-house-strategy.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/ferrari-laferrari-vs-mclaren-p1</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/awd-vs-rwd-drag-racing.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/ford-bronco-raptor-vs-ford-f-150-raptor-r</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/b-class-meta.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/ford-gt-vs-chevrolet-corvette-z06</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/b-class.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/ford-mustang-dark-horse-vs-chevrolet-camaro-zl1</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/barn-finds-strategy.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/forzathon-live-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/barn-finds.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/honda-civic-type-r-vs-volkswagen-golf-r</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/beginner-cars.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/honda-nsx-r-vs-nissan-skyline-gtr-v-spec-ii</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/beginners-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/horizon-open-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/best-cars-by-race-type.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/jump-landing-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/best-cars-tier-list.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/lamborghini-countach-lpi-800-4-vs-lamborghini-aventador-svj</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/best-drag-cars.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/lamborghini-huracan-tecnica-vs-ferrari-296-gtb</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/best-graphics-settings.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/left-foot-braking-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/best-starter-cars.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/livery-design-advanced</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/bmw-m4-competition-vs-audi-r8-v10-plus.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/manual-shifting-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/bmw-m5-cs-vs-ford-mustang-dark-horse.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/mazda-mx-5-miata-vs-subaru-brz</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/bugatti-bolide-vs-hennessey-venom-f5.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/mercedes-amg-one-vs-aston-martin-valkyrie</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/bugatti-chiron-super-sport-vs-koenigsegg-jesko.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/mitsubishi-lancer-evo-ix-vs-subaru-impreza-22b-sti</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/c-class-meta.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/nissan-gt-r-r34-vs-toyota-supra-mk4</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/c-class.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/nissan-gtr-nismo-vs-acura-nsx</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/car-tier-list.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/overtaking-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/casa-bella.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/photo-mode-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/castillo-del-sol.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/porsche-911-gt3-rs-vs-mclaren-720s</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/clutch-kick-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/porsche-911-turbo-s-vs-lamborghini-huracan-tecnica</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/controller-settings-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/porsche-taycan-turbo-s-vs-audi-rs-e-tron-gt</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/controller-wheel-settings.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/r-class-meta</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/convoy-etiquette-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/racing-line-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/convoy-multiplayer.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/rain-racing-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/corner-exit-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/rimac-nevera-vs-lotus-evija</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/credit-farming-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/rivals-mode-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/cross-country.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/s1-class-meta</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/d-class-meta.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/s2-class-meta</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/d-class.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/scandinavian-flick-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/dodge-challenger-srt-demon-vs-ford-mustang-dark-horse.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/seasonal-playlist-strategy</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drafting-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/skill-points-farming</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drag-racing-tips.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/super7-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drag-racing-tuning-setups.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/throttle-control-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drag-racing.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/toyota-gr-supra-vs-nissan-370z-nismo</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drift-tuning-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/toyota-gr-yaris-vs-subaru-wrx-sti-s209</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drifting-tips.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/toyota-land-cruiser-vs-ford-bronco-raptor</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drifting.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/toyota-sprinter-trueno-gt-apex-vs-mazda-rx-7-spirit-r</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/drivetrain-swap-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/trail-braking-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/edition-comparison.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/weight-transfer-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/el-lago-retreat.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
-<url>
-    <loc>https://fh6wiki.com/guides/wheelspin-optimization-guide</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+  <url>
+    <loc>https://fh6wiki.com/guides/eliminator-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/eliminator-strategy-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/engine-swaps-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/eventlab-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/fast-travel.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ferrari-250-gto.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ferrari-f40-competizione-vs-jaguar-xj220.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ferrari-laferrari-vs-mclaren-p1.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ferrari-sf90-vs-lamborghini-revuelto.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/festival-playlist.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/fh6-everything-we-know.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ford-bronco-raptor-vs-ford-f-150-raptor-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ford-gt-vs-chevrolet-corvette-z06.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ford-mustang-boss-302.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ford-mustang-dark-horse-vs-chevrolet-camaro-zl1.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/forzathon-live-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/forzathon-points-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/gearing-differential-setup.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/hidden-cars.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/hidden-features-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/honda-civic-type-r-vs-toyota-supra-gr.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/honda-civic-type-r-vs-volkswagen-golf-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/honda-nsx-r-vs-nissan-skyline-gtr-v-spec-ii.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/horizon-open-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/hotel-castillo.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/houses.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/jaguar-e-type.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/jump-landing-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/la-granja.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/lamborghini-countach-lpi-800-4-vs-lamborghini-aventador-svj.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/lamborghini-huracan-tecnica-vs-ferrari-296-gtb.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/left-foot-braking-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/legendary-cars.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/livery-design-advanced.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/livery-design-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/manual-shifting-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/mazda-mx-5-miata-vs-subaru-brz.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/mclaren-p1-vs-ferrari-laferrari.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/mercedes-amg-one-vs-aston-martin-valkyrie.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/mitsubishi-lancer-evo-ix-vs-subaru-impreza-22b-sti.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/money-farming.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/money-making-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/multiplayer-meta-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/nissan-gt-r-nismo-vs-porsche-911-gt3-rs.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/nissan-gt-r-r34-vs-toyota-supra-mk4.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/nissan-gtr-nismo-vs-acura-nsx.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/offroad-racing.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/online-multiplayer.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/overtaking-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/pagani-huayra-bc-vs-astonmartin-valkyrie.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/photo-mode-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/photo-mode-tips.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/pi-performance-index-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/porsche-356-speedster.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/porsche-911-gt3-rs-vs-mclaren-720s.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/porsche-911-gt3-rs-vs-mclaren-f1.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/porsche-911-turbo-s-vs-lamborghini-huracan-tecnica.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/porsche-taycan-turbo-s-vs-audi-rs-e-tron-gt.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/pr-stunts-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/ps5-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/r-class-meta.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/racing-line-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/rain-racing-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/rare-cars-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/rimac-nevera-vs-koenigsegg-jesko.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/rimac-nevera-vs-lotus-evija.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/rivals-mode-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/road-racing.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/s1-class-meta.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/s1-class.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/s2-class-meta.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/s2-class.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/scandinavian-flick-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/seasonal-playlist-strategy.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/seasons-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/skill-points-farming.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/skill-points-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/sprint-racing.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/steam-deck-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/street-racing.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/super7-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/suspension-tuning-deep-dive.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/the-hacienda.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/throttle-control-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/tire-wheel-optimization.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/touge-battles.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/toyota-2000gt.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/toyota-gr-supra-vs-nissan-370z-nismo.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/toyota-gr-yaris-vs-subaru-wrx-sti-s209.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/toyota-land-cruiser-vs-ford-bronco-raptor.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/toyota-sprinter-trueno-gt-apex-vs-mazda-rx-7-spirit-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/trail-braking-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/tuning-guide-basics.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/tuning-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/tuning-share-codes.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/weight-transfer-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/wheel-settings-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/wheelspin-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/wheelspin-optimization-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides/xp-leveling-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/guides.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/luna-tool.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/map.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/news.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/privacy-policy.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/requirements.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/search.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/seasonal-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/seasonal-playlist.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/speed-zones.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/terms-of-service.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/tools.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/tuning-calculator.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/tuning-guide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/tuning-setups-share-codes.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/acura-nsx.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/aston-martin-db11.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/aston-martin-valkyrie.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/audi-r8-v10-plus.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/audi-rs-e-tron-gt.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/bmw-m3-gtr.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/bmw-m4-competition.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/bmw-m5-cs.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/bugatti-bolide.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/bugatti-chiron-super-sport.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/bugatti-divo.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/chevrolet-camaro-zl1.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/chevrolet-corvette-z06.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/dodge-challenger-srt-demon.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ferrari-296-gtb.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ferrari-f40-competizione.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ferrari-fxx-k-evo.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ferrari-laferrari.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ferrari-sf90-stradale.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ford-bronco-raptor.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ford-f-150-raptor-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ford-gt.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/ford-mustang-dark-horse.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/hennessey-venom-f5.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/honda-civic-type-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/honda-nsx-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/hyundai-n-vision-74.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/jaguar-xj220.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/koenigsegg-gemera.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/koenigsegg-jesko.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/lamborghini-aventador-svj.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/lamborghini-countach-lpi-800-4.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/lamborghini-huracan-tecnica.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/lamborghini-revuelto.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/lamborghini-sian-fkp-37.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/lotus-elise-gt1.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/lotus-evija.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mazda-mx-5-miata.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mazda-rx-7-spirit-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mclaren-720s.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mclaren-f1.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mclaren-p1.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mclaren-senna.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mercedes-amg-one.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/mitsubishi-lancer-evo-ix.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/nissan-370z-nismo.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/nissan-gt-r-r34.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/nissan-gtr-nismo.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/nissan-skyline-gtr-v-spec-ii.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/pagani-huayra-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/porsche-911-gt3-rs.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/porsche-911-turbo-s.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/porsche-918-spyder.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/porsche-taycan-turbo-s.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/rimac-nevera.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/subaru-brz.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/subaru-impreza-22b-sti.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/subaru-wrx-sti-s209.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-gr-gt-prototype.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-gr-supra.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-gr-yaris.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-land-cruiser.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-sprinter-trueno-gt-apex.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/toyota-supra-mk4.html</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/vehicles/volkswagen-golf-r.html</loc>
+    <lastmod>2026-07-09</lastmod>
   </url>
 </urlset>
