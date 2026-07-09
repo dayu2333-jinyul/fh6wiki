@@ -3,43 +3,191 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Complete manual shifting guide for Forza Horizon 6 — shift timing by engine type, short-shifting for traction, holding gears through corners, manual with clutch vs without.">
-<title>FH6 Manual Shifting — When to Shift, When to Hold | FH6 Wiki</title>
+<meta name="description" content="FH6 manual shifting guide — learn manual with clutch in Forza Horizon 6. Master shift timing, rev matching, clutch kicking, and why manual shifting is faster than automatic. Complete manual transmission tutorial.">
+<title>FH6 Manual Shifting Guide: Clutch Control & Gear Strategy (2026) | FH6 Wiki</title>
+<link rel="canonical" href="https://fh6wiki.com/guides/manual-shifting">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="FH6 Manual Shifting — When to Shift, When to Hold | FH6 Wiki">
-<meta property="og:description" content="Complete manual shifting guide for Forza Horizon 6 — shift timing by engine type, short-shifting for traction, holding gears through corners, manual with clutch vs without.">
-<meta property="og:type" content="article">
+<meta property="og:title" content="FH6 Manual Shifting Guide: Clutch Control & Gear Strategy (2026) | FH6 Wiki">
+<meta property="og:description" content="FH6 manual shifting guide — learn manual with clutch in Forza Horizon 6. Master shift timing, rev matching, clutch kicking, and why manual shifting is faster than automatic. Complete manual transmission tutorial.">
+<meta property="og:image" content="https://fh6wiki.com/images/garage.jpg">
+<meta property="og:url" content="https://fh6wiki.com/guides/manual-shifting">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="FH6 Manual Shifting — When to Shift, When to Hold | FH6 Wiki">
-<meta name="twitter:description" content="Complete manual shifting guide for Forza Horizon 6 — shift timing by engine type, short-shifting for traction, holding gears through corners, manual with clutch vs without.">
-<link rel="canonical" href="https://fh6wiki.com/guides/manual-shifting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 Manual Shifting — When to Shift, When to Hold", "description": "Complete manual shifting guide for Forza Horizon 6 — shift timing by engine type, short-shifting for traction, holding gears through corners, manual with clutch vs without.", "datePublished": "2026-07-08", "author": {"@type": "Organization", "name": "FH6 Wiki"} }</script>
-<script defer src="../js/analytics.js"></script>
+<meta name="twitter:title" content="FH6 Manual Shifting Guide: Clutch Control & Gear Strategy (2026) | FH6 Wiki">
+<meta name="twitter:description" content="FH6 manual shifting guide — learn manual with clutch in Forza Horizon 6. Master shift timing, rev matching, clutch kicking, and why manual shifting is faster than automatic. Complete manual transmission tutorial.">
+<meta name="twitter:image" content="https://fh6wiki.com/images/garage.jpg">
+<script defer src="/js/cookie-consent.js"></script>
+<script defer src="/js/analytics.js"></script>
+<style>
+.guide-content { max-width: 820px; margin: 0 auto; }
+.guide-content h2 { color: #fff; font-size: 24px; margin-top: 40px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #2a2a40; }
+.guide-content h3 { color: #e0e0e0; font-size: 18px; margin-top: 24px; }
+.guide-content p { color: #b0b0b0; font-size: 15px; line-height: 1.75; }
+.guide-content ul, .guide-content ol { color: #b0b0b0; font-size: 15px; line-height: 1.75; padding-left: 20px; }
+.guide-content li { margin-bottom: 8px; }
+.step-card { background: #12122a; border: 1px solid #252545; border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+.step-card h3 { color: #ff6b35; margin-top: 0; }
+.tip-box { background: #1a1a2e; border-left: 3px solid #ff6b35; padding: 16px 20px; margin: 24px 0; border-radius: 0 8px 8px 0; }
+.tip-box p { margin: 0; color: #ccc; }
+</style>
 </head>
 <body>
+<a class="skip-link" href="#content">Skip to content</a>
 <nav>
-<a href="/" class="logo">FH6<span>Wiki</span></a>
-<a href="/cars">Car List</a>
-<a href="/map">Map</a>
-<a href="/guides/barn-finds">Barn Finds</a>
-<a href="/guides/houses">Houses</a>
-<a href="/guides/tuning-guide-basics">Tuning</a>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/">Home</a>
+    <a href="/cars">Car List</a>
+    <a href="/map">Map</a>
+    <a href="/beginner-guide">Beginner Guide</a>
+    <a href="/guides">Guides</a>
+    <a href="/tuning-guide">Tuning Guide</a>
+    <a href="/seasonal-guide">Seasonal Events</a>
+    <a href="/compare-cars">Compare Cars</a>
+    <a href="/download">Download</a>
+    <a href="/requirements">Requirements</a>
+    <a href="/tools">Tools</a>
+    <a href="/faq">FAQ</a>
+  </div>
 </nav>
-<main>
-<h1>FH6 Manual Shifting — When to Shift, When to Hold</h1>
-<p><strong>Switching to manual transmission is the biggest free performance upgrade in FH6. Zero credits, zero parts, worth 0.5-2.0 seconds per lap.</strong></p>
-<h2>Shift Timing by Engine</h2>
-<p>Naturally aspirated: shift at redline. Power builds to the top. Turbocharged: shift 300-800 RPM before redline. Turbo powerbands drop off sharply after peak torque (3,500-5,500 RPM). The Supra's B58 peaks at 4,500 RPM, falls off by 6,200. Shift at 6,000, not 7,000. Supercharged: shift at redline, boost is linear. EVs: no transmission, ignore everything.</p>
-<h2>Short-Shifting for Traction</h2>
-<p>Shift 1,000-2,000 RPM early to reduce wheel torque in lower gears. Use in RWD cars with too much power, corner exit in low gears, wet roads, dirt. Full RPM shifts for AWD with good traction, long straights, higher gears where torque multiplication is already low.</p>
-<h2>Hold Gears Through Corners</h2>
-<p>Never shift mid-corner. Upshift unsettles the rear. Downshift disturbs the chassis. Hold gear through corner, shift on exit straight. Exception: bouncing off limiter for more than half a second means you should have shifted earlier.</p>
-<p><a href="tuning-guide-basics">Tuning →</a> | <a href="gearing-differential-setup">Gearing Setup →</a></p>
-</main>
-<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">📅 Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
+
+<div class="content">
+  <div class="breadcrumb"><a href="/">Home</a> › <a href="/guides">Guides</a> › <span>Manual Shifting</span></div>
+
+  <div class="guide-content">
+    <h1>Manual Shifting — Why Pros Ditch Auto and How You Can Too</h1>
+    <p class="intro">Automatic transmission costs you time — anywhere from 0.3 to 0.5 seconds per lap depending on the car. Manual shifting with clutch gives you full control over engine RPM, lets you short-shift for fuel efficiency, and enables advanced techniques like clutch kicking for drifting. Here's how to make the switch without binning your car into a wall.</p>
+
+    <h2>Manual vs Manual+Clutch — The Difference Explained</h2>
+    <p>FH6 gives you three transmission options: Automatic, Manual, and Manual with Clutch. The jump from Auto to Manual is straightforward — you're just pressing a button to shift instead of letting the game decide. But Manual+Clutch is a whole different animal, and it's where the real time gains live.</p>
+
+    <div class="step-card">
+      <h3>Automatic</h3>
+      <p>The game shifts for you. It upshifts slightly early (usually around 200-300 RPM before redline), which costs you a bit of power at the top of each gear. It also downshifts late — sometimes waiting until you're well into the braking zone before dropping gears, which means you're not getting engine braking when it's most useful. It's the easiest option, and it's what 80% of FH6 players use. And they're all slower than they could be.</p>
+    </div>
+
+    <div class="step-card">
+      <h3>Manual (No Clutch)</h3>
+      <p>You control when to shift — press a button to go up, another to go down. The game handles the clutch automatically, so shifts are smooth and foolproof. You gain about 0.2-0.3 seconds per lap over Auto, simply because you can hold gears longer and downshift earlier for engine braking. This is the sweet spot for most players: big gains with minimal learning curve. Takes about 2-3 hours of driving before it becomes second nature.</p>
+    </div>
+
+    <div class="step-card">
+      <h3>Manual+Clutch</h3>
+      <p>You control both the shift and the clutch. Every gear change requires two simultaneous inputs: clutch button + shift button. The payoff? Shift times drop from roughly 0.3 seconds to 0.1 seconds with a clean clutch shift. That's two-tenths saved every time you change gear, which adds up to maybe 0.5 seconds per lap on a track with lots of shifts. Plus, you unlock clutch kicking — popping the clutch to break rear traction for drifting. But be warned: a botched clutch shift is slower than auto, and it's easy to botch when you're new.</p>
+    </div>
+
+    <h2>Shift Timing — When to Upshift and Downshift</h2>
+    <p>The automatic transmission shifts based on a pre-programmed RPM table — it doesn't account for the specific power curve of your engine. Manual shifting lets you shift based on the engine's actual power band, and that's a huge advantage.</p>
+
+    <h3>Upshift Timing: Listen to the Engine</h3>
+    <p>Every engine has a peak power RPM. For most NA engines in FH6, that's around 7,500-8,500 RPM. For turbo engines, it might be lower — 6,000-7,000 RPM — because turbos run out of breath at high revs. If you upshift at redline on a turbo engine, you're actually shifting <em>after</em> power has already started falling off. The ideal upshift point is about 200-300 RPM past peak power — that way, when you land in the next gear, you're right in the meat of the power band.</p>
+
+    <p>Here's a practical way to find the right shift point: do a pull from 3,000 RPM to redline in 3rd gear. Watch the speedometer. The point where the speed stops climbing as fast — that's where power peaks. Shift about 200 RPM after that point. For most cars, this means upshifting before the redline flashes, which feels wrong at first but is faster.</p>
+
+    <h3>Downshift Timing: Engine Braking and Rev Matching</h3>
+    <p>Downshifting serves two purposes: getting into the right gear for corner exit, and using engine braking to help slow the car. When you brake for a corner, downshift sequentially — don't skip from 5th to 3rd. Each downshift adds a pulse of engine braking that helps scrub speed. The sequence should be: brake, downshift, brake, downshift, brake, turn in. Smooth, rhythmic, never rushed.</p>
+
+    <p>With Manual+Clutch, you should also learn to rev match on downshifts. Rev matching means blipping the throttle while the clutch is in, so the engine RPM matches the wheel speed in the lower gear. Without it, you get a sudden jolt as the clutch engages — the driven wheels momentarily lock or drag, which can unsettle the car mid-corner. FH6's damage model isn't punishing enough to destroy your gearbox, but the time loss from an unsettled car is very real.</p>
+
+    <div class="tip-box">
+      <p><strong>Short Shifting for Fuel Efficiency:</strong> In long endurance races or events with simulation damage, short shifting — upshifting at 5,000-6,000 RPM instead of redline — saves fuel and reduces engine wear. You sacrifice a bit of acceleration but gain consistency over a long stint. In a 10-lap race, aggressive shifting can burn through fuel 15-20% faster than short shifting. If pit stops are enabled, that's the difference between stopping once and stopping twice.</p>
+    </div>
+
+    <h2>Clutch Control — Rev Matching and Clutch Kicking</h2>
+    <p>Once you're comfortable with basic Manual+Clutch shifting, two advanced techniques open up: rev matching for smoother driving, and clutch kicking for drifting.</p>
+
+    <h3>Rev Matching</h3>
+    <p>The procedure: clutch in, blip throttle, downshift, clutch out. The throttle blip should be quick — maybe 30-40% of the pedal — and timed so the RPM spikes right as you select the lower gear. Done right, the car doesn't jerk at all — the clutch engages smoothly because the engine speed already matches the transmission speed. Practice this in free roam on an oval or a long straight. Go up to 4th gear, brake, and downshift through 3rd to 2nd, rev matching each shift. After 20 minutes, your left foot and right foot will develop the rhythm.</p>
+
+    <h3>Clutch Kicking for Drifting</h3>
+    <p>A clutch kick is a deliberate technique to break rear traction. You're in a corner, mid-RPM, with the rear tires just barely holding on. You pop the clutch — fully depress and release in one fast motion — without lifting the throttle. The sudden shock of power to the rear wheels breaks them loose, and you're sideways. It's the most reliable drift initiation technique in FH6, especially for low-power cars that can't break traction through throttle alone.</p>
+
+    <p>The key is the release speed: you depress the clutch fully, then release it almost instantly while staying on the throttle. If you're too slow releasing, the RPMs drop and you don't get the sudden power spike. If you're not on enough throttle, the rear tires just chirp and you understeer. Practice in a parking lot with a RWD car around 300-400 horsepower — a stock Nissan Silvia or Mazda RX-7 is perfect.</p>
+
+    <h2>Best Controller Bindings for Manual Shifting</h2>
+    <p>Your button layout makes or breaks your shifting speed. The default bindings work, but they're not optimal. Here are the layouts that competitive FH6 players use:</p>
+
+    <h3>Layout A: Bumpers (Most Common)</h3>
+    <p>Upshift on RB (right bumper), downshift on LB (left bumper). Clutch on A button. This is the most intuitive — your index fingers naturally rest on the bumpers, so shifts are fast. The downside is that pressing both a bumper and a face button (A) simultaneously for clutch shifts puts your right hand in an awkward claw grip. Most players start here.</p>
+
+    <h3>Layout B: Face Buttons + Clutch Bumper (Advanced)</h3>
+    <p>Upshift on B, downshift on X, clutch on LB. This frees up the right thumb for shifting while the left index finger handles clutch — no claw grip needed. Takes longer to build muscle memory because B-to-upshift feels counterintuitive, but once you adapt, it's the fastest layout for Manual+Clutch because thumb and index finger operate independently.</p>
+
+    <h3>Layout C: Elite Controller (Optimal)</h3>
+    <p>If you have an Elite or pro controller with paddles, this is the dream setup. Upshift on right rear paddle, downshift on left rear paddle, clutch on left front paddle. All shifting is done with your ring and middle fingers while your thumbs stay on the sticks and your index fingers cover throttle/brake. Zero hand movement during shifts. This is what most top-level FH6 Rivals players run.</p>
+
+    <table style="width:100%; border-collapse:collapse; margin:24px 0; color:#b0b0b0; font-size:14px;">
+      <thead>
+        <tr style="background:#12122a;">
+          <th style="padding:10px 12px; text-align:left; border-bottom:1px solid #252545;">Metric</th>
+          <th style="padding:10px 12px; text-align:left; border-bottom:1px solid #252545;">Automatic</th>
+          <th style="padding:10px 12px; text-align:left; border-bottom:1px solid #252545;">Manual</th>
+          <th style="padding:10px 12px; text-align:left; border-bottom:1px solid #252545;">Manual+Clutch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Avg Shift Time</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">~0.25s</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">~0.20s</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">~0.08-0.12s</td>
+        </tr>
+        <tr style="background:#12122a;">
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Time Saved Per Lap (avg)</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Baseline</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">0.2-0.3s</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">0.4-0.6s</td>
+        </tr>
+        <tr>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Learning Curve</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">None</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">2-3 hours to muscle memory</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">5-10 hours to proficiency</td>
+        </tr>
+        <tr style="background:#12122a;">
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Engine Braking Control</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">None — game decides</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Full control</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Full control + rev matching</td>
+        </tr>
+        <tr>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Clutch Kick Drifting</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Not possible</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Not possible</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Yes — best drift initiation</td>
+        </tr>
+        <tr style="background:#12122a;">
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Risk of Botched Shift</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">None</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Very low — miss a button, stay in gear</td>
+          <td style="padding:10px 12px; border-bottom:1px solid #252545;">Moderate — missed clutch = slow shift or neutral</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Related Guides</h2>
+    <ul>
+      <li><a href="/guides/trail-braking" style="color:#0071e3;">Trail Braking — The Corner Entry Technique That Wins Races</a></li>
+      <li><a href="/guides/throttle-control" style="color:#0071e3;">Throttle Control — Corner Exit & Traction Tips</a></li>
+      <li><a href="/guides/drifting" style="color:#0071e3;">Drifting Guide — From First Slide to Pro Tandem</a></li>
+      <li><a href="/guides/scandinavian-flick" style="color:#0071e3;">Scandinavian Flick — Drift Initiation & Rally Technique</a></li>
+      <li><a href="/tuning-guide" style="color:#0071e3;">Complete Tuning Guide — Gearing, Diff & More</a></li>
+    </ul>
+
+    <p style="margin-top:32px;"><a href="/guides" style="color:#0071e3;">← Back to All Guides</a></p>
+  </div>
+</div>
+
+<script>
+window.CHURNSENSE_CONFIG = {projectId:"7d06ce14-6f73-4d1b-9d12-de9db912fa85",userId:(function(){var id=localStorage.getItem("cs_uid");if(!id){id="visitor_"+Date.now()+"_"+Math.random().toString(36).substr(2,6);localStorage.setItem("cs_uid",id);}return id;})()};
+</script>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p>
+<p style="text-align:center;font-size:13px;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">📅 Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
 </footer>
-<script>window.CHURNSENSE_CONFIG={projectId:"7d06ce14-6f73-4d1b-9d12-de9db912fa85",userId:(function(){var id=localStorage.getItem("cs_uid");if(!id){id="visitor_"+Date.now()+"_"+Math.random().toString(36).substr(2,6);localStorage.setItem("cs_uid",id);}return id;})()};</script>
+<script defer src="/js/ui.js?v=2"></script>
 </body>
 </html>
