@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6柯尼塞格Agera RS调校指南——S2/X级V8双涡轮1360hp后驱，胎压、悬挂、差速器全参数，驯服这台前纪录保持者的终极方案。">
+<title>柯尼塞格Agera RS调校指南——FH6最佳S2/X级后驱设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="柯尼塞格Agera RS调校指南——FH6最佳S2/X级后驱设定 | FH6 Wiki">
+<meta property="og:description" content="FH6柯尼塞格Agera RS调校指南——S2/X级V8双涡轮1360hp后驱，胎压、悬挂、差速器全参数，驯服这台前纪录保持者的终极方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="柯尼塞格Agera RS调校指南——FH6最佳S2/X级后驱设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6柯尼塞格Agera RS调校指南——S2/X级V8双涡轮1360hp后驱，胎压、悬挂、差速器全参数，驯服这台前纪录保持者的终极方案。">
+<link rel="canonical" href="https://fh6wiki.com/guides/koenigsegg-agera-rs-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "柯尼塞格Agera RS调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>柯尼塞格Agera RS调校指南——FH6最佳S2/X级后驱设定</h1>
+<p><strong>级别范围:</strong> S2 - X | <strong>基础马力:</strong> 1,360 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,395 kg | <strong>最佳级别:</strong> S2</p>
+
+<p>1,360匹。后驱。1,395公斤。这三个数字放在一起，在物理学的字典里翻出来的词应该是"不可驾驶"。但Agera RS——这台在2017年创下量产车极速纪录（447km/h双向平均）的瑞典怪兽——在FH6里却是S2级别最值得花时间调校的车之一。不是因为好开，而是因为把它调好的过程会让你重新理解后驱的物理极限。</p>
+
+<p>Agera RS的核心是那台5.0升V8双涡轮——柯尼塞格自己设计制造，铝制缸体，干式油底壳，在1.4巴增压下爆发1,360匹。跟Bugatti那种"用排量和涡轮怼出马力"的思路不同，柯尼塞格的V8更轻盈、更喜欢高转速——峰值功率在7,800转。配合柯尼塞格独家的7速单离合器变速箱（不是双离合，是带同步器的单离合序列式），换挡速度极快但需要你对转速有精准感知。</p>
+
+<p>在FH6的S2到X级之间，Agera RS面临的竞争相当激烈——Jesko、Chiron Super Sport、Venom F5都在这个区间。Agera RS的优势在哪？是推重比——每吨近1,000匹。是空力——原厂的主动式尾翼和扩散器已经非常高效。是重心——碳纤维单体壳让整车重心低到不可思议。劣势也很明显:RWD vs AWD的竞争者们，以及柯尼塞格独有的"电子系统极其克制"的哲学——ESP存在感很低，更多时候你是靠底盘而不是电子辅助在活着。</p>
+
+<h2>各阶段最佳调校设定</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>1,100</td><td>1,100</td><td>2.5s</td><td>400 km/h</td><td>8.5</td></tr>
+<tr><td><strong>S2 (998)</strong></td><td>1,360</td><td>1,371</td><td>2.2s</td><td>430 km/h</td><td>8.0</td></tr>
+<tr><td><strong>X (999)</strong></td><td>1,600</td><td>1,600</td><td>1.9s</td><td>470 km/h</td><td>7.8</td></tr>
+</tbody>
+</table>
+
+<p>第一行的1,100匹降功率方案很多人不理解——"为什么把柯尼塞格调得比原厂慢？"因为998 PI不是无限的。你把1,360匹装进998 PI，留给底盘和轮胎的预算就严重不够，结果就是一台直线爆快但第一个弯就能让你怀疑人生的车。降250匹，把PI砸在赛车胎、轻量化和悬挂上，圈速反而更快。X级别的1,600匹方案纯属终极挑战——如果能把X级Agera RS的圈速跑进前三，你就是FH6后驱之神。</p>
+
+<h2>调校参数——逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前: 29.0 PSI, 后: 28.5 PSI。1,395公斤+1,360匹的后驱——后轮要承受的重量不大，但要承受的扭矩几乎是它自重的10倍。后轮胎压必须低到让橡胶在受热后充分展开，最大化接地面积。前轮29.0 PSI看似偏低但中置引擎的Agera RS车头轻，前轮升温慢。如果你跑短距离冲刺赛，前后各提高1.0 PSI因为轮胎来不及完全升温。</p>
+
+<h3>变速箱齿比</h3>
+<p>最终传动比: 3.20 (S2)。Agera RS的原厂齿比被设计来突破447km/h的极速纪录。但赛道不是盐湖——你需要的是加速而不是极速。3.20的终传把齿比整体收紧，六档和七档不再是被荒废的超速挡。一二档依然要谨慎对待——1,360匹马力的起步已经够暴力，太短的一档只会让后轮原地融化。二三四五档的密度是重点:确保在S2级别常见的高速弯（200-280km/h）中发动机始终落在5,000-7,800的推力区间。</p>
+
+<h3>四轮定位</h3>
+<p>Camber: 前-2.5, 后-2.3。中置后驱+超高高功率的标配。前轮负倾比常规中置后驱更深——因为1,360匹带来的出弯速度极快，前轮在弯中承受的侧向力不是一般大。Toe: 前-0.1, 后0.3。前轮负toe（toe-out）增强入弯灵敏度，让1.4吨的中置车头能果断指向弯心。后轮0.3 toe-in是Agera RS最重要的参数——这是后驱1,360匹的防失控防线。低于0.2你会后悔。Caster: 6.5。</p>
+
+<h3>防倾杆</h3>
+<p>前: 26.0, 后: 28.0。与其他中置后驱一样——后杆稍硬提供弯中旋转意愿。这两个数字对一台能跑400+的车来说偏软，因为在极高速弯（300km/h以上）太硬的防倾杆会导致车身对路面颠簸反应过于神经质。如果你只在200km/h以下的赛道跑，前后各加2.0。</p>
+
+<h3>弹簧</h3>
+<p>前: 600 lb/in, 后: 680 lb/in。中置引擎的标准前后分配。Agera RS的碳纤维底盘刚度极高，弹簧不需要重车那样的高磅数。Ride height: 降低1.0英寸。Agera RS的出厂底盘已经是赛道设定，降1.0寸是为了稍微压低重心但不损失悬挂行程。降太多会破坏原厂空力的车底气流。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前8.0, 后8.5。压缩: 前5.0, 后5.5。回弹在S2/X级中偏保守——因为Agera RS的极速太高，在400km/h时太硬的回弹会让车身对路面的每一毫米起伏都产生剧烈反应。压缩同样保持克制，让轮胎在高速颠簸中持续贴地。纯低速赛道可以把压缩加1.5。</p>
+
+<h3>空力</h3>
+<p>Agera RS原厂有主动式尾翼和大幅扩散器。在FH6里保留原厂空力包即可——柯尼塞格的空力设计已经是世界顶级水平，第三方空力件反而不协调。在空力设置中选择"抓地"偏向，让尾翼在低速时提供更多下压力。不要选"速度"偏向——1,360匹后驱在高速段需要下压力来保持尾部稳定。</p>
+
+<h3>刹车</h3>
+<p>平衡: 50%前, 压力: 100%。中置后驱的刹车平衡接近50:50——重心居中让四个轮子的刹车负荷趋于均衡。碳陶刹车是标配，1,395公斤的车重用100%压力已经足够。Agera RS的刹车点比其他S2车更晚——轻量化+碳陶刹车让你在每个弯都能比别人晚十几米刹车，这是Agera RS的重要竞争优势。</p>
+
+<h3>差速器</h3>
+<p>加速锁止: 55%, 减速锁止: 30%。大马力后驱的差速器调校有悖直觉——不是越高越好。55%加速锁止是平衡点:足够防止内侧后轮空转但不能锁太多导致出弯推头。减速锁止30%偏软，因为电子稳定系统会在入弯时辅助控制车身。如果你关了ESP（X级别推荐关），减速锁止提高到40%。</p>
+
+<h2>最适合的赛事类型</h2>
+<p>高速冲刺——Agera RS的绝对主场。400km/h以上的极速段没有任何同级车能在这个领域跟它竞争。公路赛——高速赛道非常有竞争力，低速赛道是考验你油门控制的考场。街道赛——车身偏宽但前轮转向响应好，能用但你要够谨慎。雨天——后驱1,360匹+湿地=物理定律对你说"不"。直线加速——后驱起步会输给AWD的Bugatti和Lamborghini，但中后段加速碾压一切。漂移——多亏了1,360匹，只要关掉ESP它什么角度都能漂，但轮胎也会在三个弯内消失。</p>
+
+<h2>调校分享代码</h2>
+<p>Agera RS的调校社区是FH6里的高门槛圈——能调好这台车的人通常已经是S2级别的高手。分享代码时注明你的目标极速和赛道类型——高速环道设定跟技术赛道设定完全是两个世界。</p>
+
+<h2>常见调校错误</h2>
+
+<p><strong>胎压过高。</strong>很多人在S2级别打高胎压追求极速。对Agera RS来说这是灾难——后轮接地面积缩小+1,360匹扭矩=任何油门超过三分之二就是原地转圈。宁愿牺牲5km/h极速也要保证后轮胎压足够低。</p>
+
+<p><strong>忽视排气温度管理。</strong>V8双涡轮在持续大脚油门时热载荷惊人。在FH6里虽然不直接模拟排气温度，但长距离赛事中后轮胎温飙升的背后原因就是涡轮热辐射。注意后轮胎温，超过100度就调整驾驶风格。</p>
+
+<p><strong>用NA超跑的齿比思维。</strong>双涡轮V8的扭矩曲线跟NA完全不同——峰值扭矩从3,000转开始一直平摊到6,500转。不需要像NA车那样把齿比排得极密来维持高转速。齿比的排列比齿比本身的长短更重要。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/koenigsegg-jesko-tuning">柯尼塞格Jesko调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/bugatti-chiron-tuning">布加迪Chiron Super Sport调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/ferrari-laferrari-tuning">法拉利LaFerrari调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/gordon-murray-t50-tuning">Gordon Murray T.50调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/lamborghini-huracan-sto-tuning">兰博基尼Huracan STO调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/bugatti-chiron-super-sport-vs-koenigsegg-jesko">布加迪Chiron Super Sport vs 柯尼塞格Jesko对比</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft或Playground Games无关联。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6兰博基尼Huracan STO调校指南——S2级V10自吸640hp后驱赛道版，胎压、悬挂、差速器全参数，最纯粹兰博基尼的最佳调校方案。">
+<title>兰博基尼Huracan STO调校指南——FH6最佳S2后驱赛道设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="兰博基尼Huracan STO调校指南——FH6最佳S2后驱赛道设定 | FH6 Wiki">
+<meta property="og:description" content="FH6兰博基尼Huracan STO调校指南——S2级V10自吸640hp后驱赛道版，胎压、悬挂、差速器全参数，最纯粹兰博基尼的最佳调校方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="兰博基尼Huracan STO调校指南——FH6最佳S2后驱赛道设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6兰博基尼Huracan STO调校指南——S2级V10自吸640hp后驱赛道版，胎压、悬挂、差速器全参数，最纯粹兰博基尼的最佳调校方案。">
+<link rel="canonical" href="https://fh6wiki.com/guides/lamborghini-huracan-sto-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "兰博基尼Huracan STO调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>兰博基尼Huracan STO调校指南——FH6最佳S2后驱赛道设定</h1>
+<p><strong>级别范围:</strong> S2 | <strong>基础马力:</strong> 640 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,339 kg | <strong>最佳级别:</strong> S2</p>
+
+<p>STO——Super Trofeo Omologata，这个名字不是随便起的。Super Trofeo是兰博基尼的单一品牌赛事，Omologata意思是"公路认证"。说得直白点:Huracan STO就是一台被允许上路牌的赛车。从Huracan Performante和Super Trofeo EVO赛车继承下来的空力——那个巨大的手动可调尾翼、鲨鱼鳍进气口、车顶通气管——所有这些都不是为了好看。兰博基尼宣称STO在280km/h时能产生420公斤下压力，比Performante多出37%。</p>
+
+<p>在FH6里，STO是S2级别最纯粹的后驱驾驶体验之一。5.2升V10自然吸气——640匹在8,000转爆发，565牛米在6,500转到来，红线8,500转。跟法拉利V8和保时捷涡轮机不同，这台V10的扭矩来得更线性——它不会突然踹你一脚，而是从4,000转开始稳步堆叠推力，到8,000转达到高潮。配合7速双离合和后轮转向，STO在弯中的姿态控制精度是S2级别的标杆。</p>
+
+<p>但STO有三件事你得提前知道。第一，它是纯后驱——没有前轴驱动辅助，640匹全靠两个后轮消化。出弯油门过于贪婪会把你送进护栏。第二，空力设定偏向高速弯——低速弯的机械抓地力没有空力数据看起来那么高。第三，后轮转向在FH6里被模拟成一柄双刃剑——低速弯帮你缩小转弯半径，高速弯要是你突然变线会让车尾晃动。调校的目标是在保留STO赛道基因的前提下让它在FH6的各种赛事中更全面。</p>
+
+<h2>各阶段最佳调校设定</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (950)</strong></td><td>640</td><td>565</td><td>3.0s</td><td>310 km/h</td><td>9.2</td></tr>
+<tr><td><strong>S2 (998)</strong></td><td>720</td><td>630</td><td>2.6s</td><td>335 km/h</td><td>8.9</td></tr>
+<tr><td><strong>S2 (998)</strong></td><td>640</td><td>565</td><td>3.0s</td><td>325 km/h</td><td>9.5</td></tr>
+</tbody>
+</table>
+
+<p>950 PI的原厂设定已经非常强悍——操控评分9.2，在S2后驱车中数一数二。第三行方案是最有意思的:640匹不变，把PI全部用在赛用轮胎、极致轻量化和赛用悬挂上，操控评分拉到惊人的9.5。这是目前FH6中我用过的后驱车里圈速最稳定的设定之一。720匹方案（第二行）增加了极速和加速度，但代价是操控从9.5掉到8.9——多80匹马换来更多直线优势，但圈速未必更快。</p>
+
+<h2>调校参数——逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前: 29.5 PSI, 后: 29.0 PSI。STO的中置后驱重量分配接近42:58——车头轻、车尾重。前轮在制动时承担大部分载荷（动载荷转移推高前轮负载），29.5 PSI确保升温后达到最佳工作压力。后轮在加速时承担驱动扭矩+弯中侧向力，29.0 PSI需要在受热后膨胀到最佳接地面积。前后温差小是因为这台车的载荷分布在赛道上相当均衡。</p>
+
+<h3>变速箱齿比</h3>
+<p>最终传动比: 4.00。V10自吸的转速范围比V12窄但比涡轮机宽——从4,000转开始发力到8,500转红线。4.00的终传把7个挡位密密地铺在0-325km/h之间。一二档偏短——利用8,500转的高红线给起步加速；三五六档密集排列，让高速弯中的转速始终吊在6,000-8,500的甜点区。换挡时机在8,200转——峰值功率在8,000，多拉200转刚好落入下一个挡位的扭矩峰。</p>
+
+<h3>四轮定位</h3>
+<p>Camber: 前-2.8, 后-2.3。赛道取向的中置后驱，前轮camber极具侵略性——2.8度的负倾让你在高速弯能最大化前轮接地。后轮-2.3足以维持出弯牵引力。Toe: 前-0.1, 后0.3。前轮toe-out增加入弯锐度——赛道车必须有的响应速度。后轮0.3 toe-in让大尾翼+后轮转向的STO在300km/h变线时保持稳定。Caster: 7.5——Caster偏大是为了给前轮在转向时产生更多动态camber，配合-2.8的静态camber。</p>
+
+<h3>防倾杆</h3>
+<p>前: 28.0, 后: 32.0。后杆比前杆硬4.0——赛道后驱的经典设定。STO的后空力在高速时把车尾死死按在地上，如果后杆不够硬，在高速弯中后悬会过度压缩导致车尾外倾，产生缓慢的推头。前杆28.0留给前轮足够独立运动空间。如果你跑低速技术赛道，后杆降到30.0防止内侧后轮离地。</p>
+
+<h3>弹簧</h3>
+<p>前: 650 lb/in, 后: 750 lb/in。赛道车水准——原厂STO的弹簧硬度已经比常规Huracan高出35%。后弹簧750磅比前置车硬得多，撑住中置V10和变速箱的重量。车身高度: 降低0.8英寸。STO本身离地就极低，降太多会影响前唇的离地间隙——STO的前唇在高速时是空力系统的一部分，不能刮地。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前9.0, 后9.5。压缩: 前6.0, 后6.5。赛道取向——回弹比一般后驱车高以快速抑制车身运动，STO在赛道上应该像被粘在地上一样，而不是像船一样飘。压缩不过高——FH6的赛道有颠簸，压得太硬会把V10的动力在颠簸中变成轮胎跳动。纯平赛道可以加1.5。</p>
+
+<h3>空力</h3>
+<p>STO原厂空力就是赛道级别——不用任何升级。尾翼设在"抓地"模式（下压力最大化），这是STO出厂的设计意图。速度偏向会牺牲约25%的下压力来获得微不足道的极速提升，完全不值得。STO的空力和底盘是一个整体设计——改变空力平衡会破坏后轮转向与空力负载之间的配合关系。</p>
+
+<h3>刹车</h3>
+<p>平衡: 51%前, 压力: 100%。STO的碳陶刹车是兰博基尼赛道开发部门调校的——CCM-R刹车碟比常规CCB有更高的热容量和更稳定的摩擦系数。前后51:49接近平衡，中置引擎的重心让制动时前后载荷分布近乎完美。压力100%足够，主要依靠刹车技巧而不是刹车力量来缩短制动距离。</p>
+
+<h3>差速器</h3>
+<p>加速锁止: 60%, 减速锁止: 40%。赛道后驱的差速器必须精密。60%加速锁止让V10的扭矩高效分配到两个后轮，同时不过锁导致出弯推头。减速锁止40%配合后轮转向使用——入弯时后轮转向给的是转向辅助，减速锁止给的则是稳定性，两者配合让STO的入弯姿态极为精准。如果你在紧凑弯道上觉得车尾太死板，减速锁止降到30%。</p>
+
+<h2>最适合的赛事类型</h2>
+<p>公路赛道——STO的绝对主场。大空力+精确转向+线性V10的动力输出让它在高速公路上如鱼得水。F1风格赛道——强项。高速弯中的下压力和后轮转向的稳定感让你在连续高速弯中建立节奏。山路——强项但需要更谨慎的后轮toe-in设定。雨天——不太行，赛道空力在低速湿地情况下下压力不足+后驱=滑。漂移——浪费。STO是为圈速而生，不是为了烟雾。直线加速——能用但不突出，V10自吸的起步不如涡轮车暴力。</p>
+
+<h2>调校分享代码</h2>
+<p>STO的调校社区非常活跃——不管是S2圈速冲刺还是真实赛道复刻（有人专门模拟Super Trofeo赛事设定）。分享代码时最好附上你的目标赛道——在Nurburgring上完美的STO设定可能在Guanajuato的下坡发夹弯中毫无用处。</p>
+
+<h2>常见调校错误</h2>
+
+<p><strong>破坏原厂空力平衡。</strong>STO的空力套件是整个底盘设计的一部分——手动尾翼的角度、前唇的离地高度、车顶进气口的气流路径。有人喜欢换上Forza尾翼来追求更高下压力，但Forza尾翼的安装位置和气流角度跟原厂空力体系不协调。保留原厂空力，让兰博基尼的工程师帮你做空力决策。</p>
+
+<p><strong>用AWD车 mindset 调后驱。</strong>Huracan家族有RWD和AWD两个分支——EVO是AWD，STO是纯后驱。不要把EVO的调校数据搬到STO上。后驱需要的差速器和悬挂调校跟AWD完全不同——没有前轮驱动的安全感。</p>
+
+<p><strong>压缩阻尼过高。</strong>赛道车≠所有阻尼拉满。STO出厂已经足够硬，再加压缩阻尼只会让轮胎无法在颠簸路面贴地。FH6的公路赛道不是赛道级柏油，保留轮胎贴地能力比数字上多0.1操控评分更重要。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/lamborghini-aventador-svj-tuning">兰博基尼Aventador SVJ调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/ferrari-488-pista-tuning">法拉利488 Pista调校指南——FH6最佳S1设定</a></li>
+<li><a href="/guides/ferrari-812-superfast-tuning">法拉利812 Superfast调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/gordon-murray-t50-tuning">Gordon Murray T.50调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/koenigsegg-agera-rs-tuning">柯尼塞格Agera RS调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/lexus-lfa-tuning">雷克萨斯LFA调校指南——FH6最佳S1设定</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft或Playground Games无关联。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

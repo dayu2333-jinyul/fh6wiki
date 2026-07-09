@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6福特Mustang Shelby GT500调校指南——S1级V8机增760hp后驱，悬挂、刹车、差速器全参数，驯服这条美式肌肉蛇的最佳方案。">
+<title>福特Mustang Shelby GT500调校指南——FH6最佳S1肌肉车设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="福特Mustang Shelby GT500调校指南——FH6最佳S1肌肉车设定 | FH6 Wiki">
+<meta property="og:description" content="FH6福特Mustang Shelby GT500调校指南——S1级V8机增760hp后驱，悬挂、刹车、差速器全参数，驯服这条美式肌肉蛇的最佳方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="福特Mustang Shelby GT500调校指南——FH6最佳S1肌肉车设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6福特Mustang Shelby GT500调校指南——S1级V8机增760hp后驱，悬挂、刹车、差速器全参数，驯服这条美式肌肉蛇的最佳方案。">
+<link rel="canonical" href="https://fh6wiki.com/guides/ford-mustang-shelby-gt500-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "福特Mustang Shelby GT500调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>福特Mustang Shelby GT500调校指南——FH6最佳S1肌肉车设定</h1>
+<p><strong>级别范围:</strong> S1 | <strong>基础马力:</strong> 760 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,885 kg | <strong>最佳级别:</strong> S1</p>
+
+<p>GT500是我在FH6里开过的最暴力的肌肉车，没有之一。5.2升机械增压V8——Predator发动机，福特给这台机器起这个名字不是没有道理的。760匹在7,500转爆发，但真正恐怖的是扭矩——847牛米从3,000转就开始铺天盖地地涌过来，机械增压的好处就是没有涡轮迟滞，油门踩多深就给你多少推力。问题是，1,885公斤的体重要把760匹全部消化在后轮上，这在物理上是近乎不可能的任务。</p>
+
+<p>S550平台的GT500底盘其实不差——MagneRide电磁悬挂、Tremec 7速双离合、碳纤维传动轴，这些都是赛道级装备。但福特终究是福特，悬挂出厂设定偏推头——他们知道大部分GT500车主不想在第一次地板油的时候就原地转一圈。FH6完美复刻了这种性格:出厂设定下入弯安全、出弯危险——你带着油门出弯的时候，机械增压像被人突然踹了一脚，后轮瞬间冒烟，车尾开始横走。这种感觉极其上瘾，但要想赢比赛，你得先学会管住它。</p>
+
+<h2>各阶段最佳调校设定</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 (900)</strong></td><td>760</td><td>847</td><td>3.2s</td><td>310 km/h</td><td>7.2</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>820</td><td>890</td><td>3.0s</td><td>325 km/h</td><td>7.0</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>700</td><td>800</td><td>3.5s</td><td>330 km/h</td><td>7.8</td></tr>
+</tbody>
+</table>
+
+<p>第三行的方案可能看起来反直觉——降马力升操控。但GT500在1,885公斤的车重下，700匹反而是最平衡的数字。机械增压的扭矩输出天然暴力，降一点马力把PI花在悬挂和轻量化上，圈速不降反升。我个人日常用的是760匹版本——完整保留GT500的肌肉感，用底盘来消化动力。</p>
+
+<h2>调校参数——逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前: 32.5 PSI, 后: 31.5 PSI。1.9吨的肌肉车——前轮要扛住V8发动机+机械增压器的全部重量，后轮要扛住847牛米的扭矩。两个数值都比一般后驱车高，因为车重太大了。前轮32.5 PSI支撑制动负荷，后轮31.5 PSI在保证接地面积的同时防止胎壁被扭矩压扁。长距离赛事后轮胎温会飙升——如果超过105度，降1.0 PSI。</p>
+
+<h3>变速箱齿比</h3>
+<p>最终传动比: 3.73 (S1)。Tremec 7速双离合本身齿比偏密，3.73的终传刚好把7个挡位分布在0-310km/h之间。机械增压的扭矩曲线很平坦——从3,000转到7,000转几乎没有低谷——所以换挡时机宽容度很高。你可以在5,500转升挡也可以7,000转升挡，差别不大。但不要拉到7,500的红线——过了7,000转增压效率下降，动力开始衰减。</p>
+
+<h3>四轮定位</h3>
+<p>Camber: 前-2.5, 后-2.0。前置后驱重型车的标配。前轮-2.5是为了对抗入弯时1.9吨质量带来的轮胎侧向变形——所有重量都在前半截。后轮-2.0已经足够维持出弯抓地力。Toe: 前0.2, 后0.2。前轮微toe-in让转向不是那么神经质——1.9吨的车如果转向太灵敏会很难控制。后轮0.2 toe-in是肌肉车的护身符，防止大油门出弯时车尾失控。Caster: 7.0。</p>
+
+<h3>防倾杆</h3>
+<p>前: 34.0, 后: 30.0。GT500的前防倾杆必须比后防倾杆硬得多——车头装了一台带增压器的5.2升V8，弯中侧倾大到你不信。前杆34.0是个偏高的数字但必须。后杆30.0不能太高——后悬是独立悬挂，太硬的防倾杆会让内侧后轮离地，失去驱动牵引力。</p>
+
+<h3>弹簧</h3>
+<p>前: 750 lb/in, 后: 650 lb/in。重型肌肉车的弹簧不能软。前750磅撑住发动机+增压器，后650磅控制出弯时的重心后移。换成赛车弹簧可以前850后750，但只能在光滑赛道上用——稍微有点颠簸路面，赛车弹簧会让GT500跳得像只青蛙。车身高度: 降低1.0英寸。降太多会碰轮拱——前轮转向时需要空间。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前9.5, 后8.5。压缩: 前6.5, 后5.5。1.9吨的车重让回弹阻尼变得极其重要——刹车后车头回弹速度如果太快，转向时会感觉车身还在晃。压缩阻尼前6.5后5.5是兼顾赛道和公路的设定——不要设太高，原厂MagneRide的调校思路就是压缩偏软回弹偏硬。</p>
+
+<h3>空力</h3>
+<p>GT500原厂有可选装的碳纤维尾翼和Gurney襟翼。在FH6里加装Forza尾翼和Forza前唇，尾翼下压力设在60%。这车车尾在高速段极度不稳定——没有空力的GT500在280km/h以上会感觉后轮悬浮，方向盘轻飘飘的。60%的下压力把车尾按在地上，牺牲大概15km/h极速，但换回的高段稳定性绝对值。</p>
+
+<h3>刹车</h3>
+<p>平衡: 56%前, 压力: 115%。GT500是我调过刹车压力最高的车——1.9吨从300km/h刹下来是件大事。前轮承担56%制动，后轮44%辅助。115%的压力让这台庞然大物有像样的制动力。如果你发现刹车距离在比赛中逐渐拉长，不是刹车衰减，是你的刹车线太激进——试着更早、更柔和地开始刹车。</p>
+
+<h3>差速器</h3>
+<p>加速锁止: 70%, 减速锁止: 40%。肌肉车的差速器必须高锁止。70%加速锁止确保两个后轮同时接收847牛米——如果锁止太低，内侧后轮在弯中会因为重量外移而空转，外侧后轮突然独享全部扭矩=瞬间甩尾。减速锁止40%让车尾在入弯时保持稳定——前重后轻的车在刹车时尾部会轻微抬起，减速锁止防止后轮在此过程中各自为政。</p>
+
+<h2>最适合的赛事类型</h2>
+<p>直线加速——GT500的家。机械增压+大排量V8的起步推背感在S1级别几乎无敌。公路赛——高速赛道很能打，但在紧凑赛道你会祈祷每个弯都宽两米。街道赛——能用，车身偏宽在小巷里像是在开一艘船。漂移区——GT500的漂移潜力巨大，1.9吨+760匹的漂移烟雾量和角度都是顶级的，但需要你把差速器加速锁止调到85%以上。泥土赛道——不推荐。雨天——后驱+肌肉车+雨中=你必须提前三个弯就开始减速。</p>
+
+<h2>调校分享代码</h2>
+<p>GT500的调校社区分两派——Drag党和Track党。Drag党追求直线加速和漂移乐趣，悬挂偏软、后轮胎压低、差速器全锁。Track党想把这台肌肉车变成一台真正的赛道武器。两种都值得玩，看你的心情。我个人是Track党——一台1,700公斤能杀S1赛道的肌肉车比任何超跑都有成就感。</p>
+
+<h2>常见调校错误</h2>
+
+<p><strong>后弹簧太软。</strong>肌肉车玩家最容易犯的错误——觉得后弹簧软可以增加后轮抓地。实际上1.9吨在加速时重心向后转移的量级是你想不到的，后弹簧太软等于让车尾在出弯时直接蹲下，悬挂到底后轮胎跳离地面。后弹簧不能低于600磅。</p>
+
+<p><strong>前轮camber不够。</strong>有人觉得肌肉车不需要激进的前轮内倾。GT500的车头重量能让前轮在弯中变形到胎壁擦地，-2.0以下的前轮camber在长弯里会导致外侧三分之一胎面完全离地。</p>
+
+<p><strong>忽略空力。</strong>GT500车身造型从1967年就没本质变化——高速下它就是一块砖头。没空力的GT500在300km/h以上不是在开车，是在跟物理定律谈判。必须加尾翼，必须加前唇。肌肉车不需要空力是幻觉。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/bmw-m3-tuning">宝马M3 Competition调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/dodge-challenger-demon-tuning">道奇Challenger SRT Demon调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/jaguar-f-type-r-tuning">捷豹F-Type R调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/chevrolet-corvette-z06-tuning">雪佛兰Corvette Z06调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/ferrari-812-superfast-tuning">法拉利812 Superfast调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/maserati-mc20-tuning">玛莎拉蒂MC20调校指南——FH6最佳设定</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft或Playground Games无关联。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

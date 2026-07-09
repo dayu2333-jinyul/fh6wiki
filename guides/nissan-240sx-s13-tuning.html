@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6日产240SX S13调校指南 — 漂移文化图腾，2.0T直四205hp后驱轻量化，B/A级最佳调校参数、悬挂设定与漂移技巧。">
+<title>日产240SX S13 FH6调校指南 — 漂移神车从B级到A级全方案 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="日产240SX S13 FH6调校指南 — 漂移神车从B级到A级全方案 | FH6 Wiki">
+<meta property="og:description" content="FH6日产240SX S13调校指南 — 漂移文化图腾，2.0T直四205hp后驱轻量化，B/A级最佳调校参数、悬挂设定与漂移技巧。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="日产240SX S13 FH6调校指南 — 漂移神车从B级到A级全方案 | FH6 Wiki">
+<meta name="twitter:description" content="FH6日产240SX S13调校指南 — 漂移文化图腾，2.0T直四205hp后驱轻量化，B/A级最佳调校参数、悬挂设定与漂移技巧。">
+<link rel="canonical" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "日产240SX S13调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>日产240SX S13 FH6调校指南 — 30年老车凭什么还能打</h1>
+<p><strong>级别区间:</strong> B - A | <strong>基础马力:</strong> 205hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,225kg | <strong>最佳级别:</strong> A</p>
+
+<p>240SX S13是一台你不该喜欢但一定会喜欢上的车。原厂205匹马力放在2026年连一台家用SUV都跑不过，1225公斤的车重不算极端，四轮独立悬挂的设计来自80年代末——这台车出生的时候柏林墙还没倒。但S13在FH6里是B级和A级最被低估的底盘之一。前置后驱的经典布局，发动机放在前轴后方（严格来说是前中置），前后重量分配接近55:45，在30年前这就是平民跑车的黄金比例。</p>
+
+<p>S13最大的魅力在于它是一张白纸。原厂KA24DE或者SR20DET（取决于你在游戏里选哪个版本）的潜力巨大，底盘本身的刚性够用但不过分——这意味着你能感受到路面的所有信息，但不会颠到牙疼。FH6把这台车的灵魂抓得很准：低速弯里车尾带一点滑动的入弯姿态，方向盘的反馈清晰到你能闭着眼睛感觉到前轮抓地力的极限，出弯时油门深度和后轮滑移角度之间的关系像一根橡皮筋——线性、可控、有回弹。</p>
+
+<p>但我要把丑话说在前面。S13在B级和A级里马力永远不够。205匹在A级赛事遇到同等级的现代性能车就是被直线碾压的命。你必须在弯道里赢回时间，这意味着你的驾驶水平必须比对手高一个档次。S13不原谅偷懒——刹车点晚10米，入弯节奏乱半拍，立马损失0.3秒。它是一台需要你认真开才能体会到快乐的车。</p>
+
+<h2>各等级最佳调校方案</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>A (800)</strong></td><td>205</td><td>275</td><td>6.2s</td><td>225 km/h</td><td>8.3</td></tr>
+<tr><td><strong>B (700)</strong></td><td>205</td><td>275</td><td>6.2s</td><td>225 km/h</td><td>8.0</td></tr>
+<tr><td><strong>B (650)</strong></td><td>185</td><td>250</td><td>6.8s</td><td>210 km/h</td><td>8.2</td></tr>
+</tbody>
+</table>
+
+<p>A级800是S13能到的最高级别。205马力在A级里是倒数的那一批，但8.3的操控评分说明了这台车的底盘功底。如果换装SR20DET涡轮发动机，马力可以提到280hp以上，操控评分会提升到8.5以上——但也会从B级直接跳进A级顶端。</p>
+
+<h2>调校参数 — 逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前29.0 PSI，后28.0 PSI。1225公斤的轻车身不需要高胎压。前后1.0 PSI的差距是因为前置发动机让前轴静态负载更高。S13的胎压设置比较低还有一个原因：低胎压的渐进性抓地力损失比高胎压的突然断裂要好，对一台需要靠滑动来过弯的车来说，渐进性等于可控性。</p>
+
+<h3>齿比</h3>
+<p>终传比4.30（A800）。SR20DET在高转速的爆发力和低转速的乏力形成鲜明对比——3500转以下你感觉自己开的是骐达，4500转以上涡轮醒来你感觉自己开的是GTR。齿比要围绕4500-7000转这个区间设计。2档和3档间距要密，这是弯道里最常用的两个档。5档留给直道尾速——不用太积极，S13的极速本来就不高。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber：前-2.5，后-2.0。S13的前轮camber要给足——麦弗逊前悬挂在压缩时camber增益有限，初始camber不够弯道里外侧前轮吃不住。后轮-2.0对一台经常要滑动的车来说刚好——既有侧向抓地力，又不会在漂移时阻碍车尾旋转。Toe：前0.0，后-0.1。后轮轻微toe-out是漂移调校的特征——帮助车尾主动向外走。Caster：7.5——高caster增加方向回正力矩，在漂移中帮你感知前轮指向。</p>
+
+<h3>防倾杆</h3>
+<p>前24.0，后28.0。后杆比前杆硬是S13的标准设定。前杆偏软让车头在入弯时有足够的俯仰和侧倾，前轮获得更多机械抓地力。后杆偏硬帮助车尾在弯中主动旋转，对漂移来说这是必须的，对抓地跑法来说这会降低出弯牵引力——看你的取向选一个方向。</p>
+
+<h3>弹簧</h3>
+<p>前450 lb/in，后400 lb/in。S13不需要太硬的弹簧。1225公斤的轻车身用硬弹簧只会让车在颠簸路面上跳来跳去。前弹簧比后弹簧硬50 lb/in是为了控制刹车时车头下沉。车身高度降1.2英寸——S13原厂姿态太高了，降下来之后重心降低的收益非常明显。</p>
+
+<h3>阻尼</h3>
+<p>回弹：前7.0，后7.5。压缩：前4.0，后4.5。S13的阻尼设定偏软，强调悬挂的响应速度而不是控制力。后回弹比前回弹高0.5是为了在漂移时车尾能快速跟随方向变化，同时在颠簸路面保持后轮贴地。纯抓地跑法可以把压缩各加1.0。</p>
+
+<h3>空力</h3>
+<p>S13的原厂空力基本等于没有。装Forza前唇和尾翼后有质的提升——尾翼下压力设60%就够了。这车跑不了太快，极速225km/h的情况下空力阻力不是大问题。如果装了宽体套件，空力效果会更好但也会增加重量。</p>
+
+<h3>刹车</h3>
+<p>平衡：53%前，压力：100%。1225kg轻车身不费刹车。前53%稍微偏前轴，在重刹入弯时给车头多一点点稳定性。S13的原厂刹车在A级勉强够用，但如果换了更大马力的发动机，建议升级到赛道刹车——多出来的马力需要匹配的制动力。</p>
+
+<h3>差速器</h3>
+<p>后差速器：加速锁止75%，减速锁止50%。这是偏向漂移的设定。75%的加速锁止意味着出弯给油时两个后轮同步旋转——轮速差很小，车尾更容易整体滑出去。50%的减速锁止在松油入弯时让车尾带着一点点制动滑动，帮你把车头对准弯心。抓地跑法把加速锁止降到60%，减速锁止降到35%。</p>
+
+<h2>最适合S13的赛事类型</h2>
+<p>漂移区是S13的绝对主场——全世界都用S chassis漂移不是没有原因的。抓地跑法在B级公路赛和街头赛表现不错，车轻弯道快能弥补马力不足。A级赛事不建议用原厂马力——你会在大直道上被所有人超车，然后在弯道里疯狂追回来，这种拉锯战很累。如果发动机升级到280hp以上，A级街头赛会变得非常有趣。雨天的S13在漂移设定下极难控制——后轮随时准备打滑。</p>
+
+<h2>调校分享代码</h2>
+<p>S13的调校社区是FH6里最活跃的之一——这台车30年了还有人在研究怎么调。漂移党和抓地党各自有各自的圣经。我个人偏向赛道日式的抓地调校——不是最速的，但是最有趣的。分享代码时注明你是SR20还是KA24、漂移取向还是抓地取向。</p>
+
+<h2>常见调校错误</h2>
+<p><strong>后轮toe-in。</strong>很多调校教程告诉你后驱车后轮要加toe-in来稳定。对S13来说这是错的——这台车需要的是灵动，是愿意旋转的车尾。后轮toe-in等于把S13最大的优点（会主动入弯）杀死了。</p>
+
+<p><strong>前防倾杆太硬。</strong>S13的麦弗逊前悬挂本身就有camber增益不足的问题，硬前防倾杆限制了悬挂独立运动，外侧前轮在弯道里吃不住地面。前杆要软，让前轮独立工作。</p>
+
+<p><strong>马力至上的改装顺序。</strong>S13在FH6里的PI点数很紧张，很多人一上来就把所有点数砸进发动机——然后得到一台直道快弯道失控的车。底盘升级（悬挂、防倾杆、差速器）在PI上比马力划得来，先把操控评分提上去再考虑加马力。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/nissan-300zx-tuning">日产300ZX调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/mitsubishi-lancer-evo-x-tuning">三菱Lancer Evo X调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/bmw-m3-e30-tuning">宝马M3 E30调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/porsche-cayman-gt4-tuning">保时捷Cayman GT4调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/b-class-meta">FH6 B级Meta车辆指南</a></li>
+<li><a href="/guides/a-class-meta">FH6 A级Meta车辆指南</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

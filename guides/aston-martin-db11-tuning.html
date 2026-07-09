@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aston Martin DB11 FH6 调校指南，A级/S1级GT跑车公路赛调校参数，V12双涡轮630hp后驱调校方案，胎压变速箱悬挂完整攻略。">
+<title>Aston Martin DB11 调校指南 — FH6 最佳调校方案 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Aston Martin DB11 调校指南 — FH6 最佳调校方案">
+<meta property="og:description" content="Aston Martin DB11 FH6 调校指南，A级/S1级GT跑车公路赛调校参数，V12双涡轮630hp后驱调校方案，胎压变速箱悬挂完整攻略。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aston Martin DB11 调校指南 — FH6 最佳调校方案">
+<meta name="twitter:description" content="Aston Martin DB11 FH6 调校指南，A级/S1级GT跑车公路赛调校参数，V12双涡轮630hp后驱调校方案，胎压变速箱悬挂完整攻略。">
+<link rel="canonical" href="https://fh6wiki.com/guides/aston-martin-db11-tuning">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Aston Martin DB11 调校指南 — FH6 最佳调校方案","description":"Aston Martin DB11 FH6 调校指南，A级/S1级GT跑车公路赛调校参数，V12双涡轮630hp后驱调校方案，胎压变速箱悬挂完整攻略。","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Aston Martin DB11 调校指南 — FH6 最佳调校方案</h1>
+<p><strong>级别范围:</strong> A800 - S1 900 | <strong>基础马力:</strong> 630 hp | <strong>驱动方式:</strong> RWD 后驱 | <strong>车重:</strong> 1770 kg | <strong>最佳级别:</strong> S1 900</p>
+
+<p>DB11在FH6里是一辆被低估的GT。大多数人看到1770kg的车重和RWD就直接跳过了，觉得又重又难开。说实话我一开始也是这么想的，直到有一次在高速公路上被一辆DB11从后面追上，才知道这车调好了有多快。</p>
+<p>V12双涡轮的输出特性是真的舒服——不是那种一脚下去轮胎打滑到冒烟的暴力感，而是一股持续不断的推力从2000转就能感受到。这种线性的扭矩输出让它在高速弯里特别容易控制油门，不像有些涡轮车那样需要小心翼翼地踩。</p>
+<p>这车的核心问题是原厂悬挂太软了，典型的GT取向——舒服是真舒服，但一到连续弯就暴露了，车身侧倾大到让人觉得要翻。不过这正是调校可以解决的问题，下面上参数。</p>
+
+<h2>S1 900 级最佳调校参数</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>A 800 (原厂+)</strong></td><td>630</td><td>700</td><td>3.7s</td><td>322 km/h</td><td>7.8</td></tr>
+<tr><td><strong>S1 900 (公路GT)</strong></td><td>785</td><td>880</td><td>3.0s</td><td>348 km/h</td><td>8.6</td></tr>
+<tr><td><strong>S1 900 (运动)</strong></td><td>745</td><td>845</td><td>3.1s</td><td>340 km/h</td><td>8.9</td></tr>
+</tbody>
+</table>
+
+<p>公路GT版追求的是高速巡航能力，在那种有长直道的赛道上拉极速。运动版降了点马力但加强了操控，适合技术型赛道。说白了就是看你跑什么图——高速公路用GT版，山区赛道用运动版。</p>
+
+<h2>详细调校参数</h2>
+
+<h3>胎压</h3>
+<p>前2.1 bar / 后2.0 bar。DB11车头重，前轮升温更快所以胎压略高一点散热。跑热以后胎压在2.3-2.4之间浮动，正好是半热熔胎的最佳工作区间。</p>
+
+<h3>变速箱</h3>
+<p>最终传动比3.73。这车有7个前进档，原厂齿比偏疏，主要是巡航省油——但在赛道上就是浪费时间。把2-5档收紧，6-7档拉长做巡航档。V12的低扭实在太强了，即使齿比密了也不会觉得换档频繁。</p>
+
+<h3>悬挂几何</h3>
+<p>前束角 0.0 / 后束角 +0.1，前外倾 -1.5 / 后外倾 -1.2，后倾角6.2度。DB11的后桥在高速弯有轻微的横向滑动，加一点正后束能让车尾更安定。前外倾不要太激进了，本来就容易推头，-1.5度兼顾了直线稳定性和弯道抓地。</p>
+
+<h3>防倾杆</h3>
+<p>前30.5 / 后26.0。前硬后软，典型的防推头设定。这车不像NSX那样可以通过扭矩分配来转——纯后驱，只能用防倾杆来调平衡。前杆加硬后入弯干净不少。</p>
+
+<h3>弹簧</h3>
+<p>前580 / 后520 (lbs/in)。前后都比原厂硬了大概30%，但后轴保持偏软一些以保证牵引力。后驱大马力车，出弯时后轮能不能咬住地面全看弹簧调得对不对。</p>
+
+<h3>减震</h3>
+<p>回弹前9.5 / 后8.0，压缩前6.0 / 后5.0。这套数据牺牲了一点在小颠簸上的舒适性，换来的是车身控制的大幅提升。过高速弯侧倾减少了至少40%。</p>
+
+<h3>空力</h3>
+<p>DB11原厂空力偏弱，建议加装前唇和后扩散器。尾翼角度调中等——不要追求极限下压力，DB11毕竟是GT，极速才是它的武器。</p>
+
+<h3>刹车</h3>
+<p>刹车平衡偏前48%，压力120%。1770kg不轻，刹车要给足。偏前分配是因为重刹时重心前移，前轮负重大更不容易抱死。</p>
+
+<h3>差速器</h3>
+<p>加速锁定65% / 减速锁定30%。加速锁定高是让两侧后轮同时发力——大马力后驱要的就是这个。减速锁定偏低是为了让入弯时车尾能灵活地跟进，不至于锁死了推着车头往前走。</p>
+
+<h2>驾驶技巧</h2>
+<p>开DB11的精髓就四个字：柔顺给油。这车的V12扭矩实在太大，二档出弯一脚地板油基本等于原地画圈。要学会用三档甚至四档过中低速弯，靠扭矩把车推出去，而不是靠转速。高速弯是它的主场，四档4500转踩着油门保持速度，车身稳得像跑高铁轨道。另外这车在雨天要注意——后胎宽但车重摆在那，湿地抓地力下降明显，弯中给油要比干地晚半拍。还有一点，这车的声浪是真的好听，V12拉到7000转的声音绝对值回票价。</p>
+
+<h2>最佳赛事类型</h2>
+<table>
+<tr><th>赛事类型</th><th>评级</th><th>说明</th></tr>
+<tr><td>公路赛</td><td>S</td><td>这是它的赛道。高速巡航+长直道极速，天生GT优势</td></tr>
+<tr><td>街头赛</td><td>A</td><td>悬挂调好后马路表现不错，车身宽要注意窄巷</td></tr>
+<tr><td>拉力赛</td><td>D</td><td>1770kg+后驱+泥地，三不沾</td></tr>
+<tr><td>直线加速</td><td>B</td><td>极速高但起跑拖沓，车重限制0-100</td></tr>
+<tr><td>漂移区</td><td>B</td><td>V12扭矩大，能漂但轴距长不灵活</td></tr>
+</table>
+
+</main>
+<footer class="site-footer">
+<p>FH6 Wiki 是玩家自制资源站。Forza Horizon 为 Xbox Game Studios 旗下商标。所有游戏资产归 Microsoft 所有。</p>
+</footer>
+<script defer src="/js/analytics.js"></script>
+</body>
+</html>

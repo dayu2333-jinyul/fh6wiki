@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lamborghini Murcielago SV调校指南 FH6 —— 6.5L V12自然吸气670匹AWD，S1级终极蛮牛，1565kg四驱V12如何平衡胎温和转向不足。">
+<title>Lamborghini Murcielago SV 调校指南 —— S1级终极蛮牛 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Lamborghini Murcielago SV 调校指南 —— S1级终极蛮牛 | FH6 Wiki">
+<meta property="og:description" content="Lamborghini Murcielago SV调校指南 FH6 —— 6.5L V12自然吸气670匹AWD，S1级终极蛮牛调校方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lamborghini Murcielago SV 调校指南 —— S1级终极蛮牛 | FH6 Wiki">
+<meta name="twitter:description" content="Lamborghini Murcielago SV调校指南 FH6 —— 6.5L V12自然吸气670匹AWD，S1级终极蛮牛。">
+<link rel="canonical" href="https://fh6wiki.com/guides/lamborghini-murcielago-sv-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Lamborghini Murcielago SV 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Lamborghini Murcielago SV 调校指南 —— 670匹四驱V12怎么调到不推头</h1>
+<p><strong>等级范围:</strong> S1 | <strong>基础马力:</strong> 670 | <strong>驱动方式:</strong> AWD | <strong>车重:</strong> 1,565 kg | <strong>最佳等级:</strong> S1</p>
+
+<p>Murcielago SV是兰博基尼最后一台"真正"的V12蛮牛——之后的Aventador虽然更快但总觉得少了点野性。6.5升自然吸气V12，670匹，红线8000转，加上那个能把玻璃震得嗡嗡响的排气声浪。SV相比普通Murcielago轻了100公斤，碳纤维车身件到处都用上了。FH6里SV的手感极其厚重——1565kg加上四驱系统，入弯的时候你能感受到整台车的惯性在抗拒你的转向指令。</p>
+
+<p>但四驱V12的优势也在这里。AWD让这台670匹的猛兽在出弯时可以全油门而不用担心甩尾，这在S1级别是巨大的优势——同级别的RWD车在出弯时还得小心翼翼给油，你已经在下一个弯了。缺点也很明显：1565kg的车重在连续弯道里让你感觉像在开卡车，还有那永远治不好的入弯推头。Murcielago SV的正确调校目标是——最大化AWD出弯抓地力，同时通过差速器和悬挂把入弯推头降到最低。</p>
+
+<h2>各等级调校方案对比</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 (900)</strong></td><td>670</td><td>660</td><td>2.9s</td><td>342 km/h</td><td>8.4</td></tr>
+</tbody>
+</table>
+
+<p>SV在S1是最佳也是唯一的合理等级。原厂670匹跑S1刚刚好——不快不慢，靠AWD出弯和V12高转爆发来赢。拉到S2马力提升空间有限（V12自然吸气不像涡轮那么好刷ECU），而且车重问题在更高级别会被放大。</p>
+
+<h2>调校参数详解</h2>
+
+<h3>胎压</h3>
+<p>前32.0 PSI，后31.0 PSI。AWD大型超跑前轴负载极高——中置V12基本座落在前轴后方，加上AWD的前差速器和驱动轴，前轮胎温升速非常快。前轮需要更高胎压来控制胎温。注意观察——如果前轮温度比后轮高5度以上，先降前胎压而不是加后camber。</p>
+
+<h3>变速箱</h3>
+<p>终传比: 3.45。V12自然吸气对齿比的敏感度和涡轮机完全不同。扭矩是线性爬升而不是平台输出，所以齿比要稍微密一点，让换挡后转速落在5500转以上。原厂的E-Gear序列式波箱在FH6里换挡速度已经够快，主要调的是齿比分布。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber: 前-2.2，后-1.5。Murcielago的入弯推头是机械层面的问题——车重加AWD加前轴高负载，camber只能缓解不能根治。前-2.2已经是照顾胎温的极限值了，再高外侧胎肩会过度磨损。Toe: 前0.1 out（帮助转向响应），后0.2 in（稳定车尾）。Caster: 7.0。</p>
+
+<h3>防倾杆</h3>
+<p>前30.0，后30.0。前后等硬看起来不太合理，但在Murcielago上这是最优解。前杆30控制入弯侧倾——1565kg的俯冲姿态很严重。后杆30对抗AWD带来的出弯推头。前后一样硬还避免了突然的平衡转移——Murcielago最怕的就是突然。</p>
+
+<h3>弹簧</h3>
+<p>前750 lb/in，后650 lb/in。跟防倾杆逻辑一致——前弹簧硬是控制车重，后弹簧软是保证出弯抓地力。这车在弯道最深处会感受到V12的重量在推着你往外走，后弹簧太硬只会让这个感觉更明显。降低1.0英寸。</p>
+
+<h3>阻尼</h3>
+<p>Rebound: 前8.5，后8.0。Bump: 前5.5，后5.0。偏硬但不是赛道独享设定——Murcielago在FH6的街道路面上需要一定的悬挂柔韧性。Bump太高在颠簸弯道路面会导致车轮跳动，AWD车车轮跳动的后果比RWD严重。</p>
+
+<h3>空气动力学</h3>
+<p>SV版本的大尾翼不是摆设。S1设定下尾翼下压力70%，前唇角度偏弯道。Murcielago在250km/h以上车头会浮起来（前轴升力），前唇下压力对高速弯入弯信心至关重要。尾翼设太高会影响极速——340+km/h是S1的常见极速区间。</p>
+
+<h3>刹车</h3>
+<p>平衡: 前54%，压力: 115%。碳陶瓷刹车是SV的标配。1565kg加上300+km/h入弯速度，制动系统的负荷非常大。前54%的平衡加上AWD的发动机制动辅助，入弯前就能稳稳降速。压力115%确保制动力充足但不容易锁死。</p>
+
+<h3>差速器</h3>
+<p>中差: 60%后偏。前差: Accel 35%, Decel 15%。后差: Accel 65%, Decel 40%。中差偏后是为了尽量让转向有RWD的手感——降低入弯推头。前差锁定值不能太高，V12加AWD前轴本来负载就大。后差65%加速锁定确保两个后轮在出弯时都能输出动力。</p>
+
+<h2>最适合的赛事类型</h2>
+<table>
+<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>公路赛</td><td>S</td><td>AWD出弯碾压同级RWD，高速弯稳定</td></tr>
+<tr><td>街道赛</td><td>A-</td><td>车重和大尺寸在狭窄街道上较吃亏</td></tr>
+<tr><td>直线加速</td><td>S</td><td>AWD起步+V12高转=几乎不败</td></tr>
+<tr><td>高速赛道</td><td>S</td><td>长直道+高速弯是Murcielago的主场</td></tr>
+</tbody>
+</table>
+
+<h2>常见调校错误</h2>
+<p><strong>后防倾杆太软来"治推头"。</strong>很多人觉得入弯推头是因为前杆太硬，于是拼命加后杆。Murcielago重——后杆超过32会让后轴在弯中失去渐进性，从推头变成甩尾没有任何过渡。</p>
+
+<p><strong>差速器前锁太高。</strong>AWD车推头的时候第一反应往往是"前差锁死让前轮多出力"。在Murcielago上这样做只会让推头更严重——V12已经让前轴够沉重了。</p>
+
+<p><strong>忽略胎温管理。</strong>这车的轮胎温度管理比任何参数都重要。三圈后前轮温度如果超过95度，抓地力会断崖式下降。长比赛要主动降胎压。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/ferrari-enzo-tuning">Ferrari Enzo 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/bugatti-veyron-super-sport-tuning">Bugatti Veyron Super Sport 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/zenvo-tsr-s-tuning">Zenvo TSR-S 调校指南 —— 最佳方案 | FH6</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

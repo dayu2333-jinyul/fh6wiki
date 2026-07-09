@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6梅赛德斯AMG GT Black Series调校指南 — V8双涡轮730hp后驱赛道猛兽，S2级前中置引擎调校参数、空力优化与赛道技巧。">
+<title>AMG GT Black Series FH6调校指南 — 纽北最速AMG赛道利器 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="AMG GT Black Series FH6调校指南 — 纽北最速AMG赛道利器 | FH6 Wiki">
+<meta property="og:description" content="FH6梅赛德斯AMG GT Black Series调校指南 — V8双涡轮730hp后驱赛道猛兽，S2级前中置引擎调校参数、空力优化与赛道技巧。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AMG GT Black Series FH6调校指南 — 纽北最速AMG赛道利器 | FH6 Wiki">
+<meta name="twitter:description" content="FH6梅赛德斯AMG GT Black Series调校指南 — V8双涡轮730hp后驱赛道猛兽，S2级前中置引擎调校参数、空力优化与赛道技巧。">
+<link rel="canonical" href="https://fh6wiki.com/guides/mercedes-amg-gt-black-series-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "AMG GT Black Series调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>AMG GT Black Series FH6调校指南 — 纽北圈速6分43的暴力绅士</h1>
+<p><strong>级别区间:</strong> S2 | <strong>基础马力:</strong> 730hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,540kg | <strong>最佳级别:</strong> S2</p>
+
+<p>AMG GT Black Series是真车纽北跑了6分43秒的车。这个圈速什么概念？它比991代911 GT2 RS还快，比法拉利488 Pista快，比自家SLS Black Series快了一个世纪。在FH6里这台车能让你感受到那份认真的劲头——前中置的V8双涡轮放在引擎舱最后面，几乎贴着防火墙，硕大的中冷器和水箱塞在车头，像一头趴在地上喘着粗气的野兽。730匹马力全部输送到后轮，变速箱是一台7速双离合，换档速度快到你以为它自己偷偷减了一个档。</p>
+
+<p>但这台车有个所有AMG GT都有的问题：车头太长。发动机放在前轮后面（所以叫前中置），但驾驶舱位置被挤到了车身后半截，导致你感觉自己是坐在后轮上面开车。这个布局的好处是前后重量分配接近50:50，坏处是车头太长，低速弯需要你主动想着"我要等车头转过来"。1540公斤的车重不算离谱，但在这个级别里比保时捷GT2 RS重了70公斤，比迈凯伦765LT重了311公斤——在S2级别里，这300公斤是实实在在的劣势。</p>
+
+<h2>各等级最佳调校方案</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>730</td><td>800</td><td>2.9s</td><td>340 km/h</td><td>8.8</td></tr>
+<tr><td><strong>S2 (950)</strong></td><td>680</td><td>750</td><td>3.0s</td><td>325 km/h</td><td>9.0</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>600</td><td>680</td><td>3.3s</td><td>310 km/h</td><td>9.2</td></tr>
+</tbody>
+</table>
+
+<p>S2 950是这台车最舒服的区间。680马力配1540公斤的推重比是442hp/吨，在S2里不算突出但绝对够用。9.0的操控评分意味着你能好好开它，而不是随时准备好反打方向。S2 998满改的8.8操控评分看起来不错，但实际开起来你会发现入弯推头、出弯甩尾的状况明显增加——动力太大了，后轮吃不住。</p>
+
+<h2>调校参数 — 逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前31.0 PSI，后30.0 PSI。AMG GT的前轴静态负载更高（发动机在前轴后方但依然偏前），所以前胎需要更高胎压。前后差1.0 PSI也是因为车头在刹车时会把大量重量压到前轮上。胎温热起来后，如果前轮胎温比后轮高超过8度，说明你在用前轮推着车头过弯——调校和驾驶都需要调整。</p>
+
+<h3>齿比</h3>
+<p>终传比3.40（S2 950）。M178 V8的扭矩平台在2500-5500 RPM之间非常饱满，所以齿轮间隙可以比NA车稍微拉开一点。5档和6档是赛道里最常用的两个档，把它们设在峰值扭矩区间内。7档留给出弯后的大直道。别把终传比拉太高——这车的空力套件会产生阻力，极速比纸面数据低5-8%是正常的。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber：前-2.6，后-2.0。前轮camber必须给够，这是AMG GT的命门。车头长意味着入弯时外侧前轮承受的侧向力比一般跑车大，-2.6起是底线。后轮-2.0够用，这个车的后轴本身很稳。Toe：前0.0，后0.1。Caster：7.2——比大多数车高，帮助长车头获得足够的方向回正力。</p>
+
+<h3>防倾杆</h3>
+<p>前30.0，后27.0。AMG GT的防倾杆设定和一般后驱中置跑车相反——前杆比后杆硬。原因是车头太重了，入弯时前轴侧倾严重，如果前杆不够硬，外侧前轮会被压缩到极限然后失去抓地力，导致推头。后杆27.0已经足够让车尾在出弯时跟上车头的节奏。</p>
+
+<h3>弹簧</h3>
+<p>前700 lb/in，后650 lb/in。前弹簧比后弹簧硬50 lb/in——还是那句话，车头重。前弹簧不够硬的话，刹车入弯时车头会沉得你前唇直接刮地。后弹簧650 lb/in足够支撑出弯加速时的重量转移了。车身高度降0.8英寸。</p>
+
+<h3>阻尼</h3>
+<p>回弹：前8.5，后8.0。压缩：前5.5，后5.0。前阻尼全部比后阻尼硬半级，逻辑和弹簧一样——控制车头的运动。AMG GT在颠簸路面（比如瓜纳华托的石板路）会比其他S2跑车更痛苦，因为硬阻尼加长轴距等于每次颠簸都是大事。如果跑街头赛，把压缩降1.0。</p>
+
+<h3>空力</h3>
+<p>AMG GT Black Series的空力套件是真家伙——巨大的固定式尾翼、前唇上的手动调节襟翼、扩散器里的隐藏翼片。FH6里保留了这个设定。Forza前唇（弯道偏向）加Forza尾翼设65%下压力。不要追求最大下压力——你还需要在大直道上能达到320km/h以上的极速。前唇的弯道偏向帮助长车头转进去。</p>
+
+<h3>刹车</h3>
+<p>平衡：54%前，压力：110%。1540公斤的车重意味着刹车需要认真对待。110%的压力不算高但够用——碳陶刹车盘的制动力本身就很强。前54%的平衡是典型的前中置设定。如果你换成赛道刹车，可以把压力调到115%享受更短的刹车距离，但前轮锁死的概率也更高。</p>
+
+<h3>差速器</h3>
+<p>后差速器：加速锁止65%，减速锁止40%。AMG GT的后轴出弯时承受的压力很大——730匹马力全部走后轮。65%加速锁止足够让动力在两个后轮间有效分配，但不会高到让车在出弯给油时突然甩尾。40%减速锁止保证松油入弯时车尾稳定——这是这台车为数不多的优点之一，原厂后轴就很稳。</p>
+
+<h2>最适合AMG GT Black Series的赛事类型</h2>
+<p>公路赛是这台车的绝对主场。宽阔的高速公路赛段——比如海滩冲刺和峡谷冲刺——超长车头在高速弯里反而变成优势（更大的杠杆让转向更精准）。中速技术赛道也能跑，但低速急弯会让你怀念轴距短的车。直线加速赛不推荐——后驱730hp加1540kg的起步注定被四驱车碾压。街头赛中等水平，硬悬挂在石板路面上表现一般。雨天还行，车重在这里反而帮了忙——1540kg压在后轮上比轻车更容易找到抓地力。</p>
+
+<h2>调校分享代码</h2>
+<p>AMG GT Black Series的调校社区比较小，大部分玩家选了更轻的S2跑车。但愿意在这台车上花时间的人通常是真的喜欢它的性格——暴力又绅士，认真又克制。分享代码时注明你的空力设置和齿比，这两个参数最能体现你的调校思路。</p>
+
+<h2>常见调校错误</h2>
+<p><strong>前camber不够。</strong>这是AMG GT最常见的调校错误。很多人看后轮驱动就给前后差不多camber，但AMG GT的车头太重了，前轮侧倾量是后轮的两倍。前camber低于-2.3的调校基本就是在推头大赛里拿冠军。</p>
+
+<p><strong>把AMG GT当纯赛道车调。</strong>这台车重1540公斤，不是1229公斤的765LT。把弹簧调得太硬、阻尼太高，结果就是在FH6不完美的路面（尤其是街头赛）上弹来弹去，轮胎根本贴不住地面。适度的柔顺性对这台车来说是必要的。</p>
+
+<p><strong>前防倾杆太软。</strong>很多人看到后驱车就惯性地把后防倾杆调硬，前杆调软来"增加转向"。对大多数中置跑车这是对的——对AMG GT是错的。前杆不够硬，车头侧倾导致外轮失去抓地，整辆车推着走。前杆必须硬过后杆。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/porsche-911-gt2-rs-tuning">保时捷911 GT2 RS调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/mclaren-765lt-tuning">迈凯伦765LT调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/bmw-m4-tuning">宝马M4 Competition调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/dodge-challenger-demon-tuning">道奇Challenger SRT Demon调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/nissan-300zx-tuning">日产300ZX调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/porsche-carrera-gt-tuning">保时捷Carrera GT调校指南 — FH6最佳调校方案</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

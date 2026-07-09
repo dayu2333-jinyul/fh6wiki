@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6 兰博基尼 Sian FKP 37 调校指南 — S2级V12混动 819hp 四驱设定，解决推头和超级电容管理，附详细调校参数、赛事推荐和常见错误。">
+<title>兰博基尼 Sian FKP 37 调校指南 — 最佳 S2 四驱设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="兰博基尼 Sian FKP 37 调校指南 — 最佳 S2 四驱设定 | FH6 Wiki">
+<meta property="og:description" content="FH6 兰博基尼 Sian FKP 37 调校指南 — S2级V12混动 819hp 四驱设定，解决推头和超级电容管理，附详细调校参数、赛事推荐和常见错误。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="兰博基尼 Sian FKP 37 调校指南 — 最佳 S2 四驱设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6 兰博基尼 Sian FKP 37 调校指南 — S2级V12混动 819hp 四驱设定，解决推头和超级电容管理，附详细调校参数、赛事推荐和常见错误。">
+<link rel="canonical" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "兰博基尼 Sian FKP 37 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">车列表</a>
+<a href="/map">地图</a>
+<a href="/guides/barn-finds">谷仓发现</a>
+<a href="/guides/houses">房产</a>
+<a href="/guides/tuning-guide-basics">调校</a>
+</nav>
+<main>
+<h1>兰博基尼 Sian FKP 37 调校指南 — 最佳 S2 四驱设定</h1>
+<p><strong>等级区间:</strong> S2 | <strong>基础马力:</strong> 819hp | <strong>驱动方式:</strong> AWD | <strong>车重:</strong> 1,595kg | <strong>最佳等级:</strong> S2</p>
+
+<p>Sian 是兰博基尼第一台混动超跑——准确说是第一台用超级电容（Supercapacitor）的量产车。不像 Revuelto 有真正的 PHEV 系统和三台电机，Sian 的混动很简单：V12 自然吸气 785hp + 48V 电机 34hp，用超级电容储存刹车回收的能量然后在加速时释放。总共 819hp。在 FH6 里超级电容系统被简化了——你感觉不到电容放电的节奏变化，电机辅助感觉就像永远在线。这掩盖了真车最大的争议点（超级电容的好处和坏处），但也让 Sian 在 FH6 里变成了一台纯粹、好开的 AWD 超级跑车。</p>
+
+<p>1,595kg 配合 AWD 和 819hp，这台车的推重比跟 Countach 差不多但底盘调校明显更运动——Sian 的悬挂比 Countach 硬，转向比 Countach 快。在 S2 级你会面对 P1、918、LaFerrari 这三大神车，Sian 的战术就是扬长避短：避高速弯（比不过 P1 的主动空力），打中低速出弯（AWD 牵引力碾压 RWD）。大多数 S2 赛道的中低速弯段比高速弯段多，Sian 在这些地方可以把出弯优势累积成可观的圈速差。</p>
+
+<p>调校上，Sian 最大的短板是前轴——819hp 听起来吓人，实际上电机只贡献了 34hp，前轴没有独立电机。所以入弯的时候前轮只能靠纯机械抓地力，没有扭矩分配来帮忙。推头依然是问题，只是没有 Countach 那么严重（因为 Sian 整体更运动）。解决推头是第一优先，其次是利用 AWD 优势最大化出弯加速。</p>
+
+<h2>各等级调校方案</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>819</td><td>720</td><td>2.6s</td><td>355 km/h</td><td>9.0</td></tr>
+<tr><td><strong>S2 (998) 改装</strong></td><td>930</td><td>800</td><td>2.3s</td><td>370 km/h</td><td>9.2</td></tr>
+</tbody>
+</table>
+
+<p>原厂 819hp 在 S2 级够用了——Sian 的强项不是绝对马力而是出弯加速。如果你要改装，先改悬挂和轮胎，最后再动引擎。V12 自然吸气的可靠性比涡轮高，增压改装的钱不如花在减重上。</p>
+
+<h2>调校参数 — 细节是关键</h2>
+
+<h3>胎压</h3>
+<p>前: 31.5 PSI, 后: 30.5 PSI。胎压设定跟 Countach 接近——重量分布相近（约 43:57 偏后），但 Sian 的悬挂更硬所以胎压可以稍高一点。前轮 31.5 PSI 保证前轴在入弯时的转向响应，后轮 30.5 PSI 配合 AWD 让出弯时后轮接触面积大。</p>
+
+<h3>齿比</h3>
+<p>终传比: 3.65 (S2)。Sian 的 7 速 ISR 变速箱跟 Countach/Aventador 是一个系列的，换挡逻辑偏慢（单离合）。齿比要利用 V12 的高转速优势——8,000+ RPM 红线意味着你可以把齿比缩得比涡轮车更短来获得出弯加速优势，而不用担心断油。3.65 在 S2 级赛道上有最好的低速弯出弯表现，极速约 350 km/h。</p>
+
+<h3>定位</h3>
+<p>外倾角: 前 -2.5, 后 -1.8。跟 Countach 的前轮设定一样激进，原因也一样——推头。后轮 -1.8 对 Sian 来说够了，因为它的后悬挂几何比 Countach 更先进（后轮转向帮了忙）。前束: 前 -0.1, 后 0.1。前轮微外八加速入弯，后轮正前束稳定。主销后倾角: 7.5。</p>
+
+<h3>防倾杆</h3>
+<p>前: 33.0, 后: 30.0。Sian 的车身控制比 Countach 好，但防倾杆还是要偏硬。前杆 33 是打推头的主力——硬前杆限制外侧前轮压缩，维持负外倾角，增强入弯前轴抓地。后杆 30 不能太软，否则四驱在加速时重心后移会让内侧后轮抬离地面。</p>
+
+<h3>弹簧</h3>
+<p>前: 750 lb/in, 后: 680 lb/in。Sian 的悬挂几何设计更适合偏硬的弹簧——推杆悬挂的 motion ratio 让这些数字在轮端是合理的。前簧 750 支撑重刹时的前轴负载，后簧 680 稍软让后轮在加速时有行程来吞掉路面凹凸。车身高度: 降低 0.8 英寸。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前 8.5, 后 7.8。压缩: 前 5.5, 后 4.8。Sian 的减震器调校本身就偏运动——回弹阻尼要足够控制车身的动态变化（刹车前俯、加速后蹲），压缩阻尼不要太激进以免轮胎在颠簸路段弹跳。如果你跑瓜纳华托这种路面极其不平的赛道，前后压缩各减 0.8。</p>
+
+<h3>空力</h3>
+<p>Forza 前扰流板（弯道偏向），后扰流板下压力 70%。Sian 原厂空力设计借鉴了 Countach 的楔形造型加上现代空气动力学，但在 FH6 里原厂下压力不够用。后下压力 70% 在高速弯（200 km/h+）提供明显的尾部稳定性提升。Sian 的极速本来就高，70% 下压力吃掉约 6-8 km/h 极速，完全值得。</p>
+
+<h3>刹车</h3>
+<p>平衡: 55% 前, 压力: 108%。Sian 比 Revuelto 轻了将近 200kg，刹车压力不需要那么激进。前 55% 平衡确保重刹时车尾不乱摆（后轮也在制动中承担不少负载因为重量偏后）。108% 压力提供足够的初始咬合力但不会让 ABS 频繁介入。</p>
+
+<h3>差速器</h3>
+<p>中央差速器: 60% 后偏。前差速器: 加速锁定 35%, 减速锁定 15%。后差速器: 加速锁定 65%, 减速锁定 35%。跟 Countach 的核心区别是中央差速器偏后更多（60% vs 55%）——Sian 的底盘更愿意旋转，偏后 60% 的设定让它在入弯时感觉更像一台后驱车。前差速器锁定稍微比 Countach 高一点，因为 Sian 没有前轴电机帮忙分配扭矩，需要机械锁止来保证前轴在出弯时有牵引力。</p>
+
+<h2>最佳赛事类型</h2>
+<p>S2 公路赛中低速赛道是 Sian 最强的领域——technical 赛道越多低速弯，Sian 的 AWD 出弯优势越明显。高速公路赛可以跑但长处发挥不出来——长直道上拼极速不是 Sian 的强项。雨中无敌——AWD 在湿地的出弯牵引力碾压所有 RWD 对手，雨战就是 Sian 的刷圈时机。越野不跑。直线加速赛可以一战——AWD 起步让 0-100 和 1/4 英里都很快，但极速不如 Jesko 那样的极速怪物。</p>
+
+<h2>调校分享码</h2>
+<p>Sian 在 FH6 里的社区比 Countach 活跃——毕竟是兰博基尼第一台混动旗舰，地位在那。欢迎下面分享你的 Sian 调校码，特别是 S2 级能稳定跑进圈速前列的设定。我对 Sian 的雨中调校特别感兴趣——AWD 在雨天的潜力感觉还没被充分挖掘。</p>
+
+<h2>常见调校错误</h2>
+<p><strong>以为超级电容系统在 FH6 里有特殊玩法。</strong>FH6 简化了 Sian 的混动系统，超级电容不用你管理，它就是一直在线。别花时间纠结电容策略了，把精力放在底盘上。</p>
+
+<p><strong>过度减重忽视空力。</strong>Sian 1,595kg 不算轻但也不重。减重一阶有用，二阶的 PI 回报率急剧下降。同样的 PI 花在空力套件上，高速弯的圈速提升比重减那 30kg 明显得多。</p>
+
+<p><strong>在 S2 比赛里用原厂轮胎。</strong>Sian 原厂配的 P Zero 街道胎在 S2 级公路上根本不够——半热熔是底线。</p>
+
+<p><strong>中央差速器设太偏前。</strong>有人觉得 AWD 就该偏前增加稳定性——Sian 直接变成推头王。60% 后偏是下限，65% 后偏也可以试试。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">所有指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/lamborghini-revuelto-tuning">兰博基尼 Revuelto 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/lamborghini-countach-lpi-800-4-tuning">兰博基尼 Countach LPI 800-4 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/mclaren-p1-tuning">迈凯伦 P1 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/porsche-918-spyder-tuning">保时捷 918 Spyder 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/porsche-911-turbo-s-tuning">保时捷 911 Turbo S 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/bmw-m3-tuning">宝马 M3 Competition 调校指南 — 最佳 FH6 设定</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与 Microsoft 或 Playground Games 无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

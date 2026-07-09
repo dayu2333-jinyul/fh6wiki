@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6 迈凯伦 P1 调校指南 — S2级V8双涡轮混动 903hp 后驱设定，三大神车之一，驯服尾部不稳定的终极调校，附详细参数、赛事推荐和常见错误。">
+<title>迈凯伦 P1 调校指南 — 最佳 S2 后驱混动设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="迈凯伦 P1 调校指南 — 最佳 S2 后驱混动设定 | FH6 Wiki">
+<meta property="og:description" content="FH6 迈凯伦 P1 调校指南 — S2级V8双涡轮混动 903hp 后驱设定，三大神车之一，驯服尾部不稳定的终极调校，附详细参数、赛事推荐和常见错误。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="迈凯伦 P1 调校指南 — 最佳 S2 后驱混动设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6 迈凯伦 P1 调校指南 — S2级V8双涡轮混动 903hp 后驱设定，三大神车之一，驯服尾部不稳定的终极调校，附详细参数、赛事推荐和常见错误。">
+<link rel="canonical" href="https://fh6wiki.com/guides/mclaren-p1-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "迈凯伦 P1 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">车列表</a>
+<a href="/map">地图</a>
+<a href="/guides/barn-finds">谷仓发现</a>
+<a href="/guides/houses">房产</a>
+<a href="/guides/tuning-guide-basics">调校</a>
+</nav>
+<main>
+<h1>迈凯伦 P1 调校指南 — 最佳 S2 后驱混动设定</h1>
+<p><strong>等级区间:</strong> S2 | <strong>基础马力:</strong> 903hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,490kg | <strong>最佳等级:</strong> S2</p>
+
+<p>P1 是"三大神车"里我最喜欢的一台。不是因为最快——实际上圈速层面它未必比 918 快。是因为最有性格。法拉利 LaFerrari 是艺术品，保时捷 918 是工程演示机，迈凯伦 P1 是一台给疯子造的赛道武器。V8 双涡轮 737hp + 电机 177hp，总输出 903hp，全给到两个后轮。没有 AWD 做保险，没有复杂的扭矩分配系统帮你兜底——就是纯暴力推你的后腰。这台车要求你必须像一个真正的车手一样对待油门，而不是像一个科技发烧友一样依赖电子保姆。</p>
+
+<p>P1 的主动空力系统在 FH6 里被简化了但效果还在。当你在高速弯踩下刹车的时候，后扰流板会翘起来变成空气刹车——物理上它同时增加下压力和空气阻力。这个特性在 FH6 里是内置的，你没法调，但知道它是存在的很重要——因为这意味着 P1 的高速弯刹车距离比你根据重量和马力算出来的要短。同时这也意味着如果你在入弯前松油而不是重刹，你就白白浪费了 P1 最大的物理优势之一。</p>
+
+<p>P1 最大的弱点：尾部。903hp 全部砸向后轮，在低速弯出弯的时候如果你油门给得太猛，尾部就像被鞭子抽了一下——不是渐进的滑动，是突然的、几乎不可救车的横向甩出。V8 双涡轮从中段转速开始爆扭矩，如果你恰好在这个时候方向还没回正，那就是一个完整的三百六十度。调校的核心目标？让尾部躁动变得可预测。</p>
+
+<h2>各等级调校方案</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>903</td><td>900</td><td>2.6s</td><td>350 km/h</td><td>9.3</td></tr>
+</tbody>
+</table>
+
+<p>S2 原厂就是 P1 的位置。903hp 不用改——够用，过了 950hp 之后 PI 吃掉太多预算，你反而要降轮胎和悬挂来补。原厂 903hp、把预算花在底盘上。</p>
+
+<h2>调校参数 — 细节是关键</h2>
+
+<h3>胎压</h3>
+<p>前: 30.0 PSI, 后: 28.5 PSI。P1 的轮胎是专门为它开发的 Pirelli P Zero Trofeo R——极端的半热熔胎。后轮 28.5 PSI 看起来很低的设定是为了最大化后轮在加速时的接触面积。后轮是 P1 的生命线——当你把 900+ Nm 的扭矩输入两个后轮时，接触面积差 5% 就是能不能在出弯时保持抓地力的区别。前轮 30 PSI 正常水平，兼顾转向响应。</p>
+
+<h3>齿比</h3>
+<p>终传比: 3.50 (S2)。P1 的 7 速 SSG（双离合）变速箱是这条清单里最快的换挡之一——它比兰博基尼的 ISR 单离合快了不止一个量级。终传 3.50 是偏长的——P1 的 V8 在低中转速就爆扭矩了，短齿比会让低速档位太暴力而无法控制。长一点齿比每个档位可以覆盖更宽的速度区间，减少换挡次数，也让你在出弯时有更长的时间来渐进给油。</p>
+
+<h3>定位</h3>
+<p>外倾角: 前 -2.2, 后 -2.5。这是后轮外倾角大于前轮的少数设定之一。P1 的后轴在弯道中承受了巨大的横向力（引擎+电池都压在后面，重量偏后），后轮需要更多负外倾来让外侧后轮在弯道中保持平整的接触面。前轮 -2.2 相对标准——迈凯伦的前轴天生就愿意入弯，不需要过于激进的前外倾。前束: 前 0.0, 后 0.3。后束 0.3 是所有调校里最高的——那个不安分的尾部需要正前束来安抚。0.3 正前束让你的松油入弯变成了一个更可控的过程，而不是一个俄罗斯轮盘。主销后倾角: 7.0。</p>
+
+<h3>防倾杆</h3>
+<p>前: 28.0, 后: 32.0。后杆比前杆硬——这是针对后驱大马力车的标准做法。后杆硬意味着车身侧倾时后轴内侧轮更快地失去负载，外侧后轮承受更多力——这听起来反直觉（你不想让后轮过载），但实际上外侧后轮在加速时本来就要承受 70%+ 的扭矩，给它的悬挂更多的抗侧倾力能让它更有效地传递动力。前杆 28 偏软，让前轴在入弯时保持机械抓地力——P1 不需要你再用硬前杆来"强迫"转向，它天生就愿意入弯。</p>
+
+<h3>弹簧</h3>
+<p>前: 650 lb/in, 后: 700 lb/in。后弹簧比前弹簧硬——又一个针对后驱大马力车的标准操作。后置引擎+后驱意味着后轴在加速时需要更多支撑来对抗重量转移。后簧 700 不是特别高，因为 P1 的原厂液压悬挂（RaceActive Chassis Control）已经很厉害了，FH6 不允许你把弹簧设得太离谱。车身高度: 降低 0.8 英寸。P1 原厂有赛道模式会自动降低车身——FH6 里你可以手动降一点模拟这种效果。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前 7.5, 后 8.5。压缩: 前 4.5, 后 5.0。后轴回弹和压缩都比前轴高——这是 P1 特殊的地方。后轴阻尼强是因为后轮在承受 900+ Nm 扭矩时会发生剧烈的压缩-回弹循环，你必须用更强的阻尼来控制这个循环。如果后回弹太弱，后轮会在被扭矩压下去之后弹回来的过程中暂时失去抓地力——这就是 P1 在做功率漂移时那个"弹跳"感的来源。</p>
+
+<h3>空力</h3>
+<p>P1 的主动空力由 FH6 自动管理——后扰流板在刹车和高速时自动调节。前扰流板如果有可调版本，用弯道偏向提高前轴下压力。后扰流板下压力设定如果有的话 65%——P1 自身空力一流，不需要太高的手动后下压力。太高反而让本就不稳定的后轴在高速时产生更多横风敏感度。</p>
+
+<h3>刹车</h3>
+<p>平衡: 53% 前, 压力: 105%。P1 的碳陶刹车是标准装备，刹车性能在 S2 级是顶级的。53% 前平衡——偏向中性因为轻车身+P1 的主动空力在刹车时提供额外后部下压力。压力 105% 不是特别高——刹车功率已经够大了，太低压力响应不够快，太高 ABS 介入太多。</p>
+
+<h3>差速器</h3>
+<p>后差速器: 加速锁定 75%, 减速锁定 50%。加速锁定 75% 是所有后驱车里最高的——这就是为了把 900Nm 扭矩均匀分配给两个后轮。没有这个锁定率，内侧后轮会在弯心到出弯的整个过程中空转，外圈后轮得不到足够扭矩车就出不去。代价是推头（高加速锁会让车在给油时变得迟钝）。权衡的办法是：加速锁定 75% 让你出弯无敌，但入弯你得先用刹车把速度降到位。减速锁定 50% 同理——高减速锁在松油时绑死两个后轮，让尾部像锚一样稳。代价是降低了入弯的旋转意愿——你需要在入弯初段多用一点转向输入来补偿。</p>
+
+<h2>最佳赛事类型</h2>
+<p>S2 公路赛——P1 的战场。中高速赛道表现最亮眼，尤其是带长直道然后重刹进弯的布局——主动空力在重刹时启动，刹车距离比对手短一截。低速弯赛道不是 P1 的最爱——它的低扭太暴力了，密集低速弯里你总是在跟油门较劲，但一旦出弯就是大直道你又能追回来。雨战 P1 是 S2 后驱车里最能打的一个——不是因为它特别擅长雨战，是因为 S2 后驱的雨中标准太低了，稍微稳一点就能赢。越野不聊。直线加速赛：后驱对大马力从来不是好事，P1 起步会输给 AWD 对手，但后段加速能追。</p>
+
+<h2>调校分享码</h2>
+<p>P1 的社区是最活跃的之一。三大神车里的粉丝向各有不同——P1 派是关注驾驶乐趣和技术掌控的那群人。欢迎分享你的 P1 调校，尤其是能把尾部彻底驯服但又不失去 P1 性格的设定。</p>
+
+<h2>常见调校错误</h2>
+<p><strong>防倾杆前后一样硬。</strong>后驱大马力车的后杆必须比前杆硬——这是物理定律不是偏好。</p>
+
+<p><strong>后束设负值（外八）以为能增加旋转。</strong>P1 的尾部已经够躁了，负后束是自杀。后束正前束 0.2 是底线。</p>
+
+<p><strong>后差速器加速锁太低。</strong>觉得高锁会让车推头所以设低——然后出弯后轮疯狂打滑空转。P1 这种大马力后驱车的加速锁不能低于 65%。</p>
+
+<p><strong>用涡轮车的驾驶方式——慢给油等涡轮上来。</strong>P1 的电机在低速阶段已经给出扭矩了，等涡轮只是延迟了你的出弯加速。直接但平稳地给油。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">所有指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/porsche-918-spyder-tuning">保时捷 918 Spyder 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/lamborghini-sian-fkp-37-tuning">兰博基尼 Sian FKP 37 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/lamborghini-revuelto-tuning">兰博基尼 Revuelto 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/lotus-evija-tuning">路特斯 Evija 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/porsche-911-turbo-s-tuning">保时捷 911 Turbo S 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/bmw-m3-tuning">宝马 M3 Competition 调校指南 — 最佳 FH6 设定</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与 Microsoft 或 Playground Games 无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

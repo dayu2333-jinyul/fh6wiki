@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bugatti Bolide FH6 调校指南，S2/X级终极赛道猛兽调校方案，W16四涡轮1825hp空力下压力参数，极速过弯完整攻略。">
+<title>Bugatti Bolide 调校指南 — FH6 最佳调校方案 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Bugatti Bolide 调校指南 — FH6 最佳调校方案">
+<meta property="og:description" content="Bugatti Bolide FH6 调校指南，S2/X级终极赛道猛兽调校方案，W16四涡轮1825hp空力下压力参数，极速过弯完整攻略。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bugatti Bolide 调校指南 — FH6 最佳调校方案">
+<meta name="twitter:description" content="Bugatti Bolide FH6 调校指南，S2/X级终极赛道猛兽调校方案，W16四涡轮1825hp空力下压力参数，极速过弯完整攻略。">
+<link rel="canonical" href="https://fh6wiki.com/guides/bugatti-bolide-tuning">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Bugatti Bolide 调校指南 — FH6 最佳调校方案","description":"Bugatti Bolide FH6 调校指南，S2/X级终极赛道猛兽调校方案，W16四涡轮1825hp空力下压力参数，极速过弯完整攻略。","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Bugatti Bolide 调校指南 — FH6 最佳调校方案</h1>
+<p><strong>级别范围:</strong> S2 998 - X 999 | <strong>基础马力:</strong> 1825 hp | <strong>驱动方式:</strong> AWD 四驱 | <strong>车重:</strong> 1240 kg | <strong>最佳级别:</strong> S2 998</p>
+
+<p>Bolide在FH6里属于那种「你得先学会敬畏它」的车。1825马力推1240kg，推重比比F1赛车还猛，一脚油下去的感觉就像被一个巨人一巴掌拍在后背上。说实话第一次开的时候，我在三档全油，后轮直接烧胎烧到六档，整个屏幕全是白烟——不是夸张，是真控制不住。</p>
+<p>但Bolide最大的武器不是马力，是空力。这台车的空力设计是从LMP1赛车偷来的，在300km/h时能产生近两吨的下压力。这意味着什么？意味着高速弯里你根本不用松油，车身会被气压死死按在地上，弯心速度比任何车都快。</p>
+<p>原厂的弱点在于低速弯——空力没起来的时候1240kg的车身缺乏机械抓地力。还有就是刹车，1800匹要停下来不是开玩笑的。这些通过调校都能改善不少。</p>
+
+<h2>S2 998 级最佳调校参数</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 998 (原厂)</strong></td><td>1825</td><td>1850</td><td>2.2s</td><td>410 km/h</td><td>8.5</td></tr>
+<tr><td><strong>S2 998 (赛道)</strong></td><td>1980</td><td>1950</td><td>2.0s</td><td>425 km/h</td><td>9.0</td></tr>
+<tr><td><strong>X 999 (极速)</strong></td><td>2100</td><td>2000</td><td>1.9s</td><td>460 km/h</td><td>8.2</td></tr>
+</tbody>
+</table>
+
+<p>S2 998赛道版是我最推荐的配置。X级数值好看但实际完全用不上——赛道上哪有400+的直道给你拉。赛道版1980hp配合空力调校，在S2级线上排位基本属于降维打击。</p>
+
+<h2>详细调校参数</h2>
+
+<h3>胎压</h3>
+<p>前2.0 bar / 后1.9 bar。赛道用热熔胎，升温极快。起步时胎压低一点，两圈后温度上来正好到最佳区间。</p>
+
+<h3>变速箱</h3>
+<p>最终传动比3.20。W16的扭矩平台宽得离谱，不需要太密的齿比。重点是把6-7档的间距拉到最大——高速弯用5档稳着给油，直道上6-7档疯狂加速。</p>
+
+<h3>悬挂几何</h3>
+<p>前束角 -0.3 / 后束角 -0.2，前外倾 -2.5 / 后外倾 -2.2，后倾角7.0度。负外倾非常激进，因为高速弯里巨大的下压力会把车身压到悬挂行程最底端。</p>
+
+<h3>防倾杆</h3>
+<p>前25.0 / 后35.0。后面比前面硬接近50%。原因是Bolide在高速弯后轴下压力远大于前轴，需要更硬的后防倾杆来匹配。</p>
+
+<h3>弹簧</h3>
+<p>前580 / 后750 (lbs/in)。后弹簧明显更硬——为了抵消高速弯时巨大的后轴下压力。</p>
+
+<h3>减震</h3>
+<p>回弹前12.0 / 后14.0，压缩前8.0 / 后10.0。最硬的一组减震数据。高速压缩阻尼大是为了对抗空力下压的速度。</p>
+
+<h3>空力</h3>
+<p>前后下压力都调到最大。别犹豫，Bolide就是靠空力活的。</p>
+
+<h3>刹车</h3>
+<p>刹车平衡50%，压力140%拉满。1800匹的动能——200km/h刹到60km/h的距离比普通跑车多个30米。</p>
+
+<h3>差速器</h3>
+<p>前差加速60% / 减速30%，后差加速85% / 减速40%，中央差速后偏50%。中差50:50分配是因为低速弯需要前轴抓地力。</p>
+
+<h2>驾驶技巧</h2>
+<p>开Bolide记住三条铁律。第一条：低速弯慢进快出，别贪。低速弯空力没用，1240kg的车在弯里靠的只有机械抓地力。第二条：高速弯全油不放。250km/h以上的弯道，下压力已经大到让你可以在弯里全油门。第三条：刹车点早，非常早。比别人早50-80米开始刹车不算丢人。最后一个提醒——这车在雨天完全没法开，1240kg加上极端下压力设定，湿地一打滑基本上救不回来。</p>
+
+<h2>最佳赛事类型</h2>
+<table>
+<tr><th>赛事类型</th><th>评级</th><th>说明</th></tr>
+<tr><td>公路赛</td><td>S</td><td>高速赛道上是神。低速多弯赛道反而是苦手</td></tr>
+<tr><td>街头赛</td><td>A</td><td>太宽了，窄街转弯是噩梦</td></tr>
+<tr><td>拉力赛</td><td>D</td><td>不要想。不要尝试。你会后悔的</td></tr>
+<tr><td>直线加速</td><td>S</td><td>1800匹，还需要解释吗</td></tr>
+<tr><td>漂移区</td><td>D</td><td>空力+四驱+1800匹=根本漂不了</td></tr>
+</table>
+
+</main>
+<footer class="site-footer">
+<p>FH6 Wiki 是玩家自制资源站。Forza Horizon 为 Xbox Game Studios 旗下商标。所有游戏资产归 Microsoft 所有。</p>
+</footer>
+<script defer src="/js/analytics.js"></script>
+</body>
+</html>

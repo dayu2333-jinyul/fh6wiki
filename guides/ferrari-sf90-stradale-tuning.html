@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ferrari SF90 Stradale tuning guide for FH6 — V8 hybrid AWD with triple electric motors, S2/X class hypercar build for all-wheel-drive dominance.">
+<title>Ferrari SF90 Stradale Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Ferrari SF90 Stradale Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="Ferrari SF90 Stradale tuning guide for FH6 — V8 hybrid AWD with triple electric motors, S2/X class hypercar build for all-wheel-drive dominance.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ferrari SF90 Stradale Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="Ferrari SF90 Stradale tuning guide for FH6 — V8 hybrid AWD with triple electric motors, S2/X class hypercar build for all-wheel-drive dominance.">
+<link rel="canonical" href="https://fh6wiki.com/guides/ferrari-sf90-stradale-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Ferrari SF90 Stradale Tuning Guide"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Ferrari SF90 Stradale Tuning Guide — Best Setup for FH6</h1>
+<p><strong>Class Range:</strong> S2 - X | <strong>Base HP:</strong> 1,000 | <strong>Drivetrain:</strong> AWD | <strong>Weight:</strong> 1,570 kg | <strong>Best Class:</strong> S2</p>
+
+<p>The SF90 Stradale is Ferrari's first plug-in hybrid AWD supercar, and it's a technological tour de force that rewrites what a Ferrari can be. 1,000 horsepower split across a 4.0L twin-turbo V8 (780 hp) and three electric motors — one between the engine and gearbox, and two on the front axle giving the SF90 proper torque-vectoring AWD. This is a Ferrari that can launch harder than a 911 Turbo S, drift like a RWD car, and then drive 25 km on electric power alone. In FH6, the SF90 is one of the most technically interesting cars to tune because the hybrid AWD system gives you options that no purely mechanical AWD system can match.</p>
+
+<p>The chassis is mid-engine, with the V8 sitting behind the driver and the electric motors integrated throughout. The front axle is driven entirely by electricity — there's no mechanical connection between the engine and the front wheels. This means the torque vectoring on the front axle is purely electric and can respond faster than any mechanical differential. In FH6, this translates to incredible front-end grip on corner exit — the front motors pull the nose through the corner while the rear V8 plus rear motor push from behind. The effect is a car that rotates more willingly than its weight (1,570 kg) suggests, with traction that makes 1,000 hp feel manageable rather than terrifying.</p>
+
+<p>In S2 trim, you'll be running close to stock power levels to stay within the PI limit, and that's fine — the SF90 doesn't need more power, it needs handling refinement. The stock setup understeers at the limit (Ferrari tunes for safety), and the tuning below fixes that while maintaining the AWD traction advantage.</p>
+
+<h2>Best Tuning Setups by Class</h2>
+
+<table>
+<thead><tr><th>Class</th><th>Horsepower</th><th>Torque (Nm)</th><th>0-100 km/h</th><th>Top Speed</th><th>Handling Rating</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>1,050</td><td>900</td><td>2.2s</td><td>350 km/h</td><td>8.9</td></tr>
+<tr><td><strong>X (999+)</strong></td><td>1,200</td><td>1,020</td><td>1.9s</td><td>375 km/h</td><td>9.2</td></tr>
+</tbody>
+</table>
+
+<p>S2 is where the SF90 is most competitive for actual racing. At 1,050 hp with the hybrid AWD system, the SF90's launch is devastating — you'll win every standing start, no question. The handling rating of 8.9 is very good, and the AWD traction makes the car faster in real race conditions than the numbers suggest. X class is for pure speed — 1,200 hp through AWD is point-and-shoot territory, but you'll be fighting the weight more at those power levels. For lap times, S2 is where the SF90's balance of power, traction, and handling creates the best package.</p>
+
+<h2>Tuning Parameters — The Detail Work</h2>
+
+<h3>Tire Pressure</h3>
+<p>Front: 32.0 PSI, Rear: 31.0 PSI. The SF90 is heavier than the 296 GTB (1,570 kg vs 1,470 kg) and has AWD, which changes the tire pressure requirements. The front tires need slightly more pressure (32.0 PSI) because they're handling both steering and the front electric motors' torque delivery. The rear pressure at 31.0 is moderate — the hybrid system's instant torque demands a good contact patch, but the AWD means the rear tires aren't fighting for traction alone. If the fronts overheat in longer races, drop to 31.5 front.</p>
+
+<h3>Gearing</h3>
+<p>Final drive: 3.90 (S2). The SF90's hybrid V8 combined with three electric motors creates a power band that's essentially seamless from idle to 8,000 RPM. The 3.90 final drive gives explosive acceleration without sacrificing top speed. The electric motors provide instant torque at any RPM, which means gear selection is less critical than on pure combustion cars — you can be a gear too high and still pull hard because the motors fill the gap. Individual gears should be spaced to keep the V8 between 4,000-7,500 RPM in the corners where you're at full throttle.</p>
+
+<h3>Alignment</h3>
+<p>Camber: -2.5 front, -1.9 rear. The SF90's front axle needs good camber because the front electric motors can torque-vector, which means the outside front tire gets more power in corners and generates higher lateral loads. The rear camber at -1.9 is slightly conservative — the AWD system manages rear traction well, and too much rear camber reduces the straight-line contact patch needed for the hybrid launch. Toe: 0.0 front, 0.1 rear. Caster: 6.5.</p>
+
+<h3>Anti-Roll Bars</h3>
+<p>Front: 35.0, Rear: 32.0. The SF90 uses stiffer bars than the 296 GTB because it's heavier and needs more roll control. The front bar at 35.0 manages the heavy nose (even in a mid-engine car, there's significant front mass with the electric motors and cooling systems). The rear bar at 32.0 controls body roll without making the rear too stiff — the hybrid AWD system already puts power to all four wheels, so a stiff rear bar would lift the inside tire and the torque vectoring system can't compensate for a tire that's off the ground.</p>
+
+<h3>Springs</h3>
+<p>Front: 820 lb/in, Rear: 760 lb/in. The SF90 needs stiffer springs than lighter mid-engine cars because it carries more weight. The front springs at 820 lb/in control nose dive under the combined braking of the friction brakes and regenerative system. Rear springs at 760 lb/in are firm enough to support cornering loads but soft enough to let the rear squat and transfer weight under the hybrid system's instant torque. Ride height: drop 1.0 inch. The factory ride height is already optimized for aero, so don't go lower.</p>
+
+<h3>Damping</h3>
+<p>Rebound: 9.5 front, 9.0 rear. Bump: 6.0 front, 5.5 rear. The SF90's sophisticated suspension needs damping that matches its capability. The high rebound settings control body movement through quick transitions — the hybrid system can change the car's speed very rapidly (instant electric torque plus turbocharged V8), and the dampers need to keep up. The bump settings are firm but allow enough compliance for the car to absorb curbs and track imperfections. For perfectly smooth tracks, add 0.5 to all rebound values.</p>
+
+<h3>Aero</h3>
+<p>The SF90 has active aero including a rear spoiler that deploys at speed and flaps in the front that manage airflow. For S2 racing, add the Forza rear wing at 65% downforce and the Forza front splitter. The SF90's body generates lift at high speed despite Ferrari's efforts, and the added aero eliminates this while giving genuine cornering grip benefits. The wing at 65% is the sweet spot — enough downforce for high-speed corners, not so much that you're slow on the straights. The front splitter should be set to match (cornering bias) to maintain aero balance.</p>
+
+<h3>Brakes</h3>
+<p>Balance: 52% front, Pressure: 108%. The SF90's braking system combines conventional friction brakes with regenerative braking from all three electric motors, and FH6 models this as excellent braking performance with good heat management. The near-50:50 bias reflects the mid-engine weight distribution, with slight front bias (52%) accounting for forward weight transfer. Race brakes are recommended for S2 racing. The 108% pressure gives strong stopping power — the SF90 carries a lot of speed into corners and needs to shed it quickly.</p>
+
+<h3>Differential</h3>
+<p>Center diff: 50% rear bias. The SF90's AWD system is electric-hybrid rather than mechanical, which means the front and rear axles are controlled independently. In FH6, the center diff setting at 50% rear bias represents neutral behavior — power goes where it's needed. Front diff: Accel 35%, Decel 15%. The front electric motors handle torque vectoring naturally, so the mechanical diff settings are moderate. Rear diff: Accel 60%, Decel 35%. The rear V8 does the heavy lifting for acceleration, so the rear diff needs enough lock to put power down effectively. If you want more RWD-like handling, move the center diff to 70% rear bias.</p>
+
+<h2>Best Race Types for the SF90 Stradale</h2>
+
+<table>
+<thead><tr><th>Race Type</th><th>Rating</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td><strong>Road</strong></td><td>S</td><td>Incredibly fast on any paved circuit. The hybrid AWD launch wins starts, the handling wins corners</td></tr>
+<tr><td><strong>Street</strong></td><td>S</td><td>The compliant suspension and AWD traction make the SF90 one of the best street racing cars in the game</td></tr>
+<tr><td><strong>Drift</strong></td><td>C</td><td>AWD makes drifting awkward, though the front motors can be disabled for RWD mode. Not the car's strength</td></tr>
+<tr><td><strong>Rally</strong></td><td>D</td><td>AWD helps on loose surfaces but the low ride height and stiff suspension are wrong for rally</td></tr>
+<tr><td><strong>Drag</strong></td><td>S</td><td>Hybrid AWD with three electric motors — the 0-100 time is absurd. One of the best drag cars in the class</td></tr>
+</tbody>
+</table>
+
+<h2>Driving Tips</h2>
+<p>The SF90 Stradale has such deep capabilities that the main challenge is trusting the car enough to use them. First, exploit the launch. The hybrid AWD launch in the SF90 is near-perfect every time — floor it from a standstill and the computers sort everything out. You'll gap the entire field at the start of every race. Second, use the electric torque for corner exit. The front electric motors pull the nose straight while the rear pushes, which means you can apply throttle earlier and more aggressively than in a pure RWD car. The front motors literally drag the car out of understeer. Third, manage the weight. The SF90 is light for a hybrid AWD hypercar but still weighs 1,570 kg. In quick direction changes, be deliberate with your steering — the car needs a moment to settle between turns, and rushing the transition makes the weight work against you. Fourth, brake with confidence. The combination of carbon ceramics and regenerative braking means the SF90 stops harder than almost anything in its class. You can brake later than you think — the car will slow down.</p>
+
+<h2>Common Tuning Mistakes</h2>
+
+<p><strong>Overpowering the chassis.</strong> The SF90 already has 1,000 hp. Adding more power without upgrading the suspension and tires first just makes the car harder to drive without making it meaningfully faster. The chassis can handle more power, but only if you've tuned the suspension to match.</p>
+
+<p><strong>Too much rear bias on the center diff.</strong> The SF90's front electric motors are its secret weapon — they provide torque vectoring that no mechanical diff can match. Setting the center diff to maximum rear bias (or switching to RWD mode) removes this advantage. Keep at least 30% power going to the front axle.</p>
+
+<p><strong>Soft springs for ride comfort.</strong> The SF90's factory magnetic dampers are tuned for road comfort in their softest setting, but FH6's track surfaces demand more control. Stiffen the springs and dampers beyond what feels comfortable — the car responds with sharper handling and more predictable limit behavior.</p>
+
+<p><strong>Treating it like a pure EV.</strong> The SF90's electric motors are supplementary, not primary. The V8 still does most of the work, and tuning the engine and gearing as if the electric motors will always be there leads to a car that falls flat when the battery depletes. FH6 models battery state, so treat the hybrid system as a bonus, not a crutch.</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; Back to Tuning Guide</a> | <a href="/guides">All Guides &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/ferrari-296-gtb-tuning">Ferrari 296 GTB Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/ferrari-laferrari-tuning">Ferrari LaFerrari Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/bugatti-bolide-tuning">Bugatti Bolide Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/lamborghini-aventador-svj-tuning">Lamborghini Aventador SVJ Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/audi-r8-v10-plus-tuning">Audi R8 V10 Plus Tuning Guide — Best Setup for FH6</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

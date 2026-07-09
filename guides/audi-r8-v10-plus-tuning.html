@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Audi R8 V10 Plus FH6 调校指南，S1级四驱超跑最佳公路赛调校方案，V10自然吸气610hp调校参数，胎压悬挂差速器完整攻略。">
+<title>Audi R8 V10 Plus 调校指南 — FH6 最佳调校方案 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Audi R8 V10 Plus 调校指南 — FH6 最佳调校方案">
+<meta property="og:description" content="Audi R8 V10 Plus FH6 调校指南，S1级四驱超跑最佳公路赛调校方案，V10自然吸气610hp调校参数，胎压悬挂差速器完整攻略。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Audi R8 V10 Plus 调校指南 — FH6 最佳调校方案">
+<meta name="twitter:description" content="Audi R8 V10 Plus FH6 调校指南，S1级四驱超跑最佳公路赛调校方案，V10自然吸气610hp调校参数，胎压悬挂差速器完整攻略。">
+<link rel="canonical" href="https://fh6wiki.com/guides/audi-r8-v10-plus-tuning">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Audi R8 V10 Plus 调校指南 — FH6 最佳调校方案","description":"Audi R8 V10 Plus FH6 调校指南，S1级四驱超跑最佳公路赛调校方案，V10自然吸气610hp调校参数，胎压悬挂差速器完整攻略。","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Audi R8 V10 Plus 调校指南 — FH6 最佳调校方案</h1>
+<p><strong>级别范围:</strong> S1 900 | <strong>基础马力:</strong> 610 hp | <strong>驱动方式:</strong> AWD 四驱 | <strong>车重:</strong> 1595 kg | <strong>最佳级别:</strong> S1 900</p>
+
+<p>R8 V10 Plus在FH6里是个全能选手，说实话这可能是S1级别最好上手的四驱超跑。V10自然吸气的油门响应是涡轮车给不了的——你踩多少它给你多少，完全不用担心涡轮延迟。加上1595kg的车重在四驱超跑里算轻的，弯道里的灵活性明显好过GTR那种更重的对手。</p>
+<p>原厂状态已经很强了，但有两个小毛病：第一是Quattro四驱默认偏前驱，出弯时偶尔觉得推头；第二是悬挂偏硬的前提下还能感觉到高速压缩时的微小颠簸。这两个问题通过差速器分配和减震微调就能解决，根本不用大改。</p>
+<p>R8这车最爽的地方是它能给你一种「掌控感」——不会被车带着跑，而是你在驾驭它。这在S1级里不多见，大部分车要么太温顺要么太暴躁，R8正好在中间。</p>
+
+<h2>S1 900 级最佳调校参数</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 900 (原厂+)</strong></td><td>610</td><td>560</td><td>3.2s</td><td>330 km/h</td><td>8.8</td></tr>
+<tr><td><strong>S1 900 (公路赛)</strong></td><td>720</td><td>635</td><td>2.8s</td><td>352 km/h</td><td>9.0</td></tr>
+<tr><td><strong>S1 900 (赛道版)</strong></td><td>685</td><td>610</td><td>2.9s</td><td>345 km/h</td><td>9.3</td></tr>
+</tbody>
+</table>
+
+<p>赛道版是我推荐给大多数人的方案。公路赛版多出来的那点马力在技术型赛道上根本用不出来还拖累操控。赛道版685hp看起来数字小但V10自吸的转速响应快，实际圈速反而更好。</p>
+
+<h2>详细调校参数</h2>
+
+<h3>胎压</h3>
+<p>前2.0 bar / 后2.0 bar。前后一样，因为R8前后重量分配相对均衡（42:58）。跑热后稳定在2.2左右，这个压力下胎面温度分布很均匀。</p>
+
+<h3>变速箱</h3>
+<p>最终传动比4.30。把1-5档收紧，6-7档正常间距。V10自吸的发力区在6000-8500rpm，密齿比确保升档后转速还能落在这个区间内。</p>
+
+<h3>悬挂几何</h3>
+<p>前束角 -0.1 / 后束角 0.0，前外倾 -1.8 / 后外倾 -1.5，后倾角6.5度。后倾角拉大是为了增强高速直线的稳定性。</p>
+
+<h3>防倾杆</h3>
+<p>前30.0 / 后30.0。前后一样，R8不需要靠防倾杆来调平衡，Quattro的差速分配已经能处理这个问题。</p>
+
+<h3>弹簧</h3>
+<p>前650 / 后680 (lbs/in)。比原厂硬了约20%，配合轻量化优势，过弯侧倾大幅减少。</p>
+
+<h3>减震</h3>
+<p>回弹前8.8 / 后9.2，压缩前6.0 / 后6.5。R8原厂电磁减震已经很好了，这套数据只是微调。压缩稍微加硬是为了抑制高速弯的微小颠簸。</p>
+
+<h3>空力</h3>
+<p>前下压力比后下压力约4:6。R8是后置引擎，后轴本身抓地力就比前轴好，空力也适当偏后。尾翼角度调到中高。</p>
+
+<h3>刹车</h3>
+<p>刹车平衡50%正中，压力125%。陶瓷刹车标配，压力给足，脚感极好。</p>
+
+<h3>差速器</h3>
+<p>前差加速50% / 减速20%，后差加速75% / 减速35%，中央差速后偏60%。这是最关键的一组参数。中差后偏60%意味着出弯时更多动力给后轴，有效缓解Quattro的推头倾向。</p>
+
+<h2>驾驶技巧</h2>
+<p>开R8记住一件事：信任车头。这车的前轴抓地力比你想象的好得多，入弯大胆带着油转方向，Quattro会帮你搞定。中速弯是最舒服的，三档5000转带着半油过弯，你能听到V10在背后唱歌。高速弯稍微当心——如果入弯太快推头，松油就行不要踩刹车。这车的声浪是TMD真好听，8500转拉满的V10绝对是FH6里前五的声音。</p>
+
+<h2>最佳赛事类型</h2>
+<table>
+<tr><th>赛事类型</th><th>评级</th><th>说明</th></tr>
+<tr><td>公路赛</td><td>S</td><td>主场中的主场。弯道和直线的平衡性S1级前三</td></tr>
+<tr><td>街头赛</td><td>S</td><td>四驱抓地力对付石板路和潮湿路面，稳</td></tr>
+<tr><td>拉力赛</td><td>C</td><td>改拉力胎勉强能跑，但超跑搞拉力纯属浪费</td></tr>
+<tr><td>直线加速</td><td>B</td><td>自吸起步不如涡轮猛，中后段不错</td></tr>
+<tr><td>漂移区</td><td>C</td><td>四驱抓太死，关了ESP也不太听话</td></tr>
+</table>
+
+</main>
+<footer class="site-footer">
+<p>FH6 Wiki 是玩家自制资源站。Forza Horizon 为 Xbox Game Studios 旗下商标。所有游戏资产归 Microsoft 所有。</p>
+</footer>
+<script defer src="/js/analytics.js"></script>
+</body>
+</html>

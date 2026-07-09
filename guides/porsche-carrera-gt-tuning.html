@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6保时捷Carrera GT调校指南 — V10自然吸气612hp后驱1380kg传奇超跑，S1/S2级调校参数、NA引擎赛道技巧与驾驭史上最危险Porsche。">
+<title>保时捷Carrera GT FH6调校指南 — 史上最危险保时捷的救赎 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="保时捷Carrera GT FH6调校指南 — 史上最危险保时捷的救赎 | FH6 Wiki">
+<meta property="og:description" content="FH6保时捷Carrera GT调校指南 — V10自然吸气612hp后驱1380kg传奇超跑，S1/S2级调校参数、NA引擎赛道技巧与驾驭史上最危险Porsche。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="保时捷Carrera GT FH6调校指南 — 史上最危险保时捷的救赎 | FH6 Wiki">
+<meta name="twitter:description" content="FH6保时捷Carrera GT调校指南 — V10自然吸气612hp后驱1380kg传奇超跑，S1/S2级调校参数、NA引擎赛道技巧与驾驭史上最危险Porsche。">
+<link rel="canonical" href="https://fh6wiki.com/guides/porsche-carrera-gt-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "保时捷Carrera GT调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>保时捷Carrera GT FH6调校指南 — V10声浪是毒品，底盘是断头台</h1>
+<p><strong>级别区间:</strong> S1 - S2 | <strong>基础马力:</strong> 612hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,380kg | <strong>最佳级别:</strong> S1</p>
+
+<p>Carrera GT是一台真实的悲剧英雄。原计划作为勒芒赛车参加LMP1组别，项目取消后保时捷把赛车的灵魂塞进了一台公路车里。5.7升V10自然吸气发动机来自当年的F1项目——这台发动机本来要在F1的18000转下运转，但放进了Carrera GT里被限制在8400转。碳纤维单体壳、推杆式悬挂、陶瓷离合器——2004年的时候这台车是能挂牌上路的赛车。612匹马力、1380公斤、6速手动变速箱，这些数字放在今天依然能让很多现代超跑脸红。</p>
+
+<p>但在FH6里——就像在现实中一样——Carrera GT是一台会把你的自信嚼碎吐出来的车。没有牵引力控制系统（除了一个聊胜于无的原厂TC），没有稳定性控制系统，V10的扭矩曲线在4000转以后变成一条垂直上升的线，而你的右脚是唯一决定后轮要不要突破抓地力的东西。1380公斤不算重，但612马力不走前轮——后轮的抓地力预算像是一个月薪三千的人在看一套五万一平的房子。</p>
+
+<p>但这就是Carrera GT的魅力所在。在FH6所有S2跑车里，它的声音是独一无二的——V10的声浪从6000转开始变成一种介于机械嘶吼和歌剧高音之间的东西。它的转向手感是FH6里最纯净的之一——液压助力被保留下来了，你会感受到路面传给方向盘的每一条裂缝。这台车不原谅错误，但当你把一个弯道完美地跑完——刹车点正好，跟趾匹配完美，V10在高转区持续输出——你会觉得自己真的是一个赛车手，不是游戏的玩家。</p>
+
+<h2>各等级最佳调校方案</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>612</td><td>590</td><td>3.5s</td><td>335 km/h</td><td>8.6</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>612</td><td>590</td><td>3.5s</td><td>335 km/h</td><td>9.0</td></tr>
+<tr><td><strong>S1 (870)</strong></td><td>570</td><td>550</td><td>3.7s</td><td>320 km/h</td><td>9.2</td></tr>
+</tbody>
+</table>
+
+<p>Carrera GT最舒服的位置在S1。612马力在S1里有竞争力但不是最强的，9.0的操控评分在S1 RWD车里是上游水平。S2级别里这台车会遇到各种700+马力的涡轮怪物，V10的线性输出在直道上不是它们的对手。如果你能驾驭S2 998的8.6操控评分，那说明你已经和这台车融为一体了。</p>
+
+<h2>调校参数 — 逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前29.0 PSI，后28.5 PSI。中置V10的前后重量分配大约42:58，前轮负载比典型中置车稍高。前后0.5 PSI差距是合理的。整体胎压偏低是为了给NA发动机的线性扭矩输出提供渐进性的抓地力积累——没有任何涡轮爆发的意外，轮胎不会突然被扭矩淹没。</p>
+
+<h3>齿比</h3>
+<p>终传比3.70（S1 900）。Carrera GT是FH6里极少数的6速手动车之一。齿轮数量的限制意味着每个齿轮的跨度比7速或8速车大——你必须更精确地规划每条赛道上的齿轮选择。2到4档的间距要做密，这是几乎所有弯道都会用到的区间。5档留给中速弯之间的小直道，6档给大直道。8400转的红线比现代涡轮车高得多——善用高转速。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber：前-2.6，后-2.1。Carrera GT的推杆式悬挂（真正来自赛车的技术）在压缩时有极好的camber增益，所以初始camber不需要像普通麦弗逊悬挂那么极端。-2.6/-2.1是兼顾弯道性能和直线稳定性的平衡点。Toe：前0.0，后0.1。Caster：7.0。</p>
+
+<h3>防倾杆</h3>
+<p>前27.0，后29.0。典型的RWD中置设定——后杆比前杆硬。但差距只有2个单位，不像GT2 RS那么极端。原因：Carrera GT的前轮机械抓地力原本就很好，推杆悬挂不需要太极端的前杆来弥补。后杆29.0提供的旋转力矩刚好适合612马力——足够让车尾在弯中活动，但不会让它走掉。</p>
+
+<h3>弹簧</h3>
+<p>前600 lb/in，后620 lb/in。推杆式悬挂在弹簧刚性上比传统悬挂更直接——弹簧的每一磅刚度都直接传递到轮胎。前后差距很小是因为V10的重量集中在车中间稍微偏后的位置。车身高度降0.6英寸。原厂Carrera GT已经贴在地上了，降太多会损失悬挂在颠簸路面上的可用行程。</p>
+
+<h3>阻尼</h3>
+<p>回弹：前7.8，后8.0。压缩：前5.0，后5.2。阻尼设定比Zonda Cinque稍软——Carrera GT的推杆悬挂天然就有更强的车身控制能力，不需要过高的阻尼来补偿。后压缩稍高是为了控制加速时中置V10的后坐力。</p>
+
+<h3>空力</h3>
+<p>Carrera GT的原厂空力结构在2004年是最前沿的——底部扩散器、可升降尾翼、底盘全覆盖。FH6里Forza尾翼下压力设65%。不要拉到75%以上——V10需要呼吸，过高的下压力阻力会让本就不以极速见长的Carrera GT在直道上更加吃力。</p>
+
+<h3>刹车</h3>
+<p>平衡：52%前，压力：103%。碳陶刹车在2004年是开创性的——Carrera GT是第一批使用碳陶刹车的量产车。刹车压力不用太高，碳陶的初始咬合力非常强，103%就足够了。前52%的平衡是标准中置设定。</p>
+
+<h3>差速器</h3>
+<p>后差速器：加速锁止65%，减速锁止38%。加速锁止比Zonda Cinque保守一点点——V10的扭矩在高转区增长迅猛，太高的加速锁止会让后轮在出弯时突然一起打滑（没有渐进性）。减速锁止38%给车尾在松油入弯时留一点滑动空间——这种老式超跑的乐趣之一就是用油门的微妙变化控制入弯姿态。</p>
+
+<h2>最适合Carrera GT的赛事类型</h2>
+<p>Carrera GT是为公路赛和高速街头赛而生的。它的V10需要在高速弯之间的大直道上舒展筋骨——短而密的弯道浪费了这颗发动机。峡谷冲刺和海岸冲刺是绝佳场地。直线加速赛——别想了，RWD加手动变速箱在起步阶段就会被双离合四驱车羞辱。雨天——如果你追求刺激可以试试，但612马力在湿地上基本等于你每秒钟都在纠正方向盘。</p>
+
+<h2>调校分享代码</h2>
+<p>Carrera GT的调校社区有一个共同的特点：所有人都对这台车充满感情。你在论坛上很少看到Carrera GT车主抱怨它的缺点——大家都知道它的缺点，但也都知道这就是它的魅力所在。分享代码时注明你是否保留了原厂手动挡（大多数人都留了，换赛车变速箱是对这台车的亵渎）。</p>
+
+<h2>常见调校错误</h2>
+<p><strong>换掉手动变速箱。</strong>有些人为追求圈速把Carrera GT换成赛车双离合。圈速确实快了一点，但你把这台车60%的性格切掉了。Carrera GT的手动变速箱是所有S2车里独一无二的体验——跟趾减档、出弯升档，这是你在FH6里最接近真实赛车手的美妙时刻。</p>
+
+<p><strong>后轮camber太大。</strong>推杆悬挂+宽大的后轮胎+612马力=后轮天然有极强的侧向抓地力。后轮camber超过-2.3会牺牲直线加速牵引力而几乎没有弯道收益。</p>
+
+<p><strong>阻尼太硬。</strong>推杆悬挂自身已经很直接了，你再加硬阻尼就是把车变成了弹簧板——在FH6不完美的路面（大把赛段是这样的）颠得太厉害，轮胎根本贴不住地面。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/porsche-911-gt2-rs-tuning">保时捷911 GT2 RS调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/porsche-cayman-gt4-tuning">保时捷Cayman GT4调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/pagani-zonda-cinque-tuning">帕加尼Zonda Cinque调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/mclaren-765lt-tuning">迈凯伦765LT调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/ferrari-laferrari-tuning">法拉利LaFerrari调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/mercedes-amg-gt-black-series-tuning">AMG GT Black Series调校指南 — FH6最佳调校方案</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6 路特斯 Evija 调校指南 — S2/X级纯电四电机 2000hp 四驱设定，驯服电动猛兽，解决极速失控和刹车过热，附详细参数和赛事推荐。">
+<title>路特斯 Evija 调校指南 — 最佳 S2/X 纯电四驱设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="路特斯 Evija 调校指南 — 最佳 S2/X 纯电四驱设定 | FH6 Wiki">
+<meta property="og:description" content="FH6 路特斯 Evija 调校指南 — S2/X级纯电四电机 2000hp 四驱设定，驯服电动猛兽，解决极速失控和刹车过热，附详细参数和赛事推荐。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="路特斯 Evija 调校指南 — 最佳 S2/X 纯电四驱设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6 路特斯 Evija 调校指南 — S2/X级纯电四电机 2000hp 四驱设定，驯服电动猛兽，解决极速失控和刹车过热，附详细参数和赛事推荐。">
+<link rel="canonical" href="https://fh6wiki.com/guides/lotus-evija-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "路特斯 Evija 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">车列表</a>
+<a href="/map">地图</a>
+<a href="/guides/barn-finds">谷仓发现</a>
+<a href="/guides/houses">房产</a>
+<a href="/guides/tuning-guide-basics">调校</a>
+</nav>
+<main>
+<h1>路特斯 Evija 调校指南 — 最佳 S2/X 纯电四驱设定</h1>
+<p><strong>等级区间:</strong> S2 - X | <strong>基础马力:</strong> 2000hp | <strong>驱动方式:</strong> AWD | <strong>车重:</strong> 1,680kg | <strong>最佳等级:</strong> S2</p>
+
+<p>2000 匹。四个电机。每个车轮一个。这台车的动力输出方式跟你开过的任何燃油车都不一样——没有换挡（单速变速箱），没有涡轮迟滞，没有转速攀升。油门踩下去的那一瞬间，四个电机同时输出它们的全部扭矩，然后你面前的整个世界开始以不合理的速度往你脸上砸。1,680kg 的车重被 2000hp 推着，推重比 1,190hp/吨——这个数字在燃油车世界里是不存在的，它已经超越了物理直觉的范围。</p>
+
+<p>在 X 级，Evija 是没有对手的。它的加速快到你在电视上看 F1 起步都觉得慢的地步。但 X 级的问题是——你几乎只能在直线加速赛或者自定义赛事里用这台车。S2 级才是 Evija 真正能参加常规比赛的等级，而在 S2 级你必须大幅限制马力——原厂 2,000hp 太高了，你得降到 1,200hp 左右才能进入 S2 998 PI。这就引出了 Evija 的核心矛盾：你买它的理由（2000hp）在你实际比赛时用不上。</p>
+
+<p>但不要因此觉得 Evija 在 S2 是废铁。1,200hp + 四个电机 + AWD 在 S2 依然是顶级组合。四电机系统的扭矩分配比任何机械四驱都精准——每个轮子获得的力量是独立的、瞬间的、可编程的。在 FH6 里这个系统被简化成 AWD 参数，但效果保留：Evija 的入弯牵引力和出弯抓地力在 S2 是天花板级别的。调校的重点是在极速（电动单速变速箱的天然劣势）和弯道速度之间找到平衡。</p>
+
+<h2>各等级调校方案</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>1200</td><td>1200</td><td>1.9s</td><td>350 km/h</td><td>9.4</td></tr>
+<tr><td><strong>X (999)</strong></td><td>2000</td><td>1700</td><td>1.5s</td><td>380 km/h</td><td>9.8</td></tr>
+</tbody>
+</table>
+
+<p>S2 级的 Evija 是"降维打击"级别的存在——1,200hp 听起来你砍掉了 40% 的马力，但实际推力仍然远超 S2 里的大部分车。操控评分 9.4 是 S2 顶流。X 级就不谈了，那已经是另一个次元的东西。</p>
+
+<h2>调校参数 — 细节是关键</h2>
+
+<h3>胎压</h3>
+<p>前: 31.0 PSI, 后: 30.0 PSI。Evija 1,680kg 在纯电车算轻（电池包是 70kWh，没有燃油超跑几百公斤的 V12），但仍然是这条清单里第二重的前五名。胎压要兼顾支撑和接触面积。前后差 1 PSI 是因为制动时重量前移——前轮要多一点支撑。</p>
+
+<h3>齿比</h3>
+<p>终传比: 不可调（单速变速箱）。这是 Evija 最大的短板也是最大的特色。纯电车的单速变速箱意味着没有齿轮切换——从静止到极速，只有一个档位。低速加速快得离谱（电机从 0 RPM 满扭矩），但高速加速后劲不足（电机过了某个转速扭矩开始衰减）。调校层面的应对策略是：不要费心优化极速，把 PI 全压在弯道性能上——你赢圈速不靠直道极速，靠弯道。</p>
+
+<h3>定位</h3>
+<p>外倾角: 前 -2.5, 后 -2.0。四电机虽然提供了主动扭矩分配，但纯机械抓地力在极限状态下还是靠轮胎接地面积。前轮 -2.5 应对刹车俯冲，后轮 -2.0 应对加速后蹲。纯电车加速时重量转移比燃油车更剧烈（因为没有发动机旋转惯量的缓冲），后轮需要更多接地余量。前束: 前 0.0, 后 0.2。主销后倾角: 7.5。</p>
+
+<h3>防倾杆</h3>
+<p>前: 34.0, 后: 28.0。这是前杆和后杆差距最大的设定之一——差了 6 个单位。原因是纯电车在重刹时前轴承受的重量比例比燃油车高（电池包的位置相对偏前分布），前轴更需要控制侧倾。后杆 28 相对偏软是为了在纯电的暴力加速中让后悬挂有足够的行程来消化扭矩——太硬的后杆会让后轮在加速时跳。</p>
+
+<h3>弹簧</h3>
+<p>前: 750 lb/in, 后: 650 lb/in。Evija 采用了推杆悬挂（跟 F1 一个原理），弹簧率不需要像传统麦弗逊那么高。前 750 后 650 在推杆系统的轮端表现约等于传统车 900+ 磅的感觉。前簧比后簧高 100 是为了承担重刹负载和电池包的前部重量。车身高度: 降低 0.5 英寸。Evija 原厂高度就是贴着地的那种，0.5 英寸几乎已经是极限。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前 8.8, 后 7.8。压缩: 前 5.5, 后 4.5。纯电车的阻尼调校有一个特殊挑战——加速没有传统"离合器接合"或"涡轮建压"的平滑过渡，而是瞬间满扭矩。后悬挂会在一瞬间被猛烈压缩，回弹阻尼必须在压缩后把车轮快速推回路面。这就是为什么后回弹 7.8 看起来不算低——没有足够的回弹，后轮在加速后被弹出去就回不来了。</p>
+
+<h3>空力</h3>
+<p>Evija 的原厂空力设计已经非常激进了——文丘里隧道 + 巨大后扩散器，据路特斯说能产生 1,800kg 的下压力（在 FH6 里被简化了但效果还在）。如果有空力升级：前扰流板弯道偏向，后扰流板下压力 80%。纯电车的空力特别重要——因为没有发动机声浪和换挡节奏作参考，驾驶员在高速弯对速度的感知会滞后，更容易在不知不觉中超速入弯。高下压力就是你的安全带。</p>
+
+<h3>刹车</h3>
+<p>平衡: 55% 前, 压力: 110%。Evija 有再生制动系统（电机反转发电回充电池），FH6 把这个效果融入了刹车性能但没有单独的参数。1,680kg 在 350+ km/h 的速度下制动，刹车负荷巨大——碳陶刹车是标配但在 FH6 里也有衰减。压力 110% 不是可选项——低于这个值你会发现第一圈和第二圈的刹车效果完全不一样。耐力赛降到 105% 并管理好刹车温度。</p>
+
+<h3>差速器</h3>
+<p>四电机系统在 FH6 里被简化成 AWD 传动系统参数。中央差速器: 50% 后偏。前后各 50% 是因为每个轮子有自己的电机，前后轴之间不需要"偏后"来获得后驱手感——四电机本身就能独立控制每个轮。前后差速器锁定偏保守（加速 40%，减速 20%），因为四个电机的扭矩分配已经做了大部分工作，机械锁止只需要做补充。</p>
+
+<h2>最佳赛事类型</h2>
+<p>S2 公路赛（中高速赛道）是 Evija 的最佳竞技场——弯道速度和出弯加速都是顶尖水平。高速公路赛可以跑但单速变速箱极速有天花板——Jesko、Chiron 会在长直道上把你拉回来。低速技术赛道 Evjia 1,680kg 的惯性会暴露出来，不像 Elise GT1 那样在低速弯里灵巧——但你可以在出弯加速全力碾压对手。雨中表现一般——纯电车的大扭矩在湿地上是一种诅咒，四个电机同时发力滑起来比燃油车更突然。越野勿扰。</p>
+
+<h2>调校分享码</h2>
+<p>Evija 的 S2 调校需求很大——毕竟这是 FH6 里最强的纯电车之一。有人跑出过能在 S2 打败 P1 的 Evija 设定的话来分享。我对 Evija 的雨中调校也很好奇——纯电车在雨中的扭矩管理是不是有专门的调校路径。</p>
+
+<h2>常见调校错误</h2>
+<p><strong>想跑到 2,000hp 但忘算 PI 上限。</strong>2,000hp 是 X 级的，S2 必须降马力。很多人第一次看到 1,200hp 觉得"这不是我要的 Evija"，但 1,200hp 在 S2 仍然够打一切。</p>
+
+<p><strong>用燃油车的逻辑调防倾杆。</strong>纯电车的重量分布和加速特性跟燃油车完全不同——前后防倾杆的差距需要更大（重刹前轴负载重）。</p>
+
+<p><strong>忽略单速变速箱对赛道选择的影响。</strong>选赛道之前看一眼极速需求——如果赛道有超过 1 公里的全油门直道，Evija 的单速变速箱会让你吃瘪。</p>
+
+<p><strong>用 X 级车的驾驶习惯开 S2 比赛。</strong>X 级 Evija 的加速是外星级别的，习惯了之后回到 S2 降马力版你会觉得"慢了"——但实际上 S2 的 Evija 依然比绝大多数对手快，别被自己的感觉骗了。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">所有指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/lotus-elise-gt1-tuning">路特斯 Elise GT1 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/mclaren-p1-tuning">迈凯伦 P1 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/porsche-918-spyder-tuning">保时捷 918 Spyder 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/lamborghini-revuelto-tuning">兰博基尼 Revuelto 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/porsche-911-turbo-s-tuning">保时捷 911 Turbo S 调校指南 — 最佳 FH6 设定</a></li>
+<li><a href="/guides/bmw-m3-tuning">宝马 M3 Competition 调校指南 — 最佳 FH6 设定</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与 Microsoft 或 Playground Games 无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

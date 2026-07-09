@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6路特斯Emira调校指南——A/S1级V6机增400hp后驱，胎压、悬挂、差速器全参数，中置英伦小跑最佳赛道调校方案。">
+<title>路特斯Emira调校指南——FH6最佳A/S1级中置后驱设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="路特斯Emira调校指南——FH6最佳A/S1级中置后驱设定 | FH6 Wiki">
+<meta property="og:description" content="FH6路特斯Emira调校指南——A/S1级V6机增400hp后驱，胎压、悬挂、差速器全参数，中置英伦小跑最佳赛道调校方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="路特斯Emira调校指南——FH6最佳A/S1级中置后驱设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6路特斯Emira调校指南——A/S1级V6机增400hp后驱，胎压、悬挂、差速器全参数，中置英伦小跑最佳赛道调校方案。">
+<link rel="canonical" href="https://fh6wiki.com/guides/lotus-emira-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "路特斯Emira调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>路特斯Emira调校指南——FH6最佳A/S1级中置后驱设定</h1>
+<p><strong>级别范围:</strong> A - S1 | <strong>基础马力:</strong> 400 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,405 kg | <strong>最佳级别:</strong> A / S1</p>
+
+<p>Emira是路特斯最后一台纯燃油车——这个事实本身就值得你收藏一台。3.5升V6机械增压——丰田2GR-FE改良版，路特斯加装了Edelbrock机械增压器——400匹，430牛米，推动1,405公斤的车身。推重比不算惊人，但Emira的底盘是路特斯70年轻量化哲学最后的结晶:挤压铝制底盘，双叉臂悬挂前后都用，液压助力转向（不是电助力——路特斯坚持到最后一刻保留了液压系统）。</p>
+
+<p>在FH6里Emira有两个舒服的位置:A级和S1级。在A级（800 PI），400匹让它在同级别里属于动力中上但操控见长的车——它的同级对手是Porsche Cayman GTS、Alpine A110和BMW M2。在S1（900 PI），你需要给它更多马力，但Emira的底盘完全可以承受——路特斯的双叉臂悬挂天生就有极强的升级空间。跟很多中置后驱不同，Emira不吓人——它的极限是可以渐进接近的，不是那种在0.1秒之间从"抓地"突然变成"看天空"的类型。</p>
+
+<h2>各阶段最佳调校设定</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>A (800)</strong></td><td>400</td><td>430</td><td>4.0s</td><td>290 km/h</td><td>8.3</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>480</td><td>500</td><td>3.4s</td><td>315 km/h</td><td>8.0</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>430</td><td>460</td><td>3.7s</td><td>305 km/h</td><td>8.5</td></tr>
+</tbody>
+</table>
+
+<p>A级800的原厂400匹是Emira最舒服的状态——双叉臂悬挂的天赋在A级被充分体现。S1级480匹版本通过机械增压皮带轮升级和ECU刷写来榨取更多动力。第三行430匹方案是最适合刷圈速的——保留了大部分原厂操控同时多了30匹用于直道。</p>
+
+<h2>调校参数——逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前: 29.5 PSI, 后: 29.0 PSI。中置后驱+1,405公斤=不需要高胎压。前后胎压差0.5 PSI。机械增压的出弯扭矩来得很快，后轮需要最大限度接地面积来消化。</p>
+
+<h3>变速箱齿比</h3>
+<p>最终传动比: 3.90 (A级) / 3.70 (S1级)。手动挡配3.90终传，自动挡配3.70。V6机增的扭矩从2,500转开始就极充沛。换挡时机:手动挡6,500转，自动挡6,800转。</p>
+
+<h3>四轮定位</h3>
+<p>Camber: 前-2.0, 后-2.2。中置后驱+轻量化的标配。Toe: 前0.0, 后0.2。前轮零toe保持转向纯净——液压助力转向反馈极其丰富。Caster: 6.5。</p>
+
+<h3>防倾杆</h3>
+<p>前: 24.0, 后: 26.0。轻量化让防倾杆不需要像重型车那么高。高速赛道后杆降到25.0，山路保持原设。</p>
+
+<h3>弹簧</h3>
+<p>前: 450 lb/in, 后: 500 lb/in。Emira的轻量化+双叉臂+挤压铝底盘意味着它不需要巨大的弹簧硬度。车身高度: 降低1.0英寸。液压助力转向需要一定的悬挂行程来工作。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前7.5, 后8.0。压缩: 前5.0, 后5.5。回弹比常规轻量化车稍高——因为液压转向系统能传递路面信息。压缩保守——机增在颠簸路面需要轮胎持续贴地。</p>
+
+<h3>空力</h3>
+<p>A级方案不建议加尾翼——400匹在290km/h以下不需要空力辅助。S1级方案可以加装Forza尾翼（下压力设45%）。不要超过50%。</p>
+
+<h3>刹车</h3>
+<p>平衡: 52%前, 压力: 100%。中置后驱的刹车平衡接近均衡。升级刹车盘和刹车皮比升级卡钳更划算。液压转向在制动入弯时提供的反馈极为细腻。</p>
+
+<h3>差速器</h3>
+<p>加速锁止: 55%, 减速锁止: 30%。轻量化和机增的线性扭矩输出让55%刚好够用。减速锁止30%保持入弯柔性。A级跟Cayman对战时加速锁止提到60%。</p>
+
+<h2>最适合的赛事类型</h2>
+<p>山路——Emira的精神家园。液压转向在山路发夹弯中是近乎神圣的体验。公路赛——高速赛道能用但直线会被拉过。低速技术赛道——Emira的真正天赋所在。街道赛——车身紧凑能钻进各种缝隙。雨天——可以用但不完美。漂移——能用但底盘不是为漂移优化的。</p>
+
+<h2>调校分享代码</h2>
+<p>Emira的调校社区还在成长——这是台新车。分享你的A级和S1级代码，标注手动挡还是自动挡。我特别想看A级Emira跟Cayman GTS的正面对比数据。</p>
+
+<h2>常见调校错误</h2>
+
+<p><strong>把它当Cayman调。</strong>Emira是液压转向+机械增压，Cayman是电助力+涡轮/自吸——底盘语言完全不同。</p>
+
+<p><strong>过度改装动力忽略底盘。</strong>保持500匹以内，让路特斯工程师一辈子积累的底盘知识为你工作。</p>
+
+<p><strong>轮胎规格升级过头。</strong>宽胎的边际收益在轻量化车上并不显著。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/honda-s2000-tuning">本田S2000调校指南——FH6最佳A级设定</a></li>
+<li><a href="/guides/gordon-murray-t50-tuning">Gordon Murray T.50调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/bac-mono-tuning">BAC Mono调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/mazda-rx-8-tuning">马自达RX-8调校指南——FH6最佳A级设定</a></li>
+<li><a href="/guides/ferrari-488-pista-tuning">法拉利488 Pista调校指南——FH6最佳S1设定</a></li>
+<li><a href="/guides/ariel-atom-tuning">Ariel Atom调校指南——FH6最佳设定</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft或Playground Games无关联。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nissan Silvia S14调校指南 FH6 —— SR20DET直四涡轮220匹RWD，B/A级漂移/赛道双修，1200kg轻量化FR经典，从入门到精通的完整方案。">
+<title>Nissan Silvia S14 调校指南 —— B/A级漂移赛道双修 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Nissan Silvia S14 调校指南 —— B/A级漂移赛道双修 | FH6 Wiki">
+<meta property="og:description" content="Nissan Silvia S14调校指南 FH6 —— SR20DET直四涡轮220匹RWD，B/A级漂移/赛道双修，1200kg轻量化FR经典。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nissan Silvia S14 调校指南 —— B/A级漂移赛道双修 | FH6 Wiki">
+<meta name="twitter:description" content="Nissan Silvia S14调校指南 FH6 —— SR20DET直四涡轮220匹RWD，B/A级漂移/赛道双修，1200kg轻量化FR经典。">
+<link rel="canonical" href="https://fh6wiki.com/guides/nissan-silvia-s14-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Nissan Silvia S14 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Nissan Silvia S14 调校指南 —— B/A级FR漂移也能跑赛道</h1>
+<p><strong>等级范围:</strong> B - A | <strong>基础马力:</strong> 220 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,200 kg | <strong>最佳等级:</strong> A</p>
+
+<p>S14在国内漂移圈的地位不需要我多介绍。SR20DET这颗发动机——2.0升涡轮四缸，原厂220匹，铸铁缸体随便刷到350匹以上不爆缸。1200kg的车重配合FR布局，前后重量比接近55:45，是教科书级别的漂移车基底。FH6里S14的手感还原得不错，车身刚性相比S13有明显提升，底盘在极限状态下的沟通感很清晰，你能在屁股开始滑动之前就感知到。</p>
+
+<p>但S14不只能漂移。很多人忽略了这一点——把悬挂和差速器往赛道方向调，这台车在A级的圈速完全不输同等级FWD和AWD。1200kg的轻量化优势在弯道里太明显了，刹车点可以比对手晚20米，弯心速度也能更高。这篇指南会分别给漂移和赛道两套调校方案。</p>
+
+<h2>各等级调校方案对比</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>B (700)</strong></td><td>220</td><td>275</td><td>6.0s</td><td>230 km/h</td><td>6.3</td></tr>
+<tr><td><strong>A (800)</strong></td><td>340</td><td>390</td><td>4.7s</td><td>275 km/h</td><td>7.3</td></tr>
+</tbody>
+</table>
+
+<p>A级340匹用原厂SR20DET强化一下就能达到，不用换发动机。再往上到400匹以上涡轮迟滞会变明显，1.2吨的轻车身配太大的马力在弯道里反而不太好控制油门。</p>
+
+<h2>赛道向调校参数详解</h2>
+
+<h3>胎压</h3>
+<p>前30.5 PSI，后30.0 PSI。FR车前后胎压可以设得比较接近，因为前后轴重量分配比较均衡。但前轴在制动时承担更多载荷，前轮稍高0.5 PSI防止急刹时胎壁过度压缩。</p>
+
+<h3>变速箱</h3>
+<p>终传比: 4.10 (A级赛道)。SR20DET的扭矩峰值在3800-5600转，齿比要让换挡后转速保持在4000转以上。赛道上常用的3档和4档要设得紧密。4.10的终传比在275km/h以下都有不错的加速，对A级赛事来说完全够用。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber: 前-2.5，后-2.0。FR车转弯时前轮侧倾角度不小，-2.5能确保外侧前轮在弯中保持平坦的接地面。Toe: 前0.0，后0.1 in——赛道设定需要后轴稳定，刹车入弯时车尾摆动是这车最大的毛病。Caster: 7.0。</p>
+
+<h3>防倾杆</h3>
+<p>赛道: 前28.0，后25.0。漂移: 前24.0，后30.0。赛道设定前杆硬于后杆——减少车身侧倾让四个轮子保持接地面。漂移设定反过来——后杆更硬让后轴更容易突破抓地力，前杆软让前轮保持转向能力。</p>
+
+<h3>弹簧</h3>
+<p>赛道: 前480 lb/in，后420 lb/in。漂移: 前400 lb/in，后380 lb/in。1200kg太轻了，弹簧不需要太高。赛道设定硬一点保证弯道姿态，漂移设定软一点让重量转移更渐进。降低1.0英寸。</p>
+
+<h3>阻尼</h3>
+<p>赛道: Rebound前7.0后6.5，Bump前4.5后4.0。漂移: Rebound前5.5后5.0，Bump前3.5后3.0。漂移时车身需要一定的重量转移来帮助起漂，阻尼太硬反而会让车身反应太"脆"。</p>
+
+<h3>空气动力学</h3>
+<p>赛道设定装Forza尾翼，下压力50%。S14原厂空力基本为零，加尾翼在高速弯明显能感觉到后轴更安定。别设太高——S14不靠空力吃饭，太重尾翼反而拖累加速。漂移设定不装空力件。</p>
+
+<h3>刹车</h3>
+<p>平衡: 前55%，压力: 95% (赛道) / 90% (漂移)。1200kg的轻车身不需要太大的制动力。赛道95%够锁死轮胎了，漂移90%让制动更渐进——漂移时锁死后轮是大忌。</p>
+
+<h3>差速器</h3>
+<p>赛道: Accel 70%, Decel 40%。漂移: Accel 85%, Decel 50%。赛道设定偏向稳定出弯，两个后轮都能吃到动力但不会锁太死导致推头。漂移设定把加速锁定拉到85%——起漂后两个后轮一起转，漂得更稳更可控。</p>
+
+<h2>最适合的赛事类型</h2>
+<table>
+<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>公路赛</td><td>A-</td><td>轻量化弯道优势明显，直线会被拉距离</td></tr>
+<tr><td>街道赛</td><td>A</td><td>悬挂够软，颠簸路面不虚</td></tr>
+<tr><td>漂移区</td><td>S</td><td>教科书级别的漂移车，1200kg好控制</td></tr>
+<tr><td>直线加速</td><td>C+</td><td>RWD起步+轻车身=打滑到终点</td></tr>
+</tbody>
+</table>
+
+<h2>常见调校错误</h2>
+<p><strong>赛道和漂移用同一套设定。</strong>S14最大的优势就是只要花10分钟换设定就能从圈速车变成漂移车。混着用两样都做不好。</p>
+
+<p><strong>漂移时后胎压设太高。</strong>漂移需要后轮持续滑移，胎压太高胎面温度飙升后抓地力反而回来了，漂到一半突然"抓"住地是最尴尬的。后胎28-30 PSI最合适。</p>
+
+<p><strong>赛道设定后防倾杆太硬。</strong>RWD轻量车后杆太硬弯中会突然甩尾，没有渐进感。S14的底盘不需要后杆来帮助转向，方向盘的反馈本身已经足够清晰。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/toyota-gr-corolla-tuning">Toyota GR Corolla 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/honda-integra-type-r-tuning">Honda Integra Type R 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/ford-escort-rs-cosworth-tuning">Ford Escort RS Cosworth 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/bmw-m3-tuning">BMW M3 Competition 调校指南 —— 最佳方案 | FH6</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

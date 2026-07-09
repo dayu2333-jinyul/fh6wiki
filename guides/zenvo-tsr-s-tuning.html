@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Zenvo TSR-S调校指南 FH6 —— 5.8L双机械增压V8 1177匹RWD，S2/X级丹麦猛兽，倾斜尾翼过弯黑科技，如何驯服这台1495kg的赛道武器。">
+<title>Zenvo TSR-S 调校指南 —— S2/X级丹麦猛兽 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Zenvo TSR-S 调校指南 —— S2/X级丹麦猛兽 | FH6 Wiki">
+<meta property="og:description" content="Zenvo TSR-S调校指南 FH6 —— 5.8L双机械增压V8 1177匹RWD，S2/X级赛道武器，倾斜尾翼过弯黑科技。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zenvo TSR-S 调校指南 —— S2/X级丹麦猛兽 | FH6 Wiki">
+<meta name="twitter:description" content="Zenvo TSR-S调校指南 FH6 —— 5.8L双机械增压V8 1177匹RWD，S2/X级赛道武器。">
+<link rel="canonical" href="https://fh6wiki.com/guides/zenvo-tsr-s-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Zenvo TSR-S 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Zenvo TSR-S 调校指南 —— 如何驯服丹麦1177匹猛兽</h1>
+<p><strong>等级范围:</strong> S2 - X | <strong>基础马力:</strong> 1,177 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,495 kg | <strong>最佳等级:</strong> S2</p>
+
+<p>Zenvo TSR-S是一台应该被关在笼子里的车。5.8升V8加上两个机械增压器，1177匹马力只推后轮，没有任何电子辅助来救你——这基本上就是把一头公牛放在瓷器店里然后告诉你"没事它很乖的"。但这也是它迷人的地方。TSR-S最出名的是那个会倾斜的尾翼，过弯时能向弯心倾斜最多20度，在FH6里这个功能被还原了，而且真的有用——你在高速弯里能明显感觉到后轴被一只看不见的手按在地上。</p>
+
+<p>S2等级是TSR-S最平衡的状态。1177匹在S2属于中上水平，1495kg的车重相比Chiron之类的大象轻了300多公斤，弯道响应快很多。X级可以把马力拉到1400匹以上，但说实话意义不大——S2的1177匹已经需要极高的油门控制技巧了，再加马力只是让轮胎更早变成烟雾。这台车的正确打开方式是：别贪马力，把底盘和空力调到极致，让弯道速度弥补直线上的差距。</p>
+
+<h2>各等级调校方案对比</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 (998)</strong></td><td>1,177</td><td>1,100</td><td>2.5s</td><td>370 km/h</td><td>9.1</td></tr>
+<tr><td><strong>X (999)</strong></td><td>1,420</td><td>1,300</td><td>2.1s</td><td>410 km/h</td><td>8.8</td></tr>
+</tbody>
+</table>
+
+<p>S2是甜点。X级马力更高但操控评分反而降了——因为RWD底盘的抓地力极限已经到顶了，多余的300匹只是让后轮更早突破抓地力。如果你在S2级别被AWD车在直线上拉开距离，拼弯道赢回来。</p>
+
+<h2>调校参数详解</h2>
+
+<h3>胎压</h3>
+<p>前30.0 PSI，后29.5 PSI。TSR-S车重分配接近45:55（中置发动机偏后），后轮负担比前轮重。胎压稍低能增加后轮接地面，但RWD在弯中后轮滑移比AWD多，胎压太低会导致胎块过热。29.5是实测下来后轮温度最均匀的值。</p>
+
+<h3>变速箱</h3>
+<p>终传比: 3.20 (S2)。机械增压V8的扭矩从2500转就开始爆发，不需要短齿比来拉转速。3.20的终传比让2档到5档覆盖了几乎所有弯道场景。别把1档设太长——低速弯出弯需要1档的瞬间爆发力。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber: 前-2.8，后-2.2。RWD超跑的前轮camber要狠一点，高速弯前轮侧倾非常严重。后轮-2.2保证出弯时最大的接地面。Toe: 前0.0，后0.2 in——RWD高马力车后轴需要明显的toe-in来防止制动时车尾甩动。Caster: 7.5，高caster让前轮在弯中自动增加camber。</p>
+
+<h3>防倾杆</h3>
+<p>前35.0，后30.0。中置发动机的车重心靠后，车身侧倾中心也在后面，所以前杆必须比后杆硬才能让前轴在弯中有足够的响应。后杆30已经在临界值——再硬后轴会突然失去抓地力，没有预警的那种。</p>
+
+<h3>弹簧</h3>
+<p>前900 lb/in，后800 lb/in。1000+匹的RWD车需要强弹簧来控制俯仰——刹车时车头向下栽的幅度直接决定入弯稳定性。后弹簧比前面软一点是为了保证出弯时后轮能压住地面。降低1.2英寸，TSR-S原厂高度偏保守。</p>
+
+<h3>阻尼</h3>
+<p>Rebound: 前10.0，后9.5。Bump: 前6.0，后5.5。弹簧硬了阻尼也得跟上，不然车会像没有减震器一样跳。赛道用这个设定没问题，街道场景各降1.5——TSR-S在颠簸路面上阻尼太硬会导致车轮离地，RWD车轮离地基本等于失控。</p>
+
+<h3>空气动力学</h3>
+<p>TSR-S的原厂空力已经很强——前唇、侧裙、扩散器加标志性倾斜尾翼。S2设定下尾翼下压力设75%。别贪心设到90%，TSR-S的极速会被拖死。倾斜尾翼在弯中的效果FH6已经帮你算了，不需要额外调。</p>
+
+<h3>刹车</h3>
+<p>平衡: 前55%，压力: 125%。1495kg加上300+km/h的入弯速度，刹车是TSR-S调校里最容易被忽略但最致命的部分。125%压力是底线。碳陶瓷刹车配赛用刹车片。如果刹车点总是找不准，先把压力降到120%确保不锁死。</p>
+
+<h3>差速器</h3>
+<p>Accel: 75%, Decel: 45%。RWD超跑的差速器锁定值必须高——出弯时后轴要确保两个轮子都输出动力。减速锁定45%帮助刹车入弯时车尾不甩。降到40%以下会发现车尾在刹车时左右摇摆。</p>
+
+<h2>最适合的赛事类型</h2>
+<table>
+<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>公路赛</td><td>S</td><td>倾斜尾翼加持下高速弯是这车的绝对主场</td></tr>
+<tr><td>街道赛</td><td>A-</td><td>悬架太硬，颠簸路面很吃力</td></tr>
+<tr><td>直线加速</td><td>A</td><td>RWD起步吃亏，后段追回来不难</td></tr>
+<tr><td>高速巡航</td><td>S</td><td>370km/h巡航稳如高铁</td></tr>
+</tbody>
+</table>
+
+<h2>常见调校错误</h2>
+<p><strong>X级无脑堆马力。</strong>从1177拉到1400匹在圈速上几乎没有提升——每个弯道后轮都在打滑，油门只能给50%。快车不是马力大的车，是弯道里能开油门的车。</p>
+
+<p><strong>防倾杆前后一样硬。</strong>中置发动机重心靠后，前后防倾杆设定不能照搬FR车。后杆太硬会导致极其剧烈的突然甩尾，根本没有救车的窗口。</p>
+
+<p><strong>忽略刹车压力。</strong>很多人把全部注意力放在马力和悬挂上，刹车随便设100%。TSR-S在S2赛事里入弯速度轻松300+，刹车压力不够的话制动距离比对手多出几十米。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/bugatti-veyron-super-sport-tuning">Bugatti Veyron Super Sport 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/ferrari-enzo-tuning">Ferrari Enzo 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/lamborghini-murcielago-sv-tuning">Lamborghini Murcielago SV 调校指南 —— 最佳方案 | FH6</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

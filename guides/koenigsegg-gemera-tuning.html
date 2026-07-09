@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Koenigsegg Gemera FH6 调校指南，S2级四座混动超跑1700hp四驱最佳调校方案，三缸双涡轮混动参数，胎压空力差速器完整攻略。">
+<title>Koenigsegg Gemera 调校指南 — FH6 最佳调校方案 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Koenigsegg Gemera 调校指南 — FH6 最佳调校方案">
+<meta property="og:description" content="Koenigsegg Gemera FH6 调校指南，S2级四座混动超跑1700hp四驱最佳调校方案，三缸双涡轮混动参数，胎压空力差速器完整攻略。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Koenigsegg Gemera 调校指南 — FH6 最佳调校方案">
+<meta name="twitter:description" content="Koenigsegg Gemera FH6 调校指南，S2级四座混动超跑1700hp四驱最佳调校方案，三缸双涡轮混动参数，胎压空力差速器完整攻略。">
+<link rel="canonical" href="https://fh6wiki.com/guides/koenigsegg-gemera-tuning">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Koenigsegg Gemera 调校指南 — FH6 最佳调校方案","description":"Koenigsegg Gemera FH6 调校指南，S2级四座混动超跑1700hp四驱最佳调校方案，三缸双涡轮混动参数，胎压空力差速器完整攻略。","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Koenigsegg Gemera 调校指南 — FH6 最佳调校方案</h1>
+<p><strong>级别范围:</strong> S2 998 | <strong>基础马力:</strong> 1700 hp (综合) | <strong>驱动方式:</strong> AWD 四驱 | <strong>车重:</strong> 1850 kg | <strong>最佳级别:</strong> S2 998</p>
+
+<p>Gemera是FH6里最矛盾的一辆车。它是一辆四座GT——后排能坐两个成年人，有杯架，有中控屏幕——但它有1700匹马力。它的发动机是一个2.0升三缸双涡轮，排量比飞度还小，但输出却直逼Venom F5。说实话每次看到这个数据我都觉得瑞典人是不是搞错了什么物理常数。</p>
+<p>三缸双涡轮加三个电机的动力系统听起来像太空科技，实际开起来也像。低转速时电机无声地把你推出去，涡轮起压后三缸开始咆哮——声音不像V8那么厚重，更像一只愤怒的机械昆虫。但别被排量迷惑了，这1700匹是真实的，直道上把大多数超跑秒成渣。</p>
+<p>但这车最大的问题是1850kg的车重。四座碳纤维车身听着轻量化，但电池+电机+两个后排座椅把重量推到了离谱的程度。弯道里惯性感非常明显——跟一辆1.2吨的Bolide比，Gemera需要更早刹车、更慢入弯、更晚给油。调校的重点就是用四驱和悬挂来对抗这个重量。</p>
+
+<h2>S2 998 级最佳调校参数</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S2 998 (原厂+)</strong></td><td>1700</td><td>3500</td><td>1.9s</td><td>400 km/h</td><td>8.0</td></tr>
+<tr><td><strong>S2 998 (公路GT)</strong></td><td>1880</td><td>3700</td><td>1.8s</td><td>420 km/h</td><td>8.3</td></tr>
+<tr><td><strong>S2 998 (赛道)</strong></td><td>1750</td><td>3550</td><td>1.9s</td><td>405 km/h</td><td>8.6</td></tr>
+</tbody>
+</table>
+
+<p>赛道版降了马力换操控，8.6的操控分在1850kg这个重量级已经很了不起。公路GT版适合高速环路，赛道版适合绝大多数S2赛事。</p>
+
+<h2>详细调校参数</h2>
+
+<h3>胎压</h3>
+<p>前2.3 bar / 后2.2 bar。1850kg的体重需要高胎压维持胎面形状。前后差0.1是因为前轴在刹车和入弯时承受巨大压力，胎压稍高一点防止横向变形过度。</p>
+
+<h3>变速箱</h3>
+<p>最终传动比3.30。Koenigsegg自研的9速光速变速箱本身齿比非常好——不需要大改。微调1-4档收紧，让城市和低速弯出弯加速更猛烈。5档以上保持原厂间距，纯做巡航和极速。</p>
+
+<h3>悬挂几何</h3>
+<p>前束角 -0.1 / 后束角 0.0，前外倾 -2.0 / 后外倾 -1.5，后倾角7.2度。车重导致转弯时外侧轮胎的负载远超轻量超跑，需要足够的外倾确保胎面平整。后束为零——1850kg的车需要灵活的入弯响应来弥补重量惯性。</p>
+
+<h3>防倾杆</h3>
+<p>前34.0 / 后28.0。前后都很硬。1850kg在弯道里的侧倾如果不加控制，外侧悬挂会触底，瞬间失去所有抓地。前杆硬了6.0是为了防推头。</p>
+
+<h3>弹簧</h3>
+<p>前720 / 后680 (lbs/in)。前后都偏硬，对抗重量的基本手段。后弹簧略软保持出弯牵引力——四驱系统能把相当一部分扭矩送后轴，后悬软一点有助于后轮咬住地面。</p>
+
+<h3>减震</h3>
+<p>回弹前11.5 / 后10.5，压缩前7.5 / 后7.0。回弹阻尼大是为了控制车身在高速弯的上下运动——1850kg的质量一旦开始上下跳动就不容易停下来。压缩阻尼适中，既要吸收路面冲击又不能让车身扎下去太多。</p>
+
+<h3>空力</h3>
+<p>前后下压力中高，比例约5:5。Gemera这车不需要偏前后的空力分配——四驱弥补了任何不平衡。重点是总量——最大下压力在高弯里的信心远大于那点极速损失。</p>
+
+<h3>刹车</h3>
+<p>刹车平衡偏前48%，压力140%拉满。碳陶瓷刹车压力给足。1850kg要停下来需要巨大的制动力——偏前一丁点是因为刹车时重心前移太猛，后轮附着力不足容易抱死。</p>
+
+<h3>差速器</h3>
+<p>前差加速60% / 减速30%，后差加速75% / 减速35%，中央差速后偏60%。这是Gemera调校里最重要的一组数据。中差后偏60%让车在弯道中更像后驱——不然1850kg的前后平衡会变成疯狂推头。后差加速锁定75%确保出弯时两侧后轮同锁发力。</p>
+
+<h2>驾驶技巧</h2>
+<p>开Gemera的第一个诀窍就是——把它当GT开，不要当超跑开。1850kg的物理定律决定了你不能用296 GTB的方式来过弯。刹车点比你的直觉要早至少30米。入弯时带一点点拖刹帮助车头转进去，过了弯心后渐进式给油——三缸混动的扭矩曲线很特殊，电机先帮你推，然后涡轮起压后再来一波推力。这个「两段式加速」很容易让人给油过早，要注意节奏。高速弯是Gemera相对舒适的区域——四驱+下压力在高速弯稳得住。这车最闪耀的场景是那些直道占比很高的赛道，它能用直道速度把弯道里丢的时间全补回来。还有——Gemera可以带三个乘客，周末跟朋友联机的时候选它比选纯双座超跑有意思。雨天这车表现不错，四驱+车重=湿地抓地力稳。</p>
+
+<h2>最佳赛事类型</h2>
+<table>
+<tr><th>赛事类型</th><th>评级</th><th>说明</th></tr>
+<tr><td>公路赛</td><td>S</td><td>高速赛道S级。低速多弯赛道降为B级</td></tr>
+<tr><td>街头赛</td><td>A</td><td>四驱应对湿滑石板路，车身大注意窄路</td></tr>
+<tr><td>拉力赛</td><td>C</td><td>1850kg的四驱能跑但毫无乐趣</td></tr>
+<tr><td>直线加速</td><td>S</td><td>0-400-0世界纪录保持者，直线加速无敌</td></tr>
+<tr><td>漂移区</td><td>C</td><td>太沉了加上四驱，漂起来姿态笨拙</td></tr>
+</table>
+
+</main>
+<footer class="site-footer">
+<p>FH6 Wiki 是玩家自制资源站。Forza Horizon 为 Xbox Game Studios 旗下商标。所有游戏资产归 Microsoft 所有。</p>
+</footer>
+<script defer src="/js/analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6捷豹F-Type R调校指南——S1级V8机增575hp四驱，胎压、悬挂、差速器全参数，英伦GT肌肉跑车AWD最佳赛道调校方案。">
+<title>捷豹F-Type R调校指南——FH6最佳S1四驱GT设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="捷豹F-Type R调校指南——FH6最佳S1四驱GT设定 | FH6 Wiki">
+<meta property="og:description" content="FH6捷豹F-Type R调校指南——S1级V8机增575hp四驱，胎压、悬挂、差速器全参数，英伦GT肌肉跑车AWD最佳赛道调校方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="捷豹F-Type R调校指南——FH6最佳S1四驱GT设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6捷豹F-Type R调校指南——S1级V8机增575hp四驱，胎压、悬挂、差速器全参数，英伦GT肌肉跑车AWD最佳赛道调校方案。">
+<link rel="canonical" href="https://fh6wiki.com/guides/jaguar-f-type-r-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "捷豹F-Type R调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>捷豹F-Type R调校指南——FH6最佳S1四驱GT设定</h1>
+<p><strong>级别范围:</strong> S1 | <strong>基础马力:</strong> 575 | <strong>驱动方式:</strong> AWD | <strong>车重:</strong> 1,745 kg | <strong>最佳级别:</strong> S1</p>
+
+<p>F-Type R是那种让你感到矛盾的车。5.0升机械增压V8——AJ133发动机，捷豹从2009年一直用到现在的老伙计——575匹从任何角度来说都不缺。全时四驱让起步像弹射一样利索，1,745公斤的车重对一台GT来说不算过分。在FH6的S1级别，F-Type R的纸面数据跟BMW M3 Competition几乎平起平坐。但开起来呢？两台车完全不一样。M3像个精密手术刀，F-Type R像一把有性格的英国大锤——粗暴、声浪炸裂、但意外地在你需要的时候能给够手感。</p>
+
+<p>机械增压的扭矩响应是F-Type R的灵魂——油门踩下去，增压器瞬间起压，没有涡轮迟滞那种"等一秒"的尴尬。8速ZF自动变速箱在FH6里被模拟得足够快，但齿比偏长（省油优先的副作用）。VTG四驱系统默认偏后驱——捷豹故意这么调来保留驾驶乐趣。你在弯中能感觉到车尾在蠢蠢欲动，但AWD在前轮开始滑动时悄悄介入，把你从丢脸边缘拉回来。这种似危实安的动态是F-Type R最上瘾的地方。</p>
+
+<h2>各阶段最佳调校设定</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 (900)</strong></td><td>575</td><td>700</td><td>3.3s</td><td>300 km/h</td><td>7.8</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>650</td><td>780</td><td>2.9s</td><td>320 km/h</td><td>7.5</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>530</td><td>650</td><td>3.6s</td><td>310 km/h</td><td>8.2</td></tr>
+</tbody>
+</table>
+
+<p>575匹原厂设定是日常驾驶最舒心的方案。650匹版本通过小皮带轮升级来榨取机械增压潜力，0-100快了0.4秒但操控评分从7.8掉到7.5——多出来的动力让AWD系统更忙、前轮更容易突破抓地。530匹降马力方案看似保守但实际上最有趣——减了45匹把PI全堆到悬挂和轻量化上，极速反而因为轻量化快了一些，操控评分8.2在S1四驱里算稀有。</p>
+
+<h2>调校参数——逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前: 31.5 PSI, 后: 31.0 PSI。AWD四驱的胎压需要比后驱车更趋近于平衡——前轮也要参与驱动，不能像后驱车那样刻意给后轮更多照顾。31.5前31.0后是个均衡设定，前后温差控制在0.5 PSI以内。前轮温度在比赛中通常更高（因为转向+驱动+制动全部集中在前轮），如果差距过大把前轮降0.5 PSI。</p>
+
+<h3>变速箱齿比</h3>
+<p>最终传动比: 3.55 (S1)。原厂ZF 8HP的齿比偏长——捷豹工程师为了巡航油耗把六七档拉得极长。3.55的终传把齿比收紧，让二三四档的密度足够用于赛道。机械增压的扭矩从2,000转开始就极其充沛，不需要像自吸车那样靠短齿比维持转速。最高档能拉到310km/h且不会憋在低转区。换挡时机在6,500转——AJ133在6,800转达到峰值功率，6,500转升挡刚好落入扭矩峰区。</p>
+
+<h3>四轮定位</h3>
+<p>Camber: 前-2.2, 后-1.6。前置引擎四驱的标配——前轮承担双重载荷（转向+驱动），需要更大负倾。后轮-1.6对AWD足够——四驱的出弯牵引力来自前轮配合，后轮不需要极致负倾来维持抓地。Toe: 前0.1, 后0.2。AWD的前轮toe-in让转向不是太敏感——1.7吨的四驱车要是转向太神经质会很累。后轮0.2 toe-in维持高速稳定。Caster: 7.0。</p>
+
+<h3>防倾杆</h3>
+<p>前: 30.0, 后: 28.0。四驱车前杆比后杆硬是标准配置——前杆30.0控制1.7吨车身在弯中的侧倾，后杆28.0给车尾足够的旋转积极性但又不过分。AWD的自然倾向是转向不足（前轮又要转向又要驱动），稍硬的后杆能在松油入弯时帮车头转向。如果你跑的是大弯道高速赛道，后杆降到26.0能让后悬在高速弯更安稳。</p>
+
+<h3>弹簧</h3>
+<p>前: 680 lb/in, 后: 600 lb/in。前置引擎+机械增压的额外重量意味着前弹簧比常规自吸V8还要硬。后弹簧600磅是对GT身份的妥协——太硬会损失捷豹最引以为傲的驾乘质感。车身高度: 降低1.2英寸。F-Type R出厂已经偏低，降太多悬挂行程不足会导致在起伏路面弹跳。GT的底线是不能降成趴地姿态。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前8.5, 后7.5。压缩: 前5.5, 后5.0。回弹设置跟BMW M3的理念类似——控制重型AWD车身的姿态恢复。压缩偏保守是为了在路上维持轮胎贴地。F-Type R的自适应避震出厂调校就是舒适取向，在FH6里手动拉硬回弹可以弥补赛道上的姿态问题但不毁掉GT的基因。</p>
+
+<h3>空力</h3>
+<p>F-Type R原厂有主动式尾翼（110km/h自动升起）。在FH6里加装Forza尾翼和Forza前唇，尾翼下压力设在55%。超过55%的话极速掉到290以下——这个数字在S1级别会被大直道拉开无法挽回的差距。55%是刚好给后轴一定高速稳定性同时保持300km/h极速的甜点。前唇选抓地取向，平衡AWD的推头倾向。</p>
+
+<h3>刹车</h3>
+<p>平衡: 54%前, 压力: 105%。前置四驱靠前刹停车是常规设定。54%前46%后的分配让制动时重心前移得到妥善处理。压力105%对1.7吨来说刚好——原厂F-Type R的刹车配置不差但也不是顶配，105%的压力弥补。比赛时如果连续5圈以上感觉刹车距离拉长，压力加到110%。</p>
+
+<h3>差速器</h3>
+<p>中心差速: 60%后偏。F-Type R的AWD系统默认就是偏后驱，60%后偏让车的性格更接近后驱GT而不是沉闷的AWD推头机。前差速: 加速锁止30%, 减速锁止10%。前轮锁止保持保守——前差锁太多转向沉重且推头严重。后差速: 加速锁止60%, 减速锁止35%。60%加速锁止让机增扭矩高效分配到两个后轮，35%减速锁止给予入弯时的车尾稳定感。</p>
+
+<h2>最适合的赛事类型</h2>
+<p>公路赛——F-Type R在AWD加持下是S1级别的全能选手。高速赛道尤其有优势——AWD出弯牵引力让你在直道上先人一步。街道赛——能用，但车身偏宽，在小巷里像是用一把大号的英国钥匙开小门。雨天——F-Type R的天堂。AWD在湿地的优势比其他任何属性都大，雨中S1赛道F-Type R几乎是作弊。漂移——不太适合，AWD即使偏后驱也不够纯粹，漂移姿态笨拙。直线加速——四驱起步在任何AWD GT中都算一流，但不要跟纯后驱肌肉车比极速。</p>
+
+<h2>调校分享代码</h2>
+<p>F-Type R的调校社区不大但讨论质量很高。大家对这台车的认知很一致——它不是最快的也不是最刺激的，但是S1级别最"完整"的体验之一。如果你有兼顾日常驾驶和赛道的均衡设定，分享出来。另外加分项是调出跟真实F-Type R一样的排气回火——某些排气改装会得到那种标志性的爆裂声。</p>
+
+<h2>常见调校错误</h2>
+
+<p><strong>把AWD当无敌模式调。</strong>有人觉得AWD车不需要精心调校悬挂和差速器——大错特错。AWD只是多了前轮驱动，如果悬挂、胎压和差速器不匹配，AWD的四轮驱动反而会在弯中互相较劲，四个轮子各往不同方向扯。特别是前差速锁止调太高的时候。</p>
+
+<p><strong>忽视机械增压的扭矩曲线。</strong>AJ133的扭矩从2,000转开始几乎是一条直线拉到6,500转。有人用NA车的思路去配齿比——把一二档调得极短来"拉转速"。机增不需要这样——短齿比只会让换挡变频繁，浪费了机增超级平坦的扭矩平台。</p>
+
+<p><strong>降太低。</strong>F-Type R是台GT，不是一台硬核赛道工具。把它降得像台趴地改装车会毁了悬挂几何——双叉臂前悬的camber曲线在极端降低后会反弓，弯中外侧轮变成正倾。保持1.2寸以内的降幅。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/bmw-m3-tuning">宝马M3 Competition调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/ford-mustang-shelby-gt500-tuning">福特Mustang Shelby GT500调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/ferrari-812-superfast-tuning">法拉利812 Superfast调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/aston-martin-valkyrie-tuning">阿斯顿马丁Valkyrie调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/bmw-m4-tuning">宝马M4 Competition调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/lotus-emira-tuning">路特斯Emira调校指南——FH6最佳设定</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft或Playground Games无关联。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

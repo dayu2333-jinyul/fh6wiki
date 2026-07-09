@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chevrolet Camaro ZL1 FH6 调校指南，S1级大马力后驱肌肉车公路赛调校方案，V8机械增压650hp参数，胎压悬挂差速器完整攻略。">
+<title>Chevrolet Camaro ZL1 调校指南 — FH6 最佳调校方案 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Chevrolet Camaro ZL1 调校指南 — FH6 最佳调校方案">
+<meta property="og:description" content="Chevrolet Camaro ZL1 FH6 调校指南，S1级大马力后驱肌肉车公路赛调校方案，V8机械增压650hp参数，胎压悬挂差速器完整攻略。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chevrolet Camaro ZL1 调校指南 — FH6 最佳调校方案">
+<meta name="twitter:description" content="Chevrolet Camaro ZL1 FH6 调校指南，S1级大马力后驱肌肉车公路赛调校方案，V8机械增压650hp参数，胎压悬挂差速器完整攻略。">
+<link rel="canonical" href="https://fh6wiki.com/guides/chevrolet-camaro-zl1-tuning">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Chevrolet Camaro ZL1 调校指南 — FH6 最佳调校方案","description":"Chevrolet Camaro ZL1 FH6 调校指南，S1级大马力后驱肌肉车公路赛调校方案，V8机械增压650hp参数，胎压悬挂差速器完整攻略。","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Chevrolet Camaro ZL1 调校指南 — FH6 最佳调校方案</h1>
+<p><strong>级别范围:</strong> S1 900 | <strong>基础马力:</strong> 650 hp | <strong>驱动方式:</strong> RWD 后驱 | <strong>车重:</strong> 1770 kg | <strong>最佳级别:</strong> S1 900</p>
+
+<p>ZL1在FH6里是那种典型的「技术检测车」——开得好说明你油门控制过关，开不好就是原地转圈机器。机械增压的V8跟涡轮完全不一样，油门响应零延迟，踩多少输出多少，没有涡轮蓄压那一下缓冲。对新手来说这很致命，因为一不小心就给多了；对进阶玩家来说这是最好的反馈。</p>
+<p>原厂ZL1的底盘其实已经很好了，Alpha平台在肌肉车里属于顶尖水平。调校要做的不是大改，而是让它更「听话」——降低出弯时后轮突然打滑的概率，同时保留机械增压那种拳拳到肉的推背感。</p>
+<p>ZL1最大的对手不是其他车，是轮胎。650匹全部给后轮，胎温管理比什么都重要。冷胎状态前两圈一定要温柔，不然就是烟比速度大。</p>
+
+<h2>S1 900 级最佳调校参数</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 900 (原厂+)</strong></td><td>650</td><td>868</td><td>3.5s</td><td>318 km/h</td><td>7.6</td></tr>
+<tr><td><strong>S1 900 (街道)</strong></td><td>780</td><td>950</td><td>3.0s</td><td>340 km/h</td><td>8.2</td></tr>
+<tr><td><strong>S1 900 (赛道)</strong></td><td>735</td><td>915</td><td>3.1s</td><td>332 km/h</td><td>8.6</td></tr>
+</tbody>
+</table>
+
+<p>赛道版降了点马力但整体圈速更快——机械增压的扭矩不需要极限马力来刷圈速，稳定可控的出弯比多50匹更有用。</p>
+
+<h2>详细调校参数</h2>
+
+<h3>胎压</h3>
+<p>前2.1 bar / 后1.9 bar。后胎压低一点是因为起步和出弯时后轮升温极快。冷胎压后轮比前轮低0.2，跑热后前后能稳定在接近的温度区间。</p>
+
+<h3>变速箱</h3>
+<p>最终传动比3.91。关键是把3-4-5档收紧，这是赛道最常用的三个档位。机械增压在高转区声音像撕裂金属，收紧齿比是为了让你多听这个声音。</p>
+
+<h3>悬挂几何</h3>
+<p>前束角 +0.1 / 后束角 +0.1，前外倾 -1.8 / 后外倾 -1.2，后倾角7.0度。前后都加一点正束——大马力后驱需要直线稳定性。</p>
+
+<h3>防倾杆</h3>
+<p>前33.0 / 后22.0。前硬后软很明显——用来对抗大马力后驱在弯中的转向过度。</p>
+
+<h3>弹簧</h3>
+<p>前600 / 后480 (lbs/in)。后弹簧比前弹簧软不少就是为了出弯牵引力。后驱大马力车最怕的就是后悬太硬导致轮胎负载波动。</p>
+
+<h3>减震</h3>
+<p>回弹前9.0 / 后7.5，压缩前6.0 / 后4.8。整体偏软但回弹控制偏紧。</p>
+
+<h3>空力</h3>
+<p>尾翼角度中位，前唇角度中低位。不要贪下压力——1770kg已经够重了。</p>
+
+<h3>刹车</h3>
+<p>刹车平衡偏前48%，压力120%。肌肉车刹车普遍不如欧系超跑，压力稍微拉高。</p>
+
+<h3>差速器</h3>
+<p>加速锁定70% / 减速锁定25%。加速锁定高是为了出弯时两侧后轮同时发力。减速锁定低是为了让入弯时车尾能灵活跟进。</p>
+
+<h2>驾驶技巧</h2>
+<p>开ZL1的核心技巧就是「右脚教育」。机械增压的扭矩从2000转开始就全给你了，不像涡轮要等。出弯给油要像拧音量旋钮一样慢慢转，不能啪一下开到底。三档出弯是最佳选择，用四档也行但推背感没那么爽。高速弯是它的快乐区——四档4500转稳住油门，车身微侧但可控。雨天嘛我劝你别——650匹后驱+雨天=你在方向盘后面看后轮画圈圈。还有一个技巧——利用车重惯性，ZL1入弯时松油后车尾会自然往外带，这个轻微的转向过度可以利用来帮助入弯。</p>
+
+<h2>最佳赛事类型</h2>
+<table>
+<tr><th>赛事类型</th><th>评级</th><th>说明</th></tr>
+<tr><td>公路赛</td><td>A</td><td>高速赛道很强，低速弯多就需要更多技巧</td></tr>
+<tr><td>街头赛</td><td>A</td><td>悬挂调软后适合马路，宽体注意窄路</td></tr>
+<tr><td>拉力赛</td><td>D</td><td>后驱+泥地，唯一结果就是横向移动</td></tr>
+<tr><td>直线加速</td><td>A</td><td>机械增压后段猛，0-200很快</td></tr>
+<tr><td>漂移区</td><td>S</td><td>650匹后驱——这就是为漂移生的</td></tr>
+</table>
+
+</main>
+<footer class="site-footer">
+<p>FH6 Wiki 是玩家自制资源站。Forza Horizon 为 Xbox Game Studios 旗下商标。所有游戏资产归 Microsoft 所有。</p>
+</footer>
+<script defer src="/js/analytics.js"></script>
+</body>
+</html>

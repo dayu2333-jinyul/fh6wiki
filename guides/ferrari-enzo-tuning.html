@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ferrari Enzo调校指南 FH6 —— 6.0L V12自然吸气660匹RWD，S1/S2级传奇超跑，F1序列式波箱，如何让这台1365kg的V12猛兽乖乖听话。">
+<title>Ferrari Enzo 调校指南 —— S1/S2级V12传奇 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Ferrari Enzo 调校指南 —— S1/S2级V12传奇 | FH6 Wiki">
+<meta property="og:description" content="Ferrari Enzo调校指南 FH6 —— 6.0L V12自然吸气660匹RWD，S1/S2级传奇超跑，F1序列式波箱调校方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ferrari Enzo 调校指南 —— S1/S2级V12传奇 | FH6 Wiki">
+<meta name="twitter:description" content="Ferrari Enzo调校指南 FH6 —— 6.0L V12自然吸气660匹RWD，S1/S2级传奇超跑。">
+<link rel="canonical" href="https://fh6wiki.com/guides/ferrari-enzo-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Ferrari Enzo 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Ferrari Enzo 调校指南 —— 怎么让660匹V12乖乖听话</h1>
+<p><strong>等级范围:</strong> S1 - S2 | <strong>基础马力:</strong> 660 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,365 kg | <strong>最佳等级:</strong> S1</p>
+
+<p>Enzo是那种你一坐进去就知道它不是好惹的车。6.0升V12，自然吸气，660匹，红线8200转。没有涡轮，没有混动，没有电子保姆——就一台V12和你的右脚之间没有任何缓冲。FH6里Enzo的发动机声音还原得极好，从4000转以下的低沉到7000转以上的尖叫，每一次升档都有一种把车往墙上推的暴力感。F1序列式波箱的换挡速度也让人上瘾，60毫秒完成一次升档，同年代的自动挡还在纠结要不要降档的时候你已经出弯了。</p>
+
+<p>但Enzo的问题是它太原始了。2002年的车，电子稳定系统约等于没有，RWD配合中置V12，弯中给油太早的结果就是后轴超过前轴。调教Enzo的核心是——不要试图用调校把它变成一台好开的车，而是做一个"Enzo能接受但依然有性格"的设定。它必须难开，但要难开得有规律、可预测。</p>
+
+<h2>各等级调校方案对比</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 (900)</strong></td><td>660</td><td>657</td><td>3.1s</td><td>350 km/h</td><td>8.6</td></tr>
+<tr><td><strong>S2 (998)</strong></td><td>820</td><td>740</td><td>2.7s</td><td>385 km/h</td><td>8.9</td></tr>
+</tbody>
+</table>
+
+<p>S1原厂660匹是最有味道的。Enzo的设计目标就是660匹，底盘、悬挂、空力全部围绕这个数字开发。拉到S2加160匹之后直线更快，但V12自然吸气的线性感被破坏了——你会感觉油门变得"肿大"。我个人建议Enzo留S1，跑S2的活交给FXX K或LaFerrari。</p>
+
+<h2>调校参数详解</h2>
+
+<h3>胎压</h3>
+<p>前31.0 PSI，后30.5 PSI。中置发动机让后轴静态重量接近58%，但制动时载荷会大量转移到前轴。前后胎压差距不能太大——前轮在制动时需要足够支撑，后轮在出弯时需要最大接地面。</p>
+
+<h3>变速箱</h3>
+<p>终传比: 3.55 (S1)。V12自然吸气的马力峰值在7800转，扭矩峰值在5500转——和涡轮机完全不同，扭矩是线性累积的，不会在某个转速突然爆发。齿比要偏短偏密，让转速保持在5500-8200之间。降到5000转以下出弯会让你想死——V12低扭并不差，但跟高转区比就是一滩死水。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber: 前-2.5，后-2.0。Enzo的推杆悬挂几何在FH6里还原了，前轮在压缩时camber增益很明显，所以静态camber不需要设得太极端。Toe: 前0.0，后0.2 in——V12 RWD车后轴toe-in是防止刹车甩尾的底线。Caster: 7.8，Enzo的原厂caster就很高。</p>
+
+<h3>防倾杆</h3>
+<p>前32.0，后28.0。Enzo车身刚性极高，防倾杆不需要太大来补偿车身扭转。前杆32控制入弯时的车头侧倾，后杆28保留一定的后轴灵活性。后杆超过30会让车在弯中突然失去后轴抓地力——开Enzo最怕的就是突然。</p>
+
+<h3>弹簧</h3>
+<p>前750 lb/in，后700 lb/in。推杆悬挂的弹簧效率比传统麦弗逊高，实际轮边刚度比这个数字大得多。不要看到750就觉得软——Enzo的悬挂几何决定了它不需要特别硬的弹簧来维持姿态。降低0.8英寸，原厂高度已经设置得很好。</p>
+
+<h3>阻尼</h3>
+<p>Rebound: 前9.0，后8.5。Bump: 前5.5，后5.0。Enzo的阻尼设定比原始F50更硬，但依然保持了公路车的血统。这段设定适合赛道——弯中车身姿态控制极好。街道赛道混合场景各降1.5，否则颠簸路面会把你颠到想要去投诉法拉利。</p>
+
+<h3>空气动力学</h3>
+<p>Enzo的原厂空力已经非常先进——前扩散器、平直底盘、主动后扰流板。S1状态下后扰流下压力65%。主动空力在FH6里是被动模拟的，你不需要手动调。尾翼下压力设太高会拖极速，设太低高速弯后轴没信心。</p>
+
+<h3>刹车</h3>
+<p>平衡: 前55%，压力: 115%。碳陶瓷刹车配1365kg车身，制动性能是Enzo最大的优点之一。但盘温没上来之前刹车效果只有正常状态的一半——前两圈别太激进。</p>
+
+<h3>差速器</h3>
+<p>Accel: 70%, Decel: 40%。Enzo原厂有电子控制差速锁，FH6里简化为开放差速器+调校。70%加速锁定让两个后轮在出弯时都能吃到动力，40%减速锁定稳定刹车姿态。超过75%会让弯中推头——中置V12推头是很难受的体验。</p>
+
+<h2>最适合的赛事类型</h2>
+<table>
+<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>公路赛</td><td>S</td><td>高速弯是Enzo的主场，F1波箱换挡速度加分</td></tr>
+<tr><td>街道赛</td><td>B+</td><td>悬挂偏硬，颠簸路面需要很高的控车技巧</td></tr>
+<tr><td>直线加速</td><td>A-</td><td>V12自然吸气后段加速极猛，起步RWD吃亏</td></tr>
+<tr><td>复古赛事</td><td>S</td><td>2000年代超跑同台竞技基本碾压</td></tr>
+</tbody>
+</table>
+
+<h2>常见调校错误</h2>
+<p><strong>把Enzo当四驱车调教。</strong>转向不足解决不了就猛加后防倾杆和后camber——这会让Enzo从推头直接变成甩尾，中间没有任何过渡。Enzo需要一种"微推头"的平衡，完全中性在RWD中置V12上等于失控边缘。</p>
+
+<p><strong>齿比太宽。</strong>涡轮机上齿比可以拉宽，但自然吸气V12的扭矩靠转速堆出来的，二档4000转出弯踩地板油——Enzo会像一辆普通的轿车一样慢吞吞。保持紧凑的齿比。</p>
+
+<p><strong>无视暖胎。</strong>Enzo的轮胎需要两圈才能进入工作温度。第一圈就当是在遛狗，别急着冲。两圈后轮胎抓地力会有一个明显的变化点。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/lamborghini-murcielago-sv-tuning">Lamborghini Murcielago SV 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/zenvo-tsr-s-tuning">Zenvo TSR-S 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/bugatti-veyron-super-sport-tuning">Bugatti Veyron Super Sport 调校指南 —— 最佳方案 | FH6</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

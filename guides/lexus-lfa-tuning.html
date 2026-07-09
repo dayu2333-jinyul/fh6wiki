@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6雷克萨斯LFA调校指南——S1级V10自吸560hp后驱，胎压、悬挂、差速器全参数，雅马哈调音V10的最佳赛道设定。">
+<title>雷克萨斯LFA调校指南——FH6最佳S1后驱设定 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="雷克萨斯LFA调校指南——FH6最佳S1后驱设定 | FH6 Wiki">
+<meta property="og:description" content="FH6雷克萨斯LFA调校指南——S1级V10自吸560hp后驱，胎压、悬挂、差速器全参数，雅马哈调音V10的最佳赛道设定。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="雷克萨斯LFA调校指南——FH6最佳S1后驱设定 | FH6 Wiki">
+<meta name="twitter:description" content="FH6雷克萨斯LFA调校指南——S1级V10自吸560hp后驱，胎压、悬挂、差速器全参数，雅马哈调音V10的最佳赛道设定。">
+<link rel="canonical" href="https://fh6wiki.com/guides/lexus-lfa-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "雷克萨斯LFA调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>雷克萨斯LFA调校指南——FH6最佳S1后驱设定</h1>
+<p><strong>级别范围:</strong> S1 | <strong>基础马力:</strong> 560 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,480 kg | <strong>最佳级别:</strong> S1</p>
+
+<p>LFA不只是一台车——它是雷克萨斯花了十年时间、烧了无数预算、请雅马哈专门调音的一台"我们也能造超跑"的宣言。4.8升V10自然吸气，560匹，红线9,000转。这发动机体积跟V8一样大、重量跟V6一样轻——全部用钛合金和镁合金打造。最疯狂的事？它的转速从怠速拉到9,000转红线只需要0.6秒。这意味着你轻踩油门，转速表已经跳到6,000了。在FH6里，LFA给你的第一印象不是它有多快，而是它的响应有多直接——油门和发动机之间没有物理距离，你的脚就是转速表的控制器。</p>
+
+<p>56:44的后偏重量分配、ASG单离合器序列式变速箱、全碳纤维车身——LFA的技术含量放在2026年依然不落伍。但1,480公斤对一台超跑来说偏重。ASG变速箱在赛道上的换挡速度够快，但低速行驶时的顿挫感会让你怀疑变速箱是不是坏了。LFA的底盘出自丰田F1团队的前工程师之手，入弯精准出弯线性，不像S2000那种会突然甩尾的性格，也不像肌肉车那样"慢进快出"的老套路。它是一台绅士但能随时翻脸的日本武士。</p>
+
+<h2>各阶段最佳调校设定</h2>
+
+<table>
+<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 (900)</strong></td><td>560</td><td>480</td><td>3.5s</td><td>325 km/h</td><td>8.0</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>620</td><td>530</td><td>3.2s</td><td>340 km/h</td><td>7.8</td></tr>
+<tr><td><strong>S1 (900)</strong></td><td>520</td><td>450</td><td>3.7s</td><td>330 km/h</td><td>8.5</td></tr>
+</tbody>
+</table>
+
+<p>560匹原厂设定是把PI几乎全花在悬挂和轻量化上的方案——操控评分8.0，V10的声音和动力都在最纯粹的状态。620匹方案更暴力但底盘牺牲了0.2操控。第三行520匹降功率方案把余量投入减重——1,350公斤520匹的LFA在操控8.5的情况下，弯速可以比原厂高出一个档次。</p>
+
+<h2>调校参数——逐项拆解</h2>
+
+<h3>胎压</h3>
+<p>前: 30.0 PSI, 后: 29.5 PSI。LFA的前中置引擎布局让前后重量分配接近56:44。前轮30.0 PSI提供制动和转向支持，后轮29.5 PSI为了最大化出弯牵引力。后轮胎温通常比前轮高——V10的排气系统在后轮附近产生额外热量，留意后轮胎温超过100度时降0.5 PSI。</p>
+
+<h3>变速箱齿比</h3>
+<p>最终传动比: 3.90。ASG变速箱的齿比在出厂时就偏密——LFA的设计目标之一就是让V10在高转速区持续工作。一二档保留原厂，三五六档密集排列。V10的响应速度极快，升挡点在8,800转——让转速回落时刚好进入下一挡的6,500转扭矩峰。</p>
+
+<h3>四轮定位</h3>
+<p>Camber: 前-2.3, 后-1.8。前中置引擎让前轮负担更重。Toe: 前0.0, 后0.2。前轮零toe确保精准的转向手感，后轮0.2 toe-in维持高速稳定性。Caster: 7.0。</p>
+
+<h3>防倾杆</h3>
+<p>前: 29.0, 后: 27.0。前中置引擎的防倾杆设定偏向前杆。如果你觉得入弯推头明显，后杆提到29.0。如果出弯车尾太活跃，后杆降到25.0。</p>
+
+<h3>弹簧</h3>
+<p>前: 620 lb/in, 后: 580 lb/in。前中置引擎让前弹簧需要比中置超跑更硬。车身高度: 降低1.2英寸。降太多会影响前悬的双叉臂几何。</p>
+
+<h3>阻尼</h3>
+<p>回弹: 前8.0, 后8.0。压缩: 前5.0, 后5.0。LFA的阻尼设定追求平衡。纯赛道跑法可以把压缩加到6.0。</p>
+
+<h3>空力</h3>
+<p>LFA原厂有主动式尾翼（80km/h自动升起）。加装Forza前唇和尾翼——尾翼下压力设55%。55%给了车尾足够的高速稳定性的同时保留了V10高速再加速的疯狂能力。</p>
+
+<h3>刹车</h3>
+<p>平衡: 54%前, 压力: 105%。前中置引擎制动时重心前移明显，碳陶刹车是标配。LFA的刹车调校非常线性——利用这个特点来优化制动点选择。</p>
+
+<h3>差速器</h3>
+<p>加速锁止: 58%, 减速锁止: 35%。58%加速锁止是平衡点——既不推头也不甩尾。减速锁止35%让入弯时车尾保持稳定但不死板。</p>
+
+<h2>最适合的赛事类型</h2>
+<p>高速赛道——LFA的主场。V10的9,000转红线在连续高速弯中让你能用比其他车更长的同一挡位。公路赛——非常强，绅士般的底盘让你省心省力。山路——精准转向在山路上是顶级体验。雨天——后驱雨中劣势明显，ASG变速箱低速顿挫会被放大。漂移——V10响应太直接，漂移姿态需要更细腻的油门控制。</p>
+
+<h2>调校分享代码</h2>
+<p>LFA的调校社区偏"品质党"——喜欢这台车的人是真正懂车的人。分享你的S1设定代码——我特别想看有没有人能在520匹降马力方案中做出比8.5更高的操控评分。</p>
+
+<h2>常见调校错误</h2>
+
+<p><strong>把LFA当纯中置车调。</strong>V10在前轴后方但车头仍然比车尾重。用中置超跑的调法（后弹簧比前弹簧硬很多）会让后悬过载。</p>
+
+<p><strong>忽视ASG变速箱特性。</strong>单离合序列式换挡过程中有极短的动力中断，齿比排列需要考虑换挡时间。</p>
+
+<p><strong>让V10的声浪迷惑了你。</strong>沉迷声浪带来的自嗨驾驶会让你忘记检查轮胎温度。胎温管理比声浪享受更重要。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/lamborghini-huracan-sto-tuning">兰博基尼Huracan STO调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/ferrari-812-superfast-tuning">法拉利812 Superfast调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/honda-s2000-tuning">本田S2000调校指南——FH6最佳A级设定</a></li>
+<li><a href="/guides/lotus-emira-tuning">路特斯Emira调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/maserati-mc20-tuning">玛莎拉蒂MC20调校指南——FH6最佳设定</a></li>
+<li><a href="/guides/tuning-guide-basics">FH6调校基础指南——从零开始</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft或Playground Games无关联。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

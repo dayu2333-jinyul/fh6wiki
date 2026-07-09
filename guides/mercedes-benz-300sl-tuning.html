@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mercedes-Benz 300 SLR调校指南 FH6 —— 3.0L直六自然吸气215匹RWD，B级复古经典，1100kg鸥翼门传奇，如何让50年代的赛车在现代赛道上跑起来。">
+<title>Mercedes-Benz 300 SLR 调校指南 —— B级复古传奇 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Mercedes-Benz 300 SLR 调校指南 —— B级复古传奇 | FH6 Wiki">
+<meta property="og:description" content="Mercedes-Benz 300 SLR调校指南 FH6 —— 3.0L直六自然吸气215匹RWD，B级1100kg鸥翼门传奇调校方案。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mercedes-Benz 300 SLR 调校指南 —— B级复古传奇 | FH6 Wiki">
+<meta name="twitter:description" content="Mercedes-Benz 300 SLR调校指南 FH6 —— 3.0L直六自然吸气215匹RWD，B级1100kg鸥翼门传奇。">
+<link rel="canonical" href="https://fh6wiki.com/guides/mercedes-benz-300sl-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Mercedes-Benz 300 SLR 调校指南"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Mercedes-Benz 300 SLR 调校指南 —— 1100kg的银箭怎么跑赢现代车</h1>
+<p><strong>等级范围:</strong> B | <strong>基础马力:</strong> 215 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,100 kg | <strong>最佳等级:</strong> B</p>
+
+<p>300 SLR是一台你不应该用理性的眼光去看的车。1955年，斯特林·莫斯开着它赢下了Mille Miglia——一场1600公里在意大利公路上以平均157km/h速度完成的疯子比赛。这车本质上是一台能合法上路的赛车：管状车架、3.0升直列六缸、机械燃油喷射、还有那个后来被禁掉的空气刹车。FH6里300 SLR的还原度相当高——方向盘死重，刹车要提前三天踩，换挡像在健身房做硬拉。</p>
+
+<p>但这恰恰是300 SLR的魅力。1100kg的车重配合后置变速箱的FR布局，前后重量比接近50:50。215匹在今天看是买菜车的马力，但别忘了它只有1100kg——功率重量比接近200匹/吨，比很多现代运动轿车都高。调校的重点是：不要试图把它变成现代车。保持它原始的机械感，同时让底盘在极限状态下更可预测。</p>
+
+<h2>各等级调校方案对比</h2>
+
+<table>
+<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<tbody>
+<tr><td><strong>B (700)</strong></td><td>215</td><td>280</td><td>6.8s</td><td>245 km/h</td><td>6.2</td></tr>
+</tbody>
+</table>
+
+<p>B级是300 SLR的唯一合理等级。拉到A级也不是不行——换凸轮轴和燃油系统能把马力推到280匹左右，但这么做就等于毁了一台历史文物。215匹跑B级赛事刚刚好，赢不赢看弯道发挥。</p>
+
+<h2>调校参数详解</h2>
+
+<h3>胎压</h3>
+<p>前28.0 PSI，后28.0 PSI。1950年代的窄轮胎——现代跑车胎压那套理论在这儿不适用。低胎压是为了最大化接地面，因为轮胎本身就没多宽。前后一样是因为1100kg分配得很均匀。别加到30以上——窄轮胎在高胎压下接地面会变得更小。</p>
+
+<h3>变速箱</h3>
+<p>终传比: 3.80。300 SLR只有4个前进档——这是这个时代赛车的特征。4档3.80的终传比让4档在245km/h左右到达红线。注意2档到3档之间有一个明显的转速落差——手动换挡时要给足时间让转速掉下来，别像现代序列式波箱那样猛拉。</p>
+
+<h3>悬挂定位</h3>
+<p>Camber: 前-1.5，后-1.0。这是50年代——那个时候负倾角的概念才刚从飞机领域转过来。别拿现代车的设定往这车上套。适度camber足够应付285的胎宽和1100kg的车重。Toe: 前0.0，后0.1 in。Caster: 6.0。</p>
+
+<h3>防倾杆</h3>
+<p>前26.0，后22.0。50年代的车身侧倾是很正常的事——管状车架的刚性远不如现代单体壳。前杆26控制入弯侧倾，后杆22是保守但合理的设定。后杆加到25以上会让后轴在弯中突然无抓地力——窄轮胎对侧倾的容忍度很低。</p>
+
+<h3>弹簧</h3>
+<p>前400 lb/in，后350 lb/in。轻车身软弹簧——这是300 SLR的正确配方。硬弹簧不仅会破坏这车的机械质感，还会让窄轮胎在各种颠簸中失去接地。降低0.5英寸——它的原厂高度已经很低了。</p>
+
+<h3>阻尼</h3>
+<p>Rebound: 前6.0，后5.5。Bump: 前3.5，后3.0。软阻尼让车身有一定程度的侧倾——这不是什么坏事。50年代的车手就是靠车身侧倾来感知抓地力极限的。阻尼设太高会让车突然突破极限而没有反馈。</p>
+
+<h3>空气动力学</h3>
+<p>300 SLR原厂基本上是零空力——车身设计完全围绕流线型而不是下压力。高速度下车身底部的气流会让后轴产生一定升力。加装一个小型后扰流板（下压力35%）可以稳定车尾在190km/h以上的表现。不要加装大型尾翼——视觉上毁了这车。</p>
+
+<h3>刹车</h3>
+<p>平衡: 前55%，压力: 90%。这是调校300 SLR最需要耐心的部分——50年代的鼓刹在现代标准下就是摆设。90%压力已经是极限了，再高刹车会在3-4个弯后过热失效。留足制动距离，提早刹车。</p>
+
+<h3>差速器</h3>
+<p>Accel: 60%, Decel: 35%。这车原厂是开放差速器，加装限滑差速器是必要的。60%加速锁定不算高——窄轮胎配高锁定值会让出弯推头。35%减速锁定帮助刹车时车尾稳定。</p>
+
+<h2>最适合的赛事类型</h2>
+<table>
+<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>公路赛</td><td>B+</td><td>轻量化弯道有优势，但制动和极速是短板</td></tr>
+<tr><td>复古赛事</td><td>S</td><td>同年代对手无可匹敌，Mille Miglia重现</td></tr>
+<tr><td>街道赛</td><td>B</td><td>软悬挂适应颠簸，但窄轮胎抓地力不够</td></tr>
+<tr><td>高速巡航</td><td>A</td><td>流线型车身高速稳定性出乎意料地好</td></tr>
+</tbody>
+</table>
+
+<h2>常见调校错误</h2>
+<p><strong>用现代胎压设定。</strong>30 PSI以上在300 SLR的窄轮胎上等于在溜冰——接地面缩小，抓地力下降，制动距离变长。</p>
+
+<p><strong>防倾杆太硬。</strong>想治侧倾就加防倾杆——50年代管状车架会扭曲，防倾杆太硬侧倾控制住了，但底盘扭曲会让车轮接地变差。</p>
+
+<p><strong>忽视刹车过热。</strong>鼓刹在3-4个高速弯后就会开始衰退。前两圈省着刹车用，后段比赛刹车会更稳定。</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">相关指南</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/chevrolet-chevelle-ss-tuning">Chevrolet Chevelle SS 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/ferrari-enzo-tuning">Ferrari Enzo 调校指南 —— 最佳方案 | FH6</a></li>
+<li><a href="/guides/bmw-m3-e30-tuning">BMW M3 E30 调校指南 —— 最佳方案 | FH6</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>
