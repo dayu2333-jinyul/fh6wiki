@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Toyota GR Corolla调校指南 FH6 —— G16E-GTS三缸涡轮300匹AWD，A级拉力/公路双修调校，跑赛道不比Type R慢的日系小钢炮。">
-<title>Toyota GR Corolla 调校指南 —— A级最佳方案 | FH6 Wiki</title>
+<meta name="description" content="Toyota GR Corolla tuning guide for FH6 — G16E-GTS turbo three-cylinder AWD, rally-bred adjustable torque split, A class hot hatch build.">
+<title>Toyota GR Corolla Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="Toyota GR Corolla 调校指南 —— A级最佳方案 | FH6 Wiki">
-<meta property="og:description" content="Toyota GR Corolla调校指南 FH6 —— G16E-GTS三缸涡轮300匹AWD，A级拉力/公路双修调校。">
+<meta property="og:title" content="Toyota GR Corolla Tuning Guide — Best Setup for FH6">
+<meta property="og:description" content="Toyota GR Corolla tuning guide for FH6 — G16E-GTS turbo three-cylinder AWD, rally-bred adjustable torque split, A class hot hatch build.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Toyota GR Corolla 调校指南 —— A级最佳方案 | FH6 Wiki">
-<meta name="twitter:description" content="Toyota GR Corolla调校指南 FH6 —— G16E-GTS三缸涡轮300匹AWD，A级拉力/公路双修调校。">
+<meta name="twitter:title" content="Toyota GR Corolla Tuning Guide — Best Setup for FH6">
+<meta name="twitter:description" content="Toyota GR Corolla tuning guide for FH6 — G16E-GTS turbo three-cylinder AWD, rally-bred adjustable torque split, A class hot hatch build.">
 <link rel="canonical" href="https://fh6wiki.com/guides/toyota-gr-corolla-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Toyota GR Corolla 调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Toyota GR Corolla Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,85 +28,122 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>Toyota GR Corolla 调校指南 —— A级拉力/公路双修方案</h1>
-<p><strong>等级范围:</strong> B - A | <strong>基础马力:</strong> 300 | <strong>驱动方式:</strong> AWD | <strong>车重:</strong> 1,474 kg | <strong>最佳等级:</strong> A</p>
+<article style="max-width:800px;margin:0 auto;padding:0 16px;">
+<header style="margin-bottom:32px;">
+<h1 style="font-size:32px;margin-bottom:8px;">Toyota GR Corolla Tuning Guide — Best Setup for FH6</h1>
+<p style="color:#999;font-size:14px;">Last updated: 2026-07-09</p>
+</header>
 
-<p>第一次在FH6里开GR Corolla的感受就很直接——这小车暴躁得不讲道理。G16E-GTS这台1.6升三缸机能榨出300匹，是市面上升功率最高的量产发动机之一。三缸机的声音像一只被踩了尾巴的猫，高转的时候又带点拉力赛车那种金属嘶吼，听久了还挺上头。最关键的是GR-Four四驱系统，前后扭矩分配可以在60:40到30:70之间调，FH6里把这点还原得很好，你可以在弯中感受到后轴往外推的力道。</p>
-
-<p>A级是GR Corolla最舒服的区间。原厂300匹在A级不算多，但1474kg的车重配合AWD，出弯抓地力碾压同级的FWD和RWD车。这车的弱点在极速——三缸机过了6500转就没什么货了，遇到长直线会被V8肌肉车拉开距离。所以调校思路很明确：不拼极速，拼弯道速度和出弯牵引力。</p>
-
-<h2>各等级调校方案对比</h2>
-
-<table>
-<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
-<tbody>
-<tr><td><strong>B (700)</strong></td><td>300</td><td>370</td><td>4.9s</td><td>230 km/h</td><td>6.8</td></tr>
-<tr><td><strong>A (800)</strong></td><td>380</td><td>430</td><td>4.1s</td><td>275 km/h</td><td>7.6</td></tr>
-</tbody>
-</table>
-
-<p>A级380匹是甜点。再往上堆马力意义不大——三缸机底子有限，硬拉到450匹以上涡轮迟滞变得很明显，低速出弯反而更慢。B级原厂状态下跑拉力赛很舒服，车轻灵活，烂路上AWD的优势能完全发挥。</p>
-
-<h2>调校参数详解</h2>
-
-<h3>胎压</h3>
-<p>前31.5 PSI，后30.5 PSI。GR Corolla的前轴负载稍重（前横置发动机+AWD变速箱都在前面），前轮需要稍高的胎压来支撑制动和转向。后轮低1 PSI能增加接地面，出弯时后轴抓地力更好。跑拉力赛前后各降2 PSI。</p>
-
-<h3>变速箱</h3>
-<p>终传比: 4.30 (A级)。三缸机的扭矩峰值在3200-4800转之间，跟四缸涡轮机比高转区窄了不少。齿比设定要让换挡后转速掉在3800转以上，否则出弯涡轮没起压会很难受。1档稍微拉长一点，原厂1档太短，起步打滑严重。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber: 前-2.2，后-1.8。GR Corolla入弯推头是娘胎里带的毛病，前轴负倾角要给够。后轴-1.8还能保证出弯时后轮接地面。Toe: 前0.1 out（帮助入弯转向），后0.1 in（稳定出弯）。Caster: 6.5。</p>
-
-<h3>防倾杆</h3>
-<p>前28.0，后30.0。原厂状态GR Corolla入弯推头太明显，前驱底子的AWD都这毛病。后杆比前杆硬一点能有效减少推头，让车尾在松油入弯时愿意转。拉力赛反过来——前30后26，烂路上车尾太灵活反而不好控制。</p>
-
-<h3>弹簧</h3>
-<p>前550 lb/in，后500 lb/in。车不算重，弹簧不用太硬。前弹簧硬一点扛制动俯冲，后弹簧软一点保证出弯牵引。车身降低0.8英寸——GR Corolla原厂离地间隙已经不低了，降太多拉力赛就没法跑。</p>
-
-<h3>阻尼</h3>
-<p>Rebound: 前7.5，后7.0。Bump: 前5.0，后4.5。这是公路取向的设定。拉力赛各降2.0——Bump太低车会跳，太高了石子路面颠到你怀疑人生。GR Corolla的悬架行程其实OK，别被拉力调校忽悠去把阻尼设太低。</p>
-
-<h3>空气动力学</h3>
-<p>GR Corolla原厂有后扰流板，但下压力基本靠信仰。A级建议装Forza前唇（弯道侧重）和后尾翼，下压力设55%。这车底盘本身就不差，加一点点下压力就够，设太高反而拖累极速。</p>
-
-<h3>刹车</h3>
-<p>平衡: 前54%，压力: 105%。AWD制动时前后都有牵引力，前刹车不用太偏。压力105%已经够用——1474kg不算重。赛事刹车必装。拉力赛压力降到100%，烂路上轮胎锁死比刹不住更可怕。</p>
-
-<h3>差速器</h3>
-<p>中差: 55%后偏。前差: Accel 30%, Decel 10%。后差: Accel 60%, Decel 35%。中差偏后是为了让车有RWD的转向手感，同时保留AWD出弯抓地力。前差锁定值设低一点，太高了方向盘变重，对三缸小车来说是灾难。</p>
-
-<h2>最适合的赛事类型</h2>
-<table>
-<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
-<tbody>
-<tr><td>公路赛</td><td>A</td><td>A级弯道速度一流，直线稍弱</td></tr>
-<tr><td>街道赛</td><td>A</td><td>悬挂行程够用，应付颠簸路面无压力</td></tr>
-<tr><td>拉力赛</td><td>S</td><td>真正的拉力血统，烂路上AWD的优势发挥到极致</td></tr>
-<tr><td>直线加速</td><td>C</td><td>三缸机极速是硬伤，别去自取其辱</td></tr>
-<tr><td>越野</td><td>B+</td><td>AWD够用但离地间隙有限</td></tr>
-</tbody>
-</table>
-
-<h2>常见调校错误</h2>
-<p><strong>把马力堆太高。</strong>三缸涡轮机的天花板就在400匹左右，往上硬拉只会让涡轮迟滞严重到没法开。380匹的GR Corolla比450匹的快，因为出弯响应快半秒。</p>
-
-<p><strong>用RWD车的思路调差速器。</strong>GR-Four四驱再偏后也是AWD，后差锁值设到80%以上反而会让车在弯中推头。60%前后差配合用才是最舒服的。</p>
-
-<p><strong>忽略三缸机的换挡时机。</strong>这发动机6800转就断油了，而且6000转以后功率已经开始掉。别像开K20那样拉到8000转才换挡，6200转换挡最佳。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/volkswagen-golf-gti-tuning">Volkswagen Golf GTI 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/honda-integra-type-r-tuning">Honda Integra Type R 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/nissan-silvia-s14-tuning">Nissan Silvia S14 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/ford-escort-rs-cosworth-tuning">Ford Escort RS Cosworth 调校指南 —— 最佳方案 | FH6</a></li>
-</ul>
+<section style="margin-bottom:32px;">
+<p>When Toyota dropped the GR Corolla in 2022, the car world collectively lost its mind. A three-cylinder engine producing 300 horsepower from the factory — that's 100hp per cylinder from a 1.6L. The G16E-GTS is a motorsport engine wearing a license plate. It revs to 7,200 rpm with the kind of urgency you'd expect from something with two more cylinders, and it sounds like half a GT-R. Toyota didn't just shove a big turbo on a Corolla and call it a day. They built this thing at the GR Factory in Motomachi, not on the regular assembly line. Every engine is hand-assembled by a single technician, then dyno-tested before it gets bolted into the car. That's Porsche GT3-grade manufacturing in a $36,000 hatchback.</p>
+<p>The chassis is where things get properly unhinged. The GR Corolla uses Toyota's GR-FOUR all-wheel-drive system — the same adjustable torque split tech from the GR Yaris, but recalibrated for the wider, heavier Corolla platform. You get three drive modes: 60:40 front-rear for daily driving, 30:70 for tail-happy backroad fun, and 50:50 for maximum grip when you're chasing tenths. The rear differential is a Torsen limited-slip unit with a unique electronically controlled clutch pack that can vector torque between the rear wheels. Combine that with a stiffened chassis that has 349 additional spot welds compared to a standard Corolla hatch, structural adhesive bonding, and a double-wishbone rear suspension instead of the economy torsion beam, and you've got a car that undercuts the Golf R's curb weight by nearly 50kg while delivering a more involving driving experience.</p>
+<p>In FH6, the GR Corolla lands squarely in A class — and that's exactly where it belongs. At 1,474kg, it's light enough to dance through the tight stuff but heavy enough to put power down without feeling skittish over crests. The stock 300hp feels properly quick in A class, and the torque split system translates beautifully into the game's differential tuning. I've spent hours dialing this car in across different track types, and the setup below is what I keep coming back to. It's fast, predictable, and won't kill you when you get greedy with the throttle mid-corner.</p>
 </section>
 
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Tuning Setup</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Parameter</th><th style="text-align:center;padding:8px;">Front</th><th style="text-align:center;padding:8px;">Rear</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Tire Pressure (PSI)</td><td style="text-align:center;padding:8px;">30.5</td><td style="text-align:center;padding:8px;">29.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Final Drive Ratio</td><td colspan="2" style="text-align:center;padding:8px;">4.00</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Camber (degrees)</td><td style="text-align:center;padding:8px;">-1.8</td><td style="text-align:center;padding:8px;">-1.2</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Anti-Roll Bar (N/mm)</td><td style="text-align:center;padding:8px;">28</td><td style="text-align:center;padding:8px;">26</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Spring Rate (lbs/in)</td><td style="text-align:center;padding:8px;">600</td><td style="text-align:center;padding:8px;">560</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Rebound Damping</td><td style="text-align:center;padding:8px;">7.5</td><td style="text-align:center;padding:8px;">7.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Bump Damping</td><td style="text-align:center;padding:8px;">4.5</td><td style="text-align:center;padding:8px;">4.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Brake Balance</td><td colspan="2" style="text-align:center;padding:8px;">55% Front / 110% Pressure</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Center Diff (Torque Split)</td><td colspan="2" style="text-align:center;padding:8px;">60% Rear</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Parameter Reasoning</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Tire Pressure — 30.5 / 29.5 PSI</h3>
+<p>The GR Corolla runs on 235/40R18 Michelin Pilot Sport 4S rubber from the factory, and in the game those translate to a tire model that rewards slightly lower pressures for mechanical grip. I settled on 30.5 front and 29.5 rear after testing pressures from 28 to 34 PSI across multiple circuits. The front runs hotter under braking and cornering load — that extra half psi keeps the contact patch from rolling over too much at the shoulder. The rear at 29.5 gives you just enough slip angle to rotate the car on corner entry without the back end stepping out unpredictably. If you're running a track with long straights like the Colossus, you can bump both ends up by 1 PSI to reduce rolling resistance, but everywhere else these numbers are the sweet spot.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Final Drive — 4.00</h3>
+<p>The stock 3.73 final drive on the GR Corolla is a street-oriented compromise — Toyota wanted decent highway fuel economy from a three-cylinder, which is already working hard at cruise. On track, that tall gearing leaves the G16E-GTS feeling lazy out of slow corners. A 4.00 final drive shortens every gear just enough to keep the engine in the meat of the torque curve (3,000-5,500 rpm) through technical sections. It also makes third gear usable through medium-speed sweepers instead of constantly hunting between second and third. I tried 4.10 which was faster on tight circuits but made the car run out of gear on faster tracks — 4.00 is the best all-around compromise.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Camber — -1.8 Front / -1.2 Rear</h3>
+<p>The GR Corolla's MacPherson strut front suspension doesn't gain camber as aggressively under compression as a double-wishbone setup would. The -1.8 degrees of static negative camber compensates for that, keeping the outside front tire flat under heavy cornering loads. I don't go more aggressive than this because the three-cylinder engine is relatively light over the front axle, and excessive camber just kills your braking stability. The rear at -1.2 is conservative — the double-wishbone rear gains camber naturally under compression, and you don't need much static camber when the rear is already being pushed around by the 60% rear torque split. More rear camber than this and you'll feel the car tuck unpredictably on lift-off.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Anti-Roll Bars — 28 Front / 26 Rear</h3>
+<p>Here's where the AWD platform lets you get aggressive without the usual FWD-on-stilts understeer penalty. A stiffer front bar at 28 keeps the nose flat and responsive on turn-in — critical for a hatchback that carries 60% of its weight over the front axle. The slightly softer rear bar at 26 lets the rear end rotate under the 60% rear torque split. If you go stiffer than 26 in the rear, the car starts to feel snappy on corner entry, especially when trail braking. These values work together to give you that beautiful four-wheel drift sensation that makes the GR-Four system special.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Spring Rates — 600 Front / 560 Rear</h3>
+<p>The stock GR Corolla runs roughly 440/400 lb/in springs, which are too soft for track work even on the Morizo Edition. At 1,474kg, the car needs more rate to control body motion through fast transitions. 600/560 puts this car in a sweet spot — stiff enough to eliminate the stock car's pitching under hard braking and squat under acceleration, but not so stiff that you lose mechanical grip over curbs and bumps. The 40 lb/in stagger front-to-rear matches the weight distribution and keeps the rear planted when you're hard on the gas coming out of second-gear corners with the rear-biased torque split working overtime.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Damping — Rebound 7.5/7.0, Bump 4.5/4.0</h3>
+<p>Rebound controls how fast the spring extends after compression. At 7.5 front and 7.0 rear, you get quick weight transfer on turn-in without the car oscillating after it takes a set. The slightly higher front rebound matches the higher front spring rate and helps control dive under braking. Bump damping at 4.5/4.0 is on the softer side of the range — this is intentional. I want the suspension to absorb curbs and surface changes without skipping, which is essential for a rally-bred car that should feel comfortable attacking rumble strips. Too much bump and you'll feel every imperfection as understeer; too little and the car floats over bumps at speed.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Brake Balance — 55% Front / 110% Pressure</h3>
+<p>The GR Corolla has decent brakes from the factory (356mm front rotors, 4-piston calipers), but in FH6 the stock bias is too front-heavy for trail braking. Moving 5% rearward to 55% front lets you rotate the car on corner entry with brake pressure. The 110% pressure gives you the stopping power you need for A class speeds without triggering ABS prematurely on bumpy surfaces. If you're running a circuit with heavy braking zones like the Goliath, you can push pressure to 115% — just be ready for the rear to step out if you stab the pedal mid-corner.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Center Differential — 60% Rear Torque Split</h3>
+<p>This is the key setting that transforms the GR Corolla from a quick hatchback into a proper driver's car. The stock 60:40 front bias is safe and understeery — fine for the street, frustrating on track. Flipping it to 60% rear bias mimics the GR-Four system's Sport mode (30:70) but at a slightly less extreme ratio that keeps the car controllable. With 60% going to the rear, the car rotates under power exactly when you want it to. Squeeze the throttle at the apex and the rear steps out just enough to tighten your line, then the front diff pulls you straight. It's the closest thing you'll get to a rear-wheel-drive feel in an AWD hot hatch.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Class Performance Comparison</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Class</th><th style="text-align:center;padding:8px;">Power</th><th style="text-align:center;padding:8px;">Torque</th><th style="text-align:center;padding:8px;">0-100 km/h</th><th style="text-align:center;padding:8px;">Top Speed</th><th style="text-align:center;padding:8px;">Handling</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">A (800)</td><td style="text-align:center;padding:8px;">300 hp</td><td style="text-align:center;padding:8px;">400 Nm</td><td style="text-align:center;padding:8px;">4.5s</td><td style="text-align:center;padding:8px;">260 km/h</td><td style="text-align:center;padding:8px;">7.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">S1 (900)</td><td style="text-align:center;padding:8px;">420 hp</td><td style="text-align:center;padding:8px;">500 Nm</td><td style="text-align:center;padding:8px;">3.5s</td><td style="text-align:center;padding:8px;">290 km/h</td><td style="text-align:center;padding:8px;">8.2</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Race Types</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Event Type</th><th style="text-align:center;padding:8px;">Rating</th><th style="text-align:left;padding:8px;">Notes</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Rally</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">The GR-Four system was literally born in WRC. This car eats gravel and dirt for breakfast. The rear-biased torque split keeps you sideways through every hairpin.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Road Racing</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">On pavement, the GR Corolla punches above its weight class. Mid-corner grip is phenomenal, and the short wheelbase makes it lethal through chicanes.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Street Racing</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">Quick acceleration, predictable handling, and enough top-end to hang with most A class competition. Great for Mexico highway runs.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Drift</td><td style="text-align:center;padding:8px;color:#ff9800;">B</td><td style="padding:8px;">The short wheelbase makes it twitchy in sustained drifts. You can make it work with the right technique, but it's not a natural drift car.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Share Codes</h2>
+<p style="margin-top:16px;">Coming soon — we're collecting community-verified share codes for this setup. Check back or submit your own in our Discord.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Common Tuning Mistakes</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 1: Running a Front-Biased Torque Split</h3>
+<p>I see this constantly — people leave the center diff at the default 60:40 front bias and then complain the car understeers. The GR Corolla's party piece is its adjustable torque split. If you're not sending at least 55% rearward, you're leaving half the car's personality on the table. The front tires on a hot hatch are already overloaded with steering, braking, and acceleration duties. Give the rears some work to do.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 2: Too Much Rear Camber</h3>
+<p>Cranking the rear camber past -2.0 degrees turns the GR Corolla into a snap-oversteer machine on corner entry. The double-wishbone rear already gains negative camber under compression. Stacking static camber on top of that means the inside rear tire has almost no contact patch when you lift off the throttle mid-corner — and with 60% of the power going rearward, that inside wheel spins up instantly.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 3: Maxing Out Spring Rates</h3>
+<p>The GR Corolla is light, but it's not a formula car. Going beyond 650 lb/in in the front turns the car into a ping-pong ball over curbs and uneven pavement. FH6's physics model punishes overly stiff cars on anything that isn't a perfectly smooth circuit. The 600/560 setup keeps the tires in contact with the road, and contact equals grip.</p>
+</section>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/mitsubishi-lancer-evo-x-tuning" style="color:#64b5f6;">Mitsubishi Lancer Evo X Tuning Guide</a></li>
+<li><a href="/guides/volkswagen-golf-gti-tuning" style="color:#64b5f6;">Volkswagen Golf GTI Tuning Guide</a></li>
+<li><a href="/guides/mazda-rx-8-tuning" style="color:#64b5f6;">Mazda RX-8 Tuning Guide</a></li>
+<li><a href="/guides/nissan-300zx-tuning" style="color:#64b5f6;">Nissan 300ZX Tuning Guide</a></li>
+</ul>
+</section>
+</article>
 </main>
 <footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>

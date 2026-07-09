@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="FH6保时捷Cayman GT4调校指南 — 水平对六420hp后驱1420kg中置跑车，A/S1级最佳调校参数、中置布局优势与山路弯道驾驶技巧。">
-<title>保时捷Cayman GT4 FH6调校指南 — 中置NA最纯粹驾驶机器 | FH6 Wiki</title>
+<meta name="description" content="Porsche Cayman GT4 tuning guide for FH6 — mid-engine flat-six naturally aspirated, perfect chassis balance, S1 class handling benchmark build.">
+<title>Porsche Cayman GT4 Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="保时捷Cayman GT4 FH6调校指南 — 中置NA最纯粹驾驶机器 | FH6 Wiki">
-<meta property="og:description" content="FH6保时捷Cayman GT4调校指南 — 水平对六420hp后驱1420kg中置跑车，A/S1级最佳调校参数、中置布局优势与山路弯道驾驶技巧。">
+<meta property="og:title" content="Porsche Cayman GT4 Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="Porsche Cayman GT4 tuning guide for FH6 — mid-engine flat-six naturally aspirated, perfect chassis balance, S1 class handling benchmark build.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="保时捷Cayman GT4 FH6调校指南 — 中置NA最纯粹驾驶机器 | FH6 Wiki">
-<meta name="twitter:description" content="FH6保时捷Cayman GT4调校指南 — 水平对六420hp后驱1420kg中置跑车，A/S1级最佳调校参数、中置布局优势与山路弯道驾驶技巧。">
+<meta name="twitter:title" content="Porsche Cayman GT4 Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="Porsche Cayman GT4 tuning guide for FH6 — mid-engine flat-six naturally aspirated, perfect chassis balance, S1 class handling benchmark build.">
 <link rel="canonical" href="https://fh6wiki.com/guides/porsche-cayman-gt4-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "保时捷Cayman GT4调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Porsche Cayman GT4 Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,84 +28,217 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>保时捷Cayman GT4 FH6调校指南 — 被保时捷故意阉割、但玩家自己解封的神车</h1>
-<p><strong>级别区间:</strong> A - S1 | <strong>基础马力:</strong> 420hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,420kg | <strong>最佳级别:</strong> A</p>
 
-<p>Cayman GT4在保时捷产品线里是个尴尬又传奇的存在。说它尴尬，是因为保时捷永远不会让它的性能超过911——这是公司的铁律。说它传奇，是因为懂车的人都知道，中置布局的Cayman底盘基础比后置的911更好。发动机放在驾驶舱后面、后轮前面，前后重量分配接近完美的50:50，重心极低，轴距比911短——理论上Cayman应该是比911更纯粹的运动车。保时捷心知肚明，所以他们故意不给Cayman最强大的发动机、最激进的空气动力套件、最宽的轮胎。GT4是Cayman里最接近解封状态的版本——4.0升水平对六NA发动机，420匹马力，只走手动挡，GT3的悬挂零件移植，纯种赛道血统。</p>
+<article style="max-width:840px;margin:0 auto;padding:24px 16px;">
+<h1 style="font-size:32px;margin-bottom:8px;">Porsche Cayman GT4 Tuning Guide — Best Setup for FH6</h1>
 
-<p>FH6完美复刻了Cayman GT4被压抑的天才气质。420马力在A级里是顶级的——大多数A级后驱车只有250-350马力——但1420公斤的体重偏重。推重比295hp/吨在A级里不算出色，这也是为什么它在A级而不是S1级。但这台车在弯道里的真正实力不是纸面数据能体现的。中置布局的低重心加上短轴距等于方向响应快得神经质——当你打方向的时候，车头不是"开始转"而是"已经到了"。前后50:50的重量分配让你在弯中几乎不需要任何修正——它去的地方就是你指向的地方。</p>
+<p>The Cayman GT4 is what happens when Porsche's Motorsport department gets bored of the 911 and decides to prove the mid-engine platform deserves just as much respect. The 4.0-liter flat-six sitting behind the driver's shoulders isn't some detuned parts-bin engine — it's a motorsport-derived naturally aspirated screamer that revs past 8,000 RPM and makes all 420 horsepower without a single turbocharger. The real genius isn't even the engine, though — it's the chassis. Porsche took the 911 GT3's front suspension and bolted it onto the Cayman's mid-engine aluminum structure, which means you get GT3-level front-end bite with the rotational agility only a mid-engine car can deliver.</p>
 
-<h2>各等级最佳调校方案</h2>
+<p>At 1,420 kg with a manual gearbox standard, the GT4 sits in that perfect sweet spot where modern safety regs haven't ballooned the weight beyond what a naturally aspirated engine can handle with authority. The aero isn't cosmetic either — the fixed rear wing and front splitter generate real downforce at speed, enough that Porsche claims the GT4 produces more downforce than the previous-generation 911 GT3. In the real world that means you can carry exit speed through fast corners that would have lesser cars reaching for the stability control. The tradeoff is that the naturally aspirated engine needs to be worked — you're not riding a wave of turbo torque from 2,500 RPM, you're downshifting and keeping the tach needle above 6,000 if you want to make progress.</p>
 
-<table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<p>In FH6, this thing is borderline unfair in S1 class road racing. The mid-engine balance gives it a handling edge over front-engine rivals like the AMG GT, and the naturally aspirated power delivery means you can get on throttle earlier mid-corner without overwhelming the rear tires. I've built this tune to sharpen the already-brilliant chassis response while adding just enough rear-end compliance to handle Mexico's rougher road sections. If you're looking for a car that rewards precision driving and teaches you proper racing lines, the GT4 is it — you'll carry more speed through corners than AWD competitors that rely on traction control to bail them out.</p>
+
+<section id="tuning-setup" style="margin-top:40px;">
+<h2 style="font-size:24px;">Tuning Parameters</h2>
+
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Parameter</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Value</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Reasoning</th>
+</tr>
+</thead>
 <tbody>
-<tr><td><strong>S1 (900)</strong></td><td>420</td><td>420</td><td>4.0s</td><td>295 km/h</td><td>8.6</td></tr>
-<tr><td><strong>A (800)</strong></td><td>420</td><td>420</td><td>4.0s</td><td>295 km/h</td><td>8.4</td></tr>
-<tr><td><strong>A (780)</strong></td><td>390</td><td>390</td><td>4.2s</td><td>285 km/h</td><td>8.7</td></tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Tire Pressure</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">31.0 / 30.0 PSI</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">The GT4 is lighter than most S1 competitors, so you don't need sky-high pressures to maintain sidewall stiffness. 31.0 front keeps the contact patch square under the heavy braking loads the mid-engine layout generates — the front tires do more work here than in a front-engine car. 30.0 rear is deliberately soft enough to let the driven tires deform slightly under acceleration, creating a larger contact patch for exit traction. Any lower and the sidewalls roll over during hard cornering; any higher and you lose that crucial mid-corner bite that makes the Cayman special.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Final Drive</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">4.00</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">A 4.00 final drive is aggressive without being ridiculous. The flat-six's powerband lives between 5,000 and 8,000 RPM, and this gearing keeps you in that window through the critical third-to-fifth-gear range that you'll use on 90% of road circuits. It lets you hit about 320 km/h in S1 trim, which is competitive, while still giving you enough mechanical advantage out of hairpins that you can gap AWD cars on exit before they build boost. Going shorter than 4.10 introduces too many shifts and kills top speed; going taller than 3.90 makes the car feel lazy out of slow corners.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Camber</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">-2.5 / -2.0</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">The GT4's front-end grip is already phenomenal thanks to the GT3-derived suspension, and -2.5 degrees of front camber maximizes that advantage — you'll feel the outer shoulder digging in on long sweepers like the ones on the Goliath. The rear at -2.0 is slightly conservative because the mid-engine layout already rotates eagerly; add too much rear camber and you risk snap oversteer when the outside rear tire loads up mid-corner. These numbers give you neutral handling with a mild tendency toward throttle-adjustable oversteer — which is exactly how a Cayman should feel.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Anti-Roll Bars</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">30.0 / 32.0</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Here's where the Cayman tune diverges from the Carrera GT — the rear ARB is stiffer than the front, at 32.0 versus 30.0. This is intentional for a mid-engine car that's being tuned for agility. A stiffer rear bar helps the car rotate on corner entry by reducing rear roll stiffness asymmetry — essentially, it pre-loads the outside rear tire and lets the chassis pivot around the center of mass. The front at 30.0 is enough to control initial body roll without inducing understeer. Together they create a car that turns in eagerly but settles into a stable mid-corner attitude.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Springs</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">700 / 660</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">700 lb/in front springs are tailored to the Cayman's weight — at 1,420 kg it doesn't need Carrera GT levels of spring rate to control body motion. The slightly stiffer front rate compared to rear (660 lb/in) helps manage the mid-engine weight transfer under braking, keeping the nose from diving excessively and maintaining steering response during trail-braking. The 660 rear springs are compliant enough to absorb mid-corner bumps without upsetting the chassis, which is critical on Forza Horizon's mixed-surface circuits where you're constantly crossing curbs and road imperfections.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Rebound Damping</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">8.5 / 8.0</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Rebound set at 8.5 front and 8.0 rear — these are moderate values that work with the spring rates rather than fighting them. Front rebound controls how the nose settles after turn-in; too fast and the car feels floaty through direction changes, too slow and the inside front tire loses contact over crests. 8.0 rear rebound prevents the dreaded "mid-engine pogo" where the rear end bounces after hitting curbs on corner exit. This is a track-focused setting that still has enough compliance for Horizon's mixed-surface racing.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Bump Damping</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">5.5 / 5.0</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Bump damping at 5.5 front and 5.0 rear gives the suspension enough initial compliance to absorb curb strikes without deflecting the car offline. The Cayman GT4 is sensitive to bump stiffness — the aluminum chassis transmits road texture more than steel cars, and too much bump damping makes the car skip across the surface rather than absorbing it. 5.0 rear is deliberately soft because a mid-engine car that kicks sideways over bumps is a mid-engine car headed backwards into a wall. These numbers keep the tires in contact with the pavement where they belong.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Aero</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">60% Rear Wing</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">With the Forza rear wing installed, run it at about 60% of maximum downforce. The Cayman's rear end is lighter than the front in dynamic conditions, and you need a meaningful amount of rear downforce to keep it planted through high-speed sweepers. Go above 70% and the added drag kills your top speed — the naturally aspirated flat-six doesn't have the torque to overcome excessive aero drag. The front splitter should be near maximum, since the GT4's nose can get light above 250 km/h without it.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Brake Balance</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">52% / 110%</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">52% front bias with 110% brake force — slightly more forward-biased than the Carrera GT tune because the Cayman's shorter wheelbase and mid-engine layout make it more susceptible to rear-end instability under hard braking. The 110% pressure gives confident stopping power without locking up, and the front bias keeps the rear end settled during trail-braking into tight corners. If you're running ABS off, drop to 105% and practice your threshold braking — the Cayman rewards smooth brake application with incredible corner entry speed.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Rear Differential</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">Accel 65% / Decel 35%</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">65% acceleration lock gives the GT4 the exit traction it needs without inducing understeer — the flat-six's power delivery is linear enough that you don't need extreme lock percentages to manage wheelspin. 35% deceleration lock is lower than the Carrera GT because the Cayman's shorter wheelbase and lower polar moment of inertia make it rotate more willingly under braking; too much decel lock and the rear end feels locked-down and refuses to help you turn in. This combo gives you a car that rotates naturally on corner entry and hooks up cleanly on exit.</td>
+</tr>
 </tbody>
 </table>
-
-<p>A级800是Cayman GT4最能发光的地方。420马力是A级后驱车里的天花板，8.4的操控评分几乎完美匹配这个级别。如果你把马力降到390（A780），操控评分跳到8.7——这可能是FH6所有A级车里最好的操控之一。S1 900不建议——420马力在S1里会被涡轮车和四驱车碾压。</p>
-
-<h2>调校参数 — 逐项拆解</h2>
-
-<h3>胎压</h3>
-<p>前29.5 PSI，后29.0 PSI。Cayman GT4的中置布局前后重量分配几乎是50:50，胎压前后差异极小。29.5/29.0是比较低的设定——低胎压配合自然吸气引擎的线性输出，让轮胎在弯中的渐进性非常好。如果你装了更宽的后胎，后胎压可以降到28.5——更大的接触面积本身已经提供更多抓地力了。</p>
-
-<h3>齿比</h3>
-<p>终传比3.85（A800）。420马力的NA水平对六在A级里马力充沛，齿比可以比Carrera GT稍微拉长一点——你不需要让发动机一直狂吼在7000转。3到5档的齿距要均匀，6档给大直道。Cayman GT4的手动变速箱换档行程偏长，这也是为什么它的换档动作有一种老派机械感——喜欢还是讨厌，看你取向。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber：前-2.4，后-2.0。中置50:50的完美重量分配让前后camber需求接近。前-2.4比后-2.0大的原因不是重量，而是前轮在弯中要承担100%的转向力。麦弗逊前悬挂的camber增益有限，初始camber要给够。Toe：前0.0，后0.1。Caster：6.8。</p>
-
-<h3>防倾杆</h3>
-<p>前26.0，后28.0。典型的RWD中置设定——后杆稍硬。Cayman GT4的防倾杆不需要太激进——短轴距本身就提供了极快的旋转响应，太硬的后杆会让车尾在高速弯里过于紧张。26/28是让车尾在弯里有轻微旋转趋势但绝对不会失控的甜点。</p>
-
-<h3>弹簧</h3>
-<p>前520 lb/in，后550 lb/in。前后差距不大——50:50重量的关系。弹簧整体偏软是因为Cayman GT4不是纯赛道车——它是山路快跑和公路赛的工具。太硬的弹簧在FH6的街头赛段会毁了这台车的乐趣。车身高度降0.8英寸。</p>
-
-<h3>阻尼</h3>
-<p>回弹：前7.5，后7.8。压缩：前4.5，后4.8。阻尼设定是所有保时捷调校指南里最软的——符合Cayman GT4作为"驾驶者之车"的定位。软一点的阻尼让路面信息传递丰富但不刺耳，在山路赛段（FH6里大把多）的表现比硬阻尼好得多。</p>
-
-<h3>空力</h3>
-<p>Cayman GT4的原厂固定式尾翼提供了不错的基础下压力。Forza尾翼下压力设60%。这台车极速只有295km/h左右，空力阻力不是主要问题，所以下压力可以比Carrera GT设得更高——反正极速本来就不高。</p>
-
-<h3>刹车</h3>
-<p>平衡：52%前，压力：102%。Cayman GT4的50:50重量分配在刹车时重心前移，前轴负担临时增加。52%前偏是合理的。压力102%偏低——420马力在A级不需要极高的制动力，原厂刹车已经够用。如果经常在重刹赛段（比如海滩冲刺的末尾重刹弯）出现衰减，升到赛道刹车。</p>
-
-<h3>差速器</h3>
-<p>后差速器：加速锁止60%，减速锁止35%。Cayman GT4的差速锁止在所有RWD车中算保守的。420马力对1420公斤的推重比不像超跑那么极端，后轮在出弯时不太可能被动力压到打滑。60%的加速锁止在保证牵引力的同时保持了弯中差速的渐进性。减速锁止35%让松油入弯时车尾稳定但有一点点活动空间。</p>
-
-<h2>最适合Cayman GT4的赛事类型</h2>
-<p>山路赛段是Cayman GT4的灵魂归属。短轴距+50:50重量分配+中置低重心，在连续弯道之间这车的节奏感是所有A级车里最好的。技术型公路赛也极强——瓜纳华托老城区的窄巷弯道里，你用Cayman可以贴着内线不碰墙地出弯，这是绝大多数A级车做不到的。高速赛段不是强项——420马力在长直道上跑不过那些300马力但空气阻力小的涡轮前驱车。漂移一般——Cayman GT4太平衡了，不容易进入也不想维持漂移状态。</p>
-
-<h2>调校分享代码</h2>
-<p>Cayman GT4的调校社区小而专注。这部分玩家通常也是山路爱好者——他们不追求圈速排行榜，他们追求的是"最快地从山脚跑到山顶"这种体验。如果你有专门针对某条山路的调校，分享时注明赛道名称。</p>
-
-<h2>常见调校错误</h2>
-<p><strong>马力改到450以上。</strong>Cayman GT4的PI很紧，把马力推到450以上就意味着你不得不牺牲底盘升级。结果？一台在直道上能跑到305km/h但弯道里推来推去的车。Cayman最大的优势是中置底盘的弯道性能——你为了多30马力牺牲了它唯一的优势。</p>
-
-<p><strong>前防倾杆太硬。</strong>"前杆硬一点入弯更准"——对大多数车这是对的。但对Cayman GT4来说，它的前轮抓地力是中置50:50的核心支柱。硬前杆会打破这个平衡，让前轮过早失去抓地力，把推头送给一台设计出来就是为了拒绝推头的车。</p>
-
-<p><strong>齿比拉太长。</strong>A级赛事的弯道之间距离比S2短得多。像调911 GT2 RS那样把齿轮拉长等着上300km/h在A级是自毁——你会发现每次出弯发动机都掉在4000转以下的乏力区间。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/porsche-911-gt2-rs-tuning">保时捷911 GT2 RS调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/porsche-carrera-gt-tuning">保时捷Carrera GT调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/nissan-240sx-s13-tuning">日产240SX S13调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/nissan-300zx-tuning">日产300ZX调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/mitsubishi-lancer-evo-x-tuning">三菱Lancer Evo X调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/beginner-cars">FH6新手推荐车辆</a></li>
-</ul>
+</div>
 </section>
 
+<section id="class-comparison" style="margin-top:48px;">
+<h2 style="font-size:24px;">Class Comparison</h2>
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Class (PI)</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Power</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Torque</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">0-100 km/h</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Top Speed</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Handling Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">A (800)</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">420 hp</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">420 Nm</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">4.0s</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">290 km/h</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">8.0</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">S1 (900)</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">540 hp</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">500 Nm</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">3.2s</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">320 km/h</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">8.8</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="best-event-types" style="margin-top:48px;">
+<h2 style="font-size:24px;">Best Race Types</h2>
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Event Type</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Rating</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Road Racing</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#4caf50;">S</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">The Cayman GT4's natural habitat. Tight technical circuits, flowing mountain passes, anything with corners — this car absolutely dominates S1 road racing where handling matters more than horsepower. You'll gap turbo AWD cars through corner sequences and hold enough exit speed that they can't reel you in on the straights.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Street Racing</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#ffc107;">A</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Better than you'd expect — the GT4's suspension has enough compliance for street circuits, and the mid-engine balance helps you dodge traffic without losing composure. You'll still struggle against high-power AWD cars on circuits with long straights, but on twisty street layouts you're competitive.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Drift</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#ffc107;">B</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Surprisingly driftable with the right tune — the mid-engine layout gives you snappy transitions and the flat-six revs freely. Not a dedicated drift car by any stretch, but you can have fun on drift zones if you stiffen the rear ARB and loosen the diff.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Rally</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#f44336;">D</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">A low-slung mid-engine sports car on dirt is always going to be a bad time. The GT4's ride height and stiff chassis have no business on loose surfaces. There are actual rally cars in the game — use those.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Drag Racing</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#ffc107;">C</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">420 naturally aspirated horsepower and no launch control against AWD turbos — you already know how this ends. The GT4 was built for corners, not the Christmas tree.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="share-codes" style="margin-top:48px;">
+<h2 style="font-size:24px;">Tuning Share Codes</h2>
+<p style="color:#bbb;margin-top:8px;">Share codes will be posted here as community tuners release their Cayman GT4 setups. Check back or submit your own via our Discord.</p>
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Tuner</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Class</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Share Code</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">TBD</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">S1</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#5c9eff;">——</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Road Racing Grip</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="common-mistakes" style="margin-top:48px;">
+<h2 style="font-size:24px;">Common Tuning Mistakes</h2>
+
+<div style="margin-top:16px;">
+<h3 style="font-size:18px;color:#ff6b6b;">1. Lowering Ride Height to Minimum</h3>
+<p style="color:#bbb;">I know it looks cooler, but bottoming out the ride height on the GT4 destroys its handling. The Cayman's suspension geometry is designed around a specific ride height range — drop it too low and you run into bump steer issues where the toe angle changes mid-corner. Keep the ride height within one or two clicks of stock. The visual difference is negligible but the handling difference is night and day.</p>
+
+<h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">2. Turbocharging the Flat-Six</h3>
+<p style="color:#bbb;">I get the temptation — bolt on a turbo kit and watch the horsepower number jump. But the GT4's character comes from that naturally aspirated throttle response and the way the engine rewards revs. Turbocharging adds lag, changes the power delivery curve, and forces you to re-tune the entire suspension around the new torque spike. You'll gain PI but lose the razor-sharp corner exit behavior that makes this car special. Stick with NA and use weight reduction and handling upgrades instead.</p>
+
+<h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">3. AWD Swapping for "Safety"</h3>
+<p style="color:#bbb;">AWD swapping a Cayman GT4 is like putting training wheels on a racing bike — you're solving a problem that doesn't exist while destroying the reason the car is brilliant. The mid-engine RWD layout is the entire point. Adding AWD adds weight, changes the weight distribution, and makes the car understeer on corner entry where it used to rotate beautifully. If you want an AWD Porsche, buy a 911 Turbo and tune that instead.</p>
+
+<h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">4. Running Zero Rear Downforce</h3>
+<p style="color:#bbb;">I see this a lot on S1 builds where people try to squeeze every last km/h of top speed. Without at least 50% rear wing, the GT4's rear end gets dangerously light above 250 km/h and the car will step out on fast sweepers with zero warning. The lap time you lose from a few km/h less top speed is nothing compared to the lap time you lose from spinning out and facing the wrong direction. Run at least 50-60% rear downforce and trust the cornering speed to make up the difference.</p>
+</div>
+</section>
+</article>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/lotus-emira-tuning" style="color:#5c9eff;">Lotus Emira Tuning Guide</a></li>
+<li><a href="/guides/porsche-carrera-gt-tuning" style="color:#5c9eff;">Porsche Carrera GT Tuning Guide</a></li>
+<li><a href="/guides/porsche-911-gt2-rs-tuning" style="color:#5c9eff;">Porsche 911 GT2 RS Tuning Guide</a></li>
+<li><a href="/guides/maserati-mc20-tuning" style="color:#5c9eff;">Maserati MC20 Tuning Guide</a></li>
+</ul>
+</section>
 </main>
-<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
 </body>
 </html>

@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Volkswagen Golf GTI调校指南 FH6 —— EA888直四涡轮245匹FWD，B/A级前驱钢炮调校，如何用LSD和悬挂治理推头的老毛病。">
-<title>Volkswagen Golf GTI 调校指南 —— B/A级前驱王者 | FH6 Wiki</title>
+<meta name="description" content="Volkswagen Golf GTI tuning guide for FH6 — EA888 turbo FWD setup, hot hatch handling balance, A class build for front-wheel-drive fun.">
+<title>Volkswagen Golf GTI Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="Volkswagen Golf GTI 调校指南 —— B/A级前驱王者 | FH6 Wiki">
-<meta property="og:description" content="Volkswagen Golf GTI调校指南 FH6 —— EA888直四涡轮245匹FWD，B/A级前驱钢炮调校。">
+<meta property="og:title" content="Volkswagen Golf GTI Tuning Guide — Best Setup for FH6">
+<meta property="og:description" content="Volkswagen Golf GTI tuning guide for FH6 — EA888 turbo FWD setup, hot hatch handling balance, A class build for front-wheel-drive fun.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Volkswagen Golf GTI 调校指南 —— B/A级前驱王者 | FH6 Wiki">
-<meta name="twitter:description" content="Volkswagen Golf GTI调校指南 FH6 —— EA888直四涡轮245匹FWD，B/A级前驱钢炮调校。">
+<meta name="twitter:title" content="Volkswagen Golf GTI Tuning Guide — Best Setup for FH6">
+<meta name="twitter:description" content="Volkswagen Golf GTI tuning guide for FH6 — EA888 turbo FWD setup, hot hatch handling balance, A class build for front-wheel-drive fun.">
 <link rel="canonical" href="https://fh6wiki.com/guides/volkswagen-golf-gti-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Volkswagen Golf GTI 调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Volkswagen Golf GTI Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,83 +28,124 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>Volkswagen Golf GTI 调校指南 —— B/A级前驱钢炮怎么调不推头</h1>
-<p><strong>等级范围:</strong> B - A | <strong>基础马力:</strong> 245 | <strong>驱动方式:</strong> FWD | <strong>车重:</strong> 1,420 kg | <strong>最佳等级:</strong> A</p>
+<article style="max-width:800px;margin:0 auto;padding:0 16px;">
+<header style="margin-bottom:32px;">
+<h1 style="font-size:32px;margin-bottom:8px;">Volkswagen Golf GTI Tuning Guide — Best Setup for FH6</h1>
+<p style="color:#999;font-size:14px;">Last updated: 2026-07-09</p>
+</header>
 
-<p>Golf GTI是一个让我又爱又恨的车。爱的是EA888这台发动机——2.0升涡轮四缸，245匹原厂，刷个一阶轻松300+，扭矩平台宽得像太平洋。恨的是前驱。1420kg全压在两个轮子上，一给油就推头，出弯的时候前轮一边转向一边输出动力，像一个人同时做两道完全相反的数学题。</p>
-
-<p>但前驱有前驱的乐趣。把一辆GTI调到能在弯道里咬着AWD车的尾巴不放，那种感觉比开AWD爽多了——因为你知道这是靠调校赢回来的，不是靠驱动形式作弊。FH6里GTI的底盘刚性非常好，MQB平台的底子是这车最大的优点，比同级的日本前驱车整得多。调校的核心思路是：用LSD、悬挂和后防倾杆把推头控制到最低，同时确保出弯时两个前轮都能抓住地。</p>
-
-<h2>各等级调校方案对比</h2>
-
-<table>
-<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
-<tbody>
-<tr><td><strong>B (700)</strong></td><td>245</td><td>370</td><td>5.6s</td><td>250 km/h</td><td>6.5</td></tr>
-<tr><td><strong>A (800)</strong></td><td>330</td><td>440</td><td>4.8s</td><td>285 km/h</td><td>7.2</td></tr>
-</tbody>
-</table>
-
-<p>A级330匹是最佳状态。EA888在这个马力区间响应快、扭矩足，涡轮迟滞几乎感觉不到。B级原厂状态下跑一些低等级赛事也很轻松，245匹带1.4吨绰绰有余。这车不太适合上S1——前驱到了400匹以上起步打滑严重，出弯推头也更难控制。</p>
-
-<h2>调校参数详解</h2>
-
-<h3>胎压</h3>
-<p>前32.0 PSI，后30.0 PSI。前轮是驱动轮又是转向轮，工作负担远大于后轮，需要高胎压防止胎壁过度变形。前轮胎压太低会导致转向响应变慢，前驱车转向响应慢等于弯道死刑。后轮30 PSI足够，后轮在FWD上基本就是跟着跑的。</p>
-
-<h3>变速箱</h3>
-<p>终传比: 3.90 (A级)。EA888在2200-5800转之间都能输出90%以上的峰值扭矩，齿比设定相对宽容。重点是把2档稍微拉长——原厂2档太短，出低速弯时前轮疯狂打滑。3、4、5档保持紧密，让车在出中速弯时总能找到合适的档位。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber: 前-2.8，后-1.5。FWD车的前轮camber要给够，否则高速弯外侧前轮的胎肩会过度磨损，抓地力也会崩。后轮-1.5让车尾稍微有点活动空间。Toe: 前0.0，后0.1 in——前轴零前束保证转向响应，后轴轻微toe-in让车尾稳定。Caster: 7.0，高castor能增加转向回正力，FWD车的前轮需要更多caster来对抗扭矩转向。</p>
-
-<h3>防倾杆</h3>
-<p>前26.0，后32.0。这是FWD调校的经典设定——后防倾杆远硬于前杆。前驱动轮需要一定的车身侧倾来保持接地面，前杆太硬弯中抓地力反而下降。后杆硬到32是为了让车尾愿意旋转——说得直白点，用后轴的旋转来抵消前轴的推头。如果在FH6里跑圈发现仍然推头，后杆可以再加到34。</p>
-
-<h3>弹簧</h3>
-<p>前500 lb/in，后450 lb/in。GTI不重，弹簧不需要太激进。前弹簧比后弹簧硬是因为制动时前轴承受大部分载荷转移，需要更强的支撑。后弹簧偏软让后轮在颠簸路面上能保持接地。降低1.0英寸即可。</p>
-
-<h3>阻尼</h3>
-<p>Rebound: 前7.0，后6.5。Bump: 前4.5，后4.0。GTI是街道车出身，阻尼设定要兼顾日常可用性。Rebound控制车身姿态，Bump负责吸收路面冲击。前轮阻尼偏硬是因为前轴同时承担转向、驱动和制动。Bump设太高方向盘会变得很"脆"，路感多了但手也累。</p>
-
-<h3>空气动力学</h3>
-<p>GTI原厂的气动基本可以忽略不计。A级建议装个Forza前唇（弯道侧重）和小尾翼，下压力45%。前驱车的前轴需要尽可能多的下压力来帮助转向，尾翼装太大反而会让前轴更轻。</p>
-
-<h3>刹车</h3>
-<p>平衡: 前58%，压力: 100%。前驱车制动时前轴本来就要承受70%以上的制动载荷，58%平衡完全合理。压力设100%就够了——前轮刹车力太大反而容易在刹车入弯时锁死前轮，一旦前轮锁死你就失去了转向能力。街道赛降到95%。</p>
-
-<h3>差速器</h3>
-<p>LSD: Accel 65%, Decel 25%。前驱车的差速器调校是命门。加速锁定65%确保两个前轮在出弯时都能输出动力，这是对抗推头的核心武器。减速锁定25%帮助刹车入弯时的稳定性——太高会增加转向不足，太低则刹车时会感觉车头在飘。</p>
-
-<h2>最适合的赛事类型</h2>
-<table>
-<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
-<tbody>
-<tr><td>公路赛</td><td>A-</td><td>弯道还可以，但高等级赛事会被AWD拉开</td></tr>
-<tr><td>街道赛</td><td>A</td><td>悬挂行程充足，颠簸路面表现从容</td></tr>
-<tr><td>拉力赛</td><td>B</td><td>前驱在烂路上抓地力不够，但车轻好救</td></tr>
-<tr><td>直线加速</td><td>C+</td><td>前驱起步是硬伤，中段加速还可以</td></tr>
-</tbody>
-</table>
-
-<h2>常见调校错误</h2>
-<p><strong>前胎压设太低。</strong>很多人觉得低胎压=更多抓地力，但FWD的前轮需要胎压来支撑侧壁，太低响应变慢，弯道里感觉像在开船。</p>
-
-<p><strong>忽视后防倾杆。</strong>FWD车调校最大的误区就是只关注前轴。后杆够硬才是让车能转弯的关键——适当牺牲后轴抓地力来换取整车的弯道性能。</p>
-
-<p><strong>LSD加速锁值过高。</strong>75%以上的加速锁定会让两个前轮在出弯时像焊在一起，推头反而加剧。前驱车LSD要在推头和打滑之间找平衡。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/honda-integra-type-r-tuning">Honda Integra Type R 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/toyota-gr-corolla-tuning">Toyota GR Corolla 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/ford-escort-rs-cosworth-tuning">Ford Escort RS Cosworth 调校指南 —— 最佳方案 | FH6</a></li>
-</ul>
+<section style="margin-bottom:32px;">
+<p>The EA888 is the Honda K-series of the European world — and I'm not exaggerating. VW's 2.0L turbo four has been powering everything from base-model Passats to 500-horsepower Golf R builds since 2008, and the Gen 4 version in the Mk8 GTI is the best one yet. It uses an iron block with plasma-sprayed cylinder liners, a trick lifted directly from the Porsche 911 Turbo's playbook. The result is an engine that handles heat and boost pressure like something with twice the displacement, all while keeping the block lightweight enough to maintain the GTI's signature nose-light feel. The BorgWarner turbo spools early — peak torque hits at just 1,600 rpm — which means you're never waiting for boost coming out of a corner.</p>
+<p>What makes the GTI special isn't raw power, though. It's the chassis tuning. VW's MQB Evo platform gives the Mk8 a 15% stiffer body shell than the Mk7, and the front suspension uses a new aluminum subframe that saves 3kg of unsprung weight compared to the old steel unit. The secret weapon is the VAQ electronically-controlled limited-slip front differential — the same unit used in the Golf R and Audi S3, but tuned specifically for the GTI's lighter front end. It can lock up to 100% under power, which means the car pulls itself out of corners instead of washing wide into understeer like every other FWD hot hatch you've driven. It's witchcraft disguised as a Volkswagen, and it's why the GTI has been the benchmark for the segment for 48 years and counting.</p>
+<p>In FH6, the GTI starts in B class at 245hp, which honestly feels a bit underpowered for the game's scale. You'll want to push it to A class where the EA888 really wakes up. At 1,420kg, the GTI is lighter than most of its AWD competition, and that weight advantage pays off in every braking zone and corner entry. The real challenge with a FWD platform is dialing out the persistent understeer that the game's physics model loves to punish front-drive cars with. I've spent way too many laps tweaking this setup, and what I landed on keeps the front tires doing what they're supposed to while letting the rear rotate just enough to feel alive.</p>
 </section>
 
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Tuning Setup</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Parameter</th><th style="text-align:center;padding:8px;">Front</th><th style="text-align:center;padding:8px;">Rear</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Tire Pressure (PSI)</td><td style="text-align:center;padding:8px;">30.0</td><td style="text-align:center;padding:8px;">29.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Final Drive Ratio</td><td colspan="2" style="text-align:center;padding:8px;">3.80</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Camber (degrees)</td><td style="text-align:center;padding:8px;">-2.0</td><td style="text-align:center;padding:8px;">-1.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Anti-Roll Bar (N/mm)</td><td style="text-align:center;padding:8px;">28</td><td style="text-align:center;padding:8px;">24</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Spring Rate (lbs/in)</td><td style="text-align:center;padding:8px;">580</td><td style="text-align:center;padding:8px;">500</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Rebound Damping</td><td style="text-align:center;padding:8px;">7.5</td><td style="text-align:center;padding:8px;">6.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Bump Damping</td><td style="text-align:center;padding:8px;">4.5</td><td style="text-align:center;padding:8px;">3.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Brake Balance</td><td colspan="2" style="text-align:center;padding:8px;">60% Front / 110% Pressure</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Front Differential</td><td colspan="2" style="text-align:center;padding:8px;">Accel 65% / Decel 30%</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Parameter Reasoning</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Tire Pressure — 30.0 / 29.5 PSI</h3>
+<p>Front-drive cars live and die by their front tire management, and the GTI is no exception. At 30.0 PSI up front, you're low enough to maximize the contact patch under braking and cornering — remember, the front tires do literally everything on a FWD car: they steer, they brake hardest, and they put power down. That half-pound pressure drop relative to what I'd run on an AWD car is deliberate; it helps the tire carcass flex and generate heat faster, which matters when you're trying to get temperature into the fronts on short runs. The rears at 29.5 are along for the ride. They don't need grip for acceleration, so the lower pressure helps them slide progressively when you lift off the throttle, which is the only way you're getting rotation out of a FWD platform.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Final Drive — 3.80</h3>
+<p>The GTI's stock gearing is already well-spaced for the EA888's powerband — second gear tops out around 100 km/h, third around 150. A 3.80 final drive keeps those ratios intact while giving you about 5% shorter gearing across the board. That's enough to sharpen the car's response out of slow corners without turning it into a buzzy mess on fast circuits. I tried 3.90 but found the car running out of revs in third on tracks with long sweepers, forcing awkward upshifts mid-corner. 3.80 keeps the engine between 3,500 and 6,000 rpm where the EA888 makes its best power.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Camber — -2.0 Front / -1.0 Rear</h3>
+<p>This is where the GTI separates from the AWD hot hatches. With -2.0 degrees of front camber, the outside front tire plants itself flat under hard cornering despite the MacPherson strut's inherent camber loss. You need this much camber to fight the understeer that FWD physics imposes on you. The rear at -1.0 is conservative — the torsion beam rear suspension on the base GTI doesn't gain camber under compression, so a small amount of static negative camber helps the rear follow the front without the pendulum effect you'd get from more aggressive settings. If you're running a multi-link rear (some GTI trims have it), you can back this off to -0.8 without losing stability.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Anti-Roll Bars — 28 Front / 24 Rear</h3>
+<p>The 4-point stagger here is key. A stiffer front bar at 28 keeps the GTI's loaded outside front tire from rolling over in fast sweepers, which is the primary source of mid-corner understeer in FWD cars. The softer rear bar at 24 is what gives you the rotation — when you lift off the throttle mid-corner, the rear end gets light and the soft bar lets it step out just enough to tuck the nose in. This is the classic lift-off oversteer trick that hot hatch drivers have been using since the Peugeot 205 GTI, translated into FH6's suspension model. Don't go stiffer than 24 in the rear on a FWD car — you'll make the car snap on trail braking instead of sliding progressively.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Spring Rates — 580 Front / 500 Rear</h3>
+<p>The front springs carry the burden on this car. At 580 lb/in, they're significantly stiffer than stock (which runs around 400 lb/in for the GTI), and that's necessary because the front axle handles all the weight transfer under braking and acceleration. The 80 lb/in stagger to the rear keeps the back end compliant enough to follow the front through bumps without skipping. On bumpy circuits, the softer rear springs let the torsion beam absorb surface changes without unsettling the car mid-corner. A stiffer rear spring would just make the car hop over curbs, and a FWD car that's hopping isn't putting power down.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Damping — Rebound 7.5/6.5, Bump 4.5/3.5</h3>
+<p>Rebound at 7.5 front controls the nose from diving under hard braking while allowing quick weight transfer for turn-in. The 6.5 rear rebound is softer — the rear doesn't need aggressive rebound control because it doesn't generate the same energy under weight transfer. Bump damping at 4.5/3.5 is intentionally soft. The GTI needs to eat curbs on tight circuits, and too much bump stiffness creates a skipping sensation that kills your exit speed. The stagger keeps the front compliant enough for bumpy corner entries while the rear stays planted enough to avoid snap oversteer on sudden surface changes.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Brake Balance — 60% Front / 110% Pressure</h3>
+<p>FWD cars need front-biased braking — there's no debating that. With the engine and transmission over the front axle, the front tires have dramatically more grip under deceleration than the rears. 60% front bias puts the braking where the weight is, and 110% pressure gives you the stopping power without tripping ABS. I've found that going beyond 60% rearward on a FWD car makes it impossible to trail brake effectively — the rears lock up and the car just pushes straight. This setting lets you drag the brakes into the corner to rotate the car, then release smoothly as the front diff hooks up on exit.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Front Differential — Accel 65% / Decel 30%</h3>
+<p>The VAQ-style electronic diff is the GTI's cheat code. At 65% acceleration lock, the diff pulls the car through corners by vectoring torque to the outside front wheel — the one with all the grip. This counteracts the natural FWD tendency to spin the inside tire and wash wide. I keep it at 65% rather than higher because a fully locked diff makes the steering heavy and resistant on corner entry. The 30% deceleration lock helps stabilize the car under trail braking, preventing the inside wheel from locking up and creating the dreaded FWD three-wheel hop. These two numbers work together: 65% gets you out of the corner, 30% gets you into it.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Class Performance Comparison</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Class</th><th style="text-align:center;padding:8px;">Power</th><th style="text-align:center;padding:8px;">Torque</th><th style="text-align:center;padding:8px;">0-100 km/h</th><th style="text-align:center;padding:8px;">Top Speed</th><th style="text-align:center;padding:8px;">Handling</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">B (700)</td><td style="text-align:center;padding:8px;">245 hp</td><td style="text-align:center;padding:8px;">370 Nm</td><td style="text-align:center;padding:8px;">5.5s</td><td style="text-align:center;padding:8px;">250 km/h</td><td style="text-align:center;padding:8px;">7.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">A (800)</td><td style="text-align:center;padding:8px;">350 hp</td><td style="text-align:center;padding:8px;">450 Nm</td><td style="text-align:center;padding:8px;">4.5s</td><td style="text-align:center;padding:8px;">275 km/h</td><td style="text-align:center;padding:8px;">7.8</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">S1 (900)</td><td style="text-align:center;padding:8px;">450 hp</td><td style="text-align:center;padding:8px;">520 Nm</td><td style="text-align:center;padding:8px;">3.8s</td><td style="text-align:center;padding:8px;">295 km/h</td><td style="text-align:center;padding:8px;">8.0</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Race Types</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Event Type</th><th style="text-align:center;padding:8px;">Rating</th><th style="text-align:left;padding:8px;">Notes</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Road Racing</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">This is the GTI's home turf. Tight circuits with heavy braking zones let the VAQ diff shine. The car rotates beautifully with proper trail braking technique.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Street Racing</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">The EA888's low-end torque makes the GTI a stoplight monster. Quick off the line and fast enough to gap most B class competition before the next light.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Drift</td><td style="text-align:center;padding:8px;color:#ff9800;">B</td><td style="padding:8px;">FWD drifting is a different skill entirely — you're relying on weight transfer and lift-off rotation, not power oversteer. Can be fun on tight courses but don't expect RWD-style slides.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Rally</td><td style="text-align:center;padding:8px;color:#ff9800;">B</td><td style="padding:8px;">Front wheels scrambling for grip on dirt isn't ideal. You can make it work with rally tires and raised ride height, but the GTI prefers pavement.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Drag</td><td style="text-align:center;padding:8px;color:#f44336;">D</td><td style="padding:8px;">FWD drag racing is a game of wheelspin management, and the GTI doesn't have the tire width or weight transfer to hook up properly from a dig. Leave this to the AWD boys.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Share Codes</h2>
+<p style="margin-top:16px;">Coming soon — we're collecting community-verified share codes for this setup. Check back or submit your own in our Discord.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Common Tuning Mistakes</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 1: Maxing Out the Front Differential Lock</h3>
+<p>Cranking the front diff to 100% acceleration lock seems like the obvious fix for FWD wheelspin, but it turns the steering into a wrestling match. When the front wheels are locked together under power, the car fights every steering input — you'll find yourself understeering INTO corners because you can't get the nose to turn. 65% is the sweet spot where the diff pulls you through without fighting you.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 2: Too Much Rear Anti-Roll Bar</h3>
+<p>I know the instinct — you're tired of understeer, so you throw a massive rear bar on to induce oversteer. On a FWD car with a torsion beam rear, this doesn't create progressive rotation; it creates a pendulum that swings out unpredictably the moment you lift off the throttle. The car goes from understeering to snapped around backwards with no warning zone in between. Keep the rear bar at 24 or lower.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 3: Running High Rear Tire Pressures</h3>
+<p>Some tuners think stiffer rear tires will help rotation by reducing rear grip. Technically true, but in FH6's tire model, overinflated rear tires on a lightweight FWD car just cause the rear to bounce and skip over bumps. You lose the progressive, controllable slide that comes from the right pressure. Stick with 29.5 or lower in the rear.</p>
+</section>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/toyota-gr-corolla-tuning" style="color:#64b5f6;">Toyota GR Corolla Tuning Guide</a></li>
+<li><a href="/guides/mitsubishi-lancer-evo-x-tuning" style="color:#64b5f6;">Mitsubishi Lancer Evo X Tuning Guide</a></li>
+<li><a href="/guides/mazda-rx-8-tuning" style="color:#64b5f6;">Mazda RX-8 Tuning Guide</a></li>
+<li><a href="/guides/nissan-300zx-tuning" style="color:#64b5f6;">Nissan 300ZX Tuning Guide</a></li>
+</ul>
+</section>
+</article>
 </main>
 <footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>

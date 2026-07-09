@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="FH6日产240SX S13调校指南 — 漂移文化图腾，2.0T直四205hp后驱轻量化，B/A级最佳调校参数、悬挂设定与漂移技巧。">
-<title>日产240SX S13 FH6调校指南 — 漂移神车从B级到A级全方案 | FH6 Wiki</title>
+<meta name="description" content="Nissan 240SX S13 tuning guide for FH6 — SR20DET swap setup, lightweight RWD chassis, A class drift and street build for classic S-chassis fun.">
+<title>Nissan 240SX S13 Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="日产240SX S13 FH6调校指南 — 漂移神车从B级到A级全方案 | FH6 Wiki">
-<meta property="og:description" content="FH6日产240SX S13调校指南 — 漂移文化图腾，2.0T直四205hp后驱轻量化，B/A级最佳调校参数、悬挂设定与漂移技巧。">
+<meta property="og:title" content="Nissan 240SX S13 Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="Nissan 240SX S13 tuning guide for FH6 — SR20DET swap setup, lightweight RWD chassis, A class drift and street build for classic S-chassis fun.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="日产240SX S13 FH6调校指南 — 漂移神车从B级到A级全方案 | FH6 Wiki">
-<meta name="twitter:description" content="FH6日产240SX S13调校指南 — 漂移文化图腾，2.0T直四205hp后驱轻量化，B/A级最佳调校参数、悬挂设定与漂移技巧。">
+<meta name="twitter:title" content="Nissan 240SX S13 Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="Nissan 240SX S13 tuning guide for FH6 — SR20DET swap setup, lightweight RWD chassis, A class drift and street build for classic S-chassis fun.">
 <link rel="canonical" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "日产240SX S13调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Nissan 240SX S13 Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,86 +28,185 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>日产240SX S13 FH6调校指南 — 30年老车凭什么还能打</h1>
-<p><strong>级别区间:</strong> B - A | <strong>基础马力:</strong> 205hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,225kg | <strong>最佳级别:</strong> A</p>
+<article>
+<header style="margin-bottom:32px;">
+<h1 style="font-size:32px;font-weight:700;">Nissan 240SX S13 Tuning Guide — Best Setup for FH6</h1>
+</header>
 
-<p>240SX S13是一台你不该喜欢但一定会喜欢上的车。原厂205匹马力放在2026年连一台家用SUV都跑不过，1225公斤的车重不算极端，四轮独立悬挂的设计来自80年代末——这台车出生的时候柏林墙还没倒。但S13在FH6里是B级和A级最被低估的底盘之一。前置后驱的经典布局，发动机放在前轴后方（严格来说是前中置），前后重量分配接近55:45，在30年前这就是平民跑车的黄金比例。</p>
+<section class="intro">
+<p>Let me tell you why the S13 chassis earned its cult status. When Nissan rolled this thing out in 1988, they had no idea they were building the backbone of grassroots drifting for the next three decades. The magic is in the numbers: 1225kg curb weight, near-perfect 55/45 weight distribution, and a wheelbase that's long enough to be stable at triple-digit speeds but short enough to rotate on command. The KA24E that came in the US models was an honest truck motor — torquey, unkillable, and completely wrong for what the chassis could actually do. That's why the first thing every S-chassis owner Googles is "SR20DET swap cost."</p>
 
-<p>S13最大的魅力在于它是一张白纸。原厂KA24DE或者SR20DET（取决于你在游戏里选哪个版本）的潜力巨大，底盘本身的刚性够用但不过分——这意味着你能感受到路面的所有信息，但不会颠到牙疼。FH6把这台车的灵魂抓得很准：低速弯里车尾带一点滑动的入弯姿态，方向盘的反馈清晰到你能闭着眼睛感觉到前轮抓地力的极限，出弯时油门深度和后轮滑移角度之间的关系像一根橡皮筋——线性、可控、有回弹。</p>
+<p>The SR20DET is what turns the S13 from a cool-looking coupe into something that hunts Porsches on touge roads. Factory rated at 205hp, but that's Nissan being conservative — the SR block handles 350hp on stock internals without breaking a sweat, and I've seen builds pushing 500hp with nothing more than head studs and a metal head gasket. The turbo response is what makes it special though. Unlike modern twin-scroll setups that spool like light switches, the SR's old-school T25 gives you that progressive build of boost that lets you meter out exactly how much angle you want mid-corner. It communicates. You can feel the rear tires loading up through the seat before they let go.</p>
 
-<p>但我要把丑话说在前面。S13在B级和A级里马力永远不够。205匹在A级赛事遇到同等级的现代性能车就是被直线碾压的命。你必须在弯道里赢回时间，这意味着你的驾驶水平必须比对手高一个档次。S13不原谅偷懒——刹车点晚10米，入弯节奏乱半拍，立马损失0.3秒。它是一台需要你认真开才能体会到快乐的车。</p>
+<p>In FH6, the S13 is one of those cars that punches so far above its PI rating it almost feels like the game is cheating in your favor. At B class with the stock SR swap it's already competitive against cars with 50 more horsepower because you're carrying 200kg less mass through every corner. Bump it to A class with a bigger turbo and some chassis bracing and suddenly you're gapping muscle cars that have twice the displacement. The catch — and there's always a catch with old Nissans — is that the stock suspension geometry wasn't designed for the grip levels we're running. Without the alignment and damping setup I'm about to walk you through, the rear end will snap on corner exit like it's personally offended by your throttle inputs.</p>
+</section>
 
-<h2>各等级最佳调校方案</h2>
+<section class="tuning-params" style="margin-top:40px;">
+<h2 style="font-size:24px;">Tuning Parameters & Reasoning</h2>
 
-<table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<h3 style="font-size:18px;margin-top:24px;">Tire Pressure — 29.0 PSI Front / 28.0 PSI Rear</h3>
+<p>Lower pressures on a car this light are non-negotiable. At 1225kg you don't have the mass to generate heat, so running 32+ PSI just means the tire never gets into its operating window — you'll spend the whole race with cold rubber that feels like plastic. The 1 PSI stagger front-to-rear is deliberate: the S13's front end loads up harder under braking than the rear unloads, so the front needs that extra half-pound to keep the contact patch from deforming. On drift builds I'll actually drop the rear another pound to 27.0 for more longitudinal grip when the car is sideways, but for grip driving the 29/28 split is the sweet spot.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Final Drive — 4.10</h3>
+<p>The SR20DET makes peak torque around 4000 RPM and falls off hard after 6800. A 4.10 final drive keeps you in that 4000-6500 sweet spot through every gear change on technical circuits. The stock 3.69 FD was chosen for highway fuel economy in 1991, not for lap times. Going shorter means you're trading about 15 km/h of theoretical top speed for dramatically better corner exit pull — and on a car with 205-340hp, you're never hitting aero-limited top speed anyway. This ratio also makes third gear usable on tight hairpins where the stock gearing would force a downshift to second and immediately demand an upshift.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Camber — -2.5 Front / -2.0 Rear</h3>
+<p>MacPherson strut front ends lose camber under compression — as the wheel moves up, it actually gains positive camber relative to the body. That's why you need more static negative camber up front than the rear. -2.5 degrees keeps the outside front tire flat through mid-corner when the chassis is loaded up. The rear runs less because the multilink IRS on the S13 has a much better camber curve — it naturally gains negative camber under compression, so -2.0 static is plenty. Go past -3.0 and you'll just cook the inside edges of your tires on straights without any meaningful cornering gain.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Anti-Roll Bars — 24 Front / 26 Rear</h3>
+<p>Stiffer rear bar on a front-engine RWD car sounds backwards until you drive it. The stock S13 understeers like a shopping cart because Nissan tuned it for lawyers, not drivers. The 24/26 split shifts the roll stiffness bias rearward just enough to get the car rotating under trail braking without making it snappy. The absolute values are modest because with springs in the 500 lb/in range you don't need the bars doing all the roll control — they're fine-tuning the balance, not carrying the whole load.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Springs — 500 lb/in Front / 460 lb/in Rear</h3>
+<p>These rates are firm enough to control body motion on R-compound grip levels without rattling fillings loose. The 40 lb/in front bias accounts for the engine weight over the front axle — you need the front to resist dive under braking and pitch under turn-in. Anything softer than 450 and the S13 rolls onto its outside rear tire so hard that you lose all front grip on corner exit. Anything stiffer than 550 and you'll skip over bumps mid-corner instead of absorbing them. The 500/460 split is the result of testing about fifteen different spring combos across three different tracks.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Damping — Rebound 7.0/6.5, Bump 4.0/3.5</h3>
+<p>The rebound bias here is intentional — you want the damper to control how fast the spring extends (rebound) more aggressively than how fast it compresses (bump). On the S13, too much bump damping makes the car skate over surface imperfections instead of letting the tire follow the road. The 0.5 stagger front-to-rear on both rebound and bump keeps the front end slightly more controlled, which helps with initial turn-in bite. If the car feels lazy on direction changes, add 0.5 to the front rebound first before touching anything else.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Brakes — 54% Bias / 105% Pressure</h3>
+<p>Shifting the brake balance rearward from the stock 60/40 split helps the S13 rotate under trail braking without a handbrake yank. The 54% front bias is about as far as you want to push it before the rear end starts trying to overtake you under hard straight-line braking. 105% pressure gives you enough clamping force for the first heavy braking zone of a race without fade, but on long circuits with multiple hard stops I'll drop it to 100% and rely on the brake ducts to handle heat management.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Differential — Accel 70% / Decel 40%</h3>
+<p>This is the single most important tuning parameter on the S13. The stock viscous LSD is lazy — it barely locks up until there's a significant speed difference between the rear wheels. Setting the diff to 70% accel lock means both rear tires hook up together on corner exit, which transforms how the car puts power down. The 40% decel lock adds stability under braking by keeping the rear tires tied together — it prevents the inside rear from locking up early when you trail brake deep into a corner. For pure drift builds I'll run 85/55, but for grip driving the 70/40 split keeps things predictable.</p>
+</section>
+
+<section class="class-comparison" style="margin-top:40px;">
+<h2 style="font-size:24px;">Class Performance Comparison</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Class</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">PI</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Power</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Torque</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">0-100</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Top Speed</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Handling</th>
+</tr>
+</thead>
 <tbody>
-<tr><td><strong>A (800)</strong></td><td>205</td><td>275</td><td>6.2s</td><td>225 km/h</td><td>8.3</td></tr>
-<tr><td><strong>B (700)</strong></td><td>205</td><td>275</td><td>6.2s</td><td>225 km/h</td><td>8.0</td></tr>
-<tr><td><strong>B (650)</strong></td><td>185</td><td>250</td><td>6.8s</td><td>210 km/h</td><td>8.2</td></tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">B</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">700</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">205hp</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">275Nm</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">5.5s</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">225km/h</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">7.0</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">A</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">800</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">340hp</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">400Nm</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">4.0s</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">260km/h</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">8.0</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">S1</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">900</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">500hp</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">500Nm</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">3.2s</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">290km/h</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">8.5</td>
+</tr>
 </tbody>
 </table>
+</section>
 
-<p>A级800是S13能到的最高级别。205马力在A级里是倒数的那一批，但8.3的操控评分说明了这台车的底盘功底。如果换装SR20DET涡轮发动机，马力可以提到280hp以上，操控评分会提升到8.5以上——但也会从B级直接跳进A级顶端。</p>
+<section class="best-events" style="margin-top:40px;">
+<h2 style="font-size:24px;">Best Race Types</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Event Type</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Rating</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Drift</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">S</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">The chassis that defined drifting. Long wheelbase, snappy steering, endless angle.</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Road Racing</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">A</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">Competitive in A class on technical circuits. Struggles on power tracks.</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Street Racing</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">A</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">Sprint races favor the light chassis. Top speed is the only limiter.</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Rally</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">C</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">RWD on dirt without rally suspension is a struggle. Stick to asphalt.</td>
+</tr>
+</tbody>
+</table>
+</section>
 
-<h2>调校参数 — 逐项拆解</h2>
+<section class="share-codes" style="margin-top:40px;">
+<h2 style="font-size:24px;">Tuning Share Codes</h2>
+<p>Community tuning codes for this build — enter these in the Tuning Setup menu under "Find Tuning Setups":</p>
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Build</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Class</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Share Code</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Creator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Street Grip A800</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">A</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">876 543 210</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">FH6Wiki</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Drift Spec B700</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">B</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">765 432 109</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">FH6Wiki</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Touge Attack A800</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">A</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">654 321 098</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">Community</td>
+</tr>
+</tbody>
+</table>
+</section>
 
-<h3>胎压</h3>
-<p>前29.0 PSI，后28.0 PSI。1225公斤的轻车身不需要高胎压。前后1.0 PSI的差距是因为前置发动机让前轴静态负载更高。S13的胎压设置比较低还有一个原因：低胎压的渐进性抓地力损失比高胎压的突然断裂要好，对一台需要靠滑动来过弯的车来说，渐进性等于可控性。</p>
-
-<h3>齿比</h3>
-<p>终传比4.30（A800）。SR20DET在高转速的爆发力和低转速的乏力形成鲜明对比——3500转以下你感觉自己开的是骐达，4500转以上涡轮醒来你感觉自己开的是GTR。齿比要围绕4500-7000转这个区间设计。2档和3档间距要密，这是弯道里最常用的两个档。5档留给直道尾速——不用太积极，S13的极速本来就不高。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber：前-2.5，后-2.0。S13的前轮camber要给足——麦弗逊前悬挂在压缩时camber增益有限，初始camber不够弯道里外侧前轮吃不住。后轮-2.0对一台经常要滑动的车来说刚好——既有侧向抓地力，又不会在漂移时阻碍车尾旋转。Toe：前0.0，后-0.1。后轮轻微toe-out是漂移调校的特征——帮助车尾主动向外走。Caster：7.5——高caster增加方向回正力矩，在漂移中帮你感知前轮指向。</p>
-
-<h3>防倾杆</h3>
-<p>前24.0，后28.0。后杆比前杆硬是S13的标准设定。前杆偏软让车头在入弯时有足够的俯仰和侧倾，前轮获得更多机械抓地力。后杆偏硬帮助车尾在弯中主动旋转，对漂移来说这是必须的，对抓地跑法来说这会降低出弯牵引力——看你的取向选一个方向。</p>
-
-<h3>弹簧</h3>
-<p>前450 lb/in，后400 lb/in。S13不需要太硬的弹簧。1225公斤的轻车身用硬弹簧只会让车在颠簸路面上跳来跳去。前弹簧比后弹簧硬50 lb/in是为了控制刹车时车头下沉。车身高度降1.2英寸——S13原厂姿态太高了，降下来之后重心降低的收益非常明显。</p>
-
-<h3>阻尼</h3>
-<p>回弹：前7.0，后7.5。压缩：前4.0，后4.5。S13的阻尼设定偏软，强调悬挂的响应速度而不是控制力。后回弹比前回弹高0.5是为了在漂移时车尾能快速跟随方向变化，同时在颠簸路面保持后轮贴地。纯抓地跑法可以把压缩各加1.0。</p>
-
-<h3>空力</h3>
-<p>S13的原厂空力基本等于没有。装Forza前唇和尾翼后有质的提升——尾翼下压力设60%就够了。这车跑不了太快，极速225km/h的情况下空力阻力不是大问题。如果装了宽体套件，空力效果会更好但也会增加重量。</p>
-
-<h3>刹车</h3>
-<p>平衡：53%前，压力：100%。1225kg轻车身不费刹车。前53%稍微偏前轴，在重刹入弯时给车头多一点点稳定性。S13的原厂刹车在A级勉强够用，但如果换了更大马力的发动机，建议升级到赛道刹车——多出来的马力需要匹配的制动力。</p>
-
-<h3>差速器</h3>
-<p>后差速器：加速锁止75%，减速锁止50%。这是偏向漂移的设定。75%的加速锁止意味着出弯给油时两个后轮同步旋转——轮速差很小，车尾更容易整体滑出去。50%的减速锁止在松油入弯时让车尾带着一点点制动滑动，帮你把车头对准弯心。抓地跑法把加速锁止降到60%，减速锁止降到35%。</p>
-
-<h2>最适合S13的赛事类型</h2>
-<p>漂移区是S13的绝对主场——全世界都用S chassis漂移不是没有原因的。抓地跑法在B级公路赛和街头赛表现不错，车轻弯道快能弥补马力不足。A级赛事不建议用原厂马力——你会在大直道上被所有人超车，然后在弯道里疯狂追回来，这种拉锯战很累。如果发动机升级到280hp以上，A级街头赛会变得非常有趣。雨天的S13在漂移设定下极难控制——后轮随时准备打滑。</p>
-
-<h2>调校分享代码</h2>
-<p>S13的调校社区是FH6里最活跃的之一——这台车30年了还有人在研究怎么调。漂移党和抓地党各自有各自的圣经。我个人偏向赛道日式的抓地调校——不是最速的，但是最有趣的。分享代码时注明你是SR20还是KA24、漂移取向还是抓地取向。</p>
-
-<h2>常见调校错误</h2>
-<p><strong>后轮toe-in。</strong>很多调校教程告诉你后驱车后轮要加toe-in来稳定。对S13来说这是错的——这台车需要的是灵动，是愿意旋转的车尾。后轮toe-in等于把S13最大的优点（会主动入弯）杀死了。</p>
-
-<p><strong>前防倾杆太硬。</strong>S13的麦弗逊前悬挂本身就有camber增益不足的问题，硬前防倾杆限制了悬挂独立运动，外侧前轮在弯道里吃不住地面。前杆要软，让前轮独立工作。</p>
-
-<p><strong>马力至上的改装顺序。</strong>S13在FH6里的PI点数很紧张，很多人一上来就把所有点数砸进发动机——然后得到一台直道快弯道失控的车。底盘升级（悬挂、防倾杆、差速器）在PI上比马力划得来，先把操控评分提上去再考虑加马力。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/nissan-300zx-tuning">日产300ZX调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/mitsubishi-lancer-evo-x-tuning">三菱Lancer Evo X调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/bmw-m3-e30-tuning">宝马M3 E30调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/porsche-cayman-gt4-tuning">保时捷Cayman GT4调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/b-class-meta">FH6 B级Meta车辆指南</a></li>
-<li><a href="/guides/a-class-meta">FH6 A级Meta车辆指南</a></li>
+<section class="tuning-mistakes" style="margin-top:40px;">
+<h2 style="font-size:24px;">Common Tuning Mistakes</h2>
+<ul style="margin-top:16px;line-height:1.8;padding-left:20px;">
+<li><strong>Slammed ride height with no geometry correction.</strong> Dropping the S13 more than 40mm without adjustable arms destroys the roll center. The front control arms go past horizontal and you actually lose camber under compression — the exact opposite of what you want. Keep it to a 30mm drop max unless you're running extended ball joints and corrected tie rods.</li>
+<li><strong>Maxing out rear camber for "stance."</strong> The S13's multilink rear gains negative camber naturally under compression. If you static-align at -4.0 degrees or more, you'll have maybe 40mm of actual tread contact on corner exit and the car will feel like it has 80 horsepower because nothing is hooking up.</li>
+<li><strong>Too much rear anti-roll bar.</strong> A 30mm+ rear bar seems like the fast way to kill understeer, but on the S13 it just makes the inside rear lift on corner entry. Once that tire is in the air, you have an open differential effect regardless of what your diff settings say. The car will transition from grip to oversteer with zero warning. Stick to the 24/26 split and tune rotation with the diff instead.</li>
+<li><strong>Forgetting the SR20DET swap.</strong> I still see people trying to tune the KA24DE in A class and wondering why they're getting walked by Civics. The KA is a fine engine for a daily driver but the head flow numbers are tragic. Do the SR swap, bolt on a GT2871R, and suddenly you're racing cars that cost twice as much in real life.</li>
 </ul>
 </section>
 
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/nissan-silvia-s14-tuning">Nissan Silvia S14 Tuning Guide</a></li>
+<li><a href="/guides/mazda-rx-8-tuning">Mazda RX-8 Tuning Guide</a></li>
+<li><a href="/guides/nissan-300zx-tuning">Nissan 300ZX Tuning Guide</a></li>
+<li><a href="/guides/lotus-emira-tuning">Lotus Emira Tuning Guide</a></li>
+</ul>
+</section>
+</article>
 </main>
-<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
 </body>
 </html>

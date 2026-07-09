@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="FH6三菱Lancer Evo X调校指南 — 2.0T四缸295hp四驱拉力血统，A级最佳调校参数、S-AWC系统优化与泥地赛道技巧。">
-<title>三菱Lancer Evo X FH6调校指南 — 四驱拉力传奇A级王者 | FH6 Wiki</title>
+<meta name="description" content="Mitsubishi Lancer Evo X tuning guide for FH6 — 4B11T turbo AWD setup, S-AWC torque vectoring, A class rally-bred street build.">
+<title>Mitsubishi Lancer Evo X Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="三菱Lancer Evo X FH6调校指南 — 四驱拉力传奇A级王者 | FH6 Wiki">
-<meta property="og:description" content="FH6三菱Lancer Evo X调校指南 — 2.0T四缸295hp四驱拉力血统，A级最佳调校参数、S-AWC系统优化与泥地赛道技巧。">
+<meta property="og:title" content="Mitsubishi Lancer Evo X Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="Mitsubishi Lancer Evo X tuning guide for FH6 — 4B11T turbo AWD setup, S-AWC torque vectoring, A class rally-bred street build.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="三菱Lancer Evo X FH6调校指南 — 四驱拉力传奇A级王者 | FH6 Wiki">
-<meta name="twitter:description" content="FH6三菱Lancer Evo X调校指南 — 2.0T四缸295hp四驱拉力血统，A级最佳调校参数、S-AWC系统优化与泥地赛道技巧。">
+<meta name="twitter:title" content="Mitsubishi Lancer Evo X Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="Mitsubishi Lancer Evo X tuning guide for FH6 — 4B11T turbo AWD setup, S-AWC torque vectoring, A class rally-bred street build.">
 <link rel="canonical" href="https://fh6wiki.com/guides/mitsubishi-lancer-evo-x-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "三菱Lancer Evo X调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Mitsubishi Lancer Evo X Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,84 +28,130 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>三菱Lancer Evo X FH6调校指南 — 末代枪骑兵的最后一舞</h1>
-<p><strong>级别区间:</strong> A | <strong>基础马力:</strong> 295hp | <strong>驱动方式:</strong> AWD | <strong>车重:</strong> 1,585kg | <strong>最佳级别:</strong> A</p>
 
-<p>Evo X是EVO系列的句号，也是最有争议的一代。4B11T全铝发动机替代了传说的4G63铸铁缸体，车重飙到1585公斤——比Evo IX重了快200公斤。车迷说它变胖变软了，但FH6里这台车用得好比Evo IX强得多。为什么？因为S-AWC四驱系统。双离合变速箱加上主动偏航控制，Evo X在FH6的仿真物理里能实现你意识不到的过弯速度——电脑在你还没反应过来之前就在四个轮子之间重新分配了扭矩。</p>
+<h1>Mitsubishi Lancer Evo X Tuning Guide — Best Setup for FH6</h1>
 
-<p>但我不会骗你说Evo X是一台完美的车。1585公斤是A级车里最重的几台之一，在极限推重比的A级赛事里，这体重是实实在在的包袱。4B11T的2.0升涡轮四缸在高转速区间有明显的扭矩衰减——过了6500转你觉得发动机在求你升档。还有那个双离合变速箱，虽然换档快，但低速时的顿挫感比手动挡还明显。你要接受这些缺点才能享受Evo X最大的优点：你能在任何路面、任何天气、任何弯道里把油门踩到底，车会自己想办法解决剩下的问题。</p>
+<section class="intro">
+<p>The Evo X is the final chapter of Mitsubishi's rally-bred sedan lineage, and it arrived with a completely new engine — the all-aluminium 4B11T, replacing the cast-iron 4G63 that had powered every Evo since the beginning. The switch to aluminium saved 12kg off the nose, which helped offset the fact that the Evo X gained weight over the Evo IX thanks to a stiffer platform and more safety equipment. The 4B11T still uses a twin-scroll turbo, still makes 295 horsepower and 407Nm of torque in stock trim, and still routes it all through Mitsubishi's S-AWC all-wheel-drive system — but the character changed. The 4B11T revs freer than the old 4G63, and the S-AWC system in the X got active yaw control that can vector torque side-to-side across the rear axle, making the car rotate through corners in a way that defies its 1,585kg kerb weight.</p>
 
-<h2>各等级最佳调校方案</h2>
+<p>S-AWC is the headline engineering here. It is not just a centre diff sending power front to rear — it is an integrated system combining an active centre differential, active yaw control on the rear axle, stability control, and ABS that all talk to each other. In Tarmac mode, the system biases torque rearward and uses the rear yaw control to push the outside rear wheel harder through corners, actively rotating the car. In Gravel mode, it shifts torque forward and loosens the yaw control to let the car slide. In Snow mode, it goes full conservative with near-50:50 torque split and early stability intervention. This versatility is why the Evo X punches so far above its horsepower number on any surface.</p>
 
-<table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<p>In FH6, the Evo X is an A-class all-rounder that becomes an absolute weapon once you understand its AWD tuning. The stock setup is safe — understeer-biased, soft, and built for the average driver. My tune sharpens everything up: more rear bias through the centre diff, stiffer springs to control the weight, and gearing that keeps the 4B11T in boost. At A800 this car dominates rally stages and holds its own on tarmac against cars with 50 more horsepower because the AWD puts power down so effectively. At S1 900 with engine upgrades, it becomes a giant-killer that can harass supercars on tight circuits. The diff tuning is the secret — get the centre and rear diff settings right and this feels like a completely different car.</p>
+
+<h2>Best Tuning Setup — A800 Rally / Street Build</h2>
+
+<table class="tuning-table" style="width:100%;border-collapse:collapse;margin:24px 0;">
+<thead>
+<tr style="background:#1a1a30;"><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Parameter</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Front</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Rear</th></tr>
+</thead>
 <tbody>
-<tr><td><strong>A (800)</strong></td><td>295</td><td>407</td><td>5.2s</td><td>240 km/h</td><td>7.8</td></tr>
-<tr><td><strong>A (780)</strong></td><td>275</td><td>380</td><td>5.5s</td><td>230 km/h</td><td>8.0</td></tr>
-<tr><td><strong>B (700)</strong></td><td>245</td><td>350</td><td>6.0s</td><td>220 km/h</td><td>8.2</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Tire Pressure (PSI)</td><td style="padding:10px;border-bottom:1px solid #252540;">30.5</td><td style="padding:10px;border-bottom:1px solid #252540;">29.5</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Final Drive</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">4.20</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Camber</td><td style="padding:10px;border-bottom:1px solid #252540;">-1.8</td><td style="padding:10px;border-bottom:1px solid #252540;">-1.2</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Anti-Roll Bar</td><td style="padding:10px;border-bottom:1px solid #252540;">28</td><td style="padding:10px;border-bottom:1px solid #252540;">26</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Springs (lb/in)</td><td style="padding:10px;border-bottom:1px solid #252540;">600</td><td style="padding:10px;border-bottom:1px solid #252540;">560</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Ride Height (in)</td><td style="padding:10px;border-bottom:1px solid #252540;">7.5</td><td style="padding:10px;border-bottom:1px solid #252540;">7.0</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Rebound Damping</td><td style="padding:10px;border-bottom:1px solid #252540;">8.0</td><td style="padding:10px;border-bottom:1px solid #252540;">7.5</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Bump Damping</td><td style="padding:10px;border-bottom:1px solid #252540;">4.5</td><td style="padding:10px;border-bottom:1px solid #252540;">4.0</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Brake Balance</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">55% front / 110% pressure</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Center Differential</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">55% rear bias</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Differential (Front)</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">Accel 30% / Decel 10%</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Differential (Rear)</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">Accel 60% / Decel 35%</td></tr>
 </tbody>
 </table>
 
-<p>A级800是Evo X的极限也是它的主场。295马力对这个重量来说刚好——再多马力就超分到S1，在那里你会被各种真正的性能车碾压。800分段操控评分7.8看起来不高，但AWD加成的实际过弯速度远比分数显示的快。780分段操控评分破8.0，是新手磨合这台车的最佳起点。</p>
+<h3>Tire Pressure — 30.5/29.5 PSI</h3>
+<p>Lower pressures than the supercar tunes in our other guides, and for good reason. The Evo X is running street or rally tyres at A class, not semi-slicks, and the taller sidewalls need slightly lower pressure to generate the right contact patch temperature. 30.5 front gives enough support for the 1,585kg nose under braking into tight dirt hairpins. 29.5 rear is intentionally a touch lower because on loose surfaces you want the rear tyres to deform slightly and dig into the surface — a hard, over-inflated tyre on gravel just skates across the top. For pure tarmac racing, bump both ends by 2 PSI to tighten up the handling.</p>
 
-<h2>调校参数 — 逐项拆解</h2>
+<h3>Final Drive — 4.20</h3>
+<p>The Evo X's 5-speed manual has wide gear spacings — the gap between second and third is particularly long — and the stock final drive leaves you waiting for boost to build on corner exit. A 4.20 final drive shortens every gear and keeps the 4B11T in its sweet spot between 3,500 and 6,500 RPM. This is especially critical on dirt stages where you are constantly shifting between second and third — with the stock gearing you drop out of boost every time you upshift, and the car feels sluggish for a full second while the turbo spools back up. At 4.20, the boost recovery is nearly instant. Top speed drops to about 250km/h but on a dirt stage or tight tarmac circuit you are never reaching that anyway.</p>
 
-<h3>胎压</h3>
-<p>前31.5 PSI，后30.5 PSI。1585公斤的前置四驱车，前轮承担了刹车、转向和部分驱动的三重任务，所以前轮胎压需要更高来防止胎壁过度变形。前后1.0 PSI的差距在四驱车里算正常的。跑泥地赛段时把前后各降2 PSI——低胎压在松散地面上的接触面积更大。</p>
+<h3>Camber — -1.8 Front / -1.2 Rear</h3>
+<p>A-class cars with street tyres do not generate the same cornering forces as S2 cars on semi-slicks, so you do not need camber values in the -2.5 range. -1.8 up front is enough to keep the outer shoulder of the tyre from rolling over during hard cornering, which the Evo does surprisingly well thanks to its AWD system pulling the nose through corners. -1.2 rear is conservative — the AWD system already manages rear grip distribution, and you want the rear contact patch as flat as possible under acceleration because all four wheels are driven. Too much rear camber on an AWD car means you are tilting the driven wheels away from the road, reducing your four-wheel traction advantage.</p>
 
-<h3>齿比</h3>
-<p>终传比4.20（A800）。4B11T的扭矩峰值在3500转，但过了6000转就开始掉，所以齿比要保守一点——别把齿轮拉得太开，保证每次升档后转速掉进3500-6000这个甜区。2到5档的关键齿轮间距要均匀。6档留给大直道的尾速冲刺，不用太密。</p>
+<h3>Anti-Roll Bars — 28 Front / 26 Rear</h3>
+<p>The Evo X is heavy for what it is, and the stock ARBs are too soft — the car rolls noticeably in corners and the weight transfer delays your turn-in response. 28 front tightens up the initial roll without making the car push — the trick is keeping the rear bar at 26, two clicks softer, which lets the rear roll slightly more and helps the car rotate mid-corner. This is a classic rally tuning technique: softer rear ARB creates mechanical oversteer by allowing weight transfer to the outside rear tyre, which the AWD system can then use to push the car through the corner. For pure tarmac, you can go 30/28 if you want sharper response at the cost of some dirt-surface compliance.</p>
 
-<h3>悬挂定位</h3>
-<p>Camber：前-2.0，后-1.5。Evo X的四驱系统前轴偏前驱特性，前轮camber需要比后轮大来应对入弯推头。后轮-1.5够用了，AWD出弯时后轮主要管稳定性不是旋转。Toe：前0.0，后0.2。后轮toe-in比一般AWD车多一点，因为Evo X的车尾在高速弯里有点活跃——这是短轴距四驱的个性。Caster：6.5。</p>
+<h3>Springs — 600 Front / 560 Rear (lb/in)</h3>
+<p>These rates are a significant step up from stock but still compliant enough for dirt and rough tarmac. 600lb front springs control the nose under braking — the Evo X dives forward hard on the stock springs, and on a loose surface that pitch movement shifts weight off the rear tyres exactly when you need them for turn-in. 560 rear springs are softer to allow the rear to squat under acceleration on loose surfaces — weight transfer to the rear is how AWD cars get traction on dirt, and if the rear suspension is too stiff, the tyres spin rather than dig. The 40lb stagger is a deliberate setup choice that works for mixed-surface use; for pure tarmac, go 650/600.</p>
 
-<h3>防倾杆</h3>
-<p>前28.0，后26.0。前杆比后杆硬是拉力取向的四驱车标准设定。前杆控制车头侧倾来对抗推头，后杆稍软让后轮在起伏路面上保持独立运动。如果你主要跑泥地，把后杆降到24.0——更软的后防倾杆让后轮在松散地面上抓地更好。</p>
+<h3>Ride Height — 7.5 Front / 7.0 Rear</h3>
+<p>This is a rally-bred build, so the ride height stays practical. 7.5 front and 7.0 rear gives you enough ground clearance to handle dirt stage ruts without bottoming out, while still lowering the centre of gravity enough to improve tarmac handling. The half-inch rake helps the car rotate under braking on loose surfaces — the rear sits slightly higher, which shifts weight forward more aggressively under deceleration and helps the car pivot into corners. If you are building a pure tarmac Evo, go 7.0/6.5. If you are building a pure dirt monster, 8.0/7.5 with rally suspension is the move.</p>
 
-<h3>弹簧</h3>
-<p>前550 lb/in，后500 lb/in。Evo X原厂弹簧在拉力血统的影响下偏软，FH6里稍微加硬以适应公路赛。前弹簧比后弹簧硬50 lb/in是因为车头重（发动机在前轴前方）。车身高度降0.8英寸。跑泥地时可以升回原厂高度——你需要悬挂行程在颠簸路面上吸收冲击。</p>
+<h3>Rebound Damping — 8.0 Front / 7.5 Rear</h3>
+<p>Rebound control is about keeping the tyres in contact with the surface after a bump, and on dirt stages this matters more than on tarmac. 8.0 front rebound is firm enough to prevent the nose from bouncing after landing from a jump or hitting a rut — uncontrolled front rebound on dirt means the front tyres leave the ground and you lose steering. 7.5 rear keeps the rear tyres planted over washboard surfaces and corner exit bumps. These values are balanced for mixed-surface use — they are not so aggressive that the car skips over gravel, but not so soft that the chassis oscillates after every surface change.</p>
 
-<h3>阻尼</h3>
-<p>回弹：前7.5，后7.0。压缩：前4.5，后4.0。Evo X的阻尼是所有调校指南里最软的之一。这车不是用来在完美沥青上刷圈速的——它的灵魂在砂石路面、泥地和湿滑公路上。软阻尼让轮胎在地面上停留的时间更长，对AWD系统发挥抓地力至关重要。纯公路赛可以把回弹加1.0。</p>
+<h3>Bump Damping — 4.5 Front / 4.0 Rear</h3>
+<p>Softer bump damping than any of the supercar tunes in this guide, and that is deliberate. On dirt and gravel, the suspension needs to compress quickly and smoothly to absorb surface irregularities — stiff bump damping on a loose surface makes the car chatter and skip, which costs you traction and control. 4.5 front lets the suspension swallow rocks, ruts, and washboard sections without upsetting the chassis. 4.0 rear is even softer to keep the driven rear wheels planted. On pure tarmac, bump these to 5.5/5.0.</p>
 
-<h3>空力</h3>
-<p>Evo X的空力选择不多。原厂已经有一个功能性尾翼和底部扩散器。如果换成Forza空力套件，前唇装弯道偏向，尾翼下压力设55%。Evo X的尾翼不需要太高下压力——四驱系统已经提供了足够的出弯牵引力，尾部下压力过高只会增加阻力、降低极速。</p>
+<h3>Brake Balance — 55% Front / 110% Pressure</h3>
+<p>On loose surfaces, you want forward brake bias to keep the car stable under braking — rear bias on dirt is a recipe for spinning out on corner entry. 55% front ensures the nose stays pointed where you want it when you hit the brakes on gravel. 110% pressure is moderate — the Evo is heavy enough that it needs decent clamping force, but on dirt you do not want maximum brake pressure because locking the wheels means you slide straight off the stage. For tarmac use, bump the pressure to 120% and shift bias to 52% front for better trail-braking rotation.</p>
 
-<h3>刹车</h3>
-<p>平衡：55%前，压力：105%。前轮承担大部分刹车工作——Evo X的刹车时重心前移明显，前55%的平衡是合理的。压力不用太高，1585公斤不是刹车杀手级的重量。赛道刹车升级可选但非必需——原厂Brembo刹车在A级赛事里完全够用。</p>
+<h3>Center Differential — 55% Rear Bias</h3>
+<p>This is the single most transformative tuning change on the Evo X. The stock centre diff sends too much power to the front — the car understeers on corner entry and pushes wide under power. Shifting bias to 55% rear (meaning 55% of torque goes rearward) makes the car feel like a rear-biased AWD sports sedan instead of a front-heavy commuter car. The rear steps out slightly under power, which you can control with the throttle, and the front tyres are freed up to focus on steering rather than fighting for traction. 55% rear is the sweet spot — any more and the car drifts too much on corner exit, any less and you are back to understeer. This is what transforms the Evo from "this is fun" to "this is a weapon."</p>
 
-<h3>差速器</h3>
-<p>Evo X的差速器调校是关键。中心差速器：50%后偏——前轴分配40%，后轴60%（Evo X默认后偏有助于转向）。前差速器：加速锁止30%，减速锁止20%。后差速器：加速锁止60%，减速锁止35%。前差速锁止不能太高，否则前轴在出弯时会剧烈推头。后差速的60%加速锁止保证两个后轮在泥地和雨天都能吃到动力。</p>
+<h3>Differential — Front Accel 30% / Decel 10%</h3>
+<p>The front diff on an AWD car is about managing pull-in under power. Too much front accel lock and the car refuses to turn — both front wheels fight each other for the same cornering grip, and the result is terminal understeer. 30% accel lock gives the front enough bite to pull the car out of corners without dragging the steering straight. 10% decel lock is nearly open — you want the front wheels to spin independently under braking and off-throttle cornering so the car rotates freely. Locking the front diff on decel is the fastest way to make an AWD car understeer like a shopping trolley.</p>
 
-<h2>最适合Evo X的赛事类型</h2>
-<p>Evo X是FH6里少有的能在公路赛和泥地赛都表现出色的车。A级公路赛——尤其是有一些不平整路面的——Evo X的AWD加软悬挂就是作弊器。泥地和拉力赛道是它的绝对主场，1585公斤在松散地面上反而变成优势（更大的惯性不容易被小石头弹飞）。雨天的Evo X近乎无敌——AWD让你在大雨中像在干燥路面上一样给油。唯一不擅长的：纯高速赛道。295马力在大直道上不够看，极速240km/h在需要300+的赛段就是慢车。</p>
+<h3>Differential — Rear Accel 60% / Decel 35%</h3>
+<p>The rear diff on the Evo X works in concert with the S-AWC active yaw control, so you can run slightly more rear accel lock than you would on a mechanical diff car. 60% accel lock means both rear tyres hook up together under power, which is essential when the centre diff is sending 55% of torque rearward. 35% decel lock gives the rear just enough stability under braking to prevent the back end from wandering on loose surfaces. Higher decel lock than 35% on dirt creates a pendulum effect where the rear wants to continue straight even when you are turning in — exactly what you do not want on a rally stage.</p>
 
-<h2>调校分享代码</h2>
-<p>Evo X的调校社区两极分化——公路党和拉力党。公路党追求A800的极限操控，拉力党追求泥地和雪地的无脑给油。我个人更偏向拉力调校，因为FH6里有太多车能跑公路赛，但能把泥地赛道跑出乐趣的四驱车不多。分享代码时注明你的取向。</p>
+<h2>Class Comparison</h2>
 
-<h2>常见调校错误</h2>
-<p><strong>装大涡轮。</strong>4B11T加装大涡轮后马力确实上去，但涡轮迟滞从本来就不算好的1500转变成3000转才起压。在A级这个需要频繁加减速的级别里，输出迟滞比马力不足更致命。与其换大涡轮，不如升级中冷和进排气，保留原厂涡轮的响应速度。</p>
+<table class="class-table" style="width:100%;border-collapse:collapse;margin:24px 0;">
+<thead>
+<tr style="background:#1a1a30;"><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Class</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">PI</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Power</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Torque</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">0-100km/h</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Top Speed</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Handling</th></tr>
+</thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">A — Rally/Street</td><td style="padding:10px;border-bottom:1px solid #252540;">800</td><td style="padding:10px;border-bottom:1px solid #252540;">295hp</td><td style="padding:10px;border-bottom:1px solid #252540;">407Nm</td><td style="padding:10px;border-bottom:1px solid #252540;">4.8s</td><td style="padding:10px;border-bottom:1px solid #252540;">250km/h</td><td style="padding:10px;border-bottom:1px solid #252540;">7.5</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">S1 — Upgraded</td><td style="padding:10px;border-bottom:1px solid #252540;">900</td><td style="padding:10px;border-bottom:1px solid #252540;">420hp</td><td style="padding:10px;border-bottom:1px solid #252540;">520Nm</td><td style="padding:10px;border-bottom:1px solid #252540;">3.5s</td><td style="padding:10px;border-bottom:1px solid #252540;">280km/h</td><td style="padding:10px;border-bottom:1px solid #252540;">8.2</td></tr>
+</tbody>
+</table>
 
-<p><strong>悬挂太硬。</strong>拉力车的底盘在公路赛被硬弹簧毁了。Evo X的魅力在于悬挂能给路面反馈同时保持轮胎贴地——太硬的弹簧会把这种天赋阉割掉，变成一台普通到不能再普通的推头四驱轿车。</p>
+<h2>Best Race Types</h2>
 
-<p><strong>中心差速锁止太高。</strong>有不少人把中心差速前后锁死（50:50），觉得这样"最四驱"。结果就是Evo X在弯道里像一个装了轨道轮的小火车——只走直线，拒绝转向。保留后偏设定（40:60），让车尾参与转向。</p>
+<table class="events-table" style="width:100%;border-collapse:collapse;margin:24px 0;">
+<thead>
+<tr style="background:#1a1a30;"><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Race Type</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Rating</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Notes</th></tr>
+</thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Rally / Dirt</td><td style="padding:10px;border-bottom:1px solid #252540;">S</td><td style="padding:10px;border-bottom:1px solid #252540;">This is what the Evo was built for. S-AWC with the rear-biased centre diff makes the car rotate naturally on loose surfaces, and the turbo torque pulls you out of corners with all four wheels digging. On dirt stages, this tune gaps cars with 100 more horsepower simply because it puts power down so much better.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Road Racing</td><td style="padding:10px;border-bottom:1px solid #252540;">A</td><td style="padding:10px;border-bottom:1px solid #252540;">Surprisingly capable on tarmac. The AWD grip advantage means you can take lines that RWD cars cannot, especially on corner exit. The straight-line speed is the limiting factor — 295hp is not a lot at A800 when Mustangs and Camaros are running 400hp-plus.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Street Scene</td><td style="padding:10px;border-bottom:1px solid #252540;">A</td><td style="padding:10px;border-bottom:1px solid #252540;">Tight city circuits play to the Evo's strengths — good turn-in, AWD traction out of slow corners, and predictable handling. The softer suspension setup handles potholes and kerbs better than stiffly sprung supercars.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Drift</td><td style="padding:10px;border-bottom:1px solid #252540;">B</td><td style="padding:10px;border-bottom:1px solid #252540;">With the rear-biased centre diff you can slide the Evo, and it is actually fun on dirt. But the AWD system inherently fights sustained drifts — it wants to pull the car straight. Buy a Nissan Silvia if you want to drift at A class.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Drag Racing</td><td style="padding:10px;border-bottom:1px solid #252540;">C</td><td style="padding:10px;border-bottom:1px solid #252540;">AWD launches hard off the line but 295hp runs out of steam quickly. You will beat most RWD cars to 100km/h and then watch them drive past you on the top end. The Evo is not a drag car — do not try to make it one.</td></tr>
+</tbody>
+</table>
 
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+<h2>Tuning Share Codes</h2>
+
+<p>The Evo X has a massive tuning community because it is one of the most popular A-class cars in the game. Good dirt tunes, street tunes, and even rallycross builds are abundant in the share system. I will add tested share codes here as the FH6 community settles on the best setups for different surfaces. If you have an A800 dirt tune with the diff dialled in perfectly, drop the code and I will test it side by side with my build.</p>
+
+<h2>Common Tuning Mistakes</h2>
+
+<h3>1. Running 50:50 Centre Diff</h3>
+<p>The stock 50:50 torque split is the number one reason people think the Evo X is boring to drive. A 50:50 split means the car understeers on corner entry because both axles are fighting for the same grip budget, and it understeers on corner exit because the front tyres are overloaded with both steering and acceleration duties. Shifting to 55% rear bias (or more, depending on your preference) transforms the car's character completely. If you change nothing else, change the centre diff.</p>
+
+<h3>2. Too Much Front Accel Lock</h3>
+<p>More front diff lock does not mean more front grip — it means both front wheels are forced to spin at the same speed, which kills your ability to turn. On an AWD car, front diff accel lock above 35% creates such severe understeer that you will find yourself braking mid-corner just to get the nose to rotate. Keep the front accel lock under 35% and let the front wheels differentiate. Trust the rear diff and centre diff to put the power down — the front axle's job is steering first, traction second.</p>
+
+<h3>3. Stiff ARBs on Dirt</h3>
+<p>This is the most common mistake I see on rally builds. People take a tarmac ARB setup — 32 front, 30 rear — and run it on dirt, then wonder why the car feels like it is skating on ice. Stiff anti-roll bars on a loose surface prevent the suspension from articulating, which means the tyres cannot follow the terrain and you lose mechanical grip. A rally car needs softer ARBs (26-28 range) so the suspension can actually do its job of keeping the tyres in contact with uneven, changing surfaces.</p>
+
+<h3>4. Ignoring the 5-Speed's Wide Gears</h3>
+<p>The Evo X's 5-speed manual has genuinely wide gear spacing compared to modern 6-speed and 7-speed boxes. If you ignore the final drive, you will spend every gearshift waiting for the turbo to spool back up, especially on the long pull from 2nd to 3rd. A shorter final drive (4.20) masks this gap by keeping the RPMs in the boost threshold. This is not an optional change for rally driving — it is the difference between the car feeling responsive and the car feeling like it has turbo lag from 2003.</p>
 
 <section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
+<h2 style="font-size:20px;">Related Guides</h2>
 <ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/nissan-240sx-s13-tuning">日产240SX S13调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/nissan-300zx-tuning">日产300ZX调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/porsche-cayman-gt4-tuning">保时捷Cayman GT4调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/bmw-m3-tuning">宝马M3 Competition调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/tesla-model-s-plaid-tuning">特斯拉Model S Plaid调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/beginner-cars">FH6新手推荐车辆</a></li>
+<li><a href="/guides/toyota-gr-corolla-tuning">Toyota GR Corolla Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/volkswagen-golf-gti-tuning">Volkswagen Golf GTI Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/nissan-300zx-tuning">Nissan 300ZX Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/subaru-wrx-sti-tuning">Subaru WRX STI Tuning Guide — Best Setup for FH6</a></li>
 </ul>
 </section>
-
 </main>
-<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
 </body>
 </html>

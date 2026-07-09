@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cadillac CT5-V Blackwing tuning guide for FH6 — 6.2L V8 Supercharged RWD, 668hp American supersedan, S1 class muscle with manual transmission and track manners.">
+<title>Cadillac CT5-V Blackwing Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="Cadillac CT5-V Blackwing Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="Cadillac CT5-V Blackwing tuning guide for FH6 — 6.2L V8 Supercharged RWD, 668hp American supersedan, S1 class muscle with manual transmission and track manners.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cadillac CT5-V Blackwing Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="Cadillac CT5-V Blackwing tuning guide for FH6 — 6.2L V8 Supercharged RWD, 668hp American supersedan, S1 class muscle with manual transmission and track manners.">
+<link rel="canonical" href="https://fh6wiki.com/guides/cadillac-ct5-v-blackwing-tuning">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Cadillac CT5-V Blackwing Tuning Guide"}]}</script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>Cadillac CT5-V Blackwing Tuning Guide — Best Setup for FH6</h1>
+<p><strong>Class Range:</strong> S1 - S2 | <strong>Base HP:</strong> 668 | <strong>Drivetrain:</strong> RWD | <strong>Weight:</strong> 1,866 kg | <strong>Best Class:</strong> S1</p>
+
+<p>The CT5-V Blackwing is Cadillac's middle finger to the entire German sports sedan establishment. 668 horsepower from a supercharged 6.2L LT4 V8 — the same engine that powers the C7 Corvette Z06 — stuffed into a four-door sedan that weighs 1,866 kg and comes standard with a six-speed manual transmission. Let me say that again: a manual. In a 668-hp supercharged supersedan. In 2026. Cadillac built this car for people who want to row their own gears while embarrassing M5s at track days, and FH6 captures every bit of that glorious absurdity. The supercharger whine is addictive, the exhaust note is pure American thunder, and the fact that you can fit four adults and their luggage while pulling 1.0G on a skidpad is genuinely remarkable.</p>
+
+<p>Tuning the Blackwing is about managing the weight. At 1,866 kg it's the heaviest car in this guide that doesn't have electric motors helping it, and you feel every kilogram in the braking zones and quick transitions. The LT4's 890 Nm of torque can overwhelm the rear tires at any speed in any gear, and the suspension has to work double-time to keep the mass under control. The Blackwing's party trick is its magnetic ride control — in the real car it reads the road 1,000 times per second and adjusts damping instantly. FH6 can't replicate that, so you have to pick damping settings that work across all conditions.</p>
+
+<p>The manual transmission deserves special mention. In a game full of dual-clutch and automatic cars, the Blackwing's stick shift forces you to be more involved. Every downshift is a deliberate action. Every corner exit requires coordination. It makes you a better driver because you can't just pull a paddle and let the computer figure it out. The LT4's massive torque means you can be lazy with gear selection — leave it in third through a sequence of corners and the supercharger will pull you through — but the car rewards precision with lap time.</p>
+
+<h2>Best Tuning Setups by Class</h2>
+
+<table>
+<thead><tr><th>Class</th><th>Horsepower</th><th>Torque (Nm)</th><th>0-100 km/h</th><th>Top Speed</th><th>Handling Rating</th></tr></thead>
+<tbody>
+<tr><td><strong>S1 (900)</strong></td><td>668</td><td>890</td><td>3.2s</td><td>315 km/h</td><td>7.5</td></tr>
+<tr><td><strong>S2 (998)</strong></td><td>820</td><td>980</td><td>2.8s</td><td>345 km/h</td><td>8.0</td></tr>
+</tbody>
+</table>
+
+<p>S1 is where the Blackwing is most balanced. At 668 hp the power is enormous but the chassis can manage it, and the 7.5 handling rating is respectable for a 1,866 kg sedan. In S2 at 820 hp the car becomes a handful — the weight penalty is more pronounced at higher speeds, and the handling only improves to 8.0. Stick to S1 for road racing, use S2 only for highway pulls and drag racing.</p>
+
+<h2>Tuning Parameters — The Detail Work</h2>
+
+<h3>Tire Pressure</h3>
+<p>Front: 32.0 PSI, Rear: 31.0 PSI. The Blackwing's weight demands higher pressures to prevent tire rollover under cornering loads. The front tires work hardest — they're managing 1,866 kg of mass under braking while also steering. Run these pressures and check temps after the first three laps. If the fronts are cooking past 100C, you're overdriving the entry.</p>
+
+<h3>Gearing</h3>
+<p>Final drive: 3.45. The LT4's supercharger means torque is available everywhere — peak torque at 3,600 RPM and it barely drops off until the redline. The 3.45 final drive gives 315 km/h top speed in S1 with enough acceleration to gap most cars out of corners. Don't gear it too short — the supercharger makes the engine flexible enough that you can pull a taller gear through corners without losing time.</p>
+
+<h3>Alignment</h3>
+<p>Camber: -2.0 front, -1.5 rear. The Blackwing's front weight bias (about 54%) means the front tires need more camber to maintain contact patch during cornering. Rear camber at -1.5 provides stability without sacrificing straight-line traction. Toe: 0.0 front, 0.1 rear. Caster: 7.0.</p>
+
+<h3>Anti-Roll Bars</h3>
+<p>Front: 30.0, Rear: 28.0. The Blackwing's front weight bias demands a stiffer front bar to control body roll — there's a supercharged V8 sitting over the front axle that wants to lean in every corner. The rear bar at 28.0 keeps the inside rear tire loaded during cornering without making the car snap-oversteer. For tighter circuits, try 29/29 for more neutral behavior.</p>
+
+<h3>Springs</h3>
+<p>Front: 720 lb/in, Rear: 670 lb/in. These are proper sports sedan spring rates for a car that weighs nearly 1,900 kg. The front springs are stiffer because they're managing both the engine mass and braking loads. Ride height: drop 0.8 inch. The Blackwing sits at a purposeful height from the factory — don't slam it, the suspension needs travel to work.</p>
+
+<h3>Damping</h3>
+<p>Rebound: 8.5 front, 8.0 rear. Bump: 5.5 front, 5.0 rear. Since FH6 can't replicate the Blackwing's magnetic ride, these settings attempt to split the difference between track firmness and street compliance. The rebound control is especially important — at this weight, uncontrolled rebound makes the car float over undulations mid-corner. On smooth tracks, add 0.5 to rebound. On rough street circuits, drop bump by 1.0.</p>
+
+<h3>Aero</h3>
+<p>The Blackwing has functional aero from the factory — a front splitter, underbody panels, and a rear spoiler. For S1 track builds, add the Forza rear wing at 50% downforce. The Blackwing's body generates lift above 270 km/h, and the wing eliminates the high-speed floatiness. More downforce helps the heavy car feel lighter in fast corners by artificially adding weight to the tires.</p>
+
+<h3>Brakes</h3>
+<p>Balance: 56% front, Pressure: 115%. At 1,866 kg, the Blackwing needs serious braking force. The front bias at 56% reflects the weight transfer under braking — the nose dives hard and the front tires bear most of the stopping load. Pressure at 115% gives the stopping power needed for a car this heavy. The Blackwing comes with excellent Brembo brakes, but race pads are worthwhile for endurance racing.</p>
+
+<h3>Differential</h3>
+<p>Rear diff: Accel 70%, Decel 40%. The Blackwing puts 890 Nm through just the rear tires, and the diff needs to be aggressive to manage that torque. Accel lock at 70% ensures both rear tires get power on exit — the penalty for one-wheel peel in a car this powerful is either a spin or a massive loss of time. Decel at 40% provides stability under trail braking. The Blackwing's electronic LSD in the real car would vary these numbers dynamically, but 70/40 is a strong fixed baseline.</p>
+
+<h2>Best Race Types for the Blackwing</h2>
+<p>Road racing: B-tier. The weight holds it back on tight circuits, but the Blackwing is competitive on fast, flowing tracks where the LT4's power can stretch its legs. Street scene: A-tier. The magnetic ride (even FH6's approximation of it) handles rough roads better than most sports sedans. Drag: A-tier. Supercharged V8 with massive torque makes for strong straight-line performance despite RWD. Drift: C-tier. Too heavy to transition quickly between slides. Rally: D-tier. This is a track sedan, not a dirt car.</p>
+
+<h2>Tuning Share Codes</h2>
+<p>The Blackwing community is small but fiercely loyal — these are people who chose a Cadillac over a BMW and want to prove they were right. Most builds are S1 street/track hybrids. Share your codes below. I'm looking for setups that minimize the weight penalty in tight corners without sacrificing the car's high-speed stability.</p>
+
+<h2>Common Tuning Mistakes</h2>
+<p><strong>Treating it like a Corvette.</strong> The LT4 engine may be shared with the C7 Z06, but the Blackwing weighs 400 kg more and has rear doors. Tuning the suspension like a Corvette (stiff springs, aggressive alignment) just makes the extra weight feel worse. Accept the mass and tune for compliance.</p>
+
+<p><strong>Too much rear bar.</strong> People try to make the Blackwing rotate like an M3 by stiffening the rear bar, but the heavier chassis responds differently. A too-stiff rear bar on a 1,866 kg car creates snap-oversteer that's impossible to catch. Keep the rear bar at 28 or below.</p>
+
+<p><strong>Revving the LT4 like an NA engine.</strong> The supercharger makes peak power at 6,400 RPM but torque plateaus from 3,600 to 5,800. There's no benefit to holding gears past 6,400 — the supercharger is out of breath. Shift at 6,500 and use the massive mid-range torque to pull the next gear.</p>
+
+<p><strong>Neglecting the manual shifting rhythm.</strong> The Blackwing rewards smooth, deliberate shifts. If you're used to paddle-shift cars, the manual will feel slow at first. Give it time. The involvement is the point — this car is about the experience, not just the lap time.</p>
+
+<p><a href="/guides/tuning-guide-basics">&larr; Back to Tuning Guide</a> | <a href="/guides">All Guides &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/dodge-charger-hellcat-tuning">Dodge Charger Hellcat Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/bmw-m5-tuning">BMW M5 Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/alfa-romeo-giulia-quadrifoglio-tuning">Alfa Romeo Giulia Quadrifoglio Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/chevrolet-corvette-z06-tuning">Chevrolet Corvette Z06 Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/dodge-challenger-demon-tuning">Dodge Challenger SRT Demon Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/ford-mustang-shelby-gt500-tuning">Ford Mustang Shelby GT500 Tuning Guide — Best Setup for FH6</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
+<script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
+</body>
+</html>

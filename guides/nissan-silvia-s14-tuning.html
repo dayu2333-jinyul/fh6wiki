@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Nissan Silvia S14调校指南 FH6 —— SR20DET直四涡轮220匹RWD，B/A级漂移/赛道双修，1200kg轻量化FR经典，从入门到精通的完整方案。">
-<title>Nissan Silvia S14 调校指南 —— B/A级漂移赛道双修 | FH6 Wiki</title>
+<meta name="description" content="Nissan Silvia S14 tuning guide for FH6 — SR20DET turbo RWD, lightweight S-chassis drift king, A class build for sideways style and street cred.">
+<title>Nissan Silvia S14 Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="Nissan Silvia S14 调校指南 —— B/A级漂移赛道双修 | FH6 Wiki">
-<meta property="og:description" content="Nissan Silvia S14调校指南 FH6 —— SR20DET直四涡轮220匹RWD，B/A级漂移/赛道双修，1200kg轻量化FR经典。">
+<meta property="og:title" content="Nissan Silvia S14 Tuning Guide — Best Setup for FH6">
+<meta property="og:description" content="Nissan Silvia S14 tuning guide for FH6 — SR20DET turbo RWD, lightweight S-chassis drift king, A class build for sideways style and street cred.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nissan Silvia S14 调校指南 —— B/A级漂移赛道双修 | FH6 Wiki">
-<meta name="twitter:description" content="Nissan Silvia S14调校指南 FH6 —— SR20DET直四涡轮220匹RWD，B/A级漂移/赛道双修，1200kg轻量化FR经典。">
+<meta name="twitter:title" content="Nissan Silvia S14 Tuning Guide — Best Setup for FH6">
+<meta name="twitter:description" content="Nissan Silvia S14 tuning guide for FH6 — SR20DET turbo RWD, lightweight S-chassis drift king, A class build for sideways style and street cred.">
 <link rel="canonical" href="https://fh6wiki.com/guides/nissan-silvia-s14-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Nissan Silvia S14 调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Nissan Silvia S14 Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,84 +28,127 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>Nissan Silvia S14 调校指南 —— B/A级FR漂移也能跑赛道</h1>
-<p><strong>等级范围:</strong> B - A | <strong>基础马力:</strong> 220 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,200 kg | <strong>最佳等级:</strong> A</p>
+<article style="max-width:800px;margin:0 auto;padding:0 16px;">
+<header style="margin-bottom:32px;">
+<h1 style="font-size:32px;margin-bottom:8px;">Nissan Silvia S14 Tuning Guide — Best Setup for FH6</h1>
+<p style="color:#999;font-size:14px;">Last updated: 2026-07-09</p>
+</header>
 
-<p>S14在国内漂移圈的地位不需要我多介绍。SR20DET这颗发动机——2.0升涡轮四缸，原厂220匹，铸铁缸体随便刷到350匹以上不爆缸。1200kg的车重配合FR布局，前后重量比接近55:45，是教科书级别的漂移车基底。FH6里S14的手感还原得不错，车身刚性相比S13有明显提升，底盘在极限状态下的沟通感很清晰，你能在屁股开始滑动之前就感知到。</p>
-
-<p>但S14不只能漂移。很多人忽略了这一点——把悬挂和差速器往赛道方向调，这台车在A级的圈速完全不输同等级FWD和AWD。1200kg的轻量化优势在弯道里太明显了，刹车点可以比对手晚20米，弯心速度也能更高。这篇指南会分别给漂移和赛道两套调校方案。</p>
-
-<h2>各等级调校方案对比</h2>
-
-<table>
-<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
-<tbody>
-<tr><td><strong>B (700)</strong></td><td>220</td><td>275</td><td>6.0s</td><td>230 km/h</td><td>6.3</td></tr>
-<tr><td><strong>A (800)</strong></td><td>340</td><td>390</td><td>4.7s</td><td>275 km/h</td><td>7.3</td></tr>
-</tbody>
-</table>
-
-<p>A级340匹用原厂SR20DET强化一下就能达到，不用换发动机。再往上到400匹以上涡轮迟滞会变明显，1.2吨的轻车身配太大的马力在弯道里反而不太好控制油门。</p>
-
-<h2>赛道向调校参数详解</h2>
-
-<h3>胎压</h3>
-<p>前30.5 PSI，后30.0 PSI。FR车前后胎压可以设得比较接近，因为前后轴重量分配比较均衡。但前轴在制动时承担更多载荷，前轮稍高0.5 PSI防止急刹时胎壁过度压缩。</p>
-
-<h3>变速箱</h3>
-<p>终传比: 4.10 (A级赛道)。SR20DET的扭矩峰值在3800-5600转，齿比要让换挡后转速保持在4000转以上。赛道上常用的3档和4档要设得紧密。4.10的终传比在275km/h以下都有不错的加速，对A级赛事来说完全够用。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber: 前-2.5，后-2.0。FR车转弯时前轮侧倾角度不小，-2.5能确保外侧前轮在弯中保持平坦的接地面。Toe: 前0.0，后0.1 in——赛道设定需要后轴稳定，刹车入弯时车尾摆动是这车最大的毛病。Caster: 7.0。</p>
-
-<h3>防倾杆</h3>
-<p>赛道: 前28.0，后25.0。漂移: 前24.0，后30.0。赛道设定前杆硬于后杆——减少车身侧倾让四个轮子保持接地面。漂移设定反过来——后杆更硬让后轴更容易突破抓地力，前杆软让前轮保持转向能力。</p>
-
-<h3>弹簧</h3>
-<p>赛道: 前480 lb/in，后420 lb/in。漂移: 前400 lb/in，后380 lb/in。1200kg太轻了，弹簧不需要太高。赛道设定硬一点保证弯道姿态，漂移设定软一点让重量转移更渐进。降低1.0英寸。</p>
-
-<h3>阻尼</h3>
-<p>赛道: Rebound前7.0后6.5，Bump前4.5后4.0。漂移: Rebound前5.5后5.0，Bump前3.5后3.0。漂移时车身需要一定的重量转移来帮助起漂，阻尼太硬反而会让车身反应太"脆"。</p>
-
-<h3>空气动力学</h3>
-<p>赛道设定装Forza尾翼，下压力50%。S14原厂空力基本为零，加尾翼在高速弯明显能感觉到后轴更安定。别设太高——S14不靠空力吃饭，太重尾翼反而拖累加速。漂移设定不装空力件。</p>
-
-<h3>刹车</h3>
-<p>平衡: 前55%，压力: 95% (赛道) / 90% (漂移)。1200kg的轻车身不需要太大的制动力。赛道95%够锁死轮胎了，漂移90%让制动更渐进——漂移时锁死后轮是大忌。</p>
-
-<h3>差速器</h3>
-<p>赛道: Accel 70%, Decel 40%。漂移: Accel 85%, Decel 50%。赛道设定偏向稳定出弯，两个后轮都能吃到动力但不会锁太死导致推头。漂移设定把加速锁定拉到85%——起漂后两个后轮一起转，漂得更稳更可控。</p>
-
-<h2>最适合的赛事类型</h2>
-<table>
-<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
-<tbody>
-<tr><td>公路赛</td><td>A-</td><td>轻量化弯道优势明显，直线会被拉距离</td></tr>
-<tr><td>街道赛</td><td>A</td><td>悬挂够软，颠簸路面不虚</td></tr>
-<tr><td>漂移区</td><td>S</td><td>教科书级别的漂移车，1200kg好控制</td></tr>
-<tr><td>直线加速</td><td>C+</td><td>RWD起步+轻车身=打滑到终点</td></tr>
-</tbody>
-</table>
-
-<h2>常见调校错误</h2>
-<p><strong>赛道和漂移用同一套设定。</strong>S14最大的优势就是只要花10分钟换设定就能从圈速车变成漂移车。混着用两样都做不好。</p>
-
-<p><strong>漂移时后胎压设太高。</strong>漂移需要后轮持续滑移，胎压太高胎面温度飙升后抓地力反而回来了，漂到一半突然"抓"住地是最尴尬的。后胎28-30 PSI最合适。</p>
-
-<p><strong>赛道设定后防倾杆太硬。</strong>RWD轻量车后杆太硬弯中会突然甩尾，没有渐进感。S14的底盘不需要后杆来帮助转向，方向盘的反馈本身已经足够清晰。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/toyota-gr-corolla-tuning">Toyota GR Corolla 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/honda-integra-type-r-tuning">Honda Integra Type R 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/ford-escort-rs-cosworth-tuning">Ford Escort RS Cosworth 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/bmw-m3-tuning">BMW M3 Competition 调校指南 —— 最佳方案 | FH6</a></li>
-</ul>
+<section style="margin-bottom:32px;">
+<p>The SR20DET is the engine that built an entire subculture. Nissan's 2.0-liter iron-block turbo four debuted in 1989 and spent the next decade and a half powering everything from humble Bluebirds to Group A touring cars. In the S14 Silvia, it makes 220 horsepower from the factory — which sounds modest today until you remember the car weighs just 1,200 kilograms. That's less than a modern Mazda MX-5, with a turbocharged engine and rear-wheel drive. The math is simple: low weight plus boost plus the right wheels being driven equals one of the most entertaining driving experiences ever bolted together in a Japanese factory. The SR20DET's party trick is its under-stressed bottom end. Iron block, forged crank from the factory, oil squirters cooling the pistons — Nissan overbuilt this thing to the point where 400 horsepower on stock internals isn't just possible, it's common in the aftermarket.</p>
+<p>The S-chassis itself is a masterclass in what happens when Japanese engineers are given a simple brief and left alone to execute it. The S14 uses a front strut/rear multi-link suspension setup that was considered advanced for a mid-90s coupe, and the steering rack is mounted to the subframe rather than the firewall, which gives it the kind of direct, unfiltered steering feel that modern electric racks can only dream of. The wheelbase is short enough to make the car feel darty and alive, but long enough to keep it from being snappy at the limit. The rear subframe is mounted with four rubber bushings that are intentionally compliant — Nissan wanted the rear end to move around a little, to give the driver feedback about what the tires were doing. In the hands of someone who knows how to use it, that compliance translates into the most communicative drift car ever built.</p>
+<p>In FH6, the S14 starts in B class, which feels right for the stock car but seriously under-serves the chassis. Push it to A class with around 340 horsepower and you unlock what the S-chassis was always meant to be: a lightweight RWD scalpel that flows through corners with a level of adjustability that heavier cars can only dream about. At 1,200 kg, it's one of the lightest cars in its class, and that weight advantage means you brake later, turn harder, and accelerate faster than physics should allow. The tuning setup below is built for a balance of grip driving and drift capability — it's fast when you want to be clean, and it's sideways when you want to have fun.</p>
 </section>
 
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Tuning Setup</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Parameter</th><th style="text-align:center;padding:8px;">Front</th><th style="text-align:center;padding:8px;">Rear</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Tire Pressure (PSI)</td><td style="text-align:center;padding:8px;">29.0</td><td style="text-align:center;padding:8px;">28.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Final Drive Ratio</td><td colspan="2" style="text-align:center;padding:8px;">4.00</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Camber (degrees)</td><td style="text-align:center;padding:8px;">-2.5</td><td style="text-align:center;padding:8px;">-2.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Anti-Roll Bar (N/mm)</td><td style="text-align:center;padding:8px;">24</td><td style="text-align:center;padding:8px;">26</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Spring Rate (lbs/in)</td><td style="text-align:center;padding:8px;">500</td><td style="text-align:center;padding:8px;">460</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Rebound Damping</td><td style="text-align:center;padding:8px;">7.0</td><td style="text-align:center;padding:8px;">6.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Bump Damping</td><td style="text-align:center;padding:8px;">4.0</td><td style="text-align:center;padding:8px;">3.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Brake Balance</td><td colspan="2" style="text-align:center;padding:8px;">54% Front / 105% Pressure</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Rear Differential</td><td colspan="2" style="text-align:center;padding:8px;">Accel 70% / Decel 40%</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Parameter Reasoning</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Tire Pressure — 29.0 / 28.0 PSI</h3>
+<p>The S14 runs on relatively narrow tires by modern standards — 205-section front and rear from the factory. In FH6, that translates to a tire model that benefits from lower pressures to maximize the contact patch. At 29.0 PSI front and 28.0 rear, you're squeezing every square millimeter of grip out of the tires. The lower rear pressure is deliberate for a drift-oriented setup: it softens the rear tire's breakaway characteristics, making the transition from grip to slip more progressive. Instead of snapping, the rear slides out in a way you can catch with steering. If you're doing a pure grip build, bump both ends up by 2 PSI — but for the all-around setup that makes the S14 fun, these numbers are where it's at.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Final Drive — 4.00</h3>
+<p>The S14's stock 3.69 final drive was designed for Japanese highway cruising, not track work. A 4.00 final drive wakes the SR20DET up dramatically — it's a roughly 8% reduction in gearing that puts every gear right where you want it. Second gear becomes usable in tight hairpins, third gear covers most medium-speed corners without requiring a downshift, and fourth pulls hard enough to be useful on longer circuits. The SR20DET's powerband is broad enough (peak torque from 3,500 to 5,500 rpm) that the shorter gearing never feels busy or frantic — it just feels right.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Camber — -2.5 Front / -2.0 Rear</h3>
+<p>This is a drift-informed camber setup with enough grip DNA to work on circuits. -2.5 degrees up front is aggressive but necessary — the MacPherson strut front suspension loses camber under compression, so you need extra static camber to keep the outside tire flat during hard cornering. The rear at -2.0 is deliberate for drift control. When you're sideways, the negative camber on the outside rear tire keeps the contact patch working even at extreme slip angles. More than -2.0 in the rear and you start losing straight-line grip and tire wear becomes a concern; less and the rear feels vague at the limit.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Anti-Roll Bars — 24 Front / 26 Rear</h3>
+<p>Notice the rear bar is stiffer than the front — that's the opposite of what you'd do on most cars, and it's the secret to the S14's rotation. The softer front bar lets the nose bite into corners without pushing, while the stiffer rear bar limits body roll at the back and encourages the rear end to step out under power. This 2 N/mm reverse stagger is classic S-chassis drift tuning translated into FH6's suspension model. On a grip-focused setup you might flip these numbers, but for the versatile S14 build that transitions seamlessly between clean laps and smoke shows, this is the way.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Spring Rates — 500 Front / 460 Rear</h3>
+<p>At 1,200 kg, the S14 doesn't need crazy spring rates to control body motion. 500 lb/in front and 460 rear gives you a car that's firm enough for track duty but compliant enough to ride curbs and handle surface changes without skipping. The 40 lb/in stagger is set up for the 55/45 weight distribution — the front carries slightly more static weight and handles braking loads, so it gets the stiffer springs. The softer rears let the rear squat under acceleration, which actually helps the S-chassis put power down by transferring weight onto the rear tires. Too stiff in the rear and the car will just spin the tires instead of hooking up.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Damping — Rebound 7.0/6.5, Bump 4.0/3.5</h3>
+<p>Rebound at 7.0/6.5 gives the S14 quick, responsive weight transfer without making it nervous. The front's slightly higher rebound matches the higher spring rate and controls dive under braking. Bump at 4.0/3.5 is on the softer side — this is a lightweight car, and overly aggressive bump damping would make it skate over bumps instead of absorbing them. The rear bump at 3.5 is the softest setting in this whole guide, and that's because the S14's multi-link rear suspension already does a great job of managing wheel motion. Too much rear bump and you'll feel the car skip sideways over mid-corner bumps, which is sketchy whether you're driving clean or sideways.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Brake Balance — 54% Front / 105% Pressure</h3>
+<p>The S14 doesn't need massive brake pressure — at 1,200 kg, there's not much mass to stop, and 105% gives you plenty of stopping power without constantly triggering ABS. The 54% front balance is slightly rear-biased compared to stock, which helps rotate the car on corner entry. Combined with the stiff rear anti-roll bar, this brake setup lets you trail-brake deep into corners and use the rear end's willingness to rotate to your advantage. It's especially effective for initiating drifts — a quick stab of the brakes mid-corner and the rear steps right out.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Rear Differential — Accel 70% / Decel 40%</h3>
+<p>The diff settings are where the S14's dual personality lives. 70% acceleration lock is high enough to lock both rear tires under power for consistent, controllable drifts — when you mat the throttle, both wheels spin together, and the car slides in a predictable arc. The 40% deceleration lock is moderate, providing stability under braking while still allowing the car to rotate on corner entry. If you go much higher than 70% on acceleration lock, the car starts to push wide under power during grip driving. Much lower and the inside tire lights up the moment you get aggressive with the throttle, turning what should be a clean drift into a one-wheel burnout.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Class Performance Comparison</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Class</th><th style="text-align:center;padding:8px;">Power</th><th style="text-align:center;padding:8px;">Torque</th><th style="text-align:center;padding:8px;">0-100 km/h</th><th style="text-align:center;padding:8px;">Top Speed</th><th style="text-align:center;padding:8px;">Handling</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">B (700)</td><td style="text-align:center;padding:8px;">220 hp</td><td style="text-align:center;padding:8px;">275 Nm</td><td style="text-align:center;padding:8px;">5.2s</td><td style="text-align:center;padding:8px;">225 km/h</td><td style="text-align:center;padding:8px;">7.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">A (800)</td><td style="text-align:center;padding:8px;">340 hp</td><td style="text-align:center;padding:8px;">400 Nm</td><td style="text-align:center;padding:8px;">3.8s</td><td style="text-align:center;padding:8px;">260 km/h</td><td style="text-align:center;padding:8px;">8.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">S1 (900)</td><td style="text-align:center;padding:8px;">500 hp</td><td style="text-align:center;padding:8px;">500 Nm</td><td style="text-align:center;padding:8px;">3.0s</td><td style="text-align:center;padding:8px;">290 km/h</td><td style="text-align:center;padding:8px;">8.5</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Race Types</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Event Type</th><th style="text-align:center;padding:8px;">Rating</th><th style="text-align:left;padding:8px;">Notes</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Drift</td><td style="text-align:center;padding:8px;color:#4caf50;">S</td><td style="padding:8px;">This is the S-chassis's natural habitat. The lightweight body, communicative steering, and tail-happy suspension tuning make it the definitive drift car in FH6. Transitions are lightning-quick and angle is effortless.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Road Racing</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">Don't let the drift reputation fool you — with the right tires and a clean driving style, the S14 is a legitimate circuit weapon. The low weight means huge corner entry speed and minimal braking distances.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Street Racing</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">Quick and agile through city streets. The compact dimensions let you thread through traffic that bigger cars can't handle, and the turbo torque punches you out of corners hard.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Rally</td><td style="text-align:center;padding:8px;color:#ff9800;">C</td><td style="padding:8px;">RWD on dirt is a commitment. Fun for messing around, but the S14 wasn't designed for loose surfaces. You'll spend more time sideways than pointing forward — which might be exactly what you want.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Drag</td><td style="text-align:center;padding:8px;color:#f44336;">D</td><td style="padding:8px;">The short wheelbase and RWD layout mean the S14 struggles to launch cleanly. Even with drag tires, you'll be chasing traction through first and second gear. This chassis wasn't built for straight lines.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Share Codes</h2>
+<p style="margin-top:16px;">Coming soon — we're collecting community-verified share codes for this setup. Check back or submit your own in our Discord.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Common Tuning Mistakes</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 1: Running a Front-Stiff ARB Setup</h3>
+<p>The most common S14 tuning error is setting the front anti-roll bar stiffer than the rear, following the conventional wisdom that applies to most front-engine cars. On the S-chassis, this just induces understeer and kills everything that makes the car fun. The reverse stagger (24 front / 26 rear) unlocks the chassis's natural rotation. The car is supposed to be tail-happy — embrace it.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 2: Maxing Out the Rear Differential</h3>
+<p>A 100% locked diff might seem like the obvious choice for drifting, but it makes the car understeer on corner entry and fights every steering input. At 70% acceleration lock, both wheels spin together under power, but the diff still allows enough differentiation to let the car turn in properly. A welded-diff feel isn't faster — it's just harder to drive.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 3: Too Much Power in B Class</h3>
+<p>The SR20DET can make big power, but in B class the chassis doesn't need it. Cramming 350+ horsepower into a B class build just creates a car that can't put power down and gets walked by properly tuned AWD cars. Build to the class limit, not the engine's ceiling. The S14 wins through corner speed, not straight-line pace.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 4: Forgetting to Adjust Tire Pressures for Drift vs. Grip Sessions</h3>
+<p>The 29/28 PSI setup is balanced for mixed use, but if you're doing pure drift sessions, drop the rears to 26 PSI for even more progressive breakaway. If you're running pure grip races, bump both ends up 2 PSI. The S14's tire sensitivity is real — a few PSI changes the car's personality completely.</p>
+</section>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/nissan-240sx-s13-tuning" style="color:#64b5f6;">Nissan 240SX S13 Tuning Guide</a></li>
+<li><a href="/guides/mazda-rx-8-tuning" style="color:#64b5f6;">Mazda RX-8 Tuning Guide</a></li>
+<li><a href="/guides/nissan-300zx-tuning" style="color:#64b5f6;">Nissan 300ZX Tuning Guide</a></li>
+<li><a href="/guides/lotus-emira-tuning" style="color:#64b5f6;">Lotus Emira Tuning Guide</a></li>
+</ul>
+</section>
+</article>
 </main>
 <footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>

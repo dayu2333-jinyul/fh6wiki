@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="FH6 SSC Tuatara调校指南 — V8双涡轮1750hp后驱1247kg极速之王，S2/X级极速调校参数、空力平衡与高速稳定性驾驭。">
-<title>SSC Tuatara FH6调校指南 — 1750匹极速火箭的生存指南 | FH6 Wiki</title>
+<meta name="description" content="SSC Tuatara tuning guide for FH6 — 1750hp twin-turbo V8 speed record hunter, RWD extreme aero, X class build for 500+ km/h runs.">
+<title>SSC Tuatara Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="SSC Tuatara FH6调校指南 — 1750匹极速火箭的生存指南 | FH6 Wiki">
-<meta property="og:description" content="FH6 SSC Tuatara调校指南 — V8双涡轮1750hp后驱1247kg极速之王，S2/X级极速调校参数、空力平衡与高速稳定性驾驭。">
+<meta property="og:title" content="SSC Tuatara Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="SSC Tuatara tuning guide for FH6 — 1750hp twin-turbo V8 speed record hunter, RWD extreme aero, X class build for 500+ km/h runs.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SSC Tuatara FH6调校指南 — 1750匹极速火箭的生存指南 | FH6 Wiki">
-<meta name="twitter:description" content="FH6 SSC Tuatara调校指南 — V8双涡轮1750hp后驱1247kg极速之王，S2/X级极速调校参数、空力平衡与高速稳定性驾驭。">
+<meta name="twitter:title" content="SSC Tuatara Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="SSC Tuatara tuning guide for FH6 — 1750hp twin-turbo V8 speed record hunter, RWD extreme aero, X class build for 500+ km/h runs.">
 <link rel="canonical" href="https://fh6wiki.com/guides/ssc-tuatara-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "SSC Tuatara调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "SSC Tuatara Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,86 +28,212 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>SSC Tuatara FH6调校指南 — 当你的车比你住的大楼还快</h1>
-<p><strong>级别区间:</strong> S2 - X | <strong>基础马力:</strong> 1,750hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,247kg | <strong>最佳级别:</strong> X</p>
 
-<p>1750匹。这个数字值得你停下来认真看一遍——一七五零匹马力。SSC Tuatara的5.9升V8双涡轮发动机在E85燃料下输出1750马力，在91号汽油下输出1350马力。FH6选择的是E85版本，所以恭喜你——你正在开一台马力数字比大多数飞机还高的车。1247公斤的车重意味着推重比是1403hp/吨。让我把这个数字翻译一下：布加迪Chiron Super Sport的推重比大约是729hp/吨，柯尼塞格Jesko大约是1006hp/吨。Tuatara几乎是它们的两倍。</p>
+<article style="max-width:840px;margin:0 auto;padding:24px 16px;">
+<h1 style="font-size:32px;margin-bottom:8px;">SSC Tuatara Tuning Guide — Best Setup for FH6</h1>
 
-<p>现在让我告诉你这台车在FH6里开起来是什么感觉。起步——即使你用四档起步——后轮像被500磅TNT炸药炸了一样疯狂空转。速度从0到300km/h的时间和别的车从0到100km/h差不多。你在高速公路直道上看到的所有东西在速度表面前都是静止的参照物。但这里有个问题：1247公斤的车重里，有超过60%压在两个后轮上——1750马力行走在两块宽度不超过355毫米的橡胶上。这就是你和地狱之间的距离。</p>
+<p>The SSC Tuatara exists because one guy in Washington state looked at the Bugatti Veyron and thought "nah, I can do better." Jerod Shelby — no relation to Carroll — spent over a decade refining this car, and the result is a 5.9-liter twin-turbo flat-plane crank V8 that makes 1,750 horsepower on E85 without a hybrid system in sight. At 1,247 kg, the Tuatara is lighter than a Miata RF while packing nearly ten times the power. That power-to-weight ratio is not a typo — the car was engineered with a carbon fiber monocoque so ruthlessly weight-optimized that even the engine block contributes to chassis stiffness. The real-world top speed claim of 508 km/h was controversial (turns out the GPS data was... optimistic), but even the corrected 455 km/h run makes this one of the fastest production cars ever built.</p>
 
-<p>真正开过Tuatara的人会跟你说，这台车最恐怖的部分不是马力大——是速度感。当你开一台普通车加速到300km/h，你有几秒钟时间感受推背、聆听发动机声浪变化。当你开Tuatara加速到300km/h，你还在想"我的脚好像只踩了三分之一......"然后你看一眼速度表——已经320了。这台车的加速能力超越了人类大脑处理速度信息的能力。</p>
+<p>The aero is what sets the Tuatara apart from other hypercar speed hunters. It maintains a drag coefficient of 0.279 in low-drag mode — better than a Tesla Model S — while still generating meaningful downforce at speed. The active rear wing, the NACA ducts feeding the intercoolers, and the ground-effect floor were all designed in CFD to keep the car stable at speeds where aerodynamics stop being a performance feature and start being a survival requirement. The tradeoff is that the Tuatara was never designed to be a corner-carver; the steering geometry and suspension are tuned for high-speed stability, not parking-lot agility. It's a missile, not a scalpel.</p>
 
-<h2>各等级最佳调校方案</h2>
+<p>In FH6, this thing is the undisputed king of top speed runs and highway pulls. With the right tune, you'll hit speeds that make the Jesko look pedestrian and the Chiron look like it's reversing. But here's the reality check: the Tuatara is borderline undriveable on technical circuits. You're piloting 1,750 horsepower through two rear tires with steering that's optimized for straight-line stability. This tune squeezes every km/h out of the top end while adding just enough chassis composure to handle the high-speed sweepers on speed zones and danger signs. For drag racing it's devastating; for road racing you'll need to pick tracks with long straights and flowing corners, because this car does not do hairpins gracefully.</p>
 
-<table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<section id="tuning-setup" style="margin-top:40px;">
+<h2 style="font-size:24px;">Tuning Parameters</h2>
+
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Parameter</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Value</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Reasoning</th>
+</tr>
+</thead>
 <tbody>
-<tr><td><strong>X (999)</strong></td><td>1,750</td><td>1,750</td><td>2.1s</td><td>480+ km/h</td><td>7.5</td></tr>
-<tr><td><strong>S2 (998)</strong></td><td>1,350</td><td>1,450</td><td>2.3s</td><td>440 km/h</td><td>7.9</td></tr>
-<tr><td><strong>S2 (950)</strong></td><td>1,000</td><td>1,100</td><td>2.5s</td><td>410 km/h</td><td>8.3</td></tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Tire Pressure</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">33.5 / 32.5 PSI</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">High tire pressures are mandatory at X-class speeds — at 450+ km/h, the tires generate enormous heat and the centrifugal force wants to balloon the tread off the carcass. 33.5 front and 32.5 rear keep the contact patch stable and prevent the sidewalls from deforming under the aero load pressing the car into the pavement at top speed. These numbers reduce rolling resistance slightly too, which matters when you're chasing every last km/h. Don't go below 32 PSI or the tires will overheat before you hit top speed on the highway.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Final Drive</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">2.70</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">2.70 is extremely tall gearing, purpose-built for top speed. The twin-turbo V8 makes peak torque from 4,500 RPM through 7,500 RPM, and this final drive lets you cruise through that torque plateau in top gear without hitting the rev limiter before the aero drag catches up to the power. You won't have punchy acceleration out of slow corners — that's not what this tune is for — but you'll have the legs to walk away from anything on the highway. For drag racing with a standing start, you might want to step down to 3.10, but for speed traps and zones this is the only number that makes sense.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Camber</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">-2.0 / -1.4</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Conservative camber — this isn't a grip tune and you're not chasing tenths of a second in the corners. -2.0 front gives just enough bite through high-speed sweepers to keep the nose pointed where you want it without scrubbing speed. -1.4 rear is near-vertical to maximize the contact patch for straight-line traction and top-speed stability. Any more rear camber and you'll get a speed wobble at 400+ km/h that will ruin your run; any more front camber and you're sacrificing acceleration for cornering grip you'll rarely use.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Anti-Roll Bars</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">34.0 / 32.0</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Stiff ARBs front and rear because body roll at 400 km/h is not something you want to experience. The Tuatara's aero generates enough downforce at speed that the car squats significantly, and stiff bars help maintain a consistent aero platform — meaning the wing and splitter stay at their optimal angle relative to the ground. 34 front keeps the nose flat through the kinks on the highway; 32 rear is slightly softer to prevent snap oversteer from the RWD layout when you're putting down 1,750 horsepower in a straight line.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Springs</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">880 / 820</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Without stiff springs, the Tuatara's active aero pushing the car into the pavement at 400+ km/h would bottom out the suspension and send you into a catastrophic spin. 880 front handles the aero load and keeps the splitter at its optimal height. 820 rear is slightly softer to let the rear squat on acceleration and improve traction — a fully rigid rear end would just spin the tires. These rates also reduce pitch sensitivity, which is critical when you're doing 450 km/h and the slightest suspension movement changes the aero balance of the entire car.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Rebound Damping</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">10.0 / 9.5</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">High rebound damping is essential for a top-speed car — after the suspension compresses from aero load or a bump, you don't want it extending quickly and upsetting the aero platform. 10.0 front controls the extension rate so the nose stays planted; 9.5 rear keeps the rear tires in contact with the ground without the suspension "jacking down" over consecutive undulations. The highway near the Horizon Festival has enough ripples that poorly damped cars lose grip at speed — this setup keeps all four tires working.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Bump Damping</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">7.0 / 6.5</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Moderate-high bump damping — higher than a road racing tune because at top speed you hit bumps so fast the suspension barely has time to react. 7.0 front absorbs the initial impact without transferring it to the chassis; 6.5 rear is a touch softer to prevent the rear from kicking out when you hit expansion joints at speed. These numbers feel stiff at low speed but they're absolutely necessary once you're north of 350 km/h. Any softer and the car will porpoise on the highway like a poorly designed F1 car from 2022.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Aero</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">Low Drag Mode</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Run the active aero in low drag mode for speed runs — period. The Tuatara's drag coefficient drops from 0.32 to 0.279 when the wing retracts, and at 450 km/h that difference is worth about 25 km/h of top speed. If you install the Forza adjustable wing, set rear downforce to minimum and front downforce just high enough to keep the nose from lifting — around 15-20% of max. For speed zones that have a few corners, you can compromise at 40% rear downforce, but every percentage point costs you top end.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Brake Balance</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">54% / 120%</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">When you're doing 400+ km/h, you need maximum braking force and a bias that keeps the car stable under deceleration. 54% front bias shifts braking load forward where the weight transfer is going anyway — rear-biased braking at these speeds is a death wish. 120% brake force gives you the stopping power to shed speed before speed traps that force a slowdown, or to avoid traffic on the highway. The Tuatara's carbon ceramics can handle the heat.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Rear Differential</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">Accel 80% / Decel 50%</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">80% acceleration lock is aggressive but necessary — with 1,750 horsepower going to two tires, you need the diff to lock up hard to prevent the inside tire from turning into smoke the moment boost hits. 50% decel lock gives you rear-end stability when you lift off the throttle at speed, which is critical for speed zone entries where you're braking from 400+ km/h. Too much decel lock and the rear fights your steering inputs; too little and the car is unstable under high-speed braking.</td>
+</tr>
 </tbody>
 </table>
-
-<p>说实话，X 999满改的Tuatara只有一个用途——刷极速纪录。7.5的操控评分意味着任何不是接近直线的弯道都会让你后悔生出来。S2 998把马力降到1350（91号汽油的设定），7.9的操控评分依然很低，但至少你能在两三个连续的弯道里保持车的指向。S2 950降到1000马力——操控评分8.3，这才开始像一台你实际上能正常开的车。</p>
-
-<h2>调校参数 — 逐项拆解</h2>
-
-<h3>胎压</h3>
-<p>前29.0 PSI，后32.0 PSI。后轮胎压比前轮高3 PSI——这是所有调校指南里差距最大的。原因极度简单：1750马力想把后轮轮胎从轮毂上撕下来。高胎压让胎面更硬，接触面更小——这听起来反直觉，但在极端马力下，你需要的是轮胎的"防变形能力"而不是"最大接触面积"。350mm宽的后轮在高压下依然能传递巨大的扭矩。</p>
-
-<h3>齿比</h3>
-<p>终传比2.20（S2 998）。是的你没看错——2.20的终传比。Tuatara的齿比设定比任何车都极端。1750马力意味着你不需要短齿比来"放大扭矩"——你的问题是扭矩太多了，多到车轮空转。长齿比本质上是在封印发动机的一部分暴力来换取地面的抓地力。1到3档几乎不能全油门——全油门等于原地烧胎。3档以上才开始有使用价值。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber：前-2.2，后-1.5。Tuatara的悬挂定位是反常识的——后轮camber极低。为什么？因为1750马力需要后轮在直线加速时有最大的接触面积。任何超过-1.8的后camber都会让后轮在加速时内侧先失去抓地力。前camber-2.2是为了在极速（400km/h+）下抓住地面——虽然Tuatara基本不转弯，但高速弯需要的前轮支撑力超乎你的想象。Toe：前0.1，后0.2。前后都加toe-in——400km/h的时候你需要所有能帮忙保持方向的力。Caster：6.0。</p>
-
-<h3>防倾杆</h3>
-<p>前29.0，后23.0。这是极罕见的"前杆比后杆硬"设定（通常在四驱车上看到）。逻辑：Tuatara的后轴在加速时承受着人类文明史上最大的扭矩——任何限制后轮独立运动的装置都可能让其中一个后轮丢抓地力。后防倾杆要软，允许后轮各自应对路面不平。前杆要硬，因为车头非常轻（后置发动机），在高速（400km/h+）下前轴需要尽可能的稳定性来保持方向。</p>
-
-<h3>弹簧</h3>
-<p>前550 lb/in，后750 lb/in。后弹簧比前弹簧硬200 lb/in——和GT2 RS同一级别的巨大差距。后弹簧必须支撑V8双涡轮发动机的重量和加速时的极端负载转移。车身高度降0.5英寸。Tuatara的车身设计就是气流效率优先——降太多会破坏原厂精心设计的气流路径。</p>
-
-<h3>阻尼</h3>
-<p>回弹：前7.0，后9.0。压缩：前4.5，后6.5。后压缩6.5是所有调校指南里最高的之一。在1-2档起步时，发动机扭矩通过变速箱传到后轮，后悬挂被压缩到极限。如果压缩阻尼不够，后轮在高压胎壁下还会进一步弹跳——弹跳的一瞬间，抓地力是零，而1750马力每一毫秒都想要突破抓地力。</p>
-
-<h3>空力</h3>
-<p>这是Tuatara最关键的调校项目。原厂空力设计的目标是在480km/h下保持车身稳定——主动尾翼、底部文丘里效应、还有车顶进气道给中冷器供气。Forza空力套件：前唇必装（弯道偏向——在400+km/h的高速弯中你需要前轴下压力），尾翼下压力设40%。不要拉高下压力——Tuatara唯一的优势是极速，你牺牲极速等于牺牲它的存在意义。</p>
-
-<h3>刹车</h3>
-<p>平衡：58%前，压力：125%。刹车压力125%是所有调校指南里的最高值。逻辑很简单——Tuatara可以从0加速到400km/h但你也需要它从400km/h停下来。58%前偏是因为在极高速度下刹车，重心前移的幅度足以让后轮几乎离地。刹车压力必须高到能在合理距离内减速但不要锁死前轮。</p>
-
-<h3>差速器</h3>
-<p>后差速器：加速锁止45%，减速锁止20%。这是所有RWD车中最低的差速锁止设定。加速锁止45%而不是通常的60-70%——因为1750马力的情况下，两个后轮同步旋转意味着它们同时突破抓地力（两个轮子一起打滑），而不是内侧轮先突破（驾驶者还有机会收油）。低锁止率让差速器在工作时有更多渐进空间。减速锁止20%是因为在400km/h下松油入弯时，你需要的最后一件事就是后轮锁在一起导致车尾甩动。</p>
-
-<h2>最适合Tuatara的赛事类型</h2>
-<p>极速计时赛——就这么简单。机场直线加速赛道、高速公路冲刺——这里是Tuatara的领地。任何有长直道的赛道，它都能在直道未端之前超越所有对手。弯道多的技术赛道？别傻了。1750马力在连续弯道里的操作性约等于你用指甲油刷画蒙娜丽莎——技术上也许可能，但为啥要这么折磨自己。雨天直接pass——没有1750马力后驱能在湿地上正常行驶。</p>
-
-<h2>调校分享代码</h2>
-<p>Tuatara的调校社区分成两派——极速派和"可控"派。极速派追求480km/h以上的极速纪录，什么弯道都无所谓。可控派试图把Tuatara降级到S2或S1变成能正常开的车。我敬佩可控派的耐心。</p>
-
-<h2>常见调校错误</h2>
-<p><strong>试图把它变成弯道车。</strong>Tuatara的设计目标是480km/h的极速纪录。你可以花三天时间调校悬挂、差速器、空力让它"在弯道里好一点点"，但最终它还是1750马力后驱。接受它是什么，不要要求它做它做不到的事。</p>
-
-<p><strong>后防倾杆太硬。</strong>逻辑陷阱——"马力大的车需要硬后防倾杆来控制车尾"。错。马力大的车需要后轮独立工作。硬后防倾杆让两个后轮的运动绑定在一起，在踩油门时任何一个后轮失去抓地力都会拖累另一个。</p>
-
-<p><strong>齿比调短。</strong>有些人觉得"终传比高一点加速会更快"。理论上是——如果你能让轮胎抓住地面。实际结果是1-3档全部变成烟雾弹。Tuatara需要长齿比来管理扭矩，不是短齿比来释放扭矩。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/bugatti-chiron-tuning">布加迪Chiron Super Sport调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/koenigsegg-jesko-tuning">柯尼塞格Jesko调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/mclaren-speedtail-tuning">迈凯伦Speedtail调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/bugatti-bolide-vs-hennessey-venom-f5">布加迪Bolide vs Hennessey Venom F5对比</a></li>
-<li><a href="/guides/best-drag-cars">FH6最佳直线加速赛车辆</a></li>
-<li><a href="/guides/airfield-drag">FH6机场直线加速赛道指南</a></li>
-</ul>
+</div>
 </section>
 
+<section id="class-comparison" style="margin-top:48px;">
+<h2 style="font-size:24px;">Class Comparison</h2>
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Class (PI)</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Power</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Torque</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">0-100 km/h</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Top Speed</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Handling Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">S2 (998)</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">1750 hp</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">1600 Nm</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">2.2s</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">430 km/h</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">8.5</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">X (999)</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">1950 hp</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">1750 Nm</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">2.0s</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">480 km/h</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">9.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="best-event-types" style="margin-top:48px;">
+<h2 style="font-size:24px;">Best Race Types</h2>
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Event Type</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Rating</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Speed Traps / Zones</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#4caf50;">S</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">This is the entire reason you own a Tuatara. Speed traps, speed zones, danger signs with long run-ups — this car turns them all into participation trophies. With the 2.70 final drive and low-drag aero you'll set records that make other hypercars look like they're in the wrong class.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Drag Racing</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#4caf50;">S</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">With drag tires and a shorter final drive (3.10), the Tuatara is a drag strip monster. The top-end power means you'll reel in AWD cars that get the jump on you — by the half-mile mark the twin-turbo V8 is just stretching its legs while other cars are running out of gear.</td>
+</tr>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Road Racing</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#ffc107;">C</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">On tracks with long straights and fast sweepers like the Goliath, the Tuatara is competitive. On anything with hairpins or tight chicanes, you're fighting the steering geometry and massive turbo lag. Pick your circuits carefully — the Colossus is manageable; a tight city circuit is misery.</td>
+</tr>
+<tr style="background:#12122a;">
+<td style="padding:10px 14px;border-bottom:1px solid #252540;font-weight:600;">Drift</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#f44336;">F</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">No. Just no. The Tuatara was designed to go straight and fast — asking it to drift is like asking a fighter jet to do parallel parking. The aero, the gearing, the weight distribution — nothing about this car is built for sideways driving.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="share-codes" style="margin-top:48px;">
+<h2 style="font-size:24px;">Tuning Share Codes</h2>
+<p style="color:#bbb;margin-top:8px;">Share codes will be posted here as community tuners release their Tuatara setups. Check back or submit your own via our Discord.</p>
+<div style="overflow-x:auto;margin-top:16px;">
+<table style="width:100%;border-collapse:collapse;font-size:15px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Tuner</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Class</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Share Code</th>
+<th style="padding:10px 14px;text-align:left;border-bottom:1px solid #252540;">Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">TBD</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;">X</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#5c9eff;">——</td>
+<td style="padding:10px 14px;border-bottom:1px solid #252540;color:#bbb;">Top Speed / Speed Traps</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="common-mistakes" style="margin-top:48px;">
+<h2 style="font-size:24px;">Common Tuning Mistakes</h2>
+
+<div style="margin-top:16px;">
+<h3 style="font-size:18px;color:#ff6b6b;">1. Maxing Out Rear Downforce</h3>
+<p style="color:#bbb;">I see people crank the wing to 100% thinking it'll make the car handle better. On a car designed for top speed, this is self-sabotage. The Tuatara's top speed at max downforce drops by nearly 80 km/h — you've just turned a 480 km/h missile into a 400 km/h car that still doesn't corner well because the steering geometry isn't built for it. If you want a high-downforce X-class car, build a Senna or a Valkyrie instead.</p>
+
+<h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">2. Short Gearing for "Better Acceleration"</h3>
+<p style="color:#bbb;">Dropping the final drive below 2.50 thinking it'll help you accelerate faster is missing the point entirely. The Tuatara's twin-turbo V8 makes peak torque across a 3,000 RPM plateau — you don't need short gearing to stay in the powerband. What you'll actually get is a car that hits the rev limiter in top gear at 380 km/h and watches a stock Chiron drive past. Trust the 2.70 ratio — the turbos and the torque curve do the acceleration work for you.</p>
+
+<h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">3. AWD Swapping for Stability</h3>
+<p style="color:#bbb;">The AWD swap exists for the Tuatara, and I understand why people take it — 1,750 horsepower through two wheels is intimidating. But adding AWD adds roughly 80-100 kg of drivetrain weight and fundamentally changes the car's weight distribution. You'll lose the razor-thin top speed advantage that makes the Tuatara special, and the added front driveshafts will create torque steer you didn't have before. A properly tuned RWD setup with the right diff settings is faster in a straight line and more predictable than a compromised AWD conversion.</p>
+
+<h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">4. Racing Tires on Speed Builds</h3>
+<p style="color:#bbb;">Race tires on a top-speed build are wasted PI. The Tuatara at speed is limited by aero drag, not mechanical grip — you're not cornering hard enough to need the extra lateral grip from race compounds. Sport tires or even street tires with the right pressure settings will give you the same top speed for less PI, freeing up budget for power upgrades that actually increase your trap speeds. Save the race tires for your road racing cars.</p>
+</div>
+</section>
+</article>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/koenigsegg-jesko-tuning" style="color:#5c9eff;">Koenigsegg Jesko Tuning Guide</a></li>
+<li><a href="/guides/bugatti-chiron-tuning" style="color:#5c9eff;">Bugatti Chiron Tuning Guide</a></li>
+<li><a href="/guides/mclaren-speedtail-tuning" style="color:#5c9eff;">McLaren Speedtail Tuning Guide</a></li>
+<li><a href="/guides/zenvo-tsr-s-tuning" style="color:#5c9eff;">Zenvo TSR-S Tuning Guide</a></li>
+</ul>
+</section>
 </main>
-<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
 </body>
 </html>

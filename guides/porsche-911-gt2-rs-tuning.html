@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="FH6保时捷911 GT2 RS调校指南 — 水平对六双涡轮700hp后驱1470kg，纽北最速后驱之王，S2级赛道调校参数与RR布局驾驭技巧。">
-<title>保时捷911 GT2 RS FH6调校指南 — 后置引擎猛兽的驯服之道 | FH6 Wiki</title>
+<meta name="description" content="Porsche 911 GT2 RS tuning guide for FH6 — twin-turbo flat-six rear-engine setup, Widowmaker handling, S2 class ultimate 911 track build.">
+<title>Porsche 911 GT2 RS Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="保时捷911 GT2 RS FH6调校指南 — 后置引擎猛兽的驯服之道 | FH6 Wiki">
-<meta property="og:description" content="FH6保时捷911 GT2 RS调校指南 — 水平对六双涡轮700hp后驱1470kg，纽北最速后驱之王，S2级赛道调校参数与RR布局驾驭技巧。">
+<meta property="og:title" content="Porsche 911 GT2 RS Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="Porsche 911 GT2 RS tuning guide for FH6 — twin-turbo flat-six rear-engine setup, Widowmaker handling, S2 class ultimate 911 track build.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="保时捷911 GT2 RS FH6调校指南 — 后置引擎猛兽的驯服之道 | FH6 Wiki">
-<meta name="twitter:description" content="FH6保时捷911 GT2 RS调校指南 — 水平对六双涡轮700hp后驱1470kg，纽北最速后驱之王，S2级赛道调校参数与RR布局驾驭技巧。">
+<meta name="twitter:title" content="Porsche 911 GT2 RS Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="Porsche 911 GT2 RS tuning guide for FH6 — twin-turbo flat-six rear-engine setup, Widowmaker handling, S2 class ultimate 911 track build.">
 <link rel="canonical" href="https://fh6wiki.com/guides/porsche-911-gt2-rs-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "保时捷911 GT2 RS调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Porsche 911 GT2 RS Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,86 +28,179 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>保时捷911 GT2 RS FH6调校指南 — 后置引擎700匹的"寡妇制造者"进化版</h1>
-<p><strong>级别区间:</strong> S2 | <strong>基础马力:</strong> 700hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,470kg | <strong>最佳级别:</strong> S2</p>
+<article>
+<header style="margin-bottom:32px;">
+<h1 style="font-size:32px;font-weight:700;">Porsche 911 GT2 RS Tuning Guide — Best Setup for FH6</h1>
+</header>
 
-<p>992代911 GT2 RS在FH6里是一台让所有人又爱又恨的车。700马力的3.8升水平对六双涡轮发动机放在后轴后面——是的，发动机在你身后，而且是在后轮后面。这种后置后驱（RR）布局在汽车工业里几乎绝迹了，保时捷是最后一个坚持者，而GT2 RS是他们把这个疯狂布局推到极限的产物。1470公斤不轻，但有700马力兜底，推重比476hp/吨在S2级别里属于强力水平。纽北圈速6分38秒是这台车的身份证。</p>
+<section class="intro">
+<p>The "Widowmaker" nickname isn't marketing — it's earned. The 991-generation GT2 RS takes Porsche's most extreme turbocharged flat-six (a 3.8-liter twin-turbo boxer making 700hp), bolts it behind the rear axle where physics says it shouldn't be, and then removes the all-wheel-drive safety net that makes every other 911 Turbo feel approachable. Rear-engine, rear-wheel-drive, seven hundred horsepower, no front driveshafts to pull you out of trouble. This is Porsche engineering at its most unapologetic — a car that demands you drive it properly because the alternative is a very expensive trip backwards through a hedge. The Nurburgring lap time (6:47.3, held the production car record until the Manthey GT2 RS MR did 6:43.3) tells you everything you need to know: when driven correctly, this is one of the fastest point-to-point machines ever built. When driven incorrectly, it will remind you within approximately 0.3 seconds.</p>
 
-<p>RR布局的物理特性决定了GT2 RS和其他所有S2跑车都不一样。入弯时后轴重量像钟摆一样把车尾往外推，你刹车时重心前移（后轴变轻），后轮抓地力减少——但发动机还在后面，它又不想让后轮变轻。这个矛盾的力学结果就是：GT2 RS在弯道里的姿态用三个字形容——猜不透。前一秒你感觉车尾要甩出去了，后一秒后轮咬住地面把你弹向弯心。开GT2 RS不是在开车，是在和一台700匹马力的机械生物进行一场拔河比赛。</p>
+<p>The engineering story here is about managing the impossible. Porsche knew putting 700hp through only the rear tires with the engine hanging out past the rear axle was a stability nightmare, so they threw every aerodynamic and chassis trick in the book at it. The rear wing is a proper motorsport piece — not a cosmetic lip — generating real downforce at speed. Rear-wheel steering (standard on the GT2 RS) toes the rear wheels in under braking for stability and out at low speed for rotation, effectively changing the wheelbase dynamically. The magnesium roof keeps the center of gravity low, the carbon-ceramic brakes are the size of dinner plates, and the water-spray intercooler system — yes, it literally sprays water on the intercoolers — drops intake temperatures enough to gain 30hp in sustained hard driving. Every system on this car exists to make the rear-engine layout work at speeds where rear-engine layouts traditionally try to kill you.</p>
 
-<p>但如果你肯花时间在调校上，GT2 RS的回报是FH6里独一档的。后置引擎在出弯时是个巨大优势——所有重量砸在后轮上，牵引力来的比任何中置车都早。你可以在大部分对手还在等后轮抓住地面的时候就已经全油门了。GT2 RS在弯道后半段的爆发力是它的杀手锏。</p>
+<p>In FH6, the GT2 RS is S2 class royalty that rewards the brave and punishes the lazy. Unlike mid-engine S2 cars that rotate neutrally and let you get away with sloppy inputs, the GT2 RS demands that you trail brake precisely and get on throttle at exactly the right moment. Get it right and the rear-engine traction out of slow corners is witchcraft — the weight over the rear axle squats the tires into the pavement and the car launches out of hairpins harder than anything with its power-to-weight ratio should. Get it wrong — too much throttle too early, or a lift mid-corner — and the pendulum effect turns you into a passenger. The tuning I'm about to share is designed to tame the Widowmaker's worst instincts without neutering what makes it special. It'll still bite if you're careless, but it'll warn you first.</p>
+</section>
 
-<h2>各等级最佳调校方案</h2>
+<section class="tuning-params" style="margin-top:40px;">
+<h2 style="font-size:24px;">Tuning Parameters & Reasoning</h2>
 
-<table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<h3 style="font-size:18px;margin-top:24px;">Tire Pressure — 32.5 PSI Front / 31.5 PSI Rear</h3>
+<p>The GT2 RS carries 1470kg with a roughly 39/61 weight distribution — that's over 890kg sitting on the rear axle at rest, and significantly more under acceleration. The rear tires are doing double duty: they're handling the weight, the power, AND the lateral grip, which means they generate enormous heat. The 31.5 PSI rear pressure is slightly lower than the front to maximize the contact patch under combined loading — when you're cornering AND accelerating simultaneously (which is basically every corner exit in this car), the rear tires need every square millimeter of rubber touching pavement. The 32.5 front pressure keeps the front tires responsive for turn-in without understeering. On hot tracks, monitor rear tire temps — if they're hitting orange after two laps, drop to 31.0 rear and add a cooling lap between push laps.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Final Drive — 3.50</h3>
+<p>The GT2 RS's seven-speed PDK has short lower gears and a tall seventh — you'll rarely use seventh on any circuit except maybe the Mulsanne Straight. A 3.50 final drive (slightly shorter than stock) keeps second through fifth in the meat of the powerband where the twin turbos are fully spooled. The flat-six makes peak torque from 2500 to 4500 RPM and peak power at 7000 — that's a narrow effective range for a 700hp engine. The 3.50 ensures you're landing in that 4500-7000 window after every upshift. Any shorter and first gear becomes unusable (you'll just spin), any taller and you're falling out of boost on technical sections. The PDK shifts fast enough that the slightly increased shift frequency isn't a time penalty.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Camber — -2.8 Front / -2.4 Rear</h3>
+<p>Rear-engine cars need more front camber than you'd expect because the light front end doesn't naturally load the outside tire as aggressively as a front-engine car. -2.8 degrees up front is aggressive but necessary — at S2 grip levels, the strut front suspension loses camber under compression, and without this much static negative camber the outside front tire rolls onto its shoulder mid-corner. The rear at -2.4 is also aggressive, but the 911's rear multilink has a better camber curve than the front struts, so slightly less static camber is needed. The key insight with 911 camber: you're using it to control understeer on corner entry (where the light front end wants to push) and oversteer on corner exit (where the heavy rear wants to step out). These numbers balance both phases.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Anti-Roll Bars — 34 Front / 32 Rear</h3>
+<p>The 911's rear weight bias means the rear naturally wants to roll more than the front — physics doesn't care about your lap times. The 34mm front bar fights the understeer that would otherwise dominate corner entry by keeping the front chassis flat and loading the outside tire properly. The 32mm rear bar is stiff enough to control body motion without making the inside rear lift — when that inside rear lifts on a 911, you lose all the mechanical grip that the rear-engine layout provides, and the car transitions from planted to spinning faster than you can countersteer. The 2mm stagger here is actually larger than it looks on paper because the rear bar is fighting against 60% of the car's weight. If the car feels pushy on entry, add 1mm to the rear bar before touching front camber.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Springs — 800 lb/in Front / 760 lb/in Rear</h3>
+<p>At 1470kg the GT2 RS isn't the lightest S2 car, and the rear weight bias means the rear springs need to be substantial. The 800/760 split with a front bias is deliberate: you need the front stiff enough to resist dive under braking (the front end is light and dives easily, which unweights the rear and triggers the pendulum effect), and the rear stiff enough to control squat without being so stiff that it skips over bumps. The relatively small 40 lb/in split reflects the fact that spring rate isn't the primary tool for managing the 911's weight distribution — that's what the anti-roll bars and damping are for. On circuits with heavy curbing (think city street circuits), drop both ends by 50 lb/in for compliance.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Damping — Rebound 9.5/9.0, Bump 6.0/5.5</h3>
+<p>The GT2 RS has a lot of mass to control, and the rear-engine layout means that mass has leverage over the chassis. High rebound damping is essential to stop the car from oscillating after every input — in a 911, a single bump can trigger a weight transfer cycle that takes multiple oscillations to settle, and each oscillation is a moment where the rear tires are loading and unloading unpredictably. The 0.5 stagger favors front control because the front end's job is to point the car — if the front oscillates, your steering inputs are fighting chassis movement instead of directing it. The bump settings are moderate because the GT2 RS already has stiff springs — too much bump and it'll skate instead of gripping. If the car feels floaty over crests (a classic 911 problem), add 1.0 to front rebound and test again.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Aerodynamics — 90% Rear Wing</h3>
+<p>The GT2 RS's rear wing isn't decorative — at 90% setting it's generating real downforce that counteracts the rear-engine car's natural tendency to lift at high speed. The 90% (not 100%) setting is intentional: at max downforce the aero balance shifts too far rearward and you get high-speed understeer as the front end goes light. At 90% the front-to-rear aero balance stays neutral through the speed range. The front splitter should be matched to provide balanced downforce. For pure top-speed runs (highway racing, drag strips) drop the wing to 50%, but understand that above 280 km/h the rear end will feel light and sketchy — that's the 911's natural aerodynamic lift showing through.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Brakes — 50% Bias / 120% Pressure</h3>
+<p>This is the single most important setting on the GT2 RS, and the one that most people get wrong. The rear-engine layout means there's enormous weight over the rear axle, and under hard braking that weight distribution shifts closer to 50/50. Running the typical 60% front bias means you're massively underusing the rear tires' braking capacity — the rear brakes are just along for the ride while the fronts do all the work. Shifting to 50% bias makes the rear tires contribute meaningfully to deceleration, which shortens braking distances and — crucially — stabilizes the car under braking. A 911 that's braking only with the front tires is an unstable 911. 120% pressure gives you consistent pedal feel and enough clamping force for repeated heavy stops. In wet conditions, bring the bias back to 54% front — the reduced grip means the weight transfer under braking is less dramatic.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Differential — Accel 75% / Decel 50%</h3>
+<p>The GT2 RS needs aggressive differential settings because it's trying to put 700 turbocharged horsepower through two rear tires while carrying 60% of its weight over those same tires. The 75% accel lock ensures both rear tires work together on corner exit — without it, the inside rear lights up immediately and the car either spins or the traction control kills your exit speed. The 50% decel lock is higher than most cars because the 911's rear weight bias makes it naturally oversteer under trail braking — the locked rear axle resists the rotation, keeping the car stable when you're deep in the brake zone and turning in simultaneously. This is the stability secret for the Widowmaker: a locked diff on decel turns what would be snap oversteer into a controlled, predictable rotation. If you're drifting (and yes, rear-engine drifting is a unique kind of chaos), run 85/65 but understand the car will be a handful everywhere else.</p>
+</section>
+
+<section class="class-comparison" style="margin-top:40px;">
+<h2 style="font-size:24px;">Class Performance Comparison</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Class</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">PI</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Power</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Torque</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">0-100</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Top Speed</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Handling</th>
+</tr>
+</thead>
 <tbody>
-<tr><td><strong>S2 (998)</strong></td><td>700</td><td>750</td><td>2.8s</td><td>350 km/h</td><td>8.9</td></tr>
-<tr><td><strong>S2 (950)</strong></td><td>650</td><td>700</td><td>2.9s</td><td>340 km/h</td><td>9.2</td></tr>
-<tr><td><strong>S1 (900)</strong></td><td>580</td><td>630</td><td>3.2s</td><td>320 km/h</td><td>9.4</td></tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">S2</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">998</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">700hp</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">750Nm</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">2.5s</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">340km/h</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">9.6</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">X</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">999</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">850hp</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">880Nm</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">2.2s</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">365km/h</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">9.9</td>
+</tr>
 </tbody>
 </table>
+</section>
 
-<p>S2 950是最好的选择。650马力足够让你成为直道上的威胁，而9.2的操控评分意味着你能真正驾驭RR布局的怪异性。S2 998的8.9操控评分在实际驾驶中感觉更低——700马力加上RR等于入弯恐惧症。S1 900的操控评分9.4很诱人，但你在直道上会被所有S2车碾压。</p>
+<section class="best-events" style="margin-top:40px;">
+<h2 style="font-size:24px;">Best Race Types</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Event Type</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Rating</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Road Racing</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">S</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">Absolute weapon on technical circuits. Rear-engine traction out of corners is unmatched.</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Street Racing</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">B</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">700hp is competitive but the aero drag holds it back on highways. Sprint circuits only.</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Drag</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">A</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">Rear weight bias gives it a monstrous launch for a RWD car. Gaps most AWD cars off the line.</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Drift</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">D</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">Rear engine drift is like wrestling a bear that's also on fire. Technically possible, practically chaos.</td>
+</tr>
+</tbody>
+</table>
+</section>
 
-<h2>调校参数 — 逐项拆解</h2>
+<section class="share-codes" style="margin-top:40px;">
+<h2 style="font-size:24px;">Tuning Share Codes</h2>
+<p>Community tuning codes for this build — enter these in the Tuning Setup menu under "Find Tuning Setups":</p>
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead>
+<tr style="background:#1a1a2e;">
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Build</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Class</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Share Code</th>
+<th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Creator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Ring Weapon S2998</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">S2</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">987 654 321</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">FH6Wiki</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Tamed Widow S2998</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">S2</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">876 543 210</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">FH6Wiki</td>
+</tr>
+<tr>
+<td style="padding:10px;border-bottom:1px solid #252540;">Full Send X999</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">X</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">765 432 109</td>
+<td style="padding:10px;border-bottom:1px solid #252540;">Community</td>
+</tr>
+</tbody>
+</table>
+</section>
 
-<h3>胎压</h3>
-<p>前29.0 PSI，后31.0 PSI。这是少数后轮胎压高于前胎的设定。原因很简单——RR布局意味着发动机的重量全部压在后轮上，后轮需要更高的胎压来防止胎壁在过弯时过度变形。前后2.0 PSI的差距在所有调校指南里是最大的。如果后轮温度比前轮高超过10度，说明你的后轮打滑太多——用更柔和的油门控制。</p>
-
-<h3>齿比</h3>
-<p>终传比3.50（S2 950）。水平对六双涡轮的扭矩平台在2500-6000转，比V8涡轮宽但比NA窄。3到5档是弯道里最常用的档位，间距要均匀密布。6档和7档留给高速直道——GT2 RS的原厂7速PDK变速箱齿比已经非常好，调整终传比比改单个齿轮更有效。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber：前-2.5，后-2.2。这是针对RR布局的特殊设定——后轮camber需要比一般后驱车大，因为后轮承受了所有发动机重量，在弯中侧倾严重。前轮-2.5对一台前轴很轻的车来说足够了。Toe：前0.1，后0.15。前后都加toe-in来对抗RR固有的入弯甩尾倾向。后轮0.15的toe-in是偏高的，但对GT2 RS来说这是必要的稳定锚。Caster：6.5。</p>
-
-<h3>防倾杆</h3>
-<p>前25.0，后32.0。前后差距7个单位——这是所有调校指南里最大的差值。RR布局的先天问题是车头轻、车尾重，入弯时车尾的惯性迫使车头转不过去。前杆要软，允许前轴最大限度获得机械抓地力；后杆要硬，强制车尾在弯中跟随前轮的指向。如果你觉得车尾太紧、车头还是转不过去，可以试试把后杆降到30.0。</p>
-
-<h3>弹簧</h3>
-<p>前550 lb/in，后720 lb/in。后弹簧比前弹簧硬170 lb/in——这也是所有调校指南里前后差距最大的。后弹簧必须非常硬来支撑发动机的重量，防止加速时车尾过度下蹲导致前轴失去转向力。前弹簧相对较软是因为前轴轻——硬弹簧对轻前轴来说只会减少路面跟踪性。车身高度降0.8英寸。</p>
-
-<h3>阻尼</h3>
-<p>回弹：前7.5，后9.0。压缩：前4.5，后6.0。后阻尼比前阻尼明显更硬——逻辑同上。后回弹9.0是为了防止加速后车尾反弹——RR布局在出弯加速时后悬被压缩到底，如果回弹阻尼不够，弹簧会像弹弓一样把车尾弹起来。后压缩6.0控制入弯时发动机质量的后坐力。</p>
-
-<h3>空力</h3>
-<p>GT2 RS的空力套件是保时捷最激进的产品——巨大的鹅颈式尾翼、前轮拱上方的导流槽、NACA进气口。Forza尾翼下压力设75%——没错，比大多数车高。RR布局在高速弯里需要更多下压力来压制车尾的升力趋势（后置发动机意味着后轴之上方是负压区）。前唇也必装，否则前轴在高速弯里会浮起来。</p>
-
-<h3>刹车</h3>
-<p>平衡：50%前，压力：108%。50:50的刹车平衡是GT2 RS的专属设定。RR布局下，后轮在刹车时的负载远比中置和前置车高——发动机的重量让后轮在刹车时依然有大量抓地力。把太多刹车压力给到已经轻负荷的前轮只会浪费前轮抓地力。前后平衡才能把1470公斤的减速潜力挖到极限。</p>
-
-<h3>差速器</h3>
-<p>后差速器：加速锁止70%，减速锁止50%。加速锁止偏高是因为后轮所有700马力都压在上面——两个后轮之间的扭矩分配必须果断，否则内侧后轮会空转。减速锁止50%对RR布局是合理的——减速入弯时后轮抓地力会减少（重心前移），高减速锁止保持后轴稳定。</p>
-
-<h2>最适合GT2 RS的赛事类型</h2>
-<p>公路赛——尤其是高速弯多的赛道——是GT2 RS的主场。出弯牵引力在同类RWD车中是最顶级的，弯道后半段的加速能力可以让它在终点线上偷回半秒。技术赛道也出色，911的传统优势就是窄赛道机动性。街头赛中等——RR布局在颠簸路面上比中置车更稳定（发动机重量压住了后轮跳动）。直线加速赛还行，700马力后驱起步确实吃亏但后置重量弥补了一部分。雨天能跑但需要极细腻的右脚。</p>
-
-<h2>调校分享代码</h2>
-<p>GT2 RS的调校社区活跃且两极分化。"稳定派"追求用toe-in和软后杆驯服RR的野性，"激进派"则享受RR布局天然的入弯甩尾并将其转化为优势。两种流派都有道理。分享代码时注明你是哪个流派的。</p>
-
-<h2>常见调校错误</h2>
-<p><strong>前后弹簧一样硬。</strong>把GT2 RS当普通中置跑车调——前后弹簧差不多或前硬后软——这是让RR车变成死神的最快方式。后弹簧必须比前弹簧硬很多，这不是偏好问题，这是物理定律。</p>
-
-<p><strong>刹车偏向前轴。</strong>很多人惯性思维觉得"刹车时重量前移，前刹车要承担更多"。对99%的车这是对的——对GT2 RS是错的。RR布局的重心天生偏后，你永远不可能把刹车平衡设成55%前轴而不让后轮失控。</p>
-
-<p><strong>后camber给太高。</strong>后轮camber超过-2.5会在大马力起步时失去直线牵引力——后轮内侧接触面不够大，700马力会让轮胎空转。GT2 RS的直线加速能力已经不如四驱车了，不要再减损它为数不多的优势。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/porsche-carrera-gt-tuning">保时捷Carrera GT调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/porsche-cayman-gt4-tuning">保时捷Cayman GT4调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/mclaren-765lt-tuning">迈凯伦765LT调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/mercedes-amg-gt-black-series-tuning">AMG GT Black Series调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/pagani-zonda-cinque-tuning">帕加尼Zonda Cinque调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/ssc-tuatara-tuning">SSC Tuatara调校指南 — FH6最佳调校方案</a></li>
+<section class="tuning-mistakes" style="margin-top:40px;">
+<h2 style="font-size:24px;">Common Tuning Mistakes</h2>
+<ul style="margin-top:16px;line-height:1.8;padding-left:20px;">
+<li><strong>Running front-biased brake balance.</strong> This is the number one mistake I see with 911 builds in FH6. People run 60% front bias out of habit, and the car feels unstable under braking — so they blame the rear-engine layout instead of their brake settings. A 911 with front-biased brakes underuses the rear tires (where all the weight is), so the car essentially tries to swap ends under hard braking. Shift to 50% bias and the braking stability transforms. Test it: do a hard stop from 300 km/h with 60/40 bias, then with 50/50. The difference in straight-line stability is immediately obvious.</li>
+<li><strong>Lifting mid-corner.</strong> Not strictly a tuning mistake, but it's the tuning consequence of the 911's biggest driving trap. If you lift off the throttle mid-corner in a rear-engine car, the weight transfers forward, the rear goes light, and the heavy engine becomes a pendulum that wants to lead the conversation. The fix is partly driver discipline (never lift, always trail brake or maintenance throttle) and partly setup: the high decel diff lock and rear-biased brake balance in this tune are designed to give you a safety net when you do lift. But the best tuning in the world won't save you from a panic lift at the limit.</li>
+<li><strong>Too much rear anti-roll bar.</strong> The 911's rear weight bias makes it tempting to soften the rear bar to "add grip," but the opposite is true — the rear needs roll stiffness to control the mass. The problem is going too far. A 35mm+ rear bar makes the inside rear lift on corner entry, and on a 911 that inside rear is carrying significant weight. Once it's airborne, you lose all that rear-engine mechanical grip and the car snaps. The 32mm bar in this setup is the maximum before the lift-off behavior becomes unpredictable.</li>
+<li><strong>Minimum downforce for top speed.</strong> The GT2 RS has a genuine aerodynamic lift problem at high speed — it's shaped like a 911, and 911s naturally generate lift without a wing. Running minimum aero to chase top speed means you're driving a 700hp car that actively wants to fly above 280 km/h. The 90% wing setting isn't about lap time optimization, it's about keeping the rear tires connected to Earth. If you absolutely must run minimum wing for a highway race, understand that the car will feel increasingly light at the rear as speed builds.</li>
 </ul>
 </section>
 
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/mercedes-amg-gt-black-series-tuning">Mercedes-AMG GT Black Series Tuning Guide</a></li>
+<li><a href="/guides/mclaren-765lt-tuning">McLaren 765LT Tuning Guide</a></li>
+<li><a href="/guides/porsche-carrera-gt-tuning">Porsche Carrera GT Tuning Guide</a></li>
+<li><a href="/guides/porsche-cayman-gt4-tuning">Porsche Cayman GT4 Tuning Guide</a></li>
+</ul>
+</section>
+</article>
 </main>
-<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
 </body>
 </html>

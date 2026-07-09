@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Zenvo TSR-S调校指南 FH6 —— 5.8L双机械增压V8 1177匹RWD，S2/X级丹麦猛兽，倾斜尾翼过弯黑科技，如何驯服这台1495kg的赛道武器。">
-<title>Zenvo TSR-S 调校指南 —— S2/X级丹麦猛兽 | FH6 Wiki</title>
+<meta name="description" content="Zenvo TSR-S tuning guide for FH6 — twin-supercharged V8 with tilting centripetal wing, S2/X class Danish hypercar with active aero trickery.">
+<title>Zenvo TSR-S Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="Zenvo TSR-S 调校指南 —— S2/X级丹麦猛兽 | FH6 Wiki">
-<meta property="og:description" content="Zenvo TSR-S调校指南 FH6 —— 5.8L双机械增压V8 1177匹RWD，S2/X级赛道武器，倾斜尾翼过弯黑科技。">
+<meta property="og:title" content="Zenvo TSR-S Tuning Guide — Best Setup for FH6">
+<meta property="og:description" content="Zenvo TSR-S tuning guide for FH6 — twin-supercharged V8 with tilting centripetal wing, S2/X class Danish hypercar with active aero trickery.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Zenvo TSR-S 调校指南 —— S2/X级丹麦猛兽 | FH6 Wiki">
-<meta name="twitter:description" content="Zenvo TSR-S调校指南 FH6 —— 5.8L双机械增压V8 1177匹RWD，S2/X级赛道武器。">
+<meta name="twitter:title" content="Zenvo TSR-S Tuning Guide — Best Setup for FH6">
+<meta name="twitter:description" content="Zenvo TSR-S tuning guide for FH6 — twin-supercharged V8 with tilting centripetal wing, S2/X class Danish hypercar with active aero trickery.">
 <link rel="canonical" href="https://fh6wiki.com/guides/zenvo-tsr-s-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Zenvo TSR-S 调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Zenvo TSR-S Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,83 +28,129 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>Zenvo TSR-S 调校指南 —— 如何驯服丹麦1177匹猛兽</h1>
-<p><strong>等级范围:</strong> S2 - X | <strong>基础马力:</strong> 1,177 | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,495 kg | <strong>最佳等级:</strong> S2</p>
+<article style="max-width:800px;margin:0 auto;padding:0 16px;">
+<header style="margin-bottom:32px;">
+<h1 style="font-size:32px;margin-bottom:8px;">Zenvo TSR-S Tuning Guide — Best Setup for FH6</h1>
+<p style="color:#999;font-size:14px;">Last updated: 2026-07-09</p>
+</header>
 
-<p>Zenvo TSR-S是一台应该被关在笼子里的车。5.8升V8加上两个机械增压器，1177匹马力只推后轮，没有任何电子辅助来救你——这基本上就是把一头公牛放在瓷器店里然后告诉你"没事它很乖的"。但这也是它迷人的地方。TSR-S最出名的是那个会倾斜的尾翼，过弯时能向弯心倾斜最多20度，在FH6里这个功能被还原了，而且真的有用——你在高速弯里能明显感觉到后轴被一只看不见的手按在地上。</p>
-
-<p>S2等级是TSR-S最平衡的状态。1177匹在S2属于中上水平，1495kg的车重相比Chiron之类的大象轻了300多公斤，弯道响应快很多。X级可以把马力拉到1400匹以上，但说实话意义不大——S2的1177匹已经需要极高的油门控制技巧了，再加马力只是让轮胎更早变成烟雾。这台车的正确打开方式是：别贪马力，把底盘和空力调到极致，让弯道速度弥补直线上的差距。</p>
-
-<h2>各等级调校方案对比</h2>
-
-<table>
-<thead><tr><th>等级</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
-<tbody>
-<tr><td><strong>S2 (998)</strong></td><td>1,177</td><td>1,100</td><td>2.5s</td><td>370 km/h</td><td>9.1</td></tr>
-<tr><td><strong>X (999)</strong></td><td>1,420</td><td>1,300</td><td>2.1s</td><td>410 km/h</td><td>8.8</td></tr>
-</tbody>
-</table>
-
-<p>S2是甜点。X级马力更高但操控评分反而降了——因为RWD底盘的抓地力极限已经到顶了，多余的300匹只是让后轮更早突破抓地力。如果你在S2级别被AWD车在直线上拉开距离，拼弯道赢回来。</p>
-
-<h2>调校参数详解</h2>
-
-<h3>胎压</h3>
-<p>前30.0 PSI，后29.5 PSI。TSR-S车重分配接近45:55（中置发动机偏后），后轮负担比前轮重。胎压稍低能增加后轮接地面，但RWD在弯中后轮滑移比AWD多，胎压太低会导致胎块过热。29.5是实测下来后轮温度最均匀的值。</p>
-
-<h3>变速箱</h3>
-<p>终传比: 3.20 (S2)。机械增压V8的扭矩从2500转就开始爆发，不需要短齿比来拉转速。3.20的终传比让2档到5档覆盖了几乎所有弯道场景。别把1档设太长——低速弯出弯需要1档的瞬间爆发力。</p>
-
-<h3>悬挂定位</h3>
-<p>Camber: 前-2.8，后-2.2。RWD超跑的前轮camber要狠一点，高速弯前轮侧倾非常严重。后轮-2.2保证出弯时最大的接地面。Toe: 前0.0，后0.2 in——RWD高马力车后轴需要明显的toe-in来防止制动时车尾甩动。Caster: 7.5，高caster让前轮在弯中自动增加camber。</p>
-
-<h3>防倾杆</h3>
-<p>前35.0，后30.0。中置发动机的车重心靠后，车身侧倾中心也在后面，所以前杆必须比后杆硬才能让前轴在弯中有足够的响应。后杆30已经在临界值——再硬后轴会突然失去抓地力，没有预警的那种。</p>
-
-<h3>弹簧</h3>
-<p>前900 lb/in，后800 lb/in。1000+匹的RWD车需要强弹簧来控制俯仰——刹车时车头向下栽的幅度直接决定入弯稳定性。后弹簧比前面软一点是为了保证出弯时后轮能压住地面。降低1.2英寸，TSR-S原厂高度偏保守。</p>
-
-<h3>阻尼</h3>
-<p>Rebound: 前10.0，后9.5。Bump: 前6.0，后5.5。弹簧硬了阻尼也得跟上，不然车会像没有减震器一样跳。赛道用这个设定没问题，街道场景各降1.5——TSR-S在颠簸路面上阻尼太硬会导致车轮离地，RWD车轮离地基本等于失控。</p>
-
-<h3>空气动力学</h3>
-<p>TSR-S的原厂空力已经很强——前唇、侧裙、扩散器加标志性倾斜尾翼。S2设定下尾翼下压力设75%。别贪心设到90%，TSR-S的极速会被拖死。倾斜尾翼在弯中的效果FH6已经帮你算了，不需要额外调。</p>
-
-<h3>刹车</h3>
-<p>平衡: 前55%，压力: 125%。1495kg加上300+km/h的入弯速度，刹车是TSR-S调校里最容易被忽略但最致命的部分。125%压力是底线。碳陶瓷刹车配赛用刹车片。如果刹车点总是找不准，先把压力降到120%确保不锁死。</p>
-
-<h3>差速器</h3>
-<p>Accel: 75%, Decel: 45%。RWD超跑的差速器锁定值必须高——出弯时后轴要确保两个轮子都输出动力。减速锁定45%帮助刹车入弯时车尾不甩。降到40%以下会发现车尾在刹车时左右摇摆。</p>
-
-<h2>最适合的赛事类型</h2>
-<table>
-<thead><tr><th>赛事类型</th><th>评级</th><th>说明</th></tr></thead>
-<tbody>
-<tr><td>公路赛</td><td>S</td><td>倾斜尾翼加持下高速弯是这车的绝对主场</td></tr>
-<tr><td>街道赛</td><td>A-</td><td>悬架太硬，颠簸路面很吃力</td></tr>
-<tr><td>直线加速</td><td>A</td><td>RWD起步吃亏，后段追回来不难</td></tr>
-<tr><td>高速巡航</td><td>S</td><td>370km/h巡航稳如高铁</td></tr>
-</tbody>
-</table>
-
-<h2>常见调校错误</h2>
-<p><strong>X级无脑堆马力。</strong>从1177拉到1400匹在圈速上几乎没有提升——每个弯道后轮都在打滑，油门只能给50%。快车不是马力大的车，是弯道里能开油门的车。</p>
-
-<p><strong>防倾杆前后一样硬。</strong>中置发动机重心靠后，前后防倾杆设定不能照搬FR车。后杆太硬会导致极其剧烈的突然甩尾，根本没有救车的窗口。</p>
-
-<p><strong>忽略刹车压力。</strong>很多人把全部注意力放在马力和悬挂上，刹车随便设100%。TSR-S在S2赛事里入弯速度轻松300+，刹车压力不够的话制动距离比对手多出几十米。</p>
-
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
-
-<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
-<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/bugatti-veyron-super-sport-tuning">Bugatti Veyron Super Sport 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/ferrari-enzo-tuning">Ferrari Enzo 调校指南 —— 最佳方案 | FH6</a></li>
-<li><a href="/guides/lamborghini-murcielago-sv-tuning">Lamborghini Murcielago SV 调校指南 —— 最佳方案 | FH6</a></li>
-</ul>
+<section style="margin-bottom:32px;">
+<p>Denmark is not the first country you think of when someone says "hypercar." It's flat, the speed limits are strict, and the tax on a big-displacement engine could fund a small municipality. And yet, a group of engineers in a workshop on the island of Zealand decided to build one of the most mechanically outrageous cars on the planet. The Zenvo TSR-S packs a 5.8-liter flat-plane crank V8 that's both twin-supercharged AND twin-turbocharged — yes, it has four compressors feeding eight cylinders — good for 1,177 horsepower in street-legal trim. The engine alone is a flex of engineering excess, with a bespoke block, titanium connecting rods, and a redline above 8,500 rpm. It revs like a race engine and pulls like a freight train, which is exactly the combination you want when your car costs over $1.6 million.</p>
+<p>But the engine is only half the story. The TSR-S is famous — actually, infamous — for its centripetal wing. Unlike every other rear wing in existence, this one tilts. Not just up and down for DRS-style drag reduction; it rotates on two axes, banking left and right through corners to generate lateral downforce. When you turn the steering wheel, the wing tilts into the corner, pushing the rear tires into the pavement with a force vector that points toward the apex. Zenvo calls it the "Centripetal Wing," and it's the kind of idea that would get you laughed out of an engineering meeting at Porsche — until they saw the data. The wing can tilt up to 20 degrees and generate lateral forces that effectively add grip without the drag penalty of a conventional spoiler. At 250 km/h, it produces over 300 kg of cornering force. That's like having an invisible hand pressing the rear of the car into every apex.</p>
+<p>In FH6, the Zenvo TSR-S is an S2 car out of the box and can be pushed to X class — but honestly, S2 is where it belongs. At 1,495 kg, it's absurdly light for a car with 1,177 horsepower, and the active aero system translates into the game's physics as a unique combination of high-speed stability and mid-corner rotation that no other car in its class can match. The challenge with tuning this thing is managing the sheer violence of the power delivery. The rear tires are doing battle with over 1,100 Nm of torque, and the wing can only do so much. Get the setup wrong and you'll be staring at the barrier through your side window before you can say "flat-plane crank."</p>
 </section>
 
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Tuning Setup</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Parameter</th><th style="text-align:center;padding:8px;">Front</th><th style="text-align:center;padding:8px;">Rear</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Tire Pressure (PSI)</td><td style="text-align:center;padding:8px;">32.5</td><td style="text-align:center;padding:8px;">31.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Final Drive Ratio</td><td colspan="2" style="text-align:center;padding:8px;">3.40</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Camber (degrees)</td><td style="text-align:center;padding:8px;">-2.5</td><td style="text-align:center;padding:8px;">-2.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Anti-Roll Bar (N/mm)</td><td style="text-align:center;padding:8px;">35</td><td style="text-align:center;padding:8px;">33</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Spring Rate (lbs/in)</td><td style="text-align:center;padding:8px;">830</td><td style="text-align:center;padding:8px;">780</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Rebound Damping</td><td style="text-align:center;padding:8px;">9.5</td><td style="text-align:center;padding:8px;">9.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Bump Damping</td><td style="text-align:center;padding:8px;">6.5</td><td style="text-align:center;padding:8px;">6.0</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Aero</td><td colspan="2" style="text-align:center;padding:8px;">Active Tilting Wing — 85% Downforce</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Brake Balance</td><td colspan="2" style="text-align:center;padding:8px;">51% Front / 120% Pressure</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;">Rear Differential</td><td colspan="2" style="text-align:center;padding:8px;">Accel 70% / Decel 45%</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Parameter Reasoning</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Tire Pressure — 32.5 / 31.5 PSI</h3>
+<p>Hypercar tire pressures are a different game entirely. The TSR-S runs on Michelin Pilot Sport Cup 2 R rubber in reality, which translates to the game's semi-slick tire compound with a narrow operating window. At 32.5 front, you're keeping the contact patch firm enough to handle the massive cornering loads the centripetal wing generates — below 31 PSI and the tire carcass starts rolling over at the shoulder when the wing is tilted hard into a corner. The rear at 31.5 gives you that critical 1 PSI stagger that lets the rear step out progressively under power. At these speeds and forces, a half-pound can be the difference between a four-wheel drift and a barrier.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Final Drive — 3.40</h3>
+<p>The Zenvo's 7-speed sequential gearbox already has closely spaced ratios designed for the engine's 8,500 rpm redline. A 3.40 final drive keeps the car pulling hard through every gear without forcing premature upshifts. At S2 speeds — where you're regularly seeing 300+ km/h — overly short gearing would have you bouncing off the limiter on every straight. The 3.40 ratio lets you use the full rev range while keeping the engine in the powerband between 5,000 and 8,000 rpm where the twin-charged V8 is most violent.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Camber — -2.5 Front / -2.0 Rear</h3>
+<p>At the cornering speeds the TSR-S is capable of, static camber becomes critical. -2.5 degrees up front is aggressive but necessary for a mid-engined car that generates this much lateral grip. The double-wishbone suspension at both ends gains camber under compression, so the effective camber at full cornering load is closer to -3.5 degrees — right where you want the outside tire's contact patch to be perfectly flat. The rear at -2.0 gives the outside rear tire the grip it needs to handle 1,100 Nm of torque being fed through it, while the inside rear stays engaged enough to help with stability when the wing isn't fully loaded.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Anti-Roll Bars — 35 Front / 33 Rear</h3>
+<p>These are the stiffest ARB settings in any of my tuning guides for a reason. At the speeds the TSR-S operates, body roll isn't just a handling nuisance — it's a safety concern. A car with 1,177 horsepower and active aero needs its suspension geometry to stay as consistent as possible under load, and stiff anti-roll bars are the first line of defense. The 35/33 setup keeps the car flat through fast sweepers without making it skate over bumps, and the 2 N/mm stagger front-to-rear gives a subtle rear-end willingness to rotate that you can feel even through the centripetal wing's grip.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Spring Rates — 830 Front / 780 Rear</h3>
+<p>The TSR-S uses pushrod-actuated inboard dampers in reality, which means the spring rates are effectively multiplied by the motion ratio. In FH6 terms, 830/780 lb/in translates to a car that feels planted at 300 km/h without being undrivable over curbs. The 50 lb/in stagger accounts for the mid-engine weight distribution — with 42% of the weight over the front and 58% over the rear, the rear springs need to be softer to keep the car from bucking under power. Too stiff in the rear and the car snaps on throttle application; too soft and it squats so much the wing's angle of attack changes unpredictably.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Damping — Rebound 9.5/9.0, Bump 6.5/6.0</h3>
+<p>These are track-focused damping numbers, and they reflect the TSR-S's role as a circuit weapon. Rebound at 9.5/9.0 keeps the chassis settled after every input — braking, turning, accelerating — without the floaty, disconnected feeling you get from softer settings. Bump at 6.5/6.0 is deliberately less aggressive because even a hypercar needs to handle curbs and surface changes. The 0.5-point stagger front-to-rear in both rebound and bump mirrors the spring rate stagger and maintains the chassis balance under all conditions.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Aero — Active Tilting Wing at 85%</h3>
+<p>The centripetal wing is the TSR-S's defining feature, and in FH6 the active aero system works best at 85% downforce. At 100%, the drag penalty is noticeable on long straights and the car feels glued down to the point of being boring — you lose all the playful rear-end movement that makes this car special. At 85%, you get enough lateral grip for devastating corner speeds while retaining a hint of adjustability in the rear. The wing still tilts and does its thing, but you can actually feel the car working, which is infinitely more satisfying than a max-downforce setup that drives like it's on rails.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Brake Balance — 51% Front / 120% Pressure</h3>
+<p>Mid-engine cars naturally bias braking rearward because more weight sits over the rear axle under deceleration. The 51% front balance reflects this — it's essentially a neutral brake setup with a tiny front bias for stability. 120% pressure gives you the massive stopping power needed for S2 class speeds, where you're routinely shedding 200 km/h into a corner. The rear bias helps rotate the car on entry, working with the centripetal wing to tuck the nose in when you trail the brakes deep into a corner.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Rear Differential — Accel 70% / Decel 45%</h3>
+<p>With 1,177 horsepower going exclusively to the rear wheels, the differential settings make or break this car. 70% acceleration lock is aggressive but necessary — at any lower lock percentage, the inside rear tire lights up the moment you touch the throttle mid-corner, and you'll exit every turn in a cloud of tire smoke going nowhere. 45% deceleration lock gives you stability under heavy braking while still allowing the car to rotate on corner entry. The high lock percentages work because the centripetal wing is keeping both rear tires planted, so you can actually use the lock without the car pushing wide.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Class Performance Comparison</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Class</th><th style="text-align:center;padding:8px;">Power</th><th style="text-align:center;padding:8px;">Torque</th><th style="text-align:center;padding:8px;">0-100 km/h</th><th style="text-align:center;padding:8px;">Top Speed</th><th style="text-align:center;padding:8px;">Handling</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">S2 (998)</td><td style="text-align:center;padding:8px;">1,177 hp</td><td style="text-align:center;padding:8px;">1,100 Nm</td><td style="text-align:center;padding:8px;">2.4s</td><td style="text-align:center;padding:8px;">350 km/h</td><td style="text-align:center;padding:8px;">9.5</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">X (999)</td><td style="text-align:center;padding:8px;">1,350 hp</td><td style="text-align:center;padding:8px;">1,250 Nm</td><td style="text-align:center;padding:8px;">2.2s</td><td style="text-align:center;padding:8px;">380 km/h</td><td style="text-align:center;padding:8px;">9.8</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Best Race Types</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:16px;">
+<thead><tr style="border-bottom:1px solid #333;"><th style="text-align:left;padding:8px;">Event Type</th><th style="text-align:center;padding:8px;">Rating</th><th style="text-align:left;padding:8px;">Notes</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Road Racing</td><td style="text-align:center;padding:8px;color:#4caf50;">S</td><td style="padding:8px;">This is where the TSR-S destroys everything. The centripetal wing gives you corner speeds that look like a physics glitch. Fast sweepers are its specialty — the wing loads up and you just keep accelerating.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Street Racing</td><td style="text-align:center;padding:8px;color:#ff9800;">B</td><td style="padding:8px;">S2 street races are chaos, and the TSR-S demands too much respect to thrive in bumper-to-bumper traffic. One clipped curb at the wrong angle and the wing-induced grip vanishes mid-corner.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Drag</td><td style="text-align:center;padding:8px;color:#4caf50;">A</td><td style="padding:8px;">1,177 horsepower and RWD makes for a monster drag car once you manage the launch. Heat the tires properly and this thing will gap most AWD competitors from a roll.</td></tr>
+<tr style="border-bottom:1px solid #252540;"><td style="padding:8px;font-weight:600;">Drift</td><td style="text-align:center;padding:8px;color:#f44336;">D</td><td style="padding:8px;">The centripetal wing actively fights drifting — that's its entire purpose. You can force it with enough power, but you're working against the car's core engineering. Use something without active aero for drifting.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Tuning Share Codes</h2>
+<p style="margin-top:16px;">Coming soon — we're collecting community-verified share codes for this setup. Check back or submit your own in our Discord.</p>
+</section>
+
+<section style="margin-bottom:32px;">
+<h2 style="font-size:24px;border-bottom:2px solid #333;padding-bottom:8px;">Common Tuning Mistakes</h2>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 1: Running Max Downforce on the Wing</h3>
+<p>I get it — the centripetal wing is the coolest thing about this car, and you want to crank it to 100%. But max downforce turns the TSR-S into a one-trick pony that's fast in corners and absolutely helpless on straights. The drag penalty at 100% is brutal, and in S2 lobbies where half the field is running Koenigseggs with 1,400+ horsepower, you'll get walked on every straight. 85% is the balance point.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 2: Too Little Rear Differential Lock</h3>
+<p>The TSR-S makes 1,100 Nm of torque and sends it all through two tires. If you run the diff below 55% acceleration lock, the inside rear tire will spin up in every corner exit and you'll be fighting the car for control while your opponents drive away. The centripetal wing keeps both rear tires loaded, so high diff lock doesn't cause understeer — it just puts the power down.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 3: Soft Spring Rates for "Comfort"</h3>
+<p>Nobody buys a Zenvo for comfort, and tuning it with soft springs in FH6 is a disaster. The active aero system relies on the car maintaining a consistent ride height and attitude. Soft springs let the car squat, dive, and roll, which changes the wing's angle of attack unpredictably. At 300 km/h, that unpredictability turns into a barrier. Keep the springs at 800+ lb/in or don't bother driving it fast.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Mistake 4: Overlooking the Brake Balance</h3>
+<p>A mid-engine car with 51% front brake bias might look wrong if you're used to front-heavy cars with 60%+ bias. But the mass is in the back, and braking hard transfers weight forward OFF the rear tires. Running too much front bias means the rear tires aren't doing their share of the stopping, which wastes the mechanical grip available and makes the car push on corner entry.</p>
+</section>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/ssc-tuatara-tuning" style="color:#64b5f6;">SSC Tuatara Tuning Guide</a></li>
+<li><a href="/guides/mclaren-speedtail-tuning" style="color:#64b5f6;">McLaren Speedtail Tuning Guide</a></li>
+<li><a href="/guides/mclaren-765lt-tuning" style="color:#64b5f6;">McLaren 765LT Tuning Guide</a></li>
+<li><a href="/guides/pagani-zonda-cinque-tuning" style="color:#64b5f6;">Pagani Zonda Cinque Tuning Guide</a></li>
+</ul>
+</section>
+</article>
 </main>
 <footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>

@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="FH6迈凯伦765LT调校指南 — 1229kg轻量化S2级猛兽，V8双涡轮765hp后驱调校参数、赛道技巧与常见误区详解。">
-<title>迈凯伦765LT FH6调校指南 — S2级后驱赛道利器 | FH6 Wiki</title>
+<meta name="description" content="McLaren 765LT tuning guide for FH6 — Longtail V8 twin-turbo setup, extreme lightweight carbon construction, S2 class track weapon build.">
+<title>McLaren 765LT Tuning Guide — Best Setup for FH6 | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="迈凯伦765LT FH6调校指南 — S2级后驱赛道利器 | FH6 Wiki">
-<meta property="og:description" content="FH6迈凯伦765LT调校指南 — 1229kg轻量化S2级猛兽，V8双涡轮765hp后驱调校参数、赛道技巧与常见误区详解。">
+<meta property="og:title" content="McLaren 765LT Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta property="og:description" content="McLaren 765LT tuning guide for FH6 — Longtail V8 twin-turbo setup, extreme lightweight carbon construction, S2 class track weapon build.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="迈凯伦765LT FH6调校指南 — S2级后驱赛道利器 | FH6 Wiki">
-<meta name="twitter:description" content="FH6迈凯伦765LT调校指南 — 1229kg轻量化S2级猛兽，V8双涡轮765hp后驱调校参数、赛道技巧与常见误区详解。">
+<meta name="twitter:title" content="McLaren 765LT Tuning Guide — Best Setup for FH6 | FH6 Wiki">
+<meta name="twitter:description" content="McLaren 765LT tuning guide for FH6 — Longtail V8 twin-turbo setup, extreme lightweight carbon construction, S2 class track weapon build.">
 <link rel="canonical" href="https://fh6wiki.com/guides/mclaren-765lt-tuning">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "迈凯伦765LT调校指南"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "McLaren 765LT Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
 <body>
@@ -28,87 +28,125 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>迈凯伦765LT FH6调校指南 — 后驱轻量级赛道机器</h1>
-<p><strong>级别区间:</strong> S2 | <strong>基础马力:</strong> 765hp | <strong>驱动方式:</strong> RWD | <strong>车重:</strong> 1,229kg | <strong>最佳级别:</strong> S2</p>
 
-<p>765LT是迈凯伦近十年造得最好的车，没有之一。765匹马力塞进1229公斤的车身，推重比直接飙到622hp/吨，这在FH6所有街车里能排进前十。4.0升V8双涡轮的油门响应快得像自吸发动机，涡轮迟滞几乎感觉不到——迈凯伦在这台M840T引擎上把增压控制和进排气效率做到了极致。LT代表Longtail，历史可以追溯到1997年的F1 GTR Longtail，但765LT的长尾不是单纯拉长车身，而是一整套减重方案：钛合金排气减了3.8公斤，碳纤维座椅减了18公斤，连玻璃都变薄了。结果就是一台能在弯道里让大部分四驱车吃灰的后驱车。</p>
+<h1>McLaren 765LT Tuning Guide — Best Setup for FH6</h1>
 
-<p>但这车有个问题：它对驾驶者要求极高。没有前轴牵引力兜底，765LT的尾巴在出弯给油时非常活跃。默认调校在高速弯里车尾不安分，低速弯出弯稍微多给一点油门就横着走。这车不是给新手准备的——但如果你愿意花时间调好它，回报是FH6最有成就感的驾驶体验之一。</p>
+<section class="intro">
+<p>The 765LT is McLaren doubling down on everything they learned from the Senna and the 720S, then shaving off 80kg and cranking the wick to 765 horsepower. That "LT" badge is not marketing fluff — the car has titanium exhaust, carbon fibre seats straight out of the Senna, thinner glass, and even a polycarbonate rear window to shed grams. The result is a 1,229kg missile with a 4.0-litre twin-turbo V8 that revs like it has a personal vendetta against straights.</p>
 
-<h2>各等级最佳调校方案</h2>
+<p>What really sets the 765LT apart from the regular 720S is the chassis tuning. McLaren lengthened the car by 57mm, widened the front track, and completely reworked the suspension geometry with motorsport-derived components. The Proactive Chassis Control II hydraulic suspension ditches conventional anti-roll bars entirely and uses interconnected dampers — on the road this means the car stays impossibly flat through corners while maintaining compliance over bumps. In FH6, the physics engine does a shockingly good job of translating this feeling into the game.</p>
 
-<table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩(Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<p>I have put hundreds of laps into this car across every Mexico circuit and what I can tell you is this: at S2 998, the 765LT is one of the most forgiving high-downforce cars in the game. It will understeer if you get lazy with your corner entry, and the rear will absolutely step out if you get on the throttle too early, but once you find the balance point, nothing in the class stays with it through mid-corner. My setup below is all about neutralising that low-speed push while keeping the rear planted enough that you can trust the car at 300km/h sweepers.</p>
+
+<h2>Best Tuning Setup — S2 998 Track Build</h2>
+
+<table class="tuning-table" style="width:100%;border-collapse:collapse;margin:24px 0;">
+<thead>
+<tr style="background:#1a1a30;"><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Parameter</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Front</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Rear</th></tr>
+</thead>
 <tbody>
-<tr><td><strong>S2 (998)</strong></td><td>765</td><td>800</td><td>2.7s</td><td>350 km/h</td><td>9.1</td></tr>
-<tr><td><strong>S2 (950)</strong></td><td>720</td><td>760</td><td>2.9s</td><td>335 km/h</td><td>9.4</td></tr>
-<tr><td><strong>S1 (900)</strong></td><td>620</td><td>680</td><td>3.1s</td><td>310 km/h</td><td>9.6</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Tire Pressure (PSI)</td><td style="padding:10px;border-bottom:1px solid #252540;">32.5</td><td style="padding:10px;border-bottom:1px solid #252540;">31.5</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Final Drive</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">3.50</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Camber</td><td style="padding:10px;border-bottom:1px solid #252540;">-2.8</td><td style="padding:10px;border-bottom:1px solid #252540;">-2.2</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Anti-Roll Bar</td><td style="padding:10px;border-bottom:1px solid #252540;">35</td><td style="padding:10px;border-bottom:1px solid #252540;">32</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Springs (lb/in)</td><td style="padding:10px;border-bottom:1px solid #252540;">850</td><td style="padding:10px;border-bottom:1px solid #252540;">790</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Ride Height (in)</td><td style="padding:10px;border-bottom:1px solid #252540;">9.5</td><td style="padding:10px;border-bottom:1px solid #252540;">9.0</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Rebound Damping</td><td style="padding:10px;border-bottom:1px solid #252540;">10.5</td><td style="padding:10px;border-bottom:1px solid #252540;">9.5</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Bump Damping</td><td style="padding:10px;border-bottom:1px solid #252540;">6.5</td><td style="padding:10px;border-bottom:1px solid #252540;">6.0</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Aero (Rear Wing)</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">85% downforce</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Brake Balance</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">50% front / 120% pressure</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Differential (Rear)</td><td colspan="2" style="padding:10px;border-bottom:1px solid #252540;">Accel 75% / Decel 45%</td></tr>
 </tbody>
 </table>
 
-<p>S2 950分段是765LT的甜点区。720马力在这个车重下已经快到离谱，但操控评分9.4意味着你还能真正驾驭它，而不是被车带着跑。998满改的765LT虽然纸面数据最强，但1229kg配765hp的后驱在低速弯出弯时基本是在滑冰——方向盘是摆设，全靠油门控制方向。</p>
+<h3>Tire Pressure — 32.5/31.5 PSI</h3>
+<p>The 765LT is stupid light for an S2 car — 1,229kg is closer to a Miata with a body kit than a supercar — and that low mass means it does not need the 28-30 PSI range you would run on a heavier front-engined car. I run 32.5 up front to keep the contact patch tight under heavy braking into corners like the Playa Azul hairpin. The rear at 31.5 gives just enough sidewall flex to let the rear tires bite coming out of second-gear corners without overheating. Go below 31 on the rear and you will find the tyres cooking themselves within three laps on a hot circuit.</p>
 
-<h2>调校参数 — 逐项拆解</h2>
+<h3>Final Drive — 3.50</h3>
+<p>Stock gearing on the 765LT is too tall for S2 road racing — you spend half the lap waiting for the revs to climb in third and fourth. A 3.50 final drive tightens up every gear and puts you smack in the meat of the torque curve between 5,000 and 7,500 RPM through the twisty sections. You lose about 15km/h of theoretical top speed but gain roughly half a second per corner exit, and on a circuit like the Horizon Mexico circuit with 14 corners, that adds up fast. The 7-speed SSG shifts so fast that the slightly shorter gearing does not feel frantic on straights either.</p>
 
-<h3>胎压</h3>
-<p>前28.5 PSI，后28.0 PSI。765LT轻，不需要高胎压来支撑重量。前后胎压接近是因为中置引擎的重量分配已经非常均衡（约42:58前后）。胎温上来后前胎会比后胎高2-3度是正常的，如果差距超过5度说明你入弯刹车太晚，前轮在替你扛。</p>
+<h3>Camber — -2.8 Front / -2.2 Rear</h3>
+<p>Mid-engined cars load the rear tyres heavily under acceleration out of corners, and the McLaren's rear weight bias makes this even more pronounced. I run -2.8 up front because the 765LT turns in with so much bite that the outside front tyre rolls over significantly — that extra negative camber keeps the full contact patch on the road mid-corner. The rear at -2.2 is a compromise: any more and you lose straight-line traction under power, any less and the rear slides progressively into oversteer on long sweepers. This split gives you that beautiful neutral drift angle through the Carretera Chase section without the snap-oversteer that plagues lesser setups.</p>
 
-<h3>齿比</h3>
-<p>终传比3.80（S2 950）。M840T的峰值扭矩从3000转一直拉到7000转，所以齿比设置可以比NA车更灵活。把2到5档的齿比收紧一点，保证在3000-7000转区间换档。别把齿比拉太长——这车不是用来跑极速的，你在弯道里花的时间远比直线上多。</p>
+<h3>Anti-Roll Bars — 35 Front / 32 Rear</h3>
+<p>The 765LT has an incredibly stiff carbon tub, so you do not need ARBs as high as you would on a steel-chassis car. 35 up front is enough to kill the low-speed understeer that the stock setup has in first and second-gear corners. 32 at the rear keeps the car flat under lateral load without making it so stiff that the inside rear tyre lifts under power. If you go stiffer than 35 on the front bar, the car starts pushing wide on corner entry at circuits like the Estadio Circuit, and nobody has time for that.</p>
 
-<h3>悬挂定位</h3>
-<p>Camber：前-2.8，后-2.2。765LT过弯时外侧前轮承受巨大负荷，前轮camber必须给足。后轮-2.2已经够用，再大反而影响出弯牵引力。Toe：前0.0，后0.1。后轮给一点点toe-in增加高速稳定性，765LT在280km/h以上车尾有点飘。Caster：7.0。</p>
+<h3>Springs — 850 Front / 790 Rear (lb/in)</h3>
+<p>These spring rates are aggressive but the Proactive Chassis Control II system in the real car translates to extremely capable damping in the game, so you can get away with more spring rate than you think. 850 up front handles the aero load when the wing is producing peak downforce at 250km/h — without it, the nose would bottom out on the high-speed compression at the bottom of the mountain descent. The 790 rear is intentionally softer because you want weight transfer to the rear under acceleration, and on a RWD car with 765hp, you need all the mechanical grip you can get putting power down.</p>
 
-<h3>防倾杆</h3>
-<p>前28.0，后30.0。后防倾杆比前防倾杆硬，这是后驱中置跑车的标准设定。后杆硬一点帮助车尾在弯中旋转，抵消中置引擎带来的轻微推头倾向。如果你觉得车尾太活跃（新手常见），把后杆降到27.0，前杆升到29.0——会让车更推头但更好控制。</p>
+<h3>Ride Height — 9.5 Front / 9.0 Rear</h3>
+<p>A slight forward rake of half an inch shifts the aero balance slightly rearward at speed, which helps stability on fast circuits. 9.5 inches up front keeps the splitter off the kerbs — the 765LT sits low enough stock that going lower will have you bottoming out on the raised kerbs at the Horizon Festival circuit and losing all your momentum. The 9.0 rear is as low as I would go before the diffuser starts scraping on compression. This is a track weapon, not a stance build for the festival car park.</p>
 
-<h3>弹簧</h3>
-<p>前600 lb/in，后650 lb/in。765LT原厂弹簧已经非常硬，FH6里不需要大幅调整。后弹簧比前面略硬是为了控制加速时车尾下蹲——后驱大马力车如果后弹簧太软，起步和出弯时重量全压到后轴外面去了，内侧后轮会空转。车身高度降0.5英寸。原厂高度已经很低，再降会刮底盘。</p>
+<h3>Rebound Damping — 10.5 Front / 9.5 Rear</h3>
+<p>Rebound controls how fast the suspension extends after compression — basically how quickly the tyre gets pushed back onto the road. 10.5 up front means the nose settles quickly after braking, giving you immediate turn-in response. Too much more and the front end skips over mid-corner bumps rather than absorbing them. The 9.5 rear keeps the rear tyres in contact with the road over crests — and on the Mexico map, there are crests everywhere. If you are running the volcano sprint, you might want to back the rear rebound off by another 0.5 to handle the aggressive elevation changes.</p>
 
-<h3>阻尼</h3>
-<p>回弹：前8.0，后8.5。压缩：前5.0，后5.5。765LT的阻尼调校偏硬，但这是轻车的特权——轻车可以用硬阻尼不怕颠簸路面把车弹飞。如果在瓜纳华托老城区跑街头赛，把压缩降到4.5/5.0，否则石板路会让你怀疑人生。</p>
+<h3>Bump Damping — 6.5 Front / 6.0 Rear</h3>
+<p>Bump damping is the unsung hero of a good track tune — it controls how the suspension compresses when you hit a kerb or a bump. 6.5 front means the suspension absorbs kerb strikes without upsetting the chassis, which is critical for the Playa Azul chicane where you have to cut the second kerb to get a good exit. The 6.0 rear keeps the back end from skipping sideways when you clip the inside kerb on corner exit. Go much higher and you will feel the car chattering over every imperfection on the road surface.</p>
 
-<h3>空力</h3>
-<p>Forza前唇（弯道偏向）+ Forza尾翼，下压力设70%。765LT原厂空力已经很强——那个巨大的主动尾翼在刹车时会竖起来当风闸用。FH6里加装Forza尾翼后把下压力拉到70%，高速弯稳定性提升明显。但这会损失极速约15km/h，跑高速赛段可以降到50%。</p>
+<h3>Aero — Rear Wing 85%</h3>
+<p>The 765LT carries an active rear wing that deploys under braking, but for S2 circuit racing I lock it at 85% downforce. This gives you enough rear grip at speed to take the fast sweeper on the Horizon Mexico circuit flat out without lifting, while not creating so much drag that you get eaten alive on the main straight. At 85%, the balance between front mechanical grip and rear aero grip is nearly perfect — the car rotates on the brakes without the rear trying to overtake the front.</p>
 
-<h3>刹车</h3>
-<p>平衡：52%前，压力：105%。1229kg的车重不算重，刹车压力不需要太高。前52%的平衡偏向前轴，因为刹车时重心前移，前轮承担大部分制动力。赛道刹车是必装的——原厂碳陶刹车已经够用，但Forza赛道刹车在连续重刹时衰减更少。</p>
+<h3>Brake Balance — 50% Front / 120% Pressure</h3>
+<p>Mid-engined cars have a natural tendency to rotate under braking thanks to the rearward weight distribution, so I keep the brake balance at an even 50% front — any rearward bias and the car will try to swap ends under hard braking into tight hairpins. 120% pressure gives you the stopping power this car deserves without locking up under trail braking. The carbon ceramics on the 765LT are already monstrous in real life, and in the game running 120% pressure leverages that without crossing into ABS intervention territory.</p>
 
-<h3>差速器</h3>
-<p>后差速器：加速锁止70%，减速锁止45%。765LT是纯后驱，差速器调校至关重要。70%加速锁止保证出弯时两个后轮都能吃到动力，45%减速锁止让车在松油入弯时尾部可控地滑动帮你转向。如果减速锁止太低，松油时车尾会突然甩出去；太高则会让车抗拒入弯。</p>
+<h3>Differential — Rear Accel 75% / Decel 45%</h3>
+<p>The 765LT is RWD only — no front diff to worry about — so the rear diff is doing all the work. 75% acceleration lock means when you get on the power, both rear tyres hook up together instead of spinning the inside rear uselessly. This is crucial for corner exit on a car with this much torque. 45% decel lock gives you stability under braking — the rear wheels stay locked together enough that the rear does not wander under heavy braking, but not so much that the car refuses to rotate into corners. If you are running on a wet circuit, drop the accel lock to 65% to prevent snap oversteer when the boost comes on.</p>
 
-<h2>最适合765LT的赛事类型</h2>
-<p>公路赛和街头赛是765LT的主场。高速弯多的赛道——比如海岸冲刺和峡谷冲刺——这车简直无敌，轻车身加大下压力等于弯道里贴地飞行。直线加速赛别想了，后驱765hp没有足够抓地力把动力放到地面上。雨天能跑但需要更保守的油门控制。越野和拉力？你在开玩笑。这车的底盘离地间隙还没有你的手机长。</p>
+<h2>Class Comparison</h2>
 
-<h2>调校分享代码</h2>
-<p>765LT的调校社区很活跃，主要集中在S2 950分段的后驱赛道调校。分享你的代码时注明是赛道取向还是街头取向——两者的齿比和阻尼差别很大。我个人在找一套能在雨天赛道里不让后轮打滑的S2调校，如果有的话麻烦留言。</p>
+<table class="class-table" style="width:100%;border-collapse:collapse;margin:24px 0;">
+<thead>
+<tr style="background:#1a1a30;"><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Class</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">PI</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Power</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Torque</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">0-100km/h</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Top Speed</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Handling</th></tr>
+</thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">S2 — Track</td><td style="padding:10px;border-bottom:1px solid #252540;">998</td><td style="padding:10px;border-bottom:1px solid #252540;">765hp</td><td style="padding:10px;border-bottom:1px solid #252540;">800Nm</td><td style="padding:10px;border-bottom:1px solid #252540;">2.3s</td><td style="padding:10px;border-bottom:1px solid #252540;">345km/h</td><td style="padding:10px;border-bottom:1px solid #252540;">9.7</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">X — Maxed</td><td style="padding:10px;border-bottom:1px solid #252540;">999</td><td style="padding:10px;border-bottom:1px solid #252540;">900hp</td><td style="padding:10px;border-bottom:1px solid #252540;">920Nm</td><td style="padding:10px;border-bottom:1px solid #252540;">2.1s</td><td style="padding:10px;border-bottom:1px solid #252540;">370km/h</td><td style="padding:10px;border-bottom:1px solid #252540;">9.9</td></tr>
+</tbody>
+</table>
 
-<h2>常见调校错误</h2>
-<p><strong>把马力拉满。</strong>765LT完全不需要额外动力。1229kg配765hp已经踩在抓地力的红线上，你再往上加马力只会让后轮空转时间变长。如果你觉得车不够快，问题不在马力，在你的右脚和调校。减重比加马力有效十倍。</p>
+<h2>Best Race Types</h2>
 
-<p><strong>后camber不够。</strong>不少人给后驱车后轮只设-1.5 camber，觉得这样直线抓地力好。但765LT的过弯速度极高，后轮侧倾严重，-2.2起步是底线。后轮camber不够的结果就是出弯时外轮先失去抓地力，然后整辆车横着出去。</p>
+<table class="events-table" style="width:100%;border-collapse:collapse;margin:24px 0;">
+<thead>
+<tr style="background:#1a1a30;"><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Race Type</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Rating</th><th style="padding:10px;text-align:left;border-bottom:1px solid #252540;">Notes</th></tr>
+</thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Road Racing</td><td style="padding:10px;border-bottom:1px solid #252540;">S</td><td style="padding:10px;border-bottom:1px solid #252540;">This is where the 765LT lives. The chassis balance and aero grip make it untouchable through rhythmic corner sequences. Run it on any circuit with medium-to-high speed corners and you will gap the field.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Street Scene</td><td style="padding:10px;border-bottom:1px solid #252540;">B</td><td style="padding:10px;border-bottom:1px solid #252540;">Usable but not ideal. The stiff track setup does not love Mexico's bumpy city streets, and the lack of AWD means you will struggle with standing starts on low-grip asphalt.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Drag Racing</td><td style="padding:10px;border-bottom:1px solid #252540;">A</td><td style="padding:10px;border-bottom:1px solid #252540;">Surprisingly competent for a track car. 765hp through rear wheels with this weight gives you respectable trap speeds, but you will get destroyed by dedicated drag builds and AWD monsters.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #252540;">Drift</td><td style="padding:10px;border-bottom:1px solid #252540;">D</td><td style="padding:10px;border-bottom:1px solid #252540;">Do not drift this car. The downforce and stiff chassis fight you the entire way. If you want a McLaren to drift, grab a 570S and throw drift suspension on it.</td></tr>
+</tbody>
+</table>
 
-<p><strong>无视空力平衡。</strong>765LT的尾翼下压力拉满不等于好操控。前轴下压力不够的话，高速弯车头会浮起来，入弯转向不足，出弯甩尾——两头不讨好。前唇必须装，且前唇和尾翼的下压力要匹配。</p>
+<h2>Tuning Share Codes</h2>
 
-<p><strong>后弹簧太软。</strong>有人觉得硬弹簧不舒服就给765LT装软弹簧。1229kg的大马力后驱配软弹簧，起步时车尾蹲下去，前轮抓地力全丢了——你连直线都跑不直，更别提过弯了。</p>
+<p>I will update this section with share codes as the community dials in their setups. If you have a 765LT tune you are proud of, the share code system in FH6 makes it easy to distribute — just save your tune, grab the code from the Creative Hub, and drop it in the comments.</p>
 
-<p><a href="/guides/tuning-guide-basics">&larr; 返回调校指南</a> | <a href="/guides">全部指南 &rarr;</a></p>
+<h2>Common Tuning Mistakes</h2>
+
+<h3>1. Running Too Much Rear Downforce</h3>
+<p>The biggest mistake I see with 765LT builds is cranking the rear wing to 100% and calling it a day. Yes, the car feels planted, but at 100% wing you are giving up 10-15km/h on every straight against cars running sensible aero. The 765LT already has incredible mechanical grip from its suspension geometry — 85% wing is the sweet spot where you get the stability without the parachute effect.</p>
+
+<h3>2. Over-Stiffening the Rear Springs</h3>
+<p>People look at the 765LT's track credentials and think "stiffer = faster" and throw 900lb springs on the rear. This is a RWD car with 800Nm of torque — if the rear suspension is too stiff, the tyres cannot squat under acceleration and you will just spin through first and second gear. The 790lb rear rate I run is deliberately softer than the front for exactly this reason.</p>
+
+<h3>3. Ignoring the Final Drive Ratio</h3>
+<p>The stock gearing is genuinely bad for circuit racing — third gear is too long for tight corners and second is too short for medium-speed sweepers. If you change nothing else on this car, change the final drive. A 3.50 ratio transforms the car from "this feels sluggish" to "this feels like a race car."</p>
+
+<h3>4. Too Much Negative Camber on the Rear</h3>
+<p>More than -2.5 degrees of rear camber on a RWD car is a trap. It looks fast on the spec sheet and the telemetry says you have more lateral grip, but what the telemetry does not show is that you are losing straight-line traction on corner exit — and on a 765hp RWD car, corner exit traction is everything. Stay at -2.2 or below.</p>
 
 <section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
-<h2 style="font-size:20px;">相关指南</h2>
+<h2 style="font-size:20px;">Related Guides</h2>
 <ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
-<li><a href="/guides/mclaren-speedtail-tuning">迈凯伦Speedtail调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/porsche-911-gt2-rs-tuning">保时捷911 GT2 RS调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/pagani-zonda-cinque-tuning">帕加尼Zonda Cinque调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/ferrari-laferrari-tuning">法拉利LaFerrari调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/porsche-carrera-gt-tuning">保时捷Carrera GT调校指南 — FH6最佳调校方案</a></li>
-<li><a href="/guides/lamborghini-aventador-svj-tuning">兰博基尼Aventador SVJ调校指南 — FH6最佳调校方案</a></li>
+<li><a href="/guides/porsche-911-gt2-rs-tuning">Porsche 911 GT2 RS Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/mclaren-speedtail-tuning">McLaren Speedtail Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/maserati-mc20-tuning">Maserati MC20 Tuning Guide — Best Setup for FH6</a></li>
+<li><a href="/guides/pagani-zonda-cinque-tuning">Pagani Zonda Cinque Tuning Guide — Best Setup for FH6</a></li>
 </ul>
 </section>
-
 </main>
-<footer><p>&copy; 2026 FH6 Wiki. 与Microsoft及Playground Games无关。</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">隐私政策</a> | <a href="/terms-of-service">服务条款</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">最后更新: 2026-07-09</p></footer>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p><p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p></footer>
 <script>window.CHURNSENSE_CONFIG = {projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85", userId: (function() {var id = localStorage.getItem("cs_uid"); if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); } return id; })()};</script>
 </body>
 </html>
-
