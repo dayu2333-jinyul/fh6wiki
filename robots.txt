@@ -41,4 +41,3 @@ Sitemap: https://fh6wiki.com/sitemap-guides.xml
 Sitemap: https://fh6wiki.com/sitemap-vehicles.xml
 Sitemap: https://fh6wiki.com/sitemap-locations.xml
 Sitemap: https://fh6wiki.com/sitemap-brands.xml
-Sitemap: https://fh6wiki.com/sitemap-pages.xml

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://fh6wiki.com/</loc>
+    <loc>https://fh6wiki.com/404</loc>
     <lastmod>2026-07-09</lastmod>
   </url>
   <url>
@@ -21,11 +21,11 @@
     <lastmod>2026-07-09</lastmod>
   </url>
   <url>
-    <loc>https://fh6wiki.com/compare</loc>
+    <loc>https://fh6wiki.com/compare-cars</loc>
     <lastmod>2026-07-09</lastmod>
   </url>
   <url>
-    <loc>https://fh6wiki.com/compare-cars</loc>
+    <loc>https://fh6wiki.com/compare</loc>
     <lastmod>2026-07-09</lastmod>
   </url>
   <url>
@@ -46,6 +46,10 @@
   </url>
   <url>
     <loc>https://fh6wiki.com/guides</loc>
+    <lastmod>2026-07-09</lastmod>
+  </url>
+  <url>
+    <loc>https://fh6wiki.com/</loc>
     <lastmod>2026-07-09</lastmod>
   </url>
   <url>
