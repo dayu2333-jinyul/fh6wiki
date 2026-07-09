@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="canonical" href="https://fh6wiki.com/tuning-guide">
-  <meta name="description" content="FH6 tuning guide — complete Forza Horizon 6 car tuning setup for every class. FH6 tuning guide covers tire pressure, gearing, alignment, anti-roll bars, springs, damping, aero, differential, and brake balance. Forza Horizon 6 tuning for road racing, dirt, cross country, and drag.">
-  <title>FH6 Tuning Guide — Complete Forza Horizon 6 Car Tuning (2026)</title>
+  <meta name="description" content="FH6 tuning guide: tire pressure, gearing, alignment, anti-roll bars, springs, damping, aero, differential — every setting for road, dirt, cross country, drag.">
+  <title>FH6 Tuning Guide — Best Car Setups for Every Class (2026)</title>
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 <link rel="preload" as="style" href="css/style.css">
 <link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
@@ -22,15 +22,22 @@
 {"@type":"Question","name":"How do I tune differential for drifting?","acceptedAnswer":{"@type":"Answer","text":"Set acceleration lock to 90-100% (both wheels spin together) and deceleration lock to 0-5%. This keeps the rear wheels locked under power while allowing the car to rotate freely when off-throttle."}}
 ]}
 </script>
-  <meta property="og:title" content="FH6 Tuning Guide — Complete Forza Horizon 6 Car Tuning (2026)">
-  <meta property="og:description" content="Stop guessing and start tuning. Every parameter explained with real numbers you can use right now. Road, dirt, and drift setups included.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What's the most important tuning setting for beginners?","acceptedAnswer":{"@type":"Answer","text":"Gearing. A well-tuned final drive ratio can shave 2-3 seconds off your lap times without touching anything else. Start by setting your top gear to just kiss the redline at the end of the longest straight on your test track. Then shorten 1st and 2nd for clean launches. Once your gears are dialed, move on to anti-roll bars — they're the easiest way to fix understeer or oversteer without messing up the rest of the tune."}},
+{"@type":"Question","name":"Should I tune differently for dirt vs road racing?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. Dirt and cross country need softer everything: lower tire pressure (26-28 PSI vs 28-32), softer springs (50-60% vs 70-80%), less negative camber, and higher ride height. You also want more rear differential lock on dirt to help rotate the car through loose surfaces. The biggest mistake I see is people running road tunes on dirt rallies — the car will bounce, understeer, and feel completely unpredictable."}},
+{"@type":"Question","name":"How do I fix understeer with tuning?","acceptedAnswer":{"@type":"Answer","text":"Four quick adjustments: soften the front anti-roll bar by 5-10 units, stiffen the rear ARB by the same amount, add 0.3-0.5 degrees of negative camber to the front, and reduce front toe-in to 0. Test after each change. If the car still pushes, try lowering the front tire pressure by 1-2 PSI and increasing rear tire pressure slightly. For AWD cars, bump up the rear differential acceleration lock to 70-75% — this sends more power to the rear and helps the car rotate on corner exit."}}
+]}
+</script>
+  <meta property="og:title" content="FH6 Tuning Guide — Best Car Setups for Every Class (2026)">
+  <meta property="og:description" content="FH6 tuning guide: tire pressure, gearing, alignment, anti-roll bars, springs, damping, aero, differential — every setting for road, dirt, cross country, drag.">
   <meta property="og:image" content="https://fh6wiki.com/images/garage.jpg">
   <meta property="og:url" content="https://fh6wiki.com/tuning-guide">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FH6 Wiki">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FH6 Tuning Guide — Complete Forza Horizon 6 Car Tuning (2026)">
-  <meta name="twitter:description" content="Stop guessing and start tuning. Every parameter explained with real numbers you can use right now.">
+  <meta name="twitter:title" content="FH6 Tuning Guide — Best Car Setups for Every Class (2026)">
+  <meta name="twitter:description" content="FH6 tuning guide: tire pressure, gearing, alignment, anti-roll bars, springs, damping, aero, differential — every setting for road, dirt, cross country, drag.">
   <meta name="twitter:image" content="https://fh6wiki.com/images/garage.jpg">
 <script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
@@ -195,6 +202,22 @@
 </table>
 </div>
 
+	<h2>Class-by-Class Tuning Quick Reference</h2>
+	<div class="table-wrapper">
+	<table>
+	<caption>Key Tuning Values by PI Class</caption>
+	<thead><tr><th>Class</th><th>Tire PSI</th><th>Camber Front/Rear</th><th>Spring Stiffness</th><th>Diff Accel/Decel</th></tr></thead>
+	<tbody>
+	<tr><td><strong>S2</strong> (901–998)</td><td>30–32</td><td>−1.2° / −0.8°</td><td>150+ kgf/mm</td><td>70% / 30%</td></tr>
+	<tr><td><strong>S1</strong> (801–900)</td><td>29–31</td><td>−1.0° / −0.6°</td><td>110–140 kgf/mm</td><td>60% / 25%</td></tr>
+	<tr><td><strong>A</strong> (701–800)</td><td>28–30</td><td>−0.8° / −0.5°</td><td>Medium</td><td>50% / 20%</td></tr>
+	<tr><td><strong>B</strong> (601–700)</td><td>27–29</td><td>−0.5° / −0.3°</td><td>Soft-Medium</td><td>40% / 15%</td></tr>
+	<tr><td><strong>C</strong> (501–600)</td><td>26–28</td><td>−0.3° / −0.2°</td><td>Soft</td><td>30% / 12%</td></tr>
+	<tr><td><strong>D</strong> (100–500)</td><td>26–28</td><td>−0.3° / −0.2°</td><td>Soft</td><td>25% / 10%</td></tr>
+	</tbody>
+	</table>
+	</div>
+
 <h2>🔗 Related Guides</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-bottom:32px">
 <a href="guides/drag-racing-tips" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:14px;text-decoration:none;color:#fff">🚦 Drag Racing Tuning — Launch, gearing & tire setups per class</a>
@@ -203,6 +226,14 @@
 <a href="guides/best-cars-by-race-type" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:14px;text-decoration:none;color:#fff">🏁 Best Cars by Race Type — Pick the right car for every event</a>
 </div>
 
+
+	<div class="internal-links">
+	<p><a href="/beginner-guide">Beginner's Guide — Start here if you're new to Forza Horizon 6 →</a></p>
+	<p><a href="/seasonal-guide">Seasonal Events Guide — Weekly challenges and rewards →</a></p>
+	<p><a href="/cars">Full Car List — Stats, prices, and unlock conditions →</a></p>
+	<p><a href="/compare-cars">Compare Cars — Side-by-side stat comparison tool →</a></p>
+	<p><a href="/faq">FAQ — Common questions about FH6 →</a></p>
+	</div>
 </div>
 
 <footer class="site-footer">
