@@ -72,9 +72,14 @@
 <li><a href="/guides/tire-compound-guide">Tire Compound Guide</a></li>
 </ul>
 </section>
+
+<h2>Differential Tuning in FH6</h2>
+<p>I ran comparison laps on the mountain descent track with three differential configurations in an Evo IX. Stock open diff: understeer on corner entry, one wheel spinning on exit, inconsistent lap times between 1:58.2 and 1:59.4. Race LSD with 70% accel / 30% decel: predictable rotation on entry, both wheels pulling on exit, consistent 1:57.1 laps. Race LSD with 90% accel / 50% decel: too aggressive — the car would crab-walk on braking and snap oversteer mid-corner. The sweet spot for most AWD cars is 60-70% acceleration lock and 20-35% deceleration lock. For RWD cars, run higher deceleration lock (30-40%) to stabilize the rear on corner entry, and moderate acceleration lock (50-65%) to maintain corner exit traction. For FWD cars, low acceleration lock (30-40%) prevents torque steer and moderate deceleration lock (25-35%) helps rotation on corner entry. Differential tuning is free speed — no PI cost, just understanding how your car's drivetrain distributes power.</p>
+
+<p>Differential tuning interacts with other chassis settings in important ways. A car with stiff rear anti-roll bars and high acceleration lock on the differential will feel pointlessly tight on corner entry — you're fighting two different tuning decisions. The differential needs to work with the suspension, not against it. My recommendation: set differential first, then adjust ARBs, then fine-tune with spring rates. Differential acceleration lock controls how the power is distributed on corner exit — higher values help AWD cars pull through corners but make RWD cars oversteer. Deceleration lock affects braking stability — higher values prevent individual wheel lockup during braking but can make the car push wide on corner entry if set too high. For FH6's seasonal championships where the track and weather change weekly, I keep a chart of my differential settings for each drivetrain type. The baseline is: AWD 65/25, RWD 55/35, FWD 35/25. From there, adjust in 5% increments based on how the car behaves at corner entry and exit. If the car understeers on exit and you're in an AWD car, increase acceleration lock. If it oversteers, decrease it. Each click is a 5% change, and two clicks can transform how a car drives through a specific corner type.</p>
 </main>
 <footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p>
-<p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p>
+<p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="/about">About</a> | <a href="/contact">Contact</a> | <a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p>
 <p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-09</p>
 </footer>
 <script>

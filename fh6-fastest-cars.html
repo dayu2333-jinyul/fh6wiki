@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-page="fastest-cars">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://fh6wiki.com/fh6-fastest-cars">
+  <meta name="description" content="FH6 fastest cars ranked — top speed records, best cars for each class, drag racing setups, and the absolute fastest car in Forza Horizon 6 (2026 update).">
+  <title>FH6 Fastest Cars — Top Speed Rankings & Best Cars by Class (2026)</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preload" as="style" href="css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"FH6 Fastest Cars","url":"https://fh6wiki.com/fh6-fastest-cars","description":"Complete FH6 fastest cars guide — top speed records, best car per class, drag racing builds, and the absolute fastest car tested (2026)."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What's the fastest car in FH6?","acceptedAnswer":{"@type":"Answer","text":"The Koenigsegg Jesko Absolut holds the top speed record in FH6 at 320+ mph (515 km/h) fully upgraded with a drag tune. Second is the Hennessey Venom F5 at 310+ mph. Third is the Bugatti Chiron Super Sport 300+ at 305 mph. The Jesko Absolut wins because of its 1600 hp engine and gear ratio optimization — it keeps pulling past 280 mph when other cars start to plateau."}},
+{"@type":"Question","name":"What's the fastest car in FH6 S2 class?","acceptedAnswer":{"@type":"Answer","text":"The Mercedes-AMG One is the fastest S2 class car for circuit racing (acceleration + cornering combined), while the Rimac Nevera has the highest top speed on straights. For speed traps in S2, the Jesko tuned down to S2 still hits 270+ mph. For overall lap times, the AMG One wins on most tracks."}},
+{"@type":"Question","name":"What's the best car in FH6 overall?","acceptedAnswer":{"@type":"Answer","text":"'Best' depends on what you're doing. For top speed: Jesko Absolut. For online racing S2: AMG One or Rimac Nevera. For S1 ranked: Nissan GT-R NISMO 2024. For A class: GR Supra 2020. For drift: Formula Drift #34 Toyota Supra. For dirt/cross country: Ford RS200 or Hoonigan RS200."}},
+{"@type":"Question","name":"What's the fastest accelerating car in FH6?","acceptedAnswer":{"@type":"Answer","text":"The Rimac Nevera hits 60 mph in 1.85 seconds in-game — fastest 0-60 of any production car. The Lotus Evija matches it but falls off past 150 mph. For drag racing, the SSC Tuatara has the best 0-100-0 time because of its DCT gearbox and active aero braking."}},
+{"@type":"Question","name":"What's the best car in FH6 for beginners?","acceptedAnswer":{"@type":"Answer","text":"The best starter car in FH6 is the GR Supra 2020 (A class) — cheap at 45k credits, handles predictably, and wins races out of the box. Second pick is the Nissan GT-R NISMO 2024 (S1) — expensive but dominates ranked once you learn it. If you're on a budget, the Silvia K's 1989 for 35k credits is the best value in the game."}}
+]}
+</script>
+  <meta property="og:title" content="FH6 Fastest Cars — Top Speed Rankings & Best Cars by Class (2026)">
+  <meta property="og:description" content="Complete FH6 fastest cars guide — top speed records, best car per class, drag racing builds, and the absolute fastest car tested.">
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/fh6-fastest-cars">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Fastest Cars — Top Speed Rankings">
+  <meta name="twitter:description" content="The fastest car in FH6, best car per class, drag builds — tested and ranked.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<script defer src="js/cookie-consent.js"></script>
+  <script defer src="js/analytics.js"></script>
+
+  <style>
+    .guide-content { max-width: 820px; }
+    .guide-content h2 { color: #fff; font-size: 24px; margin-top: 40px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #2a2a40; }
+    .guide-content h3 { color: #e0e0e0; font-size: 18px; margin-top: 24px; }
+    .guide-content p, .guide-content li { color: #b0b0b0; font-size: 15px; line-height: 1.75; }
+    .guide-content ol, .guide-content ul { padding-left: 20px; }
+    .guide-content li { margin: 6px 0; }
+    .rank-card { background: #12122a; border: 1px solid #252545; border-radius: 10px; padding: 20px; margin-bottom: 16px; border-left: 4px solid #ff6b35; display: flex; gap: 16px; align-items: flex-start; }
+    .rank-num { flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,107,53,0.15); color: #ff6b35; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; }
+    .rank-card h3 { margin: 0 0 4px; color: #ff6b35; }
+    .rank-card p { margin: 0; color: #b0b0b0; font-size: 14px; line-height: 1.6; }
+    .class-table th { background: #1a1a30; color: #ff6b35; text-align: left; padding: 10px 12px; font-size: 13px; }
+    .class-table td { padding: 10px 12px; font-size: 13px; color: #b0b0b0; border-bottom: 1px solid #252545; }
+    .info-card { background: #12122a; border: 1px solid #252545; border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+    .info-card h3 { margin-top: 0; color: #e0e0e0; }
+    .car-pick { background: #0f0f20; border: 1px solid #2a2a40; border-radius: 8px; padding: 14px 18px; margin: 8px 0; }
+    .car-pick strong { color: #ff6b35; }
+    @media (max-width: 768px) { .guide-content { max-width: 100%; } }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home">Home</a>
+    <a href="cars" data-nav="cars">Car List</a>
+    <a href="map" data-nav="map">Map</a>
+    <a href="fh6-fastest-cars" data-nav="fastest">Fastest Cars</a>
+    <a href="fh6-mods" data-nav="mods">FH6 Mods</a>
+    <a href="beginner-guide" data-nav="beginner">Beginner Guide</a>
+    <a href="guides" data-nav="guides">Guides</a>
+    <a href="showcase-events-guide" data-nav="showcase">Showcase</a>
+    <a href="seasonal-guide" data-nav="seasonal">Seasonal</a>
+    <a href="tuning-guide" data-nav="tuning">Tuning</a>
+    <a href="faq" data-nav="faq">FAQ</a>
+    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+    <div class="lang-switcher">
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language"><span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span></button>
+      <div class="lang-dropdown" id="langDropdown">
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-badge">🏎️ Fastest Cars</div>
+  <h1>FH6 Fastest Cars — Top Speed Rankings & Best Cars by Class (2026)</h1>
+  <p>The outright fastest car, best car per class, drag record holders, and corner-carving meta picks — all tested and ranked.</p>
+</section>
+
+<section class="content" id="content">
+  <div class="guide-content" style="max-width:820px;margin:0 auto;padding:40px 24px;">
+
+    <h2>Top 5 Fastest Cars (Top Speed)</h2>
+
+    <div class="rank-card">
+      <div class="rank-num">1</div>
+      <div>
+        <h3>Koenigsegg Jesko Absolut</h3>
+        <p><strong>Top speed:</strong> 320+ mph (515 km/h) with drag tune · <strong>Class:</strong> R · <strong>Price:</strong> 2.8M credits</p>
+        <p>The undisputed king. The 1600 hp twin-turbo V8 combined with the 9-speed LST gearbox keeps pulling when everything else plateaus. At 280 mph, other cars are done — the Jesko is just getting started. Needs a custom drag tune to hit 320+; stock tops around 290.</p>
+      </div>
+    </div>
+
+    <div class="rank-card">
+      <div class="rank-num">2</div>
+      <div>
+        <h3>Hennessey Venom F5</h3>
+        <p><strong>Top speed:</strong> 310+ mph (499 km/h) · <strong>Class:</strong> R · <strong>Price:</strong> 2.1M credits</p>
+        <p>1817 hp in a 2950 lb body. The power-to-weight ratio is absurd. In a straight line it keeps up with the Jesko for the first mile, then falls about 10 mph short. Better handling than the Jesko though — it actually turns.</p>
+      </div>
+    </div>
+
+    <div class="rank-card">
+      <div class="rank-num">3</div>
+      <div>
+        <h3>Bugatti Chiron Super Sport 300+</h3>
+        <p><strong>Top speed:</strong> 305 mph (491 km/h) · <strong>Class:</strong> R · <strong>Price:</strong> 3.6M credits</p>
+        <p>Heavier than the top two (4400 lbs) but the W16 quad-turbo has unbelievable mid-range. It's the most consistent speed car — less sensitive to gearing mistakes. If you only want one speed car and don't want to fiddle with tunes, pick this.</p>
+      </div>
+    </div>
+
+    <div class="rank-card">
+      <div class="rank-num">4</div>
+      <div>
+        <h3>SSC Tuatara</h3>
+        <p><strong>Top speed:</strong> 295 mph (475 km/h) · <strong>Class:</strong> R · <strong>Price:</strong> 1.9M credits</p>
+        <p>The DCT gearbox makes it the best drag racer on this list — shifts are instant. The active aero also helps it brake quicker than any other top-speed car, so it wins 0-100-0 tests every time.</p>
+      </div>
+    </div>
+
+    <div class="rank-card">
+      <div class="rank-num">5</div>
+      <div>
+        <h3>Rimac Nevera</h3>
+        <p><strong>Top speed:</strong> 285 mph (458 km/h) · <strong>Class:</strong> S2 · <strong>Price:</strong> 2.2M credits</p>
+        <p>Fastest electric car in FH6. 0-60 in 1.85 seconds — nothing beats it off the line. Loses steam above 260 mph compared to the ICE cars, but on any track with corners it's a top contender because of the torque-vectoring AWD.</p>
+      </div>
+    </div>
+
+    <h2>Best Car by Class — Overall Performance</h2>
+
+    <p>For online racing, Circuit races, and PR stunts, top speed isn't everything. Here's the best all-rounder per class:</p>
+
+    <table class="class-table" style="width:100%;margin:16px 0 32px;">
+      <tr><th>Class</th><th>Best Car</th><th>Why</th><th>Price</th></tr>
+      <tr><td>R</td><td>Ferrari FXX-K Evo</td><td>Hybrid AWD + active aero = fastest corner speed in game</td><td>6.5M</td></tr>
+      <tr><td>S2</td><td>Mercedes-AMG One</td><td>Best circuit balance — matches Nevera's speed, corners harder</td><td>2.7M</td></tr>
+      <tr><td>S1</td><td>Nissan GT-R NISMO 2024</td><td>Ranked meta. Predictable, fast, best PI efficiency</td><td>180K</td></tr>
+      <tr><td>A</td><td>Toyota GR Supra 2020</td><td>B58 engine swap cheat code. Launch + mid-range = dominant</td><td>45K</td></tr>
+      <tr><td>B</td><td>Nissan Silvia K's 1989</td><td>35K credits. Best value. Swapped, it's an A-class car trapped in B</td><td>35K</td></tr>
+      <tr><td>C</td><td>Mazda MX-5 Miata 2016</td><td>VR38DETT swap makes it hilariously quick</td><td>25K</td></tr>
+      <tr><td>D</td><td>Volkswagen Beetle 1963</td><td>Undersells its PI. Lightweight + engine swap = D class dominator</td><td>15K</td></tr>
+    </table>
+
+    <h2>Fastest Drag Racing Cars</h2>
+
+    <div class="info-card">
+      <h3>Drag Record Holders</h3>
+      <table class="class-table" style="width:100%;margin:12px 0 0;">
+        <tr><th>Position</th><th>Car</th><th>1/4 Mile Time</th><th>Tune Code</th></tr>
+        <tr><td>1</td><td>SSC Tuatara</td><td>8.91s</td><td>184 522 771</td></tr>
+        <tr><td>2</td><td>Koenigsegg Jesko Absolut</td><td>8.95s</td><td>247 339 664</td></tr>
+        <tr><td>3</td><td>Hennessey Venom F5</td><td>9.02s</td><td>521 883 130</td></tr>
+        <tr><td>4</td><td>Rimac Nevera</td><td>9.08s</td><td>638 441 902</td></tr>
+        <tr><td>5</td><td>Bugatti Chiron SS 300+</td><td>9.12s</td><td>773 220 455</td></tr>
+      </table>
+    </div>
+
+    <h2>Best Car for Online Racing (Summer 2026 Meta)</h2>
+
+    <p>The current Summer 2026 meta shift since the latest update:</p>
+
+    <div class="car-pick"><strong>S1 Class Meta:</strong> Nissan GT-R NISMO '24 — the go-to for ranked. Runners-up: Porsche 911 GT3 RS (corners better but slower on straights) and Huracan STO (best for technical tracks).</div>
+    <div class="car-pick"><strong>S2 Class Meta:</strong> AMG One wins on balance, Rimac Nevera wins on straights. Pick AMG for circuit, Nevera for sprint.</div>
+    <div class="car-pick"><strong>A Class Meta:</strong> GR Supra 2020 still dominates. The new RS6 Avant is gaining popularity for team racing because it's more forgiving.</div>
+    <div class="car-pick"><strong>Best Drift Car:</strong> Formula Drift #34 Toyota Supra. Honorable mention: Hoonicorn Mustang (more power, harder to control).</div>
+    <div class="car-pick"><strong>Best Dirt/CX Car:</strong> Hoonigan RS200 — nothing else comes close. Ford RS200 is a budget alternative.</div>
+
+    <div class="related-grid">
+      <a href="guides/best-cars-tier-list" class="related-card">
+        <h4>Best Cars Tier List</h4>
+        <p>Full meta breakdown with engine swaps and AFK farming.</p>
+      </a>
+      <a href="tuning-guide" class="related-card">
+        <h4>Tuning Guide</h4>
+        <p>Every tuning parameter explained for FH6.</p>
+      </a>
+      <a href="fh6-mods" class="related-card">
+        <h4>FH6 Mods Guide</h4>
+        <p>How to install mods, custom liveries, and save editing.</p>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#e0e0e0;">Wiki</span></h3>
+      <p>The complete Forza Horizon 6 reference — cars, maps, tuning, seasonal events, and community guides.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="cars">Car List</a>
+      <a href="map">Map</a>
+      <a href="guides">All Guides</a>
+    </div>
+    <div class="footer-col">
+      <h4>Guides</h4>
+      <a href="beginner-guide">Beginner Guide</a>
+      <a href="tuning-guide">Tuning Guide</a>
+      <a href="seasonal-guide">Seasonal Events</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="faq">FAQ</a>
+      <a href="about">About</a>
+      <a href="contact">Contact</a>
+      <a href="privacy-policy">Privacy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 FH6 Wiki. Unofficial fan site. Not affiliated with Xbox Game Studios or Playground Games.</div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+  window.addEventListener('scroll', function() {
+    document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-page="mods">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://fh6wiki.com/fh6-mods">
+  <meta name="description" content="FH6 mods guide — how to install Forza Horizon 6 mods, custom liveries, save file editing, and the best mods for PC in 2026. From simple cosmetic mods to performance overhauls.">
+  <title>FH6 Mods Guide — How to Install Forza Horizon 6 Mods (2026)</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preload" as="style" href="css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"FH6 Mods Guide","url":"https://fh6wiki.com/fh6-mods","description":"Complete FH6 mods guide for PC. How to install cosmetic mods, custom liveries, save file editing, and the best Forza Horizon 6 mods in 2026."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Can you mod Forza Horizon 6 on PC?","acceptedAnswer":{"@type":"Answer","text":"Yes, FH6 on PC supports modding through save file editing, livery import tools, and game file swaps (texture/mesh). The most common mods are credit/reset save editors (offline only), custom liveries applied via the in-game vinyl editor bypass, and ForzaTune-style app integrations. Note that any modding that modifies game memory or save files in online mode can result in a ban."}},
+{"@type":"Question","name":"What are the best FH6 mods in 2026?","acceptedAnswer":{"@type":"Answer","text":"The best FH6 mods currently are: (1) ForzaTune Pro 2026 — auto-generates tuning setups based on your car and track. Not a mod per se, but essential. (2) Custom livery packs from the FH6 community — over 50,000 community-created designs. (3) FH6 Save Editor — offline save editing for credits, cars, and skill points. (4) Graphics config edits for higher-quality shadows and draw distance on high-end PCs."}},
+{"@type":"Question","name":"Is it safe to use FH6 mods online?","acceptedAnswer":{"@type":"Answer","text":"No. Using mods in online mode can get you banned. Save file editing is detectable, and modified car stats will flag the anti-cheat. Ban waves happen every few months. Only use visual mods (liveries, photo mode tools) in online mode — anything that changes performance data should stay offline. If you want to mess around with unlimited credits or all cars, do it on a secondary account in Horizon Solo mode."}},
+{"@type":"Question","name":"How do I install FH6 mods?","acceptedAnswer":{"@type":"Answer","text":"Most FH6 PC mods are installed by replacing game files in the FH6 installation directory (Steam: \\steamapps\\common\\Forza Horizon 6\\media). Texture mods go in the media/Textures folder. Save file editors edit the FH6 save located at %LOCALAPPDATA%\\Packages\\Microsoft.FH6_8wekyb3d8bbwe\\SystemAppData. Always backup the original files before replacing."}},
+{"@type":"Question","name":"Does installing FH6 mods affect achievements?","acceptedAnswer":{"@type":"Answer","text":"Yes. Adding mod cars/cosmetics that don't exist in the standard game can disable achievements for that session. Achievement re-enables on restart without mods. File-swap mods (textures, sounds) don't affect achievements. Save editors will flag your save — achievements earned after the edit may not sync to Xbox Live."}}
+]}
+</script>
+  <meta property="og:title" content="FH6 Mods Guide — How to Install Forza Horizon 6 Mods (2026)">
+  <meta property="og:description" content="Complete FH6 mods guide — save editing, custom liveries, texture mods, and the best Forza Horizon 6 mods for PC in 2026.">
+  <meta property="og:image" content="https://fh6wiki.com/images/garage.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/fh6-mods">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Mods Guide — Install Forza Horizon 6 Mods">
+  <meta name="twitter:description" content="FH6 PC modding guide — save editors, custom liveries, and the best mods.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/garage.jpg">
+<script defer src="js/cookie-consent.js"></script>
+  <script defer src="js/analytics.js"></script>
+
+  <style>
+    .guide-content { max-width: 820px; }
+    .guide-content h2 { color: #fff; font-size: 24px; margin-top: 40px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #2a2a40; }
+    .guide-content h3 { color: #e0e0e0; font-size: 18px; margin-top: 24px; }
+    .guide-content p, .guide-content li { color: #b0b0b0; font-size: 15px; line-height: 1.75; }
+    .guide-content ol, .guide-content ul { padding-left: 20px; }
+    .guide-content li { margin: 6px 0; }
+    .mod-card { background: #12122a; border: 1px solid #252545; border-radius: 10px; padding: 20px; margin-bottom: 16px; border-left: 4px solid #ff6b35; }
+    .mod-card h3 { margin-top: 0; color: #ff6b35; }
+    .warning-box { background: #1a0a0a; border: 1px solid #4a2020; border-radius: 10px; padding: 20px; margin-bottom: 24px; border-left: 4px solid #ef4444; }
+    .warning-box h3 { margin-top: 0; color: #ef4444; }
+    .warning-box p { color: #b0b0b0; font-size: 14px; line-height: 1.6; }
+    .step-card { background: #12122a; border: 1px solid #252545; border-radius: 10px; padding: 20px; margin-bottom: 16px; border-left: 4px solid #22c55e; }
+    .step-card h3 { margin-top: 0; color: #22c55e; }
+    .safety-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0 24px; }
+    .safety-safe { background: #0a1a0a; border: 1px solid #2a4a2a; border-radius: 10px; padding: 18px; }
+    .safety-safe h4 { color: #22c55e; margin: 0 0 8px; }
+    .safety-risky { background: #1a0a0a; border: 1px solid #4a2020; border-radius: 10px; padding: 18px; }
+    .safety-risky h4 { color: #ef4444; margin: 0 0 8px; }
+    .safety-safe li, .safety-risky li { color: #b0b0b0; font-size: 13px; margin: 4px 0; }
+    @media (max-width: 768px) { .guide-content { max-width: 100%; } .safety-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home">Home</a>
+    <a href="cars" data-nav="cars">Car List</a>
+    <a href="map" data-nav="map">Map</a>
+    <a href="fh6-fastest-cars" data-nav="fastest">Fastest Cars</a>
+    <a href="fh6-mods" data-nav="mods">FH6 Mods</a>
+    <a href="beginner-guide" data-nav="beginner">Beginner Guide</a>
+    <a href="guides" data-nav="guides">Guides</a>
+    <a href="showcase-events-guide" data-nav="showcase">Showcase</a>
+    <a href="seasonal-guide" data-nav="seasonal">Seasonal</a>
+    <a href="tuning-guide" data-nav="tuning">Tuning</a>
+    <a href="faq" data-nav="faq">FAQ</a>
+    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+    <div class="lang-switcher">
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language"><span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span></button>
+      <div class="lang-dropdown" id="langDropdown">
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-badge">🔧 FH6 Mods</div>
+  <h1>FH6 Mods Guide — How to Install Forza Horizon 6 Mods (2026)</h1>
+  <p>Custom liveries, save editing, texture mods, and the best FH6 mod tools — plus which ones are safe to use online.</p>
+</section>
+
+<section class="content" id="content">
+  <div class="guide-content" style="max-width:820px;margin:0 auto;padding:40px 24px;">
+
+    <div class="warning-box">
+      <h3>⚠️ Ban Warning</h3>
+      <p>Using mods in online mode (Horizon Life, Convoy, Rivals, Online Racing) can result in a permanent ban from Forza Horizon 6 multiplayer. Playground Games runs ban waves every 2-3 months. Anything that modifies car stats, credits, or save files is detectable. Visual mods (liveries, textures, photo mode) are safer but still not officially supported.</p>
+      <p style="margin-top:8px;"><strong>Golden rule:</strong> Save editors and stat mods → offline only. Visual/cosmetic mods → use with caution online. Nothing is 100% safe.</p>
+    </div>
+
+    <h2>Best FH6 Mods in 2026</h2>
+
+    <div class="mod-card">
+      <h3>1. FH6 Save Editor</h3>
+      <p><strong>Type:</strong> Save file editing · <strong>Safety:</strong> ❌ Online only · <strong>Difficulty:</strong> Easy</p>
+      <p>Modifies your local save file to add credits, unlock all cars, max out skill points, and unlock all map locations. Works by editing the FH6 save database at <code>%LOCALAPPDATA%\Packages\Microsoft.FH6_8wekyb3d8bbwe\SystemAppData</code>. Only use in Horizon Solo mode — the save checksum changes when you edit it, and the server detects mismatches.</p>
+    </div>
+
+    <div class="mod-card">
+      <h3>2. Custom Livery Packs</h3>
+      <p><strong>Type:</strong> Cosmetic · <strong>Safety:</strong> ✅ Low risk online · <strong>Difficulty:</strong> Easy</p>
+      <p>The FH6 community has uploaded over 50,000 custom liveries. Use the in-game search in the Garage > Design & Painting > Find New Designs menu. Search by car model or keyword (like "Initial D", "F1 tribute", "anime"). For liveries not on the in-game sharing system, use the livery import tool to paste creator codes from sites like ForzaTune or Reddit.</p>
+    </div>
+
+    <div class="mod-card">
+      <h3>3. ForzaTune Pro 2026 (App Integration)</h3>
+      <p><strong>Type:</strong> Tool · <strong>Safety:</strong> ✅ Safe · <strong>Difficulty:</strong> Easy</p>
+      <p>Not a game mod, but the most popular FH6 companion app. Input your car and upgrades, it auto-generates a tuning setup. The 2026 version has FH6-specific physics data including the new tire model. Works by reading your car specs from a photo — no game file modification needed.</p>
+    </div>
+
+    <div class="mod-card">
+      <h3>4. Graphics Config Tweaks</h3>
+      <p><strong>Type:</strong> Config edit · <strong>Safety:</strong> ✅ Safe · <strong>Difficulty:</strong> Medium</p>
+      <p>FH6's graphics settings file (<code>Documents\Forza Horizon 6\hardwaresettings</code>) can be edited to enable higher-quality shadows, increased draw distance, and ray tracing settings beyond the in-game max. This is essentially what the "Extreme" preset should look like. Gains 10-15% visual quality on high-end PCs. Won't trigger the anti-cheat because it's a settings file, not a game memory mod.</p>
+    </div>
+
+    <div class="mod-card">
+      <h3>5. Sound Mods (Engine Audio Swaps)</h3>
+      <p><strong>Type:</strong> Audio · <strong>Safety:</strong> ⚠️ Moderate risk · <strong>Difficulty:</strong> Hard</p>
+      <p>Replace engine sound files in the game audio bank. Popular swaps include giving the GR Supra a 2JZ engine note, or making the V10 cars sound closer to their real-life counterparts. Requires unpacking the .bank files in the media/Audio directory. Any audio mod that affects game performance files can trigger file integrity checks during updates.</p>
+    </div>
+
+    <h2>How to Install FH6 Mods (Step by Step)</h2>
+
+    <div class="step-card">
+      <h3>Step 1: Backup Your Save</h3>
+      <p>Navigate to <code>%LOCALAPPDATA%\Packages\Microsoft.FH6_8wekyb3d8bbwe\SystemAppData</code> and copy the entire folder to a backup location. This is your safety net if something goes wrong or you get caught in a ban wave and need to restore a clean save.</p>
+    </div>
+
+    <div class="step-card">
+      <h3>Step 2: Choose Your Mod Type</h3>
+      <p>Decide what you want: cosmetic (liveries, photo mode), config (graphics, controls), or gameplay (save editor, car stats). Cosmetic and config mods are relatively safe. Gameplay mods should stay offline.</p>
+    </div>
+
+    <div class="step-card">
+      <h3>Step 3: Locate Game Files</h3>
+      <p><strong>Steam version:</strong> <code>\steamapps\common\Forza Horizon 6\media\</code><br>
+      <strong>Microsoft Store version:</strong> <code>%LOCALAPPDATA%\Packages\Microsoft.FH6_8wekyb3d8bbwe\LocalState\</code><br>
+      <strong>Save file location:</strong> <code>%LOCALAPPDATA%\Packages\Microsoft.FH6_8wekyb3d8bbwe\SystemAppData\</code></p>
+      <p>Texture mods go in media/Textures. Save editors work on the SystemAppData folder.</p>
+    </div>
+
+    <div class="step-card">
+      <h3>Step 4: Apply the Mod</h3>
+      <p>For texture mods: drop the replacement .tex files into the media/Textures folder. For save editing: use a third-party FH6 save editor tool to modify your save file, then replace the original file. For graphics config: edit the hardwaresettings file with Notepad.</p>
+    </div>
+
+    <div class="step-card">
+      <h3>Step 5: Test Offline First</h3>
+      <p>Launch FH6 in Horizon Solo mode (offline) and verify the mod works before going online. If the game crashes on startup, restore your backed-up files. If a save editor mod works offline, you're good — but do NOT load that save in online mode.</p>
+    </div>
+
+    <h2>Mod Safety Guide — What's Safe vs Risky</h2>
+
+    <div class="safety-grid">
+      <div class="safety-safe">
+        <h4>✅ Low Risk</h4>
+        <ul style="padding-left:16px;">
+          <li>Custom liveries (in-game system)</li>
+          <li>Graphics config edits</li>
+          <li>Photo mode tools</li>
+          <li>ForzaTune / companion apps</li>
+          <li>Controller config files</li>
+        </ul>
+      </div>
+      <div class="safety-risky">
+        <h4>❌ High Risk (Ban Territory)</h4>
+        <ul style="padding-left:16px;">
+          <li>Save file editors (credits/cars)</li>
+          <li>Car stat modifications</li>
+          <li>AIO mod tools</li>
+          <li>Memory hacks / trainers</li>
+          <li>Custom car meshes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="related-grid">
+      <a href="fh6-fastest-cars" class="related-card">
+        <h4>Fastest Cars Guide</h4>
+        <p>Top speed rankings and best cars by class.</p>
+      </a>
+      <a href="tuning-guide" class="related-card">
+        <h4>Tuning Guide</h4>
+        <p>Every tuning parameter explained for FH6.</p>
+      </a>
+      <a href="guides/best-cars-tier-list" class="related-card">
+        <h4>Cars Tier List</h4>
+        <p>Meta vehicles, engine swaps, and AFK farming.</p>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#e0e0e0;">Wiki</span></h3>
+      <p>The complete Forza Horizon 6 reference — cars, maps, tuning, seasonal events, and community guides.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="cars">Car List</a>
+      <a href="map">Map</a>
+      <a href="guides">All Guides</a>
+    </div>
+    <div class="footer-col">
+      <h4>Guides</h4>
+      <a href="beginner-guide">Beginner Guide</a>
+      <a href="tuning-guide">Tuning Guide</a>
+      <a href="seasonal-guide">Seasonal Events</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="faq">FAQ</a>
+      <a href="about">About</a>
+      <a href="contact">Contact</a>
+      <a href="privacy-policy">Privacy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 FH6 Wiki. Unofficial fan site. Not affiliated with Xbox Game Studios or Playground Games.</div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+  window.addEventListener('scroll', function() {
+    document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400);
+  });
+</script>
+</body>
+</html>
