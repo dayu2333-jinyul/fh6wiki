@@ -81,7 +81,6 @@
   <meta name="twitter:description" content="Forza Horizon 6 editions compared: Standard vs Deluxe vs Premium. Prices, Car Pass, VIP, early access, Expansion Pass — which FH6 edition is worth your money?">
   <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
 
-<script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
 
 </head>
@@ -96,7 +95,7 @@
   <div class="nav-menu" id="navMenu">
     <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
     <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
-	    <a href="car-tier-list" data-nav="tierlist">🏆 Tier List</a>
+	    <a href="car-tier-list" data-nav="tierlist"><i data-lucide="trophy"></i> Tier List</a>
     <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
     <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
     <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
@@ -105,29 +104,29 @@
     <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
     <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
     <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
-	    <a href="editions" data-nav="editions">💿 Editions</a>
-	    <a href="patch-notes" data-nav="patchnotes">📋 Patch Notes</a>
+	    <a href="editions" data-nav="editions"><i data-lucide="disc"></i> Editions</a>
+	    <a href="patch-notes" data-nav="patchnotes"><i data-lucide="clipboard"></i> Patch Notes</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
       <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
-        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+        <span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span>
       </button>
       <div class="lang-dropdown" id="langDropdown">
-        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
-        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
-        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
-        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
-        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
-        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
-        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
-        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
       </div>
     </div>
   </div>
 </nav>
 
 <section class="hero">
-  <div class="hero-badge">💿 Editions</div>
+  <div class="hero-badge"><i data-lucide="disc"></i> Editions</div>
   <h1>FH6 Editions Compared — Standard vs Deluxe vs Premium</h1>
   <p>Forza Horizon 6 comes in three editions: Standard, Deluxe, and Premium. Each tier unlocks more content — from the base game all the way to the full VIP + Expansion Pass package with four-day early access. Here's exactly what each FH6 edition includes, how much it costs, and which one you should buy based on how you play.</p>
   <p>The editions differ mainly in DLC coverage: the Car Pass (42 weekly cars), VIP membership (double credit earnings forever), Expansion Pass (two major map expansions), and early access. We break down the value proposition of each tier so you don't overpay for features you won't use — or miss bonuses you'll regret skipping.</p>
@@ -259,7 +258,7 @@
 </div>
 
 <div style="background:linear-gradient(135deg,#1a1a2e 0%,#0d1b2a 100%);border:2px solid #ff6b35;border-radius:12px;padding:28px;margin-bottom:28px">
-<h2 style="margin-top:0;color:#ff6b35;font-size:22px">🎯 Which FH6 Edition Should You Buy?</h2>
+<h2 style="margin-top:0;color:#ff6b35;font-size:22px"><i data-lucide="target"></i> Which FH6 Edition Should You Buy?</h2>
 
 <h3 style="color:#fff;font-size:16px;margin:20px 0 8px 0">Casual Players — Standard Edition</h3>
 <p style="color:#ccc;font-size:13px;line-height:1.7">If you play racing games occasionally and don't obsess over having every car, the Standard Edition at $69.99 is the right call. The base FH6 game already includes hundreds of cars, a massive open world, and all seasonal events. You can always buy the Car Pass or individual car packs later if you find yourself wanting more. This is the same value proposition as standard editions of previous Forza Horizon titles — no FOMO, just the game.</p>
@@ -273,7 +272,7 @@
 
 <section style="background:#0d0d1a;padding:28px 0;margin:28px 0">
 <div class="content">
-<h2 style="color:#ff6b35;margin-top:0">🎮 FH6 Platforms & Pricing</h2>
+<h2 style="color:#ff6b35;margin-top:0"><i data-lucide="gamepad-2"></i> FH6 Platforms & Pricing</h2>
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px">
 
@@ -347,6 +346,7 @@
       <a href="download" data-i18n="nav_download">Download</a>
       <a href="faq" data-i18n="nav_faq">FAQ</a>
       <a href="about">About</a>
+      <a href="blog/" data-i18n="footer_explore_blog">Blog</a>
       <a href="contact" data-i18n="footer_explore_contact">Contact</a>
       <a href="privacy-policy">Privacy Policy</a>
       <a href="terms-of-service">Terms of Service</a>
@@ -356,7 +356,7 @@
     <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
   </div>
 
-<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">📅 Last updated: 2026-07-15 · Author: FH6 Wiki Team</p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-07-15 · Author: FH6 Wiki Team</p>
 </footer>
 
 <script defer src="js/i18n.js"></script>
@@ -364,12 +364,12 @@
 <strong>Data sources:</strong> Xbox Game Studios / Playground Games — official Forza Horizon 6 announcements, trailers, and developer interviews; Forza Motorsport official blog and social media channels; Xbox Wire — official news; IGN, GameSpot, Eurogamer — gaming press coverage and hands-on previews.
 </p>
 <p style="font-size:13px;color:#888;margin-top:4px;">
-<strong>Maintained by:</strong> the FH6 Wiki community — a team of Forza Horizon players with 1,000+ combined hours across FH4, FH5, and FH6 beta. We verify every data point against at least two independent sources before publishing. <a href="contact" style="color:#ff6b35;">Report an error or contribute →</a>
+<strong>Maintained by:</strong> the FH6 Wiki community — a team of Forza Horizon players with 1,000+ combined hours across FH4, FH5, and FH6 beta. We verify every data point against at least two independent sources before publishing. <a href="contact" style="color:#ff6b35;">Report an error or contribute <i data-lucide="arrow-right"></i></a>
 </p>
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
 <script defer src="js/ui.js?v=2"></script>
-<button class="fab-search" aria-label="Quick search">🔍</button>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
 <script>
 window.CHURNSENSE_CONFIG = {
   projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
@@ -380,5 +380,6 @@ window.CHURNSENSE_CONFIG = {
   })()
 };
 </script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </body>
 </html>

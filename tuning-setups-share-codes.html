@@ -23,7 +23,6 @@
   <meta name="twitter:title" content="FH6 Tuning Setups & Share Codes — Searchable Database">
   <meta name="twitter:description" content="Search 60+ curated FH6 tuning setups by class, surface, tuner, or car name.">
   <meta name="twitter:image" content="https://fh6wiki.com/images/garage.jpg">
-<script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
   <style>
     .guide-content { max-width: 860px; }
@@ -156,23 +155,23 @@
     <a href="tools" data-nav="tools">Tools</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
-      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language"><span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span></button>
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language"><span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span></button>
       <div class="lang-dropdown" id="langDropdown">
-        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
-        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
-        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
-        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
-        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
-        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
-        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
-        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
       </div>
     </div>
   </div>
 </nav>
 
 <section class="hero">
-  <div class="hero-badge">🔧 Tune Codes</div>
+  <div class="hero-badge"><i data-lucide="wrench"></i> Tune Codes</div>
   <h1>FH6 Tuning Setups & Share Codes — Searchable Database</h1>
   <p>100+ curated tunes from the FH6 community's best tuners. Filter by class, surface, or search for your car.</p>
 </section>
@@ -181,7 +180,7 @@
   <div class="guide-content" style="max-width:860px;margin:0 auto;padding:40px 24px;">
 
     <h2>How to Use Share Codes</h2>
-    <p>From the pause menu, go to <strong>Creative Hub → Tuning Setups → Find New Tunes</strong>. Enter the share code below and the tune downloads directly. You need to own the car first.</p>
+    <p>From the pause menu, go to <strong>Creative Hub <i data-lucide="arrow-right"></i> Tuning Setups <i data-lucide="arrow-right"></i> Find New Tunes</strong>. Enter the share code below and the tune downloads directly. You need to own the car first.</p>
     <p>These are <strong>curated, balanced setups</strong> that work across multiple tracks — not one-track leaderboard monsters. Updated regularly.</p>
 
     <div class="tune-filters">
@@ -205,7 +204,7 @@
     <div class="tune-list" id="tuneList"></div>
 
     <div class="no-results" id="noResults" style="display:none;">
-      <p style="font-size:28px;margin-bottom:8px;">🔍</p>
+      <p style="font-size:28px;margin-bottom:8px;"><i data-lucide="search"></i></p>
       <p>No tunes match your filters. Try a broader search or check back — new tunes are added regularly.</p>
     </div>
 
@@ -435,11 +434,12 @@ function filterTunes() {
 filterTunes();
 </script>
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i data-lucide="arrow-up"></i></button>
 <script>
   window.addEventListener('scroll', function() {
     document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400);
   });
 </script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </body>
 </html>

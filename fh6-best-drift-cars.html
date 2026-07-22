@@ -32,7 +32,6 @@
   <meta name="twitter:title" content="FH6 Best Drift Cars — Ranked & Tuned">
   <meta name="twitter:description" content="FH6 drift car guide — every car ranked, with share codes.">
   <meta name="twitter:image" content="https://fh6wiki.com/images/garage.jpg">
-<script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
 
   <style>
@@ -75,23 +74,23 @@
     <a href="seasonal-guide" data-nav="seasonal">Seasonal</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
-      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();"><span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span></button>
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();"><span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span></button>
       <div class="lang-dropdown" id="langDropdown">
-        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
-        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
-        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
-        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
-        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
-        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
-        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
-        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
       </div>
     </div>
   </div>
 </nav>
 
 <section class="hero">
-  <div class="hero-badge">🔄 Drift Cars</div>
+  <div class="hero-badge"><i data-lucide="refresh-cw"></i> Drift Cars</div>
   <h1>FH6 Best Drift Cars — Ranked & Tuned for Every Skill Level (2026)</h1>
   <p>From Formula Drift cars to budget 25K builds. Every drift car in FH6 ranked, with share codes you can download right now.</p>
 </section>
@@ -186,7 +185,7 @@
     <div class="drift-card">
       <h3>Barrel Roll (Seasonal Objective)</h3>
       <p>The Summer 2026 Festival Playlist sometimes asks for barrel rolls. You need an off-road vehicle with high speed (120+ mph) hitting angled dirt ramps. The Ito Region canyon ramps are the best spot — approach with steering slightly into the hillside. The Canyon Chase showcase is the easiest place to get one.</p>
-      <p style="margin-top:4px;"><a href="ito-region-treasure-guide" style="color:#ff6b35;">Full Ito Region treasure guide →</a></p>
+      <p style="margin-top:4px;"><a href="ito-region-treasure-guide" style="color:#ff6b35;">Full Ito Region treasure guide <i data-lucide="arrow-right"></i></a></p>
     </div>
 
     <div class="drift-card">
@@ -246,9 +245,10 @@
   <div class="footer-bottom">&copy; 2026 FH6 Wiki. Unofficial fan site. Not affiliated with Xbox Game Studios or Playground Games.</div>
 </footer>
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i data-lucide="arrow-up"></i></button>
 <script>
   window.addEventListener('scroll', function() { document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400); });
 </script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </body>
 </html>

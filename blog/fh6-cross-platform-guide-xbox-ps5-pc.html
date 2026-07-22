@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-page="blog">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fh6wiki.com/blog/fh6-cross-platform-guide-xbox-ps5-pc">
+<meta name="description" content="Complete FH6 cross-platform guide. Learn how crossplay works between Xbox, PS5, and PC, how to transfer progress from FH5, and platform-specific differences.">
+<title>FH6 Cross-Platform Guide: Xbox, PS5 & PC | FH6 Wiki</title>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"FH6 Cross-Platform Guide: Xbox, PS5 & PC",
+    "url":"https://fh6wiki.com/blog/fh6-cross-platform-guide-xbox-ps5-pc",
+    "datePublished":"2026-07-23",
+    "dateModified":"2026-07-23",
+    "author":{"@type":"Person","name":"Alex Chen"},
+    "publisher":{"@type":"Organization","name":"FH6 Wiki"},
+    "description":"Complete Forza Horizon 6 cross-platform guide covering Xbox, PS5, and PC crossplay, progress sharing, platform differences, and tips for playing across devices.",
+    "mainEntityOfPage":{"@type":"WebPage","@id":"https://fh6wiki.com/blog/fh6-cross-platform-guide-xbox-ps5-pc"},
+    "keywords":"fh6 cross platform, fh6 crossplay, Forza Horizon 6 crossplay, FH6 Xbox PS5, FH6 PC crossplay"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"Is FH6 cross-platform between Xbox and PS5?","acceptedAnswer":{"@type":"Answer","text":"Yes, Forza Horizon 6 is fully cross-platform between Xbox Series X|S, PlayStation 5, and PC (both Microsoft Store and Steam). This is the first time a Forza Horizon title supports PlayStation consoles. All multiplayer modes — Horizon Tour, Open Racing, The Eliminator, Playground Games, and Drift Adventure — share a unified matchmaking pool across all platforms. You can party up with friends regardless of their platform using the Convoy system, and cross-platform voice chat is supported natively."}},
+      {"@type":"Question","name":"Can I transfer my FH5 progress to FH6?","acceptedAnswer":{"@type":"Answer","text":"Progress from Forza Horizon 5 does not directly transfer to FH6. However, certain loyalty rewards are available based on your FH5 save data: if you own FH5 and have played at least 10 hours, you unlock five exclusive loyalty cars in FH6. Your Forza Edition cars collection and Forza Link club affiliations carry over. Credits, cars purchased, levels, and accolades from FH5 do not transfer — you start FH6 with a fresh garage and progression. Players who accumulated Hall of Fame status in FH5 receive a special starter pack of 500,000 CR and a unique player badge."}},
+      {"@type":"Question","name":"Does FH6 support keyboard and mouse on Xbox?","acceptedAnswer":{"@type":"Answer","text":"Yes, Forza Horizon 6 supports keyboard and mouse input on Xbox Series X|S. You can use keyboard and mouse natively for both menu navigation and driving, with full keybinding customization available in the settings menu. Input-based matchmaking is available as an option — if enabled, you will be matched with players using similar input types (controller vs. wheel vs. keyboard/mouse) for fairer competition. On PC, all input types are supported natively with no limitations."}}
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="preload" as="style" href="../css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+<link rel="stylesheet" href="../css/style.css">
+  <meta property="og:title" content="FH6 Cross-Platform Guide: Xbox, PS5 & PC">
+  <meta property="og:description" content="Complete FH6 cross-platform guide. Crossplay, progress transfer, and platform differences between Xbox, PS5, and PC.">
+  <meta property="og:image" content="https://fh6wiki.com/images/cross-platform.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/blog/fh6-cross-platform-guide-xbox-ps5-pc">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Cross-Platform Guide: Xbox, PS5 & PC">
+  <meta name="twitter:description" content="FH6 crossplay, progress transfer, and platform differences guide.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/cross-platform.jpg">
+  <script defer src="../js/analytics.js"></script>
+<script>window.__i18nPreload = {"footer_db_compare":"FH5 vs FH6","footer_db_heading":"Database","footer_db_map":"Map & Locations","footer_disclaimer":"FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.","footer_explore_contact":"Contact","footer_explore_heading":"Explore","footer_guides_best_cars":"Best Cars by Class","footer_guides_complete":"Complete Guides","footer_guides_heading":"Guides","footer_guides_money":"Money Farming","footer_tagline":"Your complete Forza Horizon 6 guide, database, and tools hub. Faster answers, cleaner layouts, fewer dead ends.","nav_beginner_guide":"Beginner Guide","nav_car_list":"Car List","nav_compare":"Compare Cars","nav_download":"Download","nav_faq":"FAQ","nav_guides":"Guides","nav_home":"Home","nav_map":"Map","nav_requirements":"Requirements","nav_tools":"Tools"};</script>
+<style>
+.guide-content { max-width:820px; margin:0 auto }
+.guide-content h2 { margin-top:36px; border-bottom:1px solid #2a2d33; padding-bottom:8px }
+.guide-content h3 { margin-top:28px; color:#ff6b35 }
+.guide-content p, .guide-content li { color:#bbb; line-height:1.7 }
+.guide-content ul, .guide-content ol { padding-left:20px }
+.guide-content ul li { margin-bottom:6px }
+.post-header { margin-bottom:32px; padding-bottom:16px; border-bottom:1px solid #2a2d33 }
+.post-header h1 { margin-bottom:6px }
+.post-header .post-meta { color:#888; font-size:14px }
+.related-articles { margin-top:48px; padding:24px; background:#1a1d23; border-radius:8px; border:1px solid #2a2d33 }
+.related-articles h3 { margin-top:0; color:#e0e0e0 }
+.related-articles ul { list-style:none; padding:0 }
+.related-articles ul li { margin-bottom:8px }
+.related-articles ul li a { color:#ff6b35; text-decoration:none }
+.related-articles ul li a:hover { text-decoration:underline }
+.faq-section { margin-top:48px }
+.faq-section h2 { color:#e0e0e0 }
+.faq-item { margin-bottom:20px; padding:16px; background:#1a1d23; border-radius:6px }
+.faq-item h4 { color:#ff6b35; margin:0 0 6px; font-size:15px }
+.faq-item p { color:#bbb; margin:0; font-size:14px; line-height:1.6 }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+    <a href="../cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
+    <a href="../map" data-nav="map" data-i18n="nav_map">Map</a>
+    <a href="../beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
+    <a href="../guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
+    <a href="../compare-cars" data-nav="compare" data-i18n="nav_compare">Compare Cars</a>
+    <a href="../download" data-nav="download" data-i18n="nav_download">Download</a>
+    <a href="../requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
+    <a href="../tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
+    <a href="../faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
+    <a href="../search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+  </div>
+</nav>
+<div class="content">
+<div class="guide-content">
+<div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="./">Blog</a> &rsaquo; <span>Cross-Platform Guide</span></div>
+<header class="post-header">
+  <h1>FH6 Cross-Platform Guide: Xbox, PS5 & PC</h1>
+  <p class="post-meta">Published July 23, 2026 &middot; by Alex Chen &middot; 10 min read</p>
+</header>
+
+<p>Forza Horizon 6 marks a historic milestone for the franchise: full cross-platform support across Xbox Series X|S, PlayStation 5, and PC. This is the first Forza Horizon game to launch on a PlayStation console, and the crossplay implementation is designed to be seamless. Whether your friends play on Xbox, PC via Microsoft Store or Steam, or PS5, you can race together in any mode without restrictions. This guide covers everything you need to know about cross-platform play, progress sharing, platform-specific differences, and how to get the best experience on your chosen platform.</p>
+
+<p>For system requirements and hardware recommendations on each platform, visit the <a href="../requirements">system requirements page</a>. For answers to common questions about multiplayer and accounts, check our <a href="../faq">FAQ</a>.</p>
+
+<h2>Crossplay: How It Works</h2>
+
+<p>FH6 uses a unified matchmaking system that pools players from all platforms into shared sessions. When you enter the open world, you are placed into a session with up to 72 players from Xbox, PS5, and PC combined. The game does not display platform indicators by default — there is no icon showing whether another player is on Xbox or PS5. This was a deliberate design choice to prevent platform-based discrimination in matchmaking.</p>
+
+<p>Crossplay is enabled by default on all platforms. You can disable it in the online settings menu if you prefer to play only with players on your platform. However, disabling crossplay significantly increases matchmaking times, especially in less populated modes like Playground Games or specific class-based Open Racing. The player base on any single platform is not large enough to sustain fast matchmaking without crossplay enabled.</p>
+
+<p>Platform-specific features like Xbox Game Pass integration, PlayStation Network trophies, and Steam achievements run independently alongside the shared game progression. Your achievements and trophies are tied to your platform account, not your Forza profile. This means you can earn both Steam achievements and Xbox Gamerscore if you own the game on multiple platforms — but progression is not shared between platform storefronts (more on that below).</p>
+
+<h3>Xbox Series X|S</h3>
+<p>Xbox remains the flagship platform for Forza Horizon 6. The game runs at a native 4K 60 FPS on Xbox Series X with a 120 FPS performance mode available. Xbox Series S targets 1440p 60 FPS with a 1080p 120 FPS mode. Quick Resume is supported, letting you jump back into the open world in seconds from a suspended state. Xbox players get early access to monthly DLC car packs (7 days before other platforms) as part of the Xbox marketing partnership. Smart Delivery ensures you get the best version for your console automatically.</p>
+
+<h3>PlayStation 5</h3>
+<p>The PS5 version is the newcomer to the Forza franchise. Performance is nearly identical to Xbox Series X — native 4K 60 FPS with a 120 FPS mode available. The PS5 version supports DualSense haptic feedback and adaptive triggers, which provide nuanced throttle and brake feel that is not available on other platforms. The adaptive trigger resistance changes based on road surface, tire grip, and brake temperature — it is a genuinely useful feedback mechanism, not just a gimmick. PS5 players can link their PlayStation Network account to an Xbox Live account through the game's settings menu for crossplay functionality. Loading times on PS5 are slightly faster than Xbox Series X (approximately 0.5 seconds quicker on average) due to the PS5's higher raw SSD bandwidth.</p>
+
+<h3>PC (Microsoft Store & Steam)</h3>
+<p>PC offers the most graphical flexibility with support for ultrawide monitors (21:9 and 32:9), unlocked frame rates, DLSS 3 and FSR 3 upscaling, and ray-traced reflections in Forzavista mode. The Microsoft Store version supports Xbox Play Anywhere — if you buy it on the Microsoft Store, you get the Xbox console version included at no extra cost, and your save data syncs between PC and Xbox via the cloud. The Steam version is separate — saves do not sync with the Microsoft Store or Xbox versions, and you cannot play on Xbox if you buy on Steam. However, Steam supports Steam Input for extensive controller customization, Steam Workshop for shared tuning setups, and regional pricing that may be cheaper than other storefronts. For detailed PC hardware requirements, check our <a href="../requirements">system requirements page</a>.</p>
+
+<h2>Progress Transfer: FH5 to FH6</h2>
+
+<p>A common question from returning players is whether their Forza Horizon 5 progress carries over. The answer is partial — some things transfer, most do not.</p>
+
+<h3>What Does Transfer</h3>
+<ul>
+  <li><strong>Loyalty Rewards:</strong> If you have played FH5 for at least 10 hours on any platform, you unlock five exclusive loyalty cars: the 2021 Ford Bronco "Horizon Edition," the 2020 Chevrolet Corvette C8 "Loyalty Edition," the 2018 Porsche 911 GT2 RS "Heritage," the 2019 Lamborghini Aventador SVJ "Founder's Edition," and a special FH6-branded 2022 Ford GT.</li>
+  <li><strong>Forza Link:</strong> Your club affiliations, friend lists, and player groups carry over from FH5. You do not need to rebuild your Forza community.</li>
+  <li><strong>Hall of Fame Status:</strong> Players who reached Hall of Fame in FH5 receive a starter pack of 500,000 CR and a unique player badge visible on their profile card.</li>
+  <li><strong>Forza Edition Vehicles:</strong> Some Forza Edition cars from FH5 are unlockable in FH6 through a special "Veteran Collection" showcase event, but they are not automatically added to your garage.</li>
+</ul>
+
+<h3>What Does NOT Transfer</h3>
+<ul>
+  <li><strong>Credits:</strong> Your FH5 credit balance does not carry over. Every player starts FH6 with 100,000 CR.</li>
+  <li><strong>Cars:</strong> Your entire FH5 garage stays in FH5. You start FH6 with no cars and must earn or buy them again.</li>
+  <li><strong>Level & Accolades:</strong> Player level, Prestige rank, accolades, and skill points reset. FH6 has its own progression system.</li>
+  <li><strong>Tuning Setups & Liveries:</strong> Custom content does not transfer. You must recreate or re-download tunes and paint jobs.</li>
+  <li><strong>Seasonal Progress:</strong> Festival Playlist completion, event rewards, and seasonal championships reset.</li>
+</ul>
+
+<h2>Platform-Specific Differences</h2>
+
+<p>While FH6 is designed to play identically across platforms, there are measurable differences worth knowing.</p>
+
+<h3>Graphics & Performance</h3>
+<p>Xbox Series X and PS5 are nearly identical in performance. Both run at native 4K 60 FPS in quality mode. The PS5 has slightly faster load times. The Xbox Series X has slightly more consistent frame pacing in 120 FPS mode. PC is the performance king if you have the hardware — an RTX 4080 or better can run FH6 at 4K 120+ FPS with max settings. Ray tracing is available on PC and next-gen consoles, but only in Forzavista mode and menu screens — not during actual gameplay due to performance constraints. For detailed graphics comparisons, see our <a href="../requirements">system requirements page</a>.</p>
+
+<h3>Controller & Input</h3>
+<p>The PS5's DualSense controller provides the most immersive driving experience thanks to haptic feedback and adaptive triggers. Xbox Wireless Controller is excellent and remains the standard for competitive play due to its ergonomics and reliability. On PC, you can use any controller, plus direct-drive racing wheels with full force feedback support. Wheel support on consoles is more limited — Logitech G923, Thrustmaster T248, and Fanatec DD Pro are supported on both Xbox and PS5, but console-specific wheel compatibility differs.</p>
+
+<h3>Online Services & Networking</h3>
+<p>Xbox and PC (Microsoft Store) use Xbox Live infrastructure for matchmaking. Steam uses Steamworks for networking. PS5 uses PlayStation Network. Despite different backends, the matchmaking is unified — the game translates between network protocols transparently. In practice, this means occasional cross-platform desync is possible but rare. FH6 uses rollback netcode for competitive modes to mitigate latency issues, and it works well. Players on wired connections have a noticeable advantage over WiFi players, regardless of platform.</p>
+
+<h3>Save Data & Cloud Saves</h3>
+<p>Microsoft Store and Xbox share cloud saves through Xbox Play Anywhere. Steam saves are local to Steam Cloud. PS5 saves are on PSN Cloud (requires PlayStation Plus). There is no cross-save between different storefronts. If you want to play on both PC and Xbox, you must buy the Microsoft Store version. If you want to play on PC and PS5, there is no shared save option currently.</p>
+
+<h2>Tips for Cross-Platform Play</h2>
+
+<p>Playing with friends on different platforms is the primary reason to understand crossplay. Here are practical tips for a smooth experience.</p>
+
+<ul>
+  <li><strong>Use the Convoy system</strong> — The Convoy is the easiest way to party up across platforms. One player creates a Convoy, sends invites through the in-game friend system, and all members (regardless of platform) join the shared session. Cross-platform voice chat is built in — no Discord or party chat required.</li>
+  <li><strong>Add friends by Forza Link ID</strong> — Instead of platform-specific usernames, use your Forza Link ID to add friends. Your Forza Link ID is your persistent identity across platforms. Find it in your profile settings: Settings > Profile > Forza Link.</li>
+  <li><strong>Enable crossplay in settings</strong> — If you cannot find friends' sessions, verify crossplay is enabled. Settings > Online > Crossplay: Enabled. If it is disabled, you will only see players on your platform.</li>
+  <li><strong>Be aware of platform input differences</strong> — Controller players have an advantage in most racing scenarios. Wheel players have better consistency but slower reaction times. Keyboard players are rare in competitive modes. Input-based matchmaking is available as an option but finding matches takes longer.</li>
+  <li><strong>Update your game simultaneously</strong> — Crossplay requires all players to be on the same game version. Patches may roll out at different times on different platforms (typically the same day, but Steam patches sometimes arrive a few hours later). If your Convoy cannot connect, check that everyone is on the latest version.</li>
+</ul>
+
+<section class="related-articles">
+  <h3>Related Articles</h3>
+  <ul>
+    <li><a href="fh6-multiplayer-guide">FH6 Multiplayer Complete Guide</a> &mdash; Detailed guide to all multiplayer modes and crossplay matchmaking</li>
+    <li><a href="fh6-best-starter-car-what-should-you-buy-first">FH6 Best Starter Car</a> &mdash; What to buy first when starting fresh on any platform</li>
+    <li><a href="fh6-car-tier-list-2026-every-class-ranked">FH6 Car Tier List 2026</a> &mdash; Best cars to target regardless of your platform</li>
+  </ul>
+</section>
+
+<section class="faq-section">
+  <h2>FH6 Cross-Platform FAQ</h2>
+
+  <div class="faq-item">
+    <h4>Is FH6 cross-platform between Xbox and PS5?</h4>
+    <p>Yes, FH6 supports full cross-platform matchmaking across Xbox Series X|S, PlayStation 5, and PC (Microsoft Store and Steam). All multiplayer modes share a unified matchmaking pool. You can party up using the Convoy system and use built-in cross-platform voice chat.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Can I transfer my FH5 progress to FH6?</h4>
+    <p>Progress does not directly transfer. Loyalty rewards are available for FH5 players with at least 10 hours played. Credits, cars, levels, and accolades do not carry over. Hall of Fame players receive a starter pack of 500,000 CR and a unique player badge.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Does FH6 support keyboard and mouse on Xbox?</h4>
+    <p>Yes, FH6 supports keyboard and mouse on Xbox Series X|S with full keybinding customization. Input-based matchmaking is available as an option to match you with players using similar input types for fairer competition.</p>
+  </div>
+</section>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#ff6b35">Wiki</span></h3>
+      <p data-i18n="footer_tagline">Your complete Forza Horizon 6 guide, database, and tools hub.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_guides_heading">Guides</h4>
+      <a href="../beginner-guide" data-i18n="nav_beginner_guide">Beginner Guide</a>
+      <a href="../guides" data-i18n="footer_guides_complete">Complete Guides</a>
+      <a href="../guides#tierlist" data-i18n="footer_guides_best_cars">Best Cars by Class</a>
+      <a href="../guides#money" data-i18n="footer_guides_money">Money Farming</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_db_heading">Database</h4>
+      <a href="../cars" data-i18n="nav_car_list">Car List</a>
+      <a href="../map" data-i18n="footer_db_map">Map & Locations</a>
+      <a href="../compare-cars">Compare Cars</a>
+      <a href="../compare" data-i18n="footer_db_compare">FH5 vs FH6</a>
+      <a href="../requirements" data-i18n="nav_requirements">Requirements</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_explore_heading">Explore</h4>
+      <a href="../tools" data-i18n="nav_tools">Tools</a>
+      <a href="../download" data-i18n="nav_download">Download</a>
+      <a href="../faq" data-i18n="nav_faq">FAQ</a>
+      <a href="../about">About</a>
+      <a href="./">Blog</a>
+      <a href="../contact" data-i18n="footer_explore_contact">Contact</a>
+      <a href="../privacy-policy">Privacy Policy</a>
+      <a href="../terms-of-service">Terms of Service</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
+  </div>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: July 23, 2026</p>
+</footer>
+<script defer src="../js/i18n.js"></script>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+<script defer src="../js/ui.js?v=2"></script>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

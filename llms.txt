@@ -41,3 +41,8 @@
 ## Tools
 - [Luna Tool](https://fh6wiki.com/luna-tool.html): FH6 companion tool
 - [Speed Zones](https://fh6wiki.com/speed-zones.html): Speed zone locations and tips
+
+## Optional
+- [About](https://fh6wiki.com/about.html)
+- [Contact](https://fh6wiki.com/contact.html)
+- [Privacy Policy](https://fh6wiki.com/privacy-policy.html)

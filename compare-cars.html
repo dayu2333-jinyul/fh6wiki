@@ -208,7 +208,6 @@
   <meta name="twitter:title" content="FH6 Car Comparison — Compare Any 2 Cars Side by Side">
   <meta name="twitter:description" content="FH6 car comparison tool: pick any 2 cars, compare top speed, acceleration, handling, weight — side by side. See which Forza Horizon 6 car wins.">
   <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
-  <script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
 
 </head>
@@ -223,7 +222,7 @@
   <div class="nav-menu" id="navMenu">
     <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
     <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
-	    <a href="car-tier-list" data-nav="tierlist">🏆 Tier List</a>
+	    <a href="car-tier-list" data-nav="tierlist"><i data-lucide="trophy"></i> Tier List</a>
     <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
     <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
     <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
@@ -232,22 +231,22 @@
     <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
     <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
     <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
-	    <a href="editions" data-nav="editions">💿 Editions</a>
-	    <a href="patch-notes" data-nav="patchnotes">📋 Patch Notes</a>
+	    <a href="editions" data-nav="editions"><i data-lucide="disc"></i> Editions</a>
+	    <a href="patch-notes" data-nav="patchnotes"><i data-lucide="clipboard"></i> Patch Notes</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
       <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
-        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+        <span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span>
       </button>
       <div class="lang-dropdown" id="langDropdown">
-        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
-        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
-        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
-        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
-        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
-        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
-        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
-        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
       </div>
     </div>
   </div>
@@ -363,7 +362,7 @@
     <p>FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation.</p>
   </div>
 <p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="about">About</a> | <a href="contact">Contact</a> | <a href="privacy-policy">Privacy Policy</a> | <a href="terms-of-service">Terms of Service</a></p>
-<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">📅 Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
 </footer>
 
 <script>
@@ -506,9 +505,9 @@ function quickCompare(slugA, slugB){
 
 <script defer src="js/i18n.js"></script>
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
 <script defer src="js/ui.js?v=2"></script>
-<button class="fab-search" aria-label="Quick search">🔍</button>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
 <script>
 window.CHURNSENSE_CONFIG = {
   projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
@@ -519,5 +518,18 @@ window.CHURNSENSE_CONFIG = {
   })()
 };
 </script>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/beginner-guide">FH6 Beginner Guide — Start Here</a></li>
+<li><a href="/guides/best-starter-cars">FH6 Best Starter Cars — What to Buy First</a></li>
+<li><a href="/cars">FH6 Car List — 85+ Vehicles with Stats</a></li>
+<li><a href="/tuning-guide">FH6 Tuning Guide — Complete Settings Explained</a></li>
+<li><a href="/guides/money-farming">FH6 Credit Farming Guide — Every Method Ranked</a></li>
+</ul>
+</section>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </body>
 </html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-page="blog">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fh6wiki.com/blog/fh6-tuning-guide-complete-beginner-to-advanced">
+<meta name="description" content="Complete Forza Horizon 6 tuning guide from beginner to advanced. Learn how to tune suspension, gearing, tires, and differentials for any car and track.">
+<title>FH6 Tuning Guide — Complete Beginner to Advanced | FH6 Wiki</title>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"FH6 Tuning Guide — Complete Beginner to Advanced",
+    "url":"https://fh6wiki.com/blog/fh6-tuning-guide-complete-beginner-to-advanced",
+    "datePublished":"2026-07-20",
+    "dateModified":"2026-07-20",
+    "author":{"@type":"Person","name":"Alex Chen"},
+    "publisher":{"@type":"Organization","name":"FH6 Wiki"},
+    "description":"Complete Forza Horizon 6 tuning guide covering suspension, gearing, tire pressure, differential, and aero tuning — from absolute beginner to advanced competitive setups.",
+    "mainEntityOfPage":{"@type":"WebPage","@id":"https://fh6wiki.com/blog/fh6-tuning-guide-complete-beginner-to-advanced"},
+    "keywords":"FH6 tuning guide, Forza Horizon 6 tuning, FH6 car tuning, FH6 suspension setup, FH6 gear tuning"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"What is the best all-around tune for FH6?","acceptedAnswer":{"@type":"Answer","text":"The best all-around tune for Forza Horizon 6 depends slightly on your car and class, but a solid universal starting point is: Tire Pressure 29 PSI front / 28 PSI rear, Springs 85% stiffness front / 78% rear, Ride Height as low as the track permits without scraping, Rebound Stiffness 5.8 front / 6.8 rear, Bump Stiffness 3.2 front / 2.8 rear, Front ARB softer than rear for rotation, Camber -1.8 front / -1.2 rear, Toe -0.1 front / +0.2 rear, Final Drive set for 170-180 mph top speed, differential 40% accel / 20% decel both ends. This baseline works on road circuits with most RWD and AWD cars."}},
+      {"@type":"Question","name":"Do I need to tune every car in FH6?","acceptedAnswer":{"@type":"Answer","text":"No, you do not need to tune every car in FH6. Default tunes are adequate for casual play, Horizon Tour co-op, and low-difficulty Drivatar races. You only need custom tunes if you are racing online competitively, chasing Rivals leaderboard times, or pushing above Highly Skilled difficulty. For most players, downloading a community tune from the Tuning Setup menu is faster and better than learning to tune yourself. Focus on tuning only your 3-5 most-used cars per class."}},
+      {"@type":"Question","name":"What is the difference between a street tune and a drift tune?","acceptedAnswer":{"@type":"Answer","text":"A street (grip) tune prioritizes cornering speed and stability. It uses stiffer springs, lower ride height, aggressive negative camber, and a differential biased toward acceleration grip. A drift tune prioritizes controlled oversteer. It uses softer rear springs, higher ride height or stiffer front rebound to transfer weight, more rear negative camber, and a differential with high acceleration lock but low deceleration lock to keep the rear wheels spinning. Drift tunes also usually run wider rear tire pressure for controlled slides."}}
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="preload" as="style" href="../css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+<link rel="stylesheet" href="../css/style.css">
+  <meta property="og:title" content="FH6 Tuning Guide — Complete Beginner to Advanced">
+  <meta property="og:description" content="Complete Forza Horizon 6 tuning guide. Learn to tune suspension, gearing, tires, and differentials for grip, drift, or speed builds.">
+  <meta property="og:image" content="https://fh6wiki.com/images/tuning-guide.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/blog/fh6-tuning-guide-complete-beginner-to-advanced">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Tuning Guide — Complete Beginner to Advanced">
+  <meta name="twitter:description" content="Complete Forza Horizon 6 tuning guide covering suspension, gearing, tire pressure, differential, and aero tuning.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/tuning-guide.jpg">
+  <script defer src="../js/analytics.js"></script>
+<script>window.__i18nPreload = {"footer_db_compare":"FH5 vs FH6","footer_db_heading":"Database","footer_db_map":"Map & Locations","footer_disclaimer":"FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.","footer_explore_contact":"Contact","footer_explore_heading":"Explore","footer_guides_best_cars":"Best Cars by Class","footer_guides_complete":"Complete Guides","footer_guides_heading":"Guides","footer_guides_money":"Money Farming","footer_tagline":"Your complete Forza Horizon 6 guide, database, and tools hub. Faster answers, cleaner layouts, fewer dead ends.","nav_beginner_guide":"Beginner Guide","nav_car_list":"Car List","nav_compare":"Compare Cars","nav_download":"Download","nav_faq":"FAQ","nav_guides":"Guides","nav_home":"Home","nav_map":"Map","nav_requirements":"Requirements","nav_tools":"Tools"};</script>
+<style>
+.guide-content { max-width:820px; margin:0 auto }
+.guide-content h2 { margin-top:36px; border-bottom:1px solid #2a2d33; padding-bottom:8px }
+.guide-content h3 { margin-top:28px; color:#ff6b35 }
+.guide-content p, .guide-content li { color:#bbb; line-height:1.7 }
+.guide-content ul, .guide-content ol { padding-left:20px }
+.guide-content ul li { margin-bottom:6px }
+.post-header { margin-bottom:32px; padding-bottom:16px; border-bottom:1px solid #2a2d33 }
+.post-header h1 { margin-bottom:6px }
+.post-header .post-meta { color:#888; font-size:14px }
+.related-articles { margin-top:48px; padding:24px; background:#1a1d23; border-radius:8px; border:1px solid #2a2d33 }
+.related-articles h3 { margin-top:0; color:#e0e0e0 }
+.related-articles ul { list-style:none; padding:0 }
+.related-articles ul li { margin-bottom:8px }
+.related-articles ul li a { color:#ff6b35; text-decoration:none }
+.related-articles ul li a:hover { text-decoration:underline }
+.faq-section { margin-top:48px }
+.faq-section h2 { color:#e0e0e0 }
+.faq-item { margin-bottom:20px; padding:16px; background:#1a1d23; border-radius:6px }
+.faq-item h4 { color:#ff6b35; margin:0 0 6px; font-size:15px }
+.faq-item p { color:#bbb; margin:0; font-size:14px; line-height:1.6 }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+    <a href="../cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
+    <a href="../map" data-nav="map" data-i18n="nav_map">Map</a>
+    <a href="../beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
+    <a href="../guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
+    <a href="../compare-cars" data-nav="compare" data-i18n="nav_compare">Compare Cars</a>
+    <a href="../download" data-nav="download" data-i18n="nav_download">Download</a>
+    <a href="../requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
+    <a href="../tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
+    <a href="../faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
+    <a href="../search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+  </div>
+</nav>
+<div class="content">
+<div class="guide-content">
+<div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="./">Blog</a> &rsaquo; <span>Tuning Guide</span></div>
+<header class="post-header">
+  <h1>FH6 Tuning Guide — Complete Beginner to Advanced</h1>
+  <p class="post-meta">Published July 20, 2026 &middot; by Alex Chen &middot; 15 min read</p>
+</header>
+
+<p>Tuning in Forza Horizon 6 is the difference between a car that feels sluggish through corners and one that carves apexes with surgical precision. While downloading community tunes is always an option, understanding the fundamentals of suspension, gearing, differential, tire pressure, and aero tuning gives you the ability to build a setup tailored specifically to your driving style and the track you are racing. This guide takes you from absolute beginner concepts — what each tuning parameter actually does — to advanced techniques used by top-1% Rivals players.</p>
+
+<p>Before diving into individual parameters, understand the core philosophy: <strong>tuning is about trade-offs</strong>. Every adjustment that improves corner entry sharpness will hurt straight-line stability. Every gearing change that improves acceleration reduces top speed. A great tune is not about maximizing every stat — it is about finding the right balance for the specific race you are entering. Our <a href="../tools">FH6 Tuning Calculator</a> can help you quickly generate baseline setups for any car, but this guide will teach you how to fine-tune from there.</p>
+
+<h2>Beginner Tuning: The Fundamentals</h2>
+
+<p>If you have never opened the tuning menu in Forza before, start here. These five parameters account for 80% of the performance difference between a bad tune and a good one.</p>
+
+<h3>Tire Pressure</h3>
+<p>Tire pressure is the easiest adjustment with the most noticeable effect. Lower pressure increases the contact patch (more grip) but causes more heat buildup and slower steering response. Higher pressure reduces rolling resistance (better top speed) and sharpens initial turn-in but reduces maximum grip. A good starting point for most road cars is 28-29 PSI front and 27-28 PSI rear. For off-road builds, drop to 25-26 PSI front and rear to increase the contact patch on loose surfaces. For drift builds, run higher rear pressure (30-31 PSI) to reduce rear grip and encourage controlled slides.</p>
+
+<h3>Gearing (Final Drive)</h3>
+<p>The final drive ratio is the single most impactful tuning parameter for lap times. Short gearing (higher numerical final drive, e.g., 4.00) gives faster acceleration but a lower top speed. Tall gearing (lower numerical final drive, e.g., 3.20) sacrifices acceleration for higher top speed. The rule of thumb: tune your final drive so that you hit your top speed in 6th gear about 90% of the way down the longest straight on the track. If you never use 6th gear, your gearing is too short. If you spend more than 2 seconds at the rev limiter, your gearing is too tall. For online racing where tracks are unpredictable, a slightly shorter setup is safer — acceleration matters more in traffic than theoretical top speed.</p>
+
+<h3>Springs &amp; Ride Height</h3>
+<p>Ride height should be set as low as possible without the car bottoming out on curbs and bumps. Lower center of gravity means less body roll and better cornering, but bottoming out kills grip instantly. Springs control how stiff the suspension is. Stiffer springs reduce body roll (faster cornering) but make the car twitchy over bumps. Softer springs improve traction over uneven surfaces but introduce more body roll. A balanced beginner setup: set ride height about 10-15% above minimum, and set springs about 20% stiffer than default. Drive for 3 laps and adjust based on whether the car feels too bouncy (soften) or too skittish (stiffen slightly, then raise ride height 2-3mm).</p>
+
+<h3>Anti-Roll Bars (ARB)</h3>
+<p>Anti-roll bars resist body roll during cornering. Soft ARB allows more independent wheel movement (better traction on bumps), while stiff ARB reduces body roll (sharper cornering) but can cause inside wheel lift. The front ARB controls understeer and oversteer balance: stiffer front = more understeer (car refuses to turn), softer front = more oversteer (rear wants to come around). A safe starting point: front ARB 1-2 clicks softer than rear. This gives a mild tendency toward oversteer on turn-in, which is easier to manage with throttle than understeer.</p>
+
+<h3>Camber &amp; Toe</h3>
+<p>Camber is the vertical tilt of the wheel. Negative camber (top of the wheel tilts inward) improves cornering grip because the tire's contact patch stays flat during body roll. Track tires are optimized around 1.5-2.5 degrees of negative camber. Street driving uses near-zero camber for tire longevity. In FH6, start at -1.8 front and -1.2 rear, then increase rear negative camber by 0.2 increments until you notice straight-line braking instability. Toe angle is the horizontal tilt. Front toe-out (-0.1 to -0.3) sharpens steering response. Rear toe-in (+0.2 to +0.5) improves stability during acceleration and braking. This combination — front toe-out with rear toe-in — is the standard performance setup for 90% of builds.</p>
+
+<h2>Intermediate Tuning: Damping &amp; Differential</h2>
+
+<p>Once you have the basics dialed in, the next layer of tuning fine-tunes how the car behaves dynamically — how weight transfers during braking, acceleration, and corner transitions.</p>
+
+<h3>Rebound &amp; Bump Stiffness</h3>
+<p>Damping controls how fast the suspension moves. Bump stiffness controls compression (when the wheel hits a bump or curb). Rebound stiffness controls extension (when the wheel comes back down after a bump). Stiffer bump = harsher over bumps but better support in corners. Stiffer rebound = more controlled weight transfer but slower suspension recovery. A good baseline: rebound 5.5-6.5 front, 6.5-7.5 rear; bump 2.5-3.5 front, 2.0-3.0 rear. The rear should always have stiffer rebound than the front to prevent the rear end from bouncing during braking and acceleration transitions. If the car feels "floaty" after corner entry, increase rebound. If it skips over bumps, soften bump stiffness.</p>
+
+<h3>Differential Setup</h3>
+<p>The differential controls how much power is sent to each wheel and how freely the wheels can spin at different speeds. For AWD cars, you have front, center, and rear differential adjustments. For RWD, only the rear. For FWD, only the front. Acceleration lock controls how much the differential locks when accelerating — higher values (60-80%) give better traction out of corners but cause understeer. Lower values (30-50%) allow inside wheel spin but can make the car unstable under power. Deceleration lock controls behavior when off-throttle — higher values improve trail-braking rotation but make the car twitchy. Start with 40% acceleration and 20% deceleration on both front and rear differentials for AWD, then adjust: increase rear accel lock if the car understeers on exit; decrease front accel lock if the car pushes in tight corners.</p>
+
+<h3>Aero Tuning</h3>
+<p>Adjustable aero (front splitter, rear wing) directly affects downforce and drag. More downforce = more cornering grip but slower top speed from drag. In FH6, aero is simplified compared to simulation titles — you only adjust front and rear downforce levels. The rule: set front downforce to 75-85% of maximum for most road circuits, then balance rear to match. If the car understeers at high speed, increase rear downforce. If it oversteers, increase front downforce or decrease rear. For top-speed builds (highway sprints, The Eliminator), run minimum downforce. For technical circuits, run maximum. The drag penalty from high downforce costs roughly 5-10 mph on long straights, so consider that trade-off when choosing your build.</p>
+
+<h2>Advanced Tuning: Competitive &amp; Specialized Setups</h2>
+
+<p>These techniques are what separate top-1% Rivals racers from the pack. They require precise understanding of weight transfer, tire heat modeling, and track-specific optimization.</p>
+
+<h3>ARB Stagger for Track Types</h3>
+<p>Advanced tuners use different ARB settings for different track characteristics. On tracks with many high-speed sweepers (like the highway circuit), run balanced ARB with slightly stiffer front to maintain stability. On tracks with tight chicanes and hairpins (like the stadium section), run softer front ARB with stiffer rear to rotate the car aggressively at low speed. On tracks with heavy curb usage (many FH6 circuits have large curbs), soften both ARBs to allow the suspension to absorb curbs without unsettling the car. The key insight: ARB affects <em>progressive</em> grip loss, while springs affect <em>initial</em> grip loss. Use springs for first-corner behavior and ARBs for long-corner stability.</p>
+
+<h3>Tire Heat Management</h3>
+<p>FH6 models tire temperature with meaningful effects on grip. Cold tires (first lap) have significantly less grip — this is why your first flying lap in Rivals is always slower. Hot tires (sustained hard driving) start greasy and lose peak grip after about 4-5 laps of aggressive cornering. Tire pressure is your heat management tool. Lower pressure increases heating rate but also increases peak grip and overheating risk. Higher pressure slows heating, extends the optimal window, but reduces peak grip. For short races (3 laps or fewer), run slightly lower pressure for maximum grip from lap 2 onward. For longer races (5+ laps), run slightly higher pressure to preserve tires through the full race distance. This is the difference between a 1:45.2 and a 1:46.8 when it matters.</p>
+
+<h3>A-Class PI Optimization</h3>
+<p>At advanced level, PI (Performance Index) optimization becomes a game in itself. The goal is to maximize performance within a class cap by spending PI efficiently. Every part costs PI — some parts give more performance per PI than others. The classic advanced trick: use race tires (expensive PI but huge grip gain) and offset by running lower PI parts elsewhere. For example, on an A-class build (PI 800 cap), race tires cost roughly 40 PI compared to street tires. You can recover 20-30 PI by running a slightly heavier wheels, older engine block, or non-race transmission. The net result: a car with race grip that should be S1-class, squeezed into A-class. This is the foundation of "meta" builds. Use our <a href="../tools">Tuning Calculator</a> to experiment with part combinations before spending credits.</p>
+
+<h3>Weight Transfer Exploitation</h3>
+<p>Every tune setting ultimately controls how weight transfers during driving. Advanced drivers use weight transfer deliberately. Trail-braking (holding brakes slightly while turning in) transfers weight to the front tires, increasing front grip and rotating the car. To use this effectively, you need a tune that responds to trail-braking — softer front bump with stiffer front rebound allows the front to settle during trail-braking without bouncing. When the weight is at the front, the rear is light — that means you can use throttle to bring the rear around. A properly tuned car does not need handbrake for most corners; weight transfer tuning gives you all the rotation you need through pedal timing alone. This level of tuning typically saves 1-2 seconds per lap compared to a basic tune.</p>
+
+<h2>Tuning Workflow: Step by Step</h2>
+
+<p>Rather than adjusting random parameters and hoping for improvement, follow this systematic tuning workflow:</p>
+
+<ol>
+  <li><strong>Baseline first.</strong> Reset everything to default. Drive 3 clean laps on a track you know well. Note lap time and specific problem corners.</li>
+  <li><strong>Set ride height and tire pressure.</strong> Lowest ride height that avoids scraping. Tire pressure 28/28 baseline, adjust for surface.</li>
+  <li><strong>Dial in gearing.</strong> Adjust final drive so 6th gear redline matches the end of the longest straight.</li>
+  <li><strong>Set springs.</strong> Start 20% stiffer than default. Drive. Soften if too bouncy, stiffen if too much body roll.</li>
+  <li><strong>Adjust damping.</strong> Set rebound 6.0/7.0 and bump 3.0/2.5 as starting point. Fine-tune based on corner entry behavior.</li>
+  <li><strong>Set ARB.</strong> Start with front one click softer than rear. Adjust based on corner balance.</li>
+  <li><strong>Set camber and toe.</strong> Start -1.8/-1.2 camber and -0.1/+0.2 toe. Adjust based on tire wear indicators.</li>
+  <li><strong>Fine-tune diff and aero.</strong> Only after everything else feels good. These are the final 2% tweaks.</li>
+  <li><strong>Drive 5 more laps.</strong> If the tune feels good consistently, save it. If not, identify the specific issue and adjust the relevant parameter.</li>
+  <li><strong>Compare against a known tune.</strong> Download a popular community tune for the same car. Drive both back to back. Identify what you like more about each setup and merge the best elements.</li>
+</ol>
+
+<h2>Common Tuning Mistakes</h2>
+
+<p>Even experienced tuners fall into these traps. Avoid them and your tunes will immediately improve.</p>
+
+<ul>
+  <li><strong>Too much negative camber.</strong> More negative camber does not mean more grip. Past -2.5 degrees on most tires, you lose contact patch area and straight-line braking performance suffers. The tire wear indicator in FH6 preview shows contact patch quality — if the center third of the tire is not touching, you have too much camber.</li>
+  <li><strong>Lowering too far.</strong> Bottomed-out suspension is slower than slightly higher suspension that stays planted. If your car scrapes audibly on any curb, raise ride height by 3-5mm. The sound of scraping is your suspension being ineffective.</li>
+  <li><strong>Ignoring tires.</strong> Tuning cannot fix bad tire choice. Race tires are mandatory for serious competition. If you are running sport tires on an A-class build, your tune can only compensate so much. Upgrade tires before spending time on fine-tuning.</li>
+  <li><strong>Copying pro tunes blindly.</strong> Top players tune for their specific driving style. If you cannot control a pro tune, it is not a bad tune — it is tuned for a different driver. Always adjust community tunes to your preferences rather than forcing yourself to adapt.</li>
+</ul>
+
+<section class="related-articles">
+  <h3>Related Articles</h3>
+  <ul>
+    <li><a href="fh6-best-drift-cars-and-tuning-setup">FH6 Best Drift Cars &amp; Tuning Setup</a> &mdash; Top drift car builds and specialized drift tuning tips</li>
+    <li><a href="fh6-best-starter-car-what-should-you-buy-first">FH6 Best Starter Car</a> &mdash; First car recommendations and early game tuning strategy</li>
+    <li><a href="fh6-credits-farming-guide-best-money-methods">FH6 Credits Farming Guide</a> &mdash; Earn credits fast to afford upgrades and part swaps</li>
+  </ul>
+</section>
+
+<section class="faq-section">
+  <h2>FH6 Tuning FAQ</h2>
+
+  <div class="faq-item">
+    <h4>What is the best all-around tune for FH6?</h4>
+    <p>The best all-around tune depends on your car and class, but a solid universal starting point is: Tire Pressure 29 PSI front / 28 PSI rear, Springs 85% stiffness front / 78% rear, Ride Height as low as the track permits without scraping, Rebound Stiffness 5.8 front / 6.8 rear, Bump Stiffness 3.2 front / 2.8 rear, Front ARB softer than rear for rotation, Camber -1.8 front / -1.2 rear, Toe -0.1 front / +0.2 rear, Final Drive set for 170-180 mph top speed, differential 40% accel / 20% decel both ends.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Do I need to tune every car in FH6?</h4>
+    <p>No, you do not need to tune every car. Default tunes are adequate for casual play and Horizon Tour co-op. Custom tunes are only necessary for competitive online racing, Rivals leaderboard chasing, or high-difficulty Drivatar races. For most players, downloading a community tune is faster and better than learning to tune yourself.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>What is the difference between a street tune and a drift tune?</h4>
+    <p>A street (grip) tune prioritizes cornering speed and stability with stiff springs, low ride height, and aggressive camber. A drift tune prioritizes controlled oversteer using softer rear springs, higher ride height, and a differential with high acceleration lock but low deceleration lock to keep the rear wheels spinning. Drift tunes also run wider rear tire pressure for controlled slides.</p>
+  </div>
+</section>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#ff6b35">Wiki</span></h3>
+      <p data-i18n="footer_tagline">Your complete Forza Horizon 6 guide, database, and tools hub.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_guides_heading">Guides</h4>
+      <a href="../beginner-guide" data-i18n="nav_beginner_guide">Beginner Guide</a>
+      <a href="../guides" data-i18n="footer_guides_complete">Complete Guides</a>
+      <a href="../guides#tierlist" data-i18n="footer_guides_best_cars">Best Cars by Class</a>
+      <a href="../guides#money" data-i18n="footer_guides_money">Money Farming</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_db_heading">Database</h4>
+      <a href="../cars" data-i18n="nav_car_list">Car List</a>
+      <a href="../map" data-i18n="footer_db_map">Map & Locations</a>
+      <a href="../compare-cars">Compare Cars</a>
+      <a href="../compare" data-i18n="footer_db_compare">FH5 vs FH6</a>
+      <a href="../requirements" data-i18n="nav_requirements">Requirements</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_explore_heading">Explore</h4>
+      <a href="../tools" data-i18n="nav_tools">Tools</a>
+      <a href="../download" data-i18n="nav_download">Download</a>
+      <a href="../faq" data-i18n="nav_faq">FAQ</a>
+      <a href="../about">About</a>
+      <a href="./">Blog</a>
+      <a href="../contact" data-i18n="footer_explore_contact">Contact</a>
+      <a href="../privacy-policy">Privacy Policy</a>
+      <a href="../terms-of-service">Terms of Service</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
+  </div>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: July 20, 2026</p>
+</footer>
+<script defer src="../js/i18n.js"></script>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+<script defer src="../js/ui.js?v=2"></script>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

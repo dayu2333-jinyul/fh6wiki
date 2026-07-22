@@ -34,9 +34,32 @@ body {
   --radius-sm: 6px;  --radius-md: 8px;  --radius-lg:  10px;
   --radius-xl: 14px; --radius-full: 12px;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}/* ── Fan-made disclaimer banner ── */
+.disclaimer-banner {
+  background: linear-gradient(135deg, #1a1a2e, #0d1b2a);
+  border: 1px solid var(--color-warning);
+  border-left: 4px solid var(--color-warning);
+  color: #e0e0e0;
+  padding: 10px 20px;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.5;
 }
-
-
+.disclaimer-banner a { color: #f0c040; text-decoration: underline; }
+.disclaimer-banner a:hover { color: #fff; }
+/* About page content disclaimer box */
+.disclaimer-box {
+  background: linear-gradient(135deg, #1a1a2e, #0d1b2a);
+  border: 1px solid var(--color-warning);
+  border-left: 4px solid var(--color-warning);
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin: 20px 0;
+  font-size: 14px;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+.disclaimer-box strong { color: var(--color-warning); }
 
 .skip-link {
   position: absolute;

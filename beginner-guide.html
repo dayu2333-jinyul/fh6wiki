@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="canonical" href="https://fh6wiki.com/beginner-guide">
-  <meta name="description" content="Forza Horizon 6 beginner guide — how to start playing FH6. Forza Horizon 6 beginner tips for first car choice, fast credits farming, race types explained">
-  <title>FH6 Beginner Guide — How to Start Forza Horizon 6 (2026)</title>
+  <meta name="description" content="New to Forza Horizon 6? Step-by-step FH6 beginner guide covers first car choice, how to start racing, credits farming fast, tuning basics, and 7 common mistakes to avoid. Start here.">
+  <title>FH6 Beginner Guide — How to Start Forza Horizon 6 (2026) | Step-by-Step</title>
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 <link rel="preload" as="style" href="css/style.css">
 <link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
@@ -26,7 +26,6 @@
   <meta name="twitter:title" content="FH6 Beginner Guide — How to Start Forza Horizon 6 (2026)">
   <meta name="twitter:description" content="New to Forza Horizon? Start here. First car, credits, race types, tuning — everything a beginner needs in one place.">
   <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
-<script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
 
 
@@ -62,7 +61,7 @@
   <div class="nav-menu" id="navMenu">
     <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
     <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
-	    <a href="car-tier-list" data-nav="tierlist">🏆 Tier List</a>
+	    <a href="car-tier-list" data-nav="tierlist"><i data-lucide="trophy"></i> Tier List</a>
     <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
     <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
     <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
@@ -71,29 +70,29 @@
     <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
     <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
     <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
-	    <a href="editions" data-nav="editions">💿 Editions</a>
-	    <a href="patch-notes" data-nav="patchnotes">📋 Patch Notes</a>
+	    <a href="editions" data-nav="editions"><i data-lucide="disc"></i> Editions</a>
+	    <a href="patch-notes" data-nav="patchnotes"><i data-lucide="clipboard"></i> Patch Notes</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
       <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
-        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+        <span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span>
       </button>
       <div class="lang-dropdown" id="langDropdown">
-        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
-        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
-        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
-        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
-        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
-        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
-        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
-        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
       </div>
     </div>
   </div>
 </nav>
 
 <section class="hero">
-  <div class="hero-badge" data-i18n="bg_hero_badge">🎓 Start Here</div>
+  <div class="hero-badge" data-i18n="bg_hero_badge"><i data-lucide="graduation-cap"></i> Start Here</div>
   <h1 data-i18n="bg_hero_title">FH6 Beginner Guide — What I Wish I Knew Before Starting</h1>
   <p data-i18n="bg_hero_desc">Never touched a Forza game? Cool, I got you. This is the stuff I wish someone told me before I wasted 200 hours doing everything wrong in FH5. I've put over 400 hours into Forza Horizon games across FH4, FH5, and now FH6 — and honestly, most of the "beginner guides" out there read like they were written by someone who played for 3 hours and copied the tutorial text. This one's different. I'm gonna tell you what actually matters, what to skip, and how to not be broke and confused 10 hours in.</p>
 </section>
@@ -312,8 +311,8 @@
 
   <p style="color:#b0b0b0;font-size:15px;line-height:1.8;margin-bottom:10px;"><strong style="color:#fff">Goliath earnings per budget tier (3-lap session, ~25min):</strong></p>
   <ul style="color:#b0b0b0;font-size:14px;line-height:2.0;list-style:none;padding-left:0;margin-bottom:16px">
-  <li style="padding:6px 0;border-bottom:1px solid #1e1e36">💎 <strong style="color:#fff">Premium tier (Sesto / Jesko):</strong> ~160-170K per session / ~400K per hour — requires 2-3M upfront investment</li>
-  <li style="padding:6px 0;border-bottom:1px solid #1e1e36">⭐ <strong style="color:#fff">Mid tier (F40 / S1 builds):</strong> ~140-155K per session / ~350K per hour — requires 120K-3M upfront</li>
+  <li style="padding:6px 0;border-bottom:1px solid #1e1e36"><i data-lucide="diamond"></i> <strong style="color:#fff">Premium tier (Sesto / Jesko):</strong> ~160-170K per session / ~400K per hour — requires 2-3M upfront investment</li>
+  <li style="padding:6px 0;border-bottom:1px solid #1e1e36"><i data-lucide="star"></i> <strong style="color:#fff">Mid tier (F40 / S1 builds):</strong> ~140-155K per session / ~350K per hour — requires 120K-3M upfront</li>
   <li style="padding:6px 0">🆕 <strong style="color:#fff">Budget tier (BAC Mono / RS6):</strong> ~115-125K per session / ~250K per hour — accessible to anyone past the first 3 hours</li>
   </ul>
 
@@ -340,7 +339,7 @@
   </ul>
 
 <div style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);border:2px solid #ff6b35;border-radius:12px;padding:24px;margin:32px 0">
-<h2 style="margin-top:0;color:#ff6b35">✅ 8-Step FH6 Quick Start Checklist</h2>
+<h2 style="margin-top:0;color:#ff6b35"><i data-lucide="check-circle"></i> 8-Step FH6 Quick Start Checklist</h2>
 <ol style="color:#ccc;font-size:15px;line-height:2.0;padding-left:20px">
 <li><strong>Pick your first car — go AWD.</strong> The Lancer Evo IX MR and Subaru WRX STI both come with AWD stock. They grip every surface and are competitive in A class. RWD starters like the Mustang will make your first dirt race miserable. Trust me on this one.</li>
 <li><strong>Clear all 5 showcase events before doing anything else.</strong> Each drops a free car, and combined they're worth roughly 1 million credits. Rush through the intro races, unlock the first Horizon site, then immediately do every showcase on your map. Don't get sidetracked by the 50 other icons that appear — showcases first, everything else later.</li>
@@ -354,7 +353,7 @@
 </div>
 
 <div style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);border:2px solid #ff6b35;border-radius:12px;padding:24px;margin:32px 0">
-<h2 style="margin-top:0;color:#ff6b35">📋 8-Step FH6 Quick Start — Step by Step</h2>
+<h2 style="margin-top:0;color:#ff6b35"><i data-lucide="clipboard"></i> 8-Step FH6 Quick Start — Step by Step</h2>
 <table style="width:100%;border-collapse:collapse;color:#ccc;font-size:14px;margin-top:16px">
 <thead>
 <tr style="text-align:left;border-bottom:2px solid #2a2a40">
@@ -417,13 +416,13 @@
 </table>
 </div>
 
-<h2>📖 Recommended Reading</h2>
+<h2><i data-lucide="book-open"></i> Recommended Reading</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-bottom:32px">
-<a href="guides/money-farming" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35">💰 Credit Farming Guide</strong><br><span style="color:#999;font-size:13px">Every money-making method ranked — auction house strategies, Goliath optimization, wheelspin flipping, and seasonal events.</span></a>
-<a href="tuning-guide" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35">🔧 Complete Tuning Guide</strong><br><span style="color:#999;font-size:13px">Tire pressure, gearing, camber, differential — every setting explained with class-specific tuning tables.</span></a>
-<a href="guides/best-starter-cars" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35">🚗 Best Starter Cars</strong><br><span style="color:#999;font-size:13px">Top picks for every budget and race type — road, dirt, cross country, and street scene with prices and PI ratings.</span></a>
-<a href="guides/festival-playlist" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35">📅 Festival Playlist Guide</strong><br><span style="color:#999;font-size:13px">Weekly rewards, exclusive cars, Forzathon points — don't miss another seasonal drop. Updated every Thursday.</span></a>
-<a href="guides/fast-travel" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35">🗺️ Fast Travel Guide</strong><br><span style="color:#999;font-size:13px">All 50 fast travel board locations, house unlocks, and how to get completely free fast travel anywhere.</span></a>
+<a href="guides/money-farming" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35"><i data-lucide="wallet"></i> Credit Farming Guide</strong><br><span style="color:#999;font-size:13px">Every money-making method ranked — auction house strategies, Goliath optimization, wheelspin flipping, and seasonal events.</span></a>
+<a href="tuning-guide" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35"><i data-lucide="wrench"></i> Complete Tuning Guide</strong><br><span style="color:#999;font-size:13px">Tire pressure, gearing, camber, differential — every setting explained with class-specific tuning tables.</span></a>
+<a href="guides/best-starter-cars" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35"><i data-lucide="car"></i> Best Starter Cars</strong><br><span style="color:#999;font-size:13px">Top picks for every budget and race type — road, dirt, cross country, and street scene with prices and PI ratings.</span></a>
+<a href="guides/festival-playlist" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35"><i data-lucide="calendar"></i> Festival Playlist Guide</strong><br><span style="color:#999;font-size:13px">Weekly rewards, exclusive cars, Forzathon points — don't miss another seasonal drop. Updated every Thursday.</span></a>
+<a href="guides/fast-travel" style="background:#12122a;border:1px solid #252545;border-radius:8px;padding:16px;text-decoration:none;color:#fff;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'"><strong style="color:#ff6b35"><i data-lucide="map"></i> Fast Travel Guide</strong><br><span style="color:#999;font-size:13px">All 50 fast travel board locations, house unlocks, and how to get completely free fast travel anywhere.</span></a>
 </div>
 
 </div>
@@ -455,6 +454,7 @@
       <a href="download" data-i18n="nav_download">Download</a>
       <a href="faq" data-i18n="nav_faq">FAQ</a>
       <a href="about">About</a>
+      <a href="blog/" data-i18n="footer_explore_blog">Blog</a>
       <a href="contact" data-i18n="footer_explore_contact">Contact</a>
       <a href="privacy-policy">Privacy Policy</a>
       <a href="terms-of-service">Terms of Service</a>
@@ -464,7 +464,7 @@
     <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
   </div>
 
-<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">📅 Last updated: 2026-07-10 · Author: FH6 Wiki Team</p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-07-10 · Author: FH6 Wiki Team</p>
 </footer>
 
 
@@ -475,9 +475,9 @@
 </p>
 
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
 <script defer src="js/ui.js?v=2"></script>
-<button class="fab-search" aria-label="Quick search">🔍</button>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
 <script>
 window.CHURNSENSE_CONFIG = {
   projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
@@ -488,5 +488,18 @@ window.CHURNSENSE_CONFIG = {
   })()
 };
 </script>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/beginner-guide">FH6 Beginner Guide — Start Here</a></li>
+<li><a href="/guides/best-starter-cars">FH6 Best Starter Cars — What to Buy First</a></li>
+<li><a href="/cars">FH6 Car List — 85+ Vehicles with Stats</a></li>
+<li><a href="/tuning-guide">FH6 Tuning Guide — Complete Settings Explained</a></li>
+<li><a href="/guides/money-farming">FH6 Credit Farming Guide — Every Method Ranked</a></li>
+</ul>
+</section>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </body>
 </html>

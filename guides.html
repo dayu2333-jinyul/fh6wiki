@@ -42,7 +42,6 @@
   <meta name="twitter:description" content="Forza Horizon 6 complete guides — money farming, best cars by class, beginner tips, tuning guide, and race type strategies.">
   <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
 
-<script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
 
 </head>
@@ -57,7 +56,7 @@
   <div class="nav-menu" id="navMenu">
     <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
     <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
-	    <a href="car-tier-list" data-nav="tierlist">🏆 Tier List</a>
+	    <a href="car-tier-list" data-nav="tierlist"><i data-lucide="trophy"></i> Tier List</a>
     <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
     <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
     <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
@@ -66,22 +65,22 @@
     <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
     <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
     <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
-	    <a href="editions" data-nav="editions">💿 Editions</a>
-	    <a href="patch-notes" data-nav="patchnotes">📋 Patch Notes</a>
+	    <a href="editions" data-nav="editions"><i data-lucide="disc"></i> Editions</a>
+	    <a href="patch-notes" data-nav="patchnotes"><i data-lucide="clipboard"></i> Patch Notes</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
       <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
-        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+        <span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span>
       </button>
       <div class="lang-dropdown" id="langDropdown">
-        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
-        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
-        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
-        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
-        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
-        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
-        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
-        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
       </div>
     </div>
   </div>
@@ -101,31 +100,31 @@
 
   <!-- ═══════════ POPULAR GUIDES ═══════════ -->
   <div style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);border:2px solid #ff6b35;border-radius:12px;padding:24px;margin-bottom:32px">
-    <h2 style="margin-top:0;color:#ff6b35">🔥 Most Popular Right Now</h2>
+    <h2 style="margin-top:0;color:#ff6b35"><i data-lucide="flame"></i> Most Popular Right Now</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
       <a href="guides/tuning-guide" style="text-decoration:none;background:#0d0d1a;border-radius:8px;padding:16px;border:1px solid #333;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#333'">
-        <div style="font-size:24px;margin-bottom:8px">🔧</div>
+        <div style="font-size:24px;margin-bottom:8px"><i data-lucide="wrench"></i></div>
         <div style="color:#fff;font-weight:700;margin-bottom:4px">Deep Tuning Guide</div>
         <div style="color:#888;font-size:13px">Per-gear settings, suspension calibration, differential setup &amp; aero balancing — with share codes I've actually tested. If you're tired of grabbing random tunes that understeer like a boat.</div>
-        <div style="color:#ff6b35;font-size:12px;margin-top:8px">→ Read guide</div>
+        <div style="color:#ff6b35;font-size:12px;margin-top:8px"><i data-lucide="arrow-right"></i> Read guide</div>
       </a>
       <a href="guides/auction-house-guide" style="text-decoration:none;background:#0d0d1a;border-radius:8px;padding:16px;border:1px solid #333;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#333'">
-        <div style="font-size:24px;margin-bottom:8px">🏪</div>
+        <div style="font-size:24px;margin-bottom:8px"><i data-lucide="store"></i></div>
         <div style="color:#fff;font-weight:700;margin-bottom:4px">Auction House Guide</div>
         <div style="color:#888;font-size:13px">Sniping techniques, seasonal hold strategy, legendary seller status — and how to flip cars for 20M credits. The auction house is the real endgame.</div>
-        <div style="color:#ff6b35;font-size:12px;margin-top:8px">→ Read guide</div>
+        <div style="color:#ff6b35;font-size:12px;margin-top:8px"><i data-lucide="arrow-right"></i> Read guide</div>
       </a>
       <a href="guides/drifting-tips" style="text-decoration:none;background:#0d0d1a;border-radius:8px;padding:16px;border:1px solid #333;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#333'">
         <div style="font-size:24px;margin-bottom:8px">💨</div>
         <div style="color:#fff;font-weight:700;margin-bottom:4px">Drifting Tips &amp; Tricks</div>
         <div style="color:#888;font-size:13px">Best drift cars, tune setups, scoring mechanics breakdown — and how to 3-star every drift zone without wanting to yeet your controller.</div>
-        <div style="color:#ff6b35;font-size:12px;margin-top:8px">→ Read guide</div>
+        <div style="color:#ff6b35;font-size:12px;margin-top:8px"><i data-lucide="arrow-right"></i> Read guide</div>
       </a>
       <a href="guides/legendary-cars" style="text-decoration:none;background:#0d0d1a;border-radius:8px;padding:16px;border:1px solid #333;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#333'">
-        <div style="font-size:24px;margin-bottom:8px">⭐</div>
+        <div style="font-size:24px;margin-bottom:8px"><i data-lucide="star"></i></div>
         <div style="color:#fff;font-weight:700;margin-bottom:4px">Legendary Cars</div>
         <div style="color:#888;font-size:13px">All legendary car unlock methods, current market values, and which ones are worth the insane grind vs. which ones are just garage decorations.</div>
-        <div style="color:#ff6b35;font-size:12px;margin-top:8px">→ Read guide</div>
+        <div style="color:#ff6b35;font-size:12px;margin-top:8px"><i data-lucide="arrow-right"></i> Read guide</div>
       </a>
     </div>
   </div>
@@ -133,7 +132,7 @@
   <div class="guide-nav">
     <a href="guides/fh6-everything-we-know" class="guide-nav-card" style="border-color:#ff6b35">
       <span class="guide-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="6" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-      <span class="guide-nav-label"><span>🔥 Everything We Know (2026)</span><small>Release date, map, cars, new features — one complete roundup</small></span>
+      <span class="guide-nav-label"><span><i data-lucide="flame"></i> Everything We Know (2026)</span><small>Release date, map, cars, new features — one complete roundup</small></span>
     </a>
     <a href="guides/money-farming" class="guide-nav-card">
       <span class="guide-nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M9 9.5h4.5c0.8 0 1.5 0.7 1.5 1.5s-0.7 1.5-1.5 1.5H9.5"/></svg></span>
@@ -242,16 +241,16 @@
 
   <!-- ═══════════ NEW: EXPANDED GUIDES (2026-07-08) ═══════════ -->
   <div style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);border:2px solid #444;border-radius:12px;padding:24px;margin-bottom:32px">
-    <h2 style="margin-top:0;color:#ff6b35">📚 All Guides</h2>
+    <h2 style="margin-top:0;color:#ff6b35"><i data-lucide="book"></i> All Guides</h2>
 
-    <h3 style="color:#fff;margin:20px 0 10px;font-size:16px">🎮 Game Mode Guides</h3>
+    <h3 style="color:#fff;margin:20px 0 10px;font-size:16px"><i data-lucide="gamepad-2"></i> Game Mode Guides</h3>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;margin-bottom:20px">
       <a href="guides/rivals-mode-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🎯 Rivals Mode Guide</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="target"></i> Rivals Mode Guide</div>
         <div style="color:#777;font-size:11px;line-height:1.4">How the leaderboard ladder works and how to climb it</div>
       </a>
       <a href="guides/horizon-open-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🌐 Horizon Open Guide</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="globe"></i> Horizon Open Guide</div>
         <div style="color:#777;font-size:11px;line-height:1.4">PvP racing, drift, playground games — what to expect</div>
       </a>
       <a href="guides/eventlab-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
@@ -263,35 +262,35 @@
         <div style="color:#777;font-size:11px;line-height:1.4">Challenge cards, completion strategy, and the reward grind</div>
       </a>
       <a href="guides/eliminator-strategy-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🏆 Eliminator Strategy</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="trophy"></i> Eliminator Strategy</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Battle royale tactics, car drops, and final showdowns</div>
       </a>
       <a href="guides/photo-mode-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">📸 Photo Mode Guide</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="camera"></i> Photo Mode Guide</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Advanced settings, composition, and getting featured</div>
       </a>
       <a href="guides/livery-design-advanced" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🎨 Livery Design Advanced</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="palette"></i> Livery Design Advanced</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Vinyl group tricks and pro-level editor techniques</div>
       </a>
       <a href="guides/auction-house-strategy" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🏪 Auction House Strategy</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="store"></i> Auction House Strategy</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Sniping, seasonal holds, and hitting Legendary status</div>
       </a>
       <a href="guides/seasonal-playlist-strategy" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">📅 Seasonal Playlist Strategy</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="calendar"></i> Seasonal Playlist Strategy</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Maxing points efficiently and prioritizing challenges</div>
       </a>
       <a href="guides/credit-farming-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">💰 Credit Farming Guide</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wallet"></i> Credit Farming Guide</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Every method ranked, tested, and compared for efficiency</div>
       </a>
       <a href="guides/convoy-etiquette-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🚗 Convoy Etiquette Guide</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="car"></i> Convoy Etiquette Guide</div>
         <div style="color:#777;font-size:11px;line-height:1.4">How to be a good convoy member and avoid getting kicked</div>
       </a>
       <a href="guides/forzathon-live-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🎪 Forzathon Live Guide</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="tent"></i> Forzathon Live Guide</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Arcade events, point maximization, and group coordination</div>
       </a>
       <a href="guides/barn-finds-strategy" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
@@ -299,7 +298,7 @@
         <div style="color:#777;font-size:11px;line-height:1.4">All locations, unlock conditions, and restoration tips</div>
       </a>
       <a href="guides/skill-points-farming" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⭐ Skill Points Farming</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="star"></i> Skill Points Farming</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Best spots, multiplier stacking, and car mastery optimization</div>
       </a>
       <a href="guides/wheelspin-optimization-guide" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
@@ -340,166 +339,166 @@
       </a>
     </div>
 
-    <h3 style="color:#fff;margin:20px 0 10px;font-size:16px">🔧 Advanced Driving Techniques</h3>
+    <h3 style="color:#fff;margin:20px 0 10px;font-size:16px"><i data-lucide="wrench"></i> Advanced Driving Techniques</h3>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;margin-bottom:20px">
       <a href="guides/trail-braking" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Trail Braking</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Trail Braking</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Carry brake into corners for deeper entry and faster exit</div>
       </a>
       <a href="guides/throttle-control" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Throttle Control</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Throttle Control</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Managing power delivery for grip and corner exit speed</div>
       </a>
       <a href="guides/clutch-kick" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Clutch Kick</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Clutch Kick</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Manual clutch technique for drifting and rapid rotation</div>
       </a>
       <a href="guides/scandinavian-flick" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Scandinavian Flick</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Scandinavian Flick</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Weight transfer setup for tight corners and dirt racing</div>
       </a>
       <a href="guides/left-foot-braking" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Left Foot Braking</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Left Foot Braking</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Brake while on throttle to stabilize the car mid-corner</div>
       </a>
       <a href="guides/racing-line" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Racing Line</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Racing Line</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Inside, outside, and apex theory applied to FH6 tracks</div>
       </a>
       <a href="guides/manual-shifting" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Manual Shifting</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Manual Shifting</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Why manual beats automatic and how to learn fast</div>
       </a>
       <a href="guides/weight-transfer" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Weight Transfer</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Weight Transfer</div>
         <div style="color:#777;font-size:11px;line-height:1.4">How car balance affects grip, turn-in, and stability</div>
       </a>
       <a href="guides/corner-exit" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Corner Exit</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Corner Exit</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Getting on the power early without losing the rear</div>
       </a>
       <a href="guides/overtaking" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Overtaking Strategy</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Overtaking Strategy</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Clean passing techniques for online racing</div>
       </a>
       <a href="guides/drafting" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Drafting & Slipstream</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Drafting & Slipstream</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Aerodynamics, speed boost, and passing tactics</div>
       </a>
       <a href="guides/rain-racing" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Rain Racing</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Rain Racing</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Wet weather setup, tire choice, and driving adjustments</div>
       </a>
       <a href="guides/jump-landing" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Jump Landing</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Jump Landing</div>
         <div style="color:#777;font-size:11px;line-height:1.4">How to land cleanly and maintain speed after jumps</div>
       </a>
       <a href="guides/controller-settings" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">🔧 Controller Settings</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="wrench"></i> Controller Settings</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Dead zones, sensitivity, and button mapping for faster laps</div>
       </a>
     </div>
 
-    <h3 style="color:#fff;margin:20px 0 10px;font-size:16px">⚔️ Car vs Car Comparisons</h3>
+    <h3 style="color:#fff;margin:20px 0 10px;font-size:16px"><i data-lucide="swords"></i> Car vs Car Comparisons</h3>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;margin-bottom:8px">
       <a href="guides/honda-civic-type-r-vs-volkswagen-golf-r" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Civic Type R vs Golf R</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Civic Type R vs Golf R</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Hot hatch showdown</div>
       </a>
       <a href="guides/toyota-gr-yaris-vs-subaru-wrx-sti-s209" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ GR Yaris vs WRX STI</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> GR Yaris vs WRX STI</div>
         <div style="color:#777;font-size:11px;line-height:1.4">AWD rally specials face off</div>
       </a>
       <a href="guides/mazda-mx-5-miata-vs-subaru-brz" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Miata vs BRZ</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Miata vs BRZ</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Lightweight RWD comparison</div>
       </a>
       <a href="guides/toyota-gr-supra-vs-nissan-370z-nismo" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ GR Supra vs 370Z Nismo</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> GR Supra vs 370Z Nismo</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Modern vs classic Japanese sports</div>
       </a>
       <a href="guides/mitsubishi-lancer-evo-ix-vs-subaru-impreza-22b-sti" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Evo IX vs Impreza 22B</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Evo IX vs Impreza 22B</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Iconic rally rivals</div>
       </a>
       <a href="guides/toyota-sprinter-trueno-gt-apex-vs-mazda-rx-7-spirit-r" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ AE86 vs RX-7 Spirit R</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> AE86 vs RX-7 Spirit R</div>
         <div style="color:#777;font-size:11px;line-height:1.4">JDM legends compared</div>
       </a>
       <a href="guides/ford-mustang-dark-horse-vs-chevrolet-camaro-zl1" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Mustang Dark Horse vs Camaro ZL1</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Mustang Dark Horse vs Camaro ZL1</div>
         <div style="color:#777;font-size:11px;line-height:1.4">American muscle matchup</div>
       </a>
       <a href="guides/dodge-challenger-srt-demon-vs-ford-mustang-dark-horse" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Demon vs Dark Horse</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Demon vs Dark Horse</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Drag strip kings</div>
       </a>
       <a href="guides/ford-gt-vs-chevrolet-corvette-z06" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Ford GT vs Corvette Z06</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Ford GT vs Corvette Z06</div>
         <div style="color:#777;font-size:11px;line-height:1.4">American supercar battle</div>
       </a>
       <a href="guides/ford-bronco-raptor-vs-ford-f-150-raptor-r" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Bronco Raptor vs F-150 Raptor R</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Bronco Raptor vs F-150 Raptor R</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Off-road Ford showdown</div>
       </a>
       <a href="guides/bmw-m4-competition-vs-audi-r8-v10-plus" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ M4 Competition vs R8 V10</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> M4 Competition vs R8 V10</div>
         <div style="color:#777;font-size:11px;line-height:1.4">German engineering duel</div>
       </a>
       <a href="guides/porsche-911-gt3-rs-vs-mclaren-720s" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ 911 GT3 RS vs 720S</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> 911 GT3 RS vs 720S</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Track weapon comparison</div>
       </a>
       <a href="guides/porsche-911-turbo-s-vs-lamborghini-huracan-tecnica" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ 911 Turbo S vs Huracan Tecnica</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> 911 Turbo S vs Huracan Tecnica</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Everyday supercar vs exotic</div>
       </a>
       <a href="guides/lamborghini-huracan-tecnica-vs-ferrari-296-gtb" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Huracan Tecnica vs 296 GTB</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Huracan Tecnica vs 296 GTB</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Italian supercar rivals</div>
       </a>
       <a href="guides/porsche-taycan-turbo-s-vs-audi-rs-e-tron-gt" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Taycan vs RS e-tron GT</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Taycan vs RS e-tron GT</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Electric performance compared</div>
       </a>
       <a href="guides/nissan-gt-r-r34-vs-toyota-supra-mk4" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ R34 GT-R vs Supra MK4</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> R34 GT-R vs Supra MK4</div>
         <div style="color:#777;font-size:11px;line-height:1.4">90s JDM icons</div>
       </a>
       <a href="guides/honda-nsx-r-vs-nissan-skyline-gtr-v-spec-ii" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ NSX-R vs Skyline GT-R</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> NSX-R vs Skyline GT-R</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Japanese precision vs power</div>
       </a>
       <a href="guides/nissan-gtr-nismo-vs-acura-nsx" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ GT-R Nismo vs NSX</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> GT-R Nismo vs NSX</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Modern Japanese supercars</div>
       </a>
       <a href="guides/bugatti-chiron-super-sport-vs-koenigsegg-jesko" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Chiron SS vs Jesko</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Chiron SS vs Jesko</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Hypercar speed battle</div>
       </a>
       <a href="guides/rimac-nevera-vs-lotus-evija" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Nevera vs Evija</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Nevera vs Evija</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Electric hypercar face-off</div>
       </a>
       <a href="guides/ferrari-laferrari-vs-mclaren-p1" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ LaFerrari vs P1</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> LaFerrari vs P1</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Holy Trinity comparison</div>
       </a>
       <a href="guides/mercedes-amg-one-vs-aston-martin-valkyrie" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ AMG ONE vs Valkyrie</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> AMG ONE vs Valkyrie</div>
         <div style="color:#777;font-size:11px;line-height:1.4">F1 tech for the road</div>
       </a>
       <a href="guides/ferrari-f40-competizione-vs-jaguar-xj220" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ F40 C vs XJ220</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> F40 C vs XJ220</div>
         <div style="color:#777;font-size:11px;line-height:1.4">90s supercar legends</div>
       </a>
       <a href="guides/lamborghini-countach-lpi-800-4-vs-lamborghini-aventador-svj" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Countach vs Aventador SVJ</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Countach vs Aventador SVJ</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Lamborghini past vs present</div>
       </a>
       <a href="guides/toyota-land-cruiser-vs-ford-bronco-raptor" style="text-decoration:none;background:#0d0d1a;border-radius:6px;padding:10px 12px;border:1px solid #2a2a3a;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#2a2a3a'">
-        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px">⚔️ Land Cruiser vs Bronco Raptor</div>
+        <div style="color:#fff;font-size:13px;font-weight:600;margin-bottom:2px"><i data-lucide="swords"></i> Land Cruiser vs Bronco Raptor</div>
         <div style="color:#777;font-size:11px;line-height:1.4">Off-road SUV comparison</div>
       </a>
     </div>
@@ -560,11 +559,11 @@
   </div>
 
   <!-- ═══════════ AUCTION HOUSE ADVANCED ═══════════ -->
-  <h3 style="margin-top:32px">🏪 Auction House Flipping — How the Rich Players Stay Rich</h3>
+  <h3 style="margin-top:32px"><i data-lucide="store"></i> Auction House Flipping — How the Rich Players Stay Rich</h3>
 
   <div class="card-grid card-grid-3">
     <div class="info-card">
-      <div class="info-card-head" style="color:#ff6b35">📉 Buy Window Timing</div>
+      <div class="info-card-head" style="color:#ff6b35"><i data-lucide="trending-down"></i> Buy Window Timing</div>
       <div class="info-card-body">
         <div class="kv-row"><span>Thursday evenings (UTC)</span>New Festival Playlist drops — players rush-sell last week's reward cars at bargain prices. Best buying window.</div>
         <div class="kv-row"><span>Saturday–Sunday peak</span>Highest player count = most listings = most competition. Prices dip but sniping is harder.</div>
@@ -573,7 +572,7 @@
     </div>
 
     <div class="info-card">
-      <div class="info-card-head" style="color:#ff6b35">🎯 What to Flip</div>
+      <div class="info-card-head" style="color:#ff6b35"><i data-lucide="target"></i> What to Flip</div>
       <div class="info-card-body">
         <div class="kv-row"><span>Festival exclusives</span>Cars only available from weekly playlist (20–80 pts rewards). Buy during the season at 2M–5M. Sell 3 weeks later at 8M–20M.</div>
         <div class="kv-row"><span>Forzathon Shop cars</span>Some cost only 400–800 FP. Resell at auction for 2M–8M. Check weekly.</div>
@@ -582,9 +581,9 @@
     </div>
 
     <div class="info-card">
-      <div class="info-card-head" style="color:#ff6b35">⚡ Sniping Technique</div>
+      <div class="info-card-head" style="color:#ff6b35"><i data-lucide="zap"></i> Sniping Technique</div>
       <div class="info-card-body">
-        <div class="kv-row"><span>Search setup</span>Set max buyout 20–50% below market. Spam: Search → Y (buyout) → B (confirm). Repeat fast. Each cycle ~3 seconds.</div>
+        <div class="kv-row"><span>Search setup</span>Set max buyout 20–50% below market. Spam: Search <i data-lucide="arrow-right"></i> Y (buyout) <i data-lucide="arrow-right"></i> B (confirm). Repeat fast. Each cycle ~3 seconds.</div>
         <div class="kv-row"><span>Horizon Backstage pass</span>Use passes to claim cars, then sell immediately. Some Backstage cars sell for 10M+ credits.</div>
         <div class="kv-row"><span>Legendary status goal</span>50,000 downloads/uses/likes on a livery or tune = Legendary rank = sell ANY car at 20M buyout price.</div>
       </div>
@@ -599,7 +598,7 @@
     <div class="info-card-body">
       <div class="kv-row"><span data-i18n="guides_skill_chain_car">Best car</span><span data-i18n="guides_skill_chain_car_desc">Hoonigan RS200 or BMW M6 FE — both unlock a 7× skill multiplier in their mastery tree.</span></div>
       <div class="kv-row"><span data-i18n="guides_skill_chain_location">Best location</span><span data-i18n="guides_skill_chain_location_desc">Desert Basin dunes — wide open, few obstacles, ideal for chaining drifts, jumps, and wreckage.</span></div>
-      <div class="kv-row"><span data-i18n="guides_skill_chain_rotation">Rotation</span><span data-i18n="guides_skill_chain_rotation_desc">Drift → Air → Wreckage → Speed → Near Miss. Rotate skills to avoid diminishing returns.</span></div>
+      <div class="kv-row"><span data-i18n="guides_skill_chain_rotation">Rotation</span><span data-i18n="guides_skill_chain_rotation_desc">Drift <i data-lucide="arrow-right"></i> Air <i data-lucide="arrow-right"></i> Wreckage <i data-lucide="arrow-right"></i> Speed <i data-lucide="arrow-right"></i> Near Miss. Rotate skills to avoid diminishing returns.</span></div>
       <div class="kv-row highlight"><span data-i18n="guides_skill_chain_max">Max output</span><span data-i18n="guides_skill_chain_max_desc">500,000 pts × 7× multiplier = 3.5M per chain, yielding ~10 skill points.</span></div>
     </div>
   </div>
@@ -703,15 +702,15 @@
   </div>
 
   <!-- ═══════════ RACE TYPE QUICK REFERENCE ═══════════ -->
-  <h3 style="margin-top:28px">📊 Quick Cheat Sheet</h3>
+  <h3 style="margin-top:28px"><i data-lucide="bar-chart"></i> Quick Cheat Sheet</h3>
   <table>
     <tr><th>Type</th><th>Best Car Class</th><th>Top Pick</th><th>Key Tune</th><th>Difficulty</th></tr>
-    <tr><td>🏁 Road Racing</td><td>S1 / S2</td><td>Koenigsegg Jesko</td><td>Max grip, min ride height, stiff springs</td><td>⭐⭐</td></tr>
-    <tr><td>🪨 Dirt Racing</td><td>A / S1</td><td>Subaru WRX STI S209</td><td>Rally tires, soft springs, AWD 70% rear bias</td><td>⭐⭐⭐</td></tr>
-    <tr><td>🏔️ Cross Country</td><td>A / B</td><td>Ford F-150 Raptor</td><td>Max ride height, soft springs, locked diff</td><td>⭐⭐</td></tr>
-    <tr><td>🌃 Street Scene</td><td>S1 / A</td><td>Porsche 911 GT3 RS</td><td>High grip, balanced aero, quick brake response</td><td>⭐⭐⭐⭐</td></tr>
-    <tr><td>⚡ Drag Racing</td><td>S1 / S2</td><td>Rimac Nevera</td><td>0° camber, max tire pressure, long gearing</td><td>⭐</td></tr>
-    <tr><td>💨 Drift Zones</td><td>A / S1</td><td>Toyota Supra GR</td><td>Drift tires, max rear ARB, RWD, −3° camber</td><td>⭐⭐⭐⭐⭐</td></tr>
+    <tr><td>🏁 Road Racing</td><td>S1 / S2</td><td>Koenigsegg Jesko</td><td>Max grip, min ride height, stiff springs</td><td><i data-lucide="star"></i><i data-lucide="star"></i></td></tr>
+    <tr><td>🪨 Dirt Racing</td><td>A / S1</td><td>Subaru WRX STI S209</td><td>Rally tires, soft springs, AWD 70% rear bias</td><td><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></td></tr>
+    <tr><td>🏔️ Cross Country</td><td>A / B</td><td>Ford F-150 Raptor</td><td>Max ride height, soft springs, locked diff</td><td><i data-lucide="star"></i><i data-lucide="star"></i></td></tr>
+    <tr><td>🌃 Street Scene</td><td>S1 / A</td><td>Porsche 911 GT3 RS</td><td>High grip, balanced aero, quick brake response</td><td><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></td></tr>
+    <tr><td><i data-lucide="zap"></i> Drag Racing</td><td>S1 / S2</td><td>Rimac Nevera</td><td>0° camber, max tire pressure, long gearing</td><td><i data-lucide="star"></i></td></tr>
+    <tr><td>💨 Drift Zones</td><td>A / S1</td><td>Toyota Supra GR</td><td>Drift tires, max rear ARB, RWD, −3° camber</td><td><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></td></tr>
   </table>
 
   <!-- ═══════════ TUNING ═══════════ -->
@@ -798,6 +797,8 @@
       <a href="tools" data-i18n="nav_tools">Tools</a>
       <a href="download" data-i18n="nav_download">Download</a>
       <a href="faq" data-i18n="nav_faq">FAQ</a>
+      <a href="about">About</a>
+      <a href="blog/" data-i18n="footer_explore_blog">Blog</a>
       <a href="contact" data-i18n="footer_explore_contact">Contact</a>
       <a href="privacy-policy">Privacy Policy</a>
       <a href="terms-of-service">Terms of Service</a>
@@ -807,7 +808,7 @@
     <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
   </div>
 
-<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">📅 Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
 </footer>
 
 
@@ -819,9 +820,9 @@
 </p>
 
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
 <script defer src="js/ui.js?v=2"></script>
-<button class="fab-search" aria-label="Quick search">🔍</button>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
 <script>
 window.CHURNSENSE_CONFIG = {
   projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
@@ -832,5 +833,6 @@ window.CHURNSENSE_CONFIG = {
   })()
 };
 </script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </body>
 </html>

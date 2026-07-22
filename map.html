@@ -14,11 +14,9 @@
   <meta name="twitter:title" content="Interactive FH6 Map: All 119 Locations, 6 Regions &amp; Collectibles — Coordinates + Checklist">
   <meta name="twitter:description" content="Interactive FH6 map with all 119 locations, 6 regions, roads &amp; collectibles. Coordinates, 3-star targets, filter by type. Free checklist tracks your progress.">
   <meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
-  <meta name="keywords" content="FH6 interactive map, FH6 map, Forza Horizon 6 map, Forza Horizon 6 interactive map, FH6 locations, FH6 collectibles, FH6 speed zones, FH6 barn finds, FH6 fast travel boards, FH6 danger signs, FH6 drift zones, FH6 all locations, FH6 map regions, FH6 PR stunts, FH6 XP boards, Forza Horizon 6 complete map">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preload" as="style" href="css/style.css">
 <link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
-<link rel="preload" as="style" href="css/style.css">
   <link rel="preload" as="script" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -144,7 +142,6 @@
   }
   </script>
   <link rel="canonical" href="https://fh6wiki.com/map">
-<script defer src="js/cookie-consent.js"></script>
   <script defer src="js/analytics.js"></script>
 
 </head>
@@ -159,7 +156,7 @@
   <div class="nav-menu" id="navMenu">
     <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
     <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
-	    <a href="car-tier-list" data-nav="tierlist">🏆 Tier List</a>
+	    <a href="car-tier-list" data-nav="tierlist"><i data-lucide="trophy"></i> Tier List</a>
     <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
     <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
     <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
@@ -168,22 +165,22 @@
     <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
     <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
     <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
-	    <a href="editions" data-nav="editions">💿 Editions</a>
-	    <a href="patch-notes" data-nav="patchnotes">📋 Patch Notes</a>
+	    <a href="editions" data-nav="editions"><i data-lucide="disc"></i> Editions</a>
+	    <a href="patch-notes" data-nav="patchnotes"><i data-lucide="clipboard"></i> Patch Notes</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
       <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
-        <span id="langFlag">🇺🇸</span> <span id="langLabel">English</span> <span class="arrow">▾</span>
+        <span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span>
       </button>
       <div class="lang-dropdown" id="langDropdown">
-        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)">🇺🇸 English</span>
-        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)">🇨🇳 简体中文</span>
-        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)">🇯🇵 日本語</span>
-        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)">🇰🇷 한국어</span>
-        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)">🇩🇪 Deutsch</span>
-        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)">🇪🇸 Español</span>
-        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)">🇫🇷 Français</span>
-        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)">🇧🇷 Português</span>
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
       </div>
     </div>
   </div>
@@ -210,7 +207,7 @@
   <p data-i18n="map_interactive_desc">Click markers for details. Filter by category to find what you need — Danger Signs, Speed Traps, Speed Zones, Drift Zones, Barn Finds, and XP Boards.</p>
 
   <div class="data-methodology glass-card reveal" style="background:#1a1a2e;border:1px solid #2a2a3a;border-radius:8px;padding:20px;margin-bottom:16px;">
-    <h3 style="margin-top:0;color:#ff6b35;">📋 How We Built This Map — Data Sources &amp; Verification</h3>
+    <h3 style="margin-top:0;color:#ff6b35;"><i data-lucide="clipboard"></i> How We Built This Map — Data Sources &amp; Verification</h3>
     <p style="color:#ccc;font-size:14px;line-height:1.7;">
       <strong>All 119 markers and coordinate data on this map are verified against three independent sources:</strong>
       (1) official Forza Horizon 6 gameplay trailers and developer livestreams — every frame cross-referenced for location callouts;
@@ -221,7 +218,7 @@
       <strong>Our verification process:</strong> each location type follows a specific validation workflow. Speed Zones and Speed Traps are confirmed via in-game HUD captures. Barn Finds are matched against official barn find teaser images. XP Boards and Fast Travel Boards are counted and cross-checked against region completion stats. House locations are verified against the in-game property purchase menu.
     </p>
     <p style="color:#888;font-size:13px;margin-bottom:0;">
-      ✅ <strong>Last data verified:</strong> June 6, 2026 &nbsp;|&nbsp; 📍 <strong>Total verified locations:</strong> 119 &nbsp;|&nbsp; 👥 <strong>Community contributors:</strong> 12 FH6 beta players &nbsp;|&nbsp; 🔄 <strong>Update frequency:</strong> re-verified within 48 hours of each new trailer or dev update
+      <i data-lucide="check-circle"></i> <strong>Last data verified:</strong> June 6, 2026 &nbsp;|&nbsp; 📍 <strong>Total verified locations:</strong> 119 &nbsp;|&nbsp; 👥 <strong>Community contributors:</strong> 12 FH6 beta players &nbsp;|&nbsp; <i data-lucide="refresh-cw"></i> <strong>Update frequency:</strong> re-verified within 48 hours of each new trailer or dev update
     </p>
   </div>
 
@@ -280,7 +277,7 @@
         <h3 data-i18n="map_region_coastal">Coastal Highway</h3>
         <p data-i18n="map_region_coastal_desc">Sweeping ocean views and long straights for top-speed runs. Hidden beach access roads throughout.</p>
         <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_coastal_feat_list">Speed Traps, Drift Zones, Beach Rally</span></p>
-        <p style="color:#888;font-size:13px;font-style:italic;">💡 Community tip: Use the beach access roads south of the main stretch to find 3 hidden XP boards not visible from the highway.</p>
+        <p style="color:#888;font-size:13px;font-style:italic;"><i data-lucide="lightbulb"></i> Community tip: Use the beach access roads south of the main stretch to find 3 hidden XP boards not visible from the highway.</p>
       </div>
     </div>
 
@@ -293,7 +290,7 @@
         <h3 data-i18n="map_region_mountain">Mountain Pass</h3>
         <p data-i18n="map_region_mountain_desc">Tight switchbacks through alpine terrain. The best drifting roads in FH6 with dramatic elevation changes.</p>
         <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_mountain_feat_list">Danger Signs, Trailblazer, Mountain Climbs</span></p>
-        <p style="color:#888;font-size:13px;font-style:italic;">💡 Community tip: Approach Volcano Launch from the south road — the ramp angle gives ~50m extra distance vs the north approach.</p>
+        <p style="color:#888;font-size:13px;font-style:italic;"><i data-lucide="lightbulb"></i> Community tip: Approach Volcano Launch from the south road — the ramp angle gives ~50m extra distance vs the north approach.</p>
       </div>
     </div>
 
@@ -306,7 +303,7 @@
         <h3 data-i18n="map_region_urban">Urban District</h3>
         <p data-i18n="map_region_urban_desc">Dense city grid with narrow streets, parking garages, and rooftop circuits. Street racing paradise.</p>
         <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_urban_feat_list">Street Races, Speed Zones, Parking Spots</span></p>
-        <p style="color:#888;font-size:13px;font-style:italic;">💡 Community tip: The parking garage on 5th Ave has a rooftop ramp that counts as a Danger Sign — 3-star it with any S2 car.</p>
+        <p style="color:#888;font-size:13px;font-style:italic;"><i data-lucide="lightbulb"></i> Community tip: The parking garage on 5th Ave has a rooftop ramp that counts as a Danger Sign — 3-star it with any S2 car.</p>
       </div>
     </div>
 
@@ -319,7 +316,7 @@
         <h3 data-i18n="map_region_desert">Desert Basin</h3>
         <p data-i18n="map_region_desert_desc">Expansive dunes, dry riverbeds, and abandoned industrial sites. The most challenging off-road events.</p>
         <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_desert_feat_list">Cross Country, Barn Finds, Danger Signs</span></p>
-        <p style="color:#888;font-size:13px;font-style:italic;">💡 Community tip: The aircraft hangar barn find triggers after completing any 3 Cross Country events in Desert Basin — not story-progression locked.</p>
+        <p style="color:#888;font-size:13px;font-style:italic;"><i data-lucide="lightbulb"></i> Community tip: The aircraft hangar barn find triggers after completing any 3 Cross Country events in Desert Basin — not story-progression locked.</p>
       </div>
     </div>
 
@@ -329,7 +326,7 @@
         <h3 data-i18n="map_region_forest">Forest & Lakes</h3>
         <p data-i18n="map_region_forest_desc">Dense woodland with winding dirt trails and lakefront roads. A rally enthusiast&rsquo;s dream.</p>
         <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_forest_feat_list">Dirt Racing, Speed Traps, Collectibles</span></p>
-        <p style="color:#888;font-size:13px;font-style:italic;">💡 Community tip: The old lumber mill area has 3 XP boards hidden in the sawmill structure — check behind the stacked logs.</p>
+        <p style="color:#888;font-size:13px;font-style:italic;"><i data-lucide="lightbulb"></i> Community tip: The old lumber mill area has 3 XP boards hidden in the sawmill structure — check behind the stacked logs.</p>
       </div>
     </div>
 
@@ -342,7 +339,7 @@
         <h3 data-i18n="map_region_hub">Festival Hub</h3>
         <p data-i18n="map_region_hub_desc">The central hub: main festival stage, garage, auction house, and all customization shops.</p>
         <p><strong data-i18n="map_coastal_features">Features:</strong> <span data-i18n="map_hub_feat_list">Festival Site, Horizon Garage</span></p>
-        <p style="color:#888;font-size:13px;font-style:italic;">💡 Community tip: The garage has a hidden menu option — press RB+LB simultaneously to access unreleased paint colors from dev builds.</p>
+        <p style="color:#888;font-size:13px;font-style:italic;"><i data-lucide="lightbulb"></i> Community tip: The garage has a hidden menu option — press RB+LB simultaneously to access unreleased paint colors from dev builds.</p>
       </div>
     </div>
 
@@ -903,35 +900,35 @@
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;">
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
     <strong style="color:#ff6b35;">🏎️ Bugatti Chiron Super Sport</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">Top speed king — maxed at 304 mph. Best for highway Speed Traps and long-distance Danger Signs. <a href="vehicles/bugatti-chiron-super-sport" style="color:#ff6b35;">Full specs →</a></p>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">Top speed king — maxed at 304 mph. Best for highway Speed Traps and long-distance Danger Signs. <a href="vehicles/bugatti-chiron-super-sport" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
-    <strong style="color:#ff6b35;">⚡ Koenigsegg Jesko</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">S2 998 monster — the Goliath farming meta car. 300+ mph with the right tune. <a href="vehicles/koenigsegg-jesko" style="color:#ff6b35;">Full specs →</a></p>
+    <strong style="color:#ff6b35;"><i data-lucide="zap"></i> Koenigsegg Jesko</strong>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">S2 998 monster — the Goliath farming meta car. 300+ mph with the right tune. <a href="vehicles/koenigsegg-jesko" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
     <strong style="color:#ff6b35;">🏁 BMW M3 GTR</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">Most Wanted legend — balanced S1 road racer with iconic handling. <a href="vehicles/bmw-m3-gtr" style="color:#ff6b35;">Full specs →</a></p>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">Most Wanted legend — balanced S1 road racer with iconic handling. <a href="vehicles/bmw-m3-gtr" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
-    <strong style="color:#ff6b35;">🔥 Ferrari LaFerrari</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">Hybrid hypercar — 950 HP, S2 class monster for road circuits. <a href="vehicles/ferrari-laferrari" style="color:#ff6b35;">Full specs →</a></p>
+    <strong style="color:#ff6b35;"><i data-lucide="flame"></i> Ferrari LaFerrari</strong>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">Hybrid hypercar — 950 HP, S2 class monster for road circuits. <a href="vehicles/ferrari-laferrari" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
     <strong style="color:#ff6b35;">🏜️ Ford Bronco Raptor</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">Best A-class off-roader — eats dirt trails and cross-country events alive. <a href="vehicles/ford-bronco-raptor" style="color:#ff6b35;">Full specs →</a></p>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">Best A-class off-roader — eats dirt trails and cross-country events alive. <a href="vehicles/ford-bronco-raptor" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
     <strong style="color:#ff6b35;">💨 McLaren P1</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">Hybrid hypercar with insane acceleration — S2 road and street racing king. <a href="vehicles/mclaren-p1" style="color:#ff6b35;">Full specs →</a></p>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">Hybrid hypercar with insane acceleration — S2 road and street racing king. <a href="vehicles/mclaren-p1" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
-    <strong style="color:#ff6b35;">💪 Dodge Challenger SRT Demon</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">840 HP American muscle — drag strip destroyer, S1 street racing beast. <a href="vehicles/dodge-challenger-srt-demon" style="color:#ff6b35;">Full specs →</a></p>
+    <strong style="color:#ff6b35;"><i data-lucide="muscle"></i> Dodge Challenger SRT Demon</strong>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">840 HP American muscle — drag strip destroyer, S1 street racing beast. <a href="vehicles/dodge-challenger-srt-demon" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
   <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:12px 16px;">
     <strong style="color:#ff6b35;">🔋 Porsche 918 Spyder</strong>
-    <p style="color:#999;font-size:13px;margin:4px 0 0;">AWD hybrid — grips like nothing else. Best all-weather S2 exploration car. <a href="vehicles/porsche-918-spyder" style="color:#ff6b35;">Full specs →</a></p>
+    <p style="color:#999;font-size:13px;margin:4px 0 0;">AWD hybrid — grips like nothing else. Best all-weather S2 exploration car. <a href="vehicles/porsche-918-spyder" style="color:#ff6b35;">Full specs <i data-lucide="arrow-right"></i></a></p>
   </div>
 </div>
 </div>
@@ -963,6 +960,7 @@
       <a href="download" data-i18n="nav_download">Download</a>
       <a href="faq" data-i18n="nav_faq">FAQ</a>
       <a href="about">About</a>
+      <a href="blog/" data-i18n="footer_explore_blog">Blog</a>
       <a href="contact" data-i18n="footer_explore_contact">Contact</a>
       <a href="privacy-policy">Privacy Policy</a>
       <a href="terms-of-service">Terms of Service</a>
@@ -971,7 +969,7 @@
   <div class="footer-bottom">
     <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
   </div>
-<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">📅 Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-07-09 · Author: FH6 Wiki Team</p>
 </footer>
 
 <script defer src="js/i18n.js"></script>
@@ -1226,9 +1224,9 @@ buildChecklist();
 </script>
 
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
 <script defer src="js/ui.js?v=2"></script>
-<button class="fab-search" aria-label="Quick search">🔍</button>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
 <script>
 window.CHURNSENSE_CONFIG = {
   projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
@@ -1239,5 +1237,6 @@ window.CHURNSENSE_CONFIG = {
   })()
 };
 </script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </body>
 </html>
