@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-page="blog">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide">
+<link rel="alternate" hreflang="zh" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide?lang=ko">
+<link rel="alternate" hreflang="de" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide?lang=de">
+<link rel="alternate" hreflang="es" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide?lang=es">
+<link rel="alternate" hreflang="fr" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide?lang=fr">
+<link rel="alternate" hreflang="pt" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/blog/fh6-eventlab-creator-guide">
+
+<meta name="description" content="FH6 EventLab complete creator guide: how to build custom races, prop placement tips, blueprint sharing, rules of play system, and advanced track design techniques.">
+<title>FH6 EventLab Creator Guide: Custom Races & Blueprints | FH6 Wiki</title>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"FH6 EventLab Creator Guide: Custom Races & Blueprints",
+    "url":"https://fh6wiki.com/blog/fh6-eventlab-creator-guide",
+    "datePublished":"2026-07-26",
+    "dateModified":"2026-07-26",
+    "author":{"@type":"Person","name":"Alex Chen"},
+    "publisher":{"@type":"Organization","name":"FH6 Wiki"},
+    "description":"Complete Forza Horizon 6 EventLab creator guide covering custom race building, prop placement techniques, blueprint sharing workflow, rules of play system configuration, and advanced track design principles.",
+    "mainEntityOfPage":{"@type":"WebPage","@id":"https://fh6wiki.com/blog/fh6-eventlab-creator-guide"},
+    "keywords":"fh6 eventlab, fh6 eventlab guide, forza horizon 6 eventlab, fh6 custom races, fh6 blueprint sharing, fh6 track builder"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"How do I create a custom race in FH6 EventLab?","acceptedAnswer":{"@type":"Answer","text":"Open EventLab from the pause menu or the Horizon Festival site, select 'Create New Event', then choose your starting point on the map. Place checkpoints by driving or manually positioning them. Set the race type (circuit, point-to-point, or sprint), vehicle class restrictions, number of laps, and weather conditions. Add props like barriers, ramps, and decorations using the prop placement menu. Test your track before publishing. Once satisfied, publish via the 'Share Blueprint' option to make it available to other players."}},
+      {"@type":"Question","name":"What are the prop budget limits in FH6 EventLab?","acceptedAnswer":{"@type":"Answer","text":"FH6 EventLab has a prop budget of 500 individual props per event, up from 200 in FH5. Each prop category (structures, ramps, decorations, barriers, lighting) has its own sub-limit. Complex animated props like the stunt ramp and loop-the-loop sections count as 3-5 props each toward the total. The map grid size is approximately 4 square kilometers around your starting point. If you exceed the prop budget, you must remove props before publishing or saving."}},
+      {"@type":"Question","name":"How do I share my FH6 EventLab creation?","acceptedAnswer":{"@type":"Answer","text":"After testing and saving your EventLab creation, go to the 'My Events' tab and select 'Share' on the event you want to publish. You must set a share code description, choose event tags, and set a photo thumbnail. Shared events appear in the community EventLab browser under your gamertag. Players can search for your event by share code, event name, or your gamertag. Popular events with high play counts and positive ratings get surfaced to the front page of EventLab."}}
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="preload" as="style" href="../css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+<link rel="stylesheet" href="../css/style.css">
+  <meta property="og:title" content="FH6 EventLab Creator Guide: Custom Races & Blueprints">
+  <meta property="og:description" content="Complete FH6 EventLab guide: custom race building, prop placement, blueprint sharing, and rules of play.">
+  <meta property="og:image" content="https://fh6wiki.com/images/eventlab.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/blog/fh6-eventlab-creator-guide">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 EventLab Creator Guide: Custom Races & Blueprints">
+  <meta name="twitter:description" content="Build custom races in FH6 EventLab: prop tips, blueprint sharing, rules system, and track design.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/eventlab.jpg">
+  <script defer src="../js/analytics.js"></script>
+<script>window.__i18nPreload = {"footer_db_compare":"FH5 vs FH6","footer_db_heading":"Database","footer_db_map":"Map & Locations","footer_disclaimer":"FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.","footer_explore_contact":"Contact","footer_explore_heading":"Explore","footer_guides_best_cars":"Best Cars by Class","footer_guides_complete":"Complete Guides","footer_guides_heading":"Guides","footer_guides_money":"Money Farming","footer_tagline":"Your complete Forza Horizon 6 guide, database, and tools hub. Faster answers, cleaner layouts, fewer dead ends.","nav_beginner_guide":"Beginner Guide","nav_car_list":"Car List","nav_compare":"Compare Cars","nav_download":"Download","nav_faq":"FAQ","nav_guides":"Guides","nav_home":"Home","nav_map":"Map","nav_requirements":"Requirements","nav_tools":"Tools"};</script>
+<style>
+.guide-content { max-width:820px; margin:0 auto }
+.guide-content h2 { margin-top:36px; border-bottom:1px solid #2a2d33; padding-bottom:8px }
+.guide-content h3 { margin-top:28px; color:#ff6b35 }
+.guide-content p, .guide-content li { color:#bbb; line-height:1.7 }
+.guide-content ul, .guide-content ol { padding-left:20px }
+.guide-content ul li { margin-bottom:6px }
+.post-header { margin-bottom:32px; padding-bottom:16px; border-bottom:1px solid #2a2d33 }
+.post-header h1 { margin-bottom:6px }
+.post-header .post-meta { color:#888; font-size:14px }
+.related-articles { margin-top:48px; padding:24px; background:#1a1d23; border-radius:8px; border:1px solid #2a2d33 }
+.related-articles h3 { margin-top:0; color:#e0e0e0 }
+.related-articles ul { list-style:none; padding:0 }
+.related-articles ul li { margin-bottom:8px }
+.related-articles ul li a { color:#ff6b35; text-decoration:none }
+.related-articles ul li a:hover { text-decoration:underline }
+.faq-section { margin-top:48px }
+.faq-section h2 { color:#e0e0e0 }
+.faq-item { margin-bottom:20px; padding:16px; background:#1a1d23; border-radius:6px }
+.faq-item h4 { color:#ff6b35; margin:0 0 6px; font-size:15px }
+.faq-item p { color:#bbb; margin:0; font-size:14px; line-height:1.6 }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+    <a href="../cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
+    <a href="../map" data-nav="map" data-i18n="nav_map">Map</a>
+    <a href="../beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
+    <a href="../guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
+    <a href="../compare-cars" data-nav="compare" data-i18n="nav_compare">Compare Cars</a>
+    <a href="../download" data-nav="download" data-i18n="nav_download">Download</a>
+    <a href="../requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
+    <a href="../tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
+    <a href="../faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
+    <a href="../search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+  </div>
+</nav>
+<div class="content">
+<div class="guide-content">
+<div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="./">Blog</a> &rsaquo; <span>EventLab Guide</span></div>
+<header class="post-header">
+  <h1>FH6 EventLab Creator Guide: Build Custom Races & Blueprints</h1>
+  <p class="post-meta">Published July 26, 2026 &middot; by Alex Chen &middot; 13 min read</p>
+</header>
+
+<p>EventLab in FH6 is the most powerful track creator the Forza Horizon series has shipped. It graduated from a checkpoint-placing tool in FH4 to a full-featured level editor in FH6. You can now place 500 individual props per event, script trigger zones with custom rules of play, and build everything from rallycross circuits to gymkhana arenas to full recreations of real-world tracks. This guide covers the entire creation pipeline: starting a new event, placing functional checkpoints, building with props, setting up rules of play, testing, and publishing to the community.</p>
+
+<p>Before building, reference the <a href="../map">FH6 map</a> to scout locations for your track. Proximity to roads, elevation changes, and terrain type all affect what is possible.</p>
+
+<h2>Getting Started: Creating a New Event</h2>
+
+<p>Access EventLab from the pause menu under the Creative Hub tab, or drive to the EventLab marker at the Horizon Festival site. Select "Create New Event" and then choose a starting point. The starting point is a GPS marker you place anywhere on the map. It determines the event's center — players will spawn here, and the 4-square-kilometer buildable area extends in all directions from this point. Choose a starting point on a flat, open surface if you plan to do heavy prop construction. Building on hills forces every prop to adapt to uneven terrain, which causes visible gaps and alignment issues.</p>
+
+<p>After placing the start point, select your event type:</p>
+<ul>
+  <li><strong>Circuit Race</strong>: closed-loop track, 1-50 laps. The most versatile type for custom racing.</li>
+  <li><strong>Point-to-Point</strong>: A-to-B race. Finish line must be at least 800 meters from the start.</li>
+  <li><strong>Sprint</strong>: short point-to-point, 400m minimum. Designed for drag and short-course racing.</li>
+  <li><strong>Speed Trap/Zone</strong>: single objective event — pass through a gate at speed or maintain average speed.</li>
+  <li><strong>Drift Zone</strong>: score drifting points.</li>
+  <li><strong>Stunt Park/Gymkhana</strong>: freestyle arena with obstacles, ramps, and no fixed racing line.</li>
+</ul>
+
+<h2>Checkpoint Placement: the Foundation of a Good Track</h2>
+
+<p>Checkpoints are the green flare gates that cars must pass through in order. Missing a checkpoint resets you to before it. Placement quality determines whether your track is fun or frustrating.</p>
+
+<p><strong>Spacing:</strong> checkpoints should be 80-150 meters apart on straights, 40-80 meters apart in corners. On a corner, place one checkpoint at the entry (showing the correct line), one at the apex, and one at the exit. This triple-checkpoint pattern makes the racing line obvious to players running your track for the first time.</p>
+
+<p><strong>Width:</strong> checkpoints default to road-width. For multi-class racing, widen them by 30-50% to allow side-by-side racing. For tight technical sections, narrow them by 20% to force precision. Minimum width: about 1.5 car widths. Below that, AI drivers cannot navigate the checkpoint and will pile up.</p>
+
+<p><strong>Direction indicators:</strong> each checkpoint has an arrow that shows the direction traffic flows. Ensure every checkpoint points the correct direction. A single reversed checkpoint makes the track unplayable. Test this by running the track in the built-in test mode, which flags reversed checkpoints with a warning icon.</p>
+
+<p><strong>Elevation:</strong> checkpoints auto-snap to the ground. On jumps, manually raise the checkpoint so cars in mid-air are still recorded as passing through. A missed checkpoint mid-jump is the most common EventLab bug — if the car sails over a ground-snapped checkpoint, the game may not register it.</p>
+
+<h2>Prop Placement: Turning a Route into a Track</h2>
+
+<p>Props are the walls, ramps, decorations, and structural pieces that transform a route through open terrain into a designed race track. FH6 has approximately 350 prop types organized into seven categories.</p>
+
+<h3>Prop Budget and Limits</h3>
+<p>Total prop budget: 500 props per event. Sub-limits apply per category: you cannot spend all 500 on barriers alone. The budget indicator in the top-right corner of the prop menu shows your remaining count. Animated and complex props count more heavily — the stunt ramp with moving platforms counts as 5 props, the loop-the-loop section counts as 3, and the wall-ride section counts as 4. Plan your build around these costs. A typical 2-kilometer circuit race with full barrier walls on both sides uses approximately 150-200 barrier props. That leaves 300+ props for ramps, decorations, and lighting. A highly detailed stunt park can easily hit the 500 limit within a 500-meter area.</p>
+
+<h3>Barrier Walls and Track Boundaries</h3>
+<p>Barrier props define where the track is. FH6 offers concrete barriers, tire walls, metal guardrails, and crowd barriers as buildable props. Concrete barriers are the most versatile — they snap together cleanly, can be stacked two high, and have collision physics that cars interact with predictably. Tire walls are softer — they absorb impacts rather than stopping cars dead, which makes them better for technical sections where players will make mistakes. Metal guardrails are the thinnest option, good for defining boundaries without taking up visual space. Crowd barriers add atmosphere but have inconsistent collision — cars can sometimes clip through at high speed. Use them for visual decoration behind a primary barrier wall, not as the wall itself.</p>
+
+<p>To place a straight line of barriers: place one barrier, hold the "snap" button (RB on controller), and move to the next position. The prop system auto-calculates the angle and aligns the next piece. For curves, place individual barriers and rotate each one manually — the snap system only works for straight lines.</p>
+
+<h3>Ramps, Jumps, and Stunt Props</h3>
+<p>FH6 adds modular ramp pieces: adjustable angle, adjustable width, and adjustable launch trajectory. The angle slider goes from 15 degrees (a gentle rise) to 60 degrees (a near-vertical launch). For racing jumps, 25-35 degrees produces the best balance of distance and control. For stunt park jumps, 40-50 degrees for high-arcing launches. The launch trajectory dot shows exactly where a car traveling at the speed limit will land — use it to place landing ramps at the correct position.</p>
+
+<p>The loop-the-loop prop is new in FH6. It requires a minimum entry speed of 140 mph (225 km/h) to clear. Entry ramps should be long and straight — you need enough distance for A-class and above cars to reach 140 mph. Place checkpoint gates before and after the loop to ensure the game registers the attempt. The wall-ride section similarly requires 100+ mph entry speed and works best when followed by a jump — the momentum carries through visually.</p>
+
+<h3>Lighting and Atmosphere Props</h3>
+<p>Lighting props — floodlights, neon strips, colored spotlights — make the difference between a track that looks like it was built by a player and one that looks designed. Place floodlights at 40-60 meter intervals along straights, angled down at the track surface. Colored spotlights work for themed sections: red for danger zones, blue for water crossings, green for finish areas. The lighting props have adjustable color temperature (2,000K to 8,000K) and brightness (10-100%). For night events, set brightness to 80-100% — anything below 50% is invisible from inside a moving car.</p>
+
+<h2>Rules of Play: Scripting Custom Events</h2>
+
+<p>The Rules of Play system is EventLab's scripting engine. It is a visual trigger-and-action system: when X happens, do Y. It uses a node graph — conditions on the left, actions on the right. The system supports approximately 120 condition types and 150 action types.</p>
+
+<h3>Common Rule Setups</h3>
+
+<p><strong>Lap counter and finish trigger:</strong> condition: checkpoint pass (final checkpoint) + lap count equals target. Action: end event, display results. This is the basic race completion rule.</p>
+
+<p><strong>Speed-based scoring:</strong> condition: player speed > target speed (e.g., 150 mph). Action: add points, play sound effect. This turns any track section into an unmarked speed trap.</p>
+
+<p><strong>Time attack with countdown:</strong> condition: timer start. Action: begin countdown (10 seconds), display HUD timer. Condition: timer expires OR checkpoint pass (final). Action: end event, display time.</p>
+
+<p><strong>Eliminator mode:</strong> condition: player position = last AND lap count > 1. Action: eliminate player, display message. Each lap, the last-place car is eliminated until one remains. This requires the "Get Player Position" condition node, which reads race order from the game engine.</p>
+
+<p><strong>Weather change on trigger:</strong> condition: player enters trigger zone. Action: change weather to rain/snow/clear, display message. Trigger zones are invisible volumes you place anywhere. Players crossing them fires the condition.</p>
+
+<h3>Advanced: Chaining Rules</h3>
+<p>Multiple rules can chain. A trigger zone at the start of a technical section can: (1) change the music intensity, (2) display a driveline guidance message, (3) start a hidden timer for a challenge bonus, and (4) play a sound effect. The actions execute simultaneously when the condition fires. For sequential actions, use multiple rules with different conditions: rule 1 fires on first lap, rule 2 fires on second lap, and so on.</p>
+
+<h2>Testing Your Event</h2>
+
+<p>Before publishing, test thoroughly. The built-in test drive mode lets you run the track with any car from your garage. Test with three car types: the fastest car you have (to check for checkpoint skipping at high speed), the widest car you have (to check barrier clearances), and a car from the exact class restriction you plan to set. Run three full laps minimum. Check for: missed checkpoints (any flare that does not register as passed), prop collisions that stop the car dead (unintended hard walls), sections where the racing line disappears (checkpoints too far apart), and terrain clipping (any prop that sinks below the ground surface).</p>
+
+<p>Enable AI testing after you have verified the human route. Place eight AI drivers on the track and run a full-lap spectate. If AI cars pile up at any checkpoint, that checkpoint needs adjustment — the AI pathfinding only navigates checkpoints that are placed with clear line-of-sight from the previous one.</p>
+
+<h2>Publishing Your Blueprint</h2>
+
+<p>From the "My Events" tab, select the event and choose "Share." Fill in: event name (50 characters max — include the track type and style, e.g., "Mountain Rallycross Circuit"), description (500 characters — describe the track, vehicle class, laps, and any special rules), tags (select up to 5: circuit/drag/rallycross/stunt/drift/etc), and photo thumbnail (take a photo of the track from an elevated angle showing a key section).</p>
+
+<p>Once published, your event gets a share code — a 13-digit number other players can enter to find it. Share codes appear in the EventLab browser under "New" first, then migrate to "Trending" if play count and ratings are high within the first 48 hours. To get plays: share the code on the Forza subreddit, the official Forza Discord, and any community forums you participate in. Events with descriptive names, good photos, and at least one unique feature (custom rules, unusual prop layout, themed visual design) perform better than generic "My First Track" publications.</p>
+
+<section class="related-articles">
+  <h3>Related Articles</h3>
+  <ul>
+    <li><a href="fh6-getting-started-guide">FH6 Getting Started Guide</a> &mdash; New player fundamentals including EventLab basics</li>
+    <li><a href="fh6-map-complete-location-guide">FH6 Map Complete Location Guide</a> &mdash; Scout locations for your EventLab creations</li>
+    <li><a href="fh6-car-tier-list-2026-every-class-ranked">FH6 Car Tier List 2026</a> &mdash; Best cars for testing your custom tracks</li>
+    <li><a href="fh6-multiplayer-guide">FH6 Multiplayer Guide</a> &mdash; Run your custom events in online lobbies</li>
+  </ul>
+</section>
+
+<section class="faq-section">
+  <h2>FH6 EventLab FAQ</h2>
+
+  <div class="faq-item">
+    <h4>How do I create a custom race in FH6 EventLab?</h4>
+    <p>Open EventLab from the pause menu or Horizon Festival site. Select "Create New Event," place your starting point on the map, and choose your event type (circuit, point-to-point, sprint, etc). Place checkpoints along your route, add props for barriers and decoration, then test the track before publishing via the "Share Blueprint" option.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>What are the prop budget limits in FH6 EventLab?</h4>
+    <p>The total prop budget is 500 props per event, with sub-limits per category. Complex animated props like stunt ramps and loops count as 3-5 props each. The buildable area extends approximately 4 square kilometers around your starting point.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>How do I share my FH6 EventLab creation?</h4>
+    <p>After testing, go to "My Events," select your event, and choose "Share." Add a name, description, tags, and photo thumbnail. Your published event gets a 13-digit share code. Share it on the Forza subreddit, Discord, and community forums to get plays. Events with high play counts and ratings in the first 48 hours get surfaced to the Trending page.</p>
+  </div>
+</section>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#ff6b35">Wiki</span></h3>
+      <p data-i18n="footer_tagline">Your complete Forza Horizon 6 guide, database, and tools hub.</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_guides_heading">Guides</h4>
+      <a href="../beginner-guide" data-i18n="nav_beginner_guide">Beginner Guide</a>
+      <a href="../guides" data-i18n="footer_guides_complete">Complete Guides</a>
+      <a href="../guides#tierlist" data-i18n="footer_guides_best_cars">Best Cars by Class</a>
+      <a href="../guides#money" data-i18n="footer_guides_money">Money Farming</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_db_heading">Database</h4>
+      <a href="../cars" data-i18n="nav_car_list">Car List</a>
+      <a href="../map" data-i18n="footer_db_map">Map & Locations</a>
+      <a href="../compare-cars">Compare Cars</a>
+      <a href="../compare" data-i18n="footer_db_compare">FH5 vs FH6</a>
+      <a href="../requirements" data-i18n="nav_requirements">Requirements</a>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_explore_heading">Explore</h4>
+      <a href="../tools" data-i18n="nav_tools">Tools</a>
+      <a href="../download" data-i18n="nav_download">Download</a>
+      <a href="../faq" data-i18n="nav_faq">FAQ</a>
+      <a href="../about">About</a>
+      <a href="./">Blog</a>
+      <a href="../contact" data-i18n="footer_explore_contact">Contact</a>
+      <a href="../privacy-policy">Privacy Policy</a>
+      <a href="../terms-of-service">Terms of Service</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
+  </div>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: July 26, 2026</p>
+</footer>
+<script defer src="../js/i18n.js"></script>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+<script defer src="../js/ui.js?v=2"></script>
+<button class="fab-search" aria-label="Quick search"><i data-lucide="search"></i></button>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

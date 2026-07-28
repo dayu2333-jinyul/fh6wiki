@@ -15,6 +15,16 @@
 <meta name="twitter:title" content="兰博基尼 Sian FKP 37 调校指南 — 最佳 S2 四驱设定 | FH6 Wiki">
 <meta name="twitter:description" content="FH6 兰博基尼 Sian FKP 37 调校指南 — S2级V12混动 819hp 四驱设定，解决推头和超级电容管理，附详细调校参数、赛事推荐和常见错误。">
 <link rel="canonical" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning">
+<link rel="alternate" hreflang="zh" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning?lang=ko">
+<link rel="alternate" hreflang="de" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning?lang=de">
+<link rel="alternate" hreflang="es" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning?lang=es">
+<link rel="alternate" hreflang="fr" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning?lang=fr">
+<link rel="alternate" hreflang="pt" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/lamborghini-sian-fkp-37-tuning">
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "兰博基尼 Sian FKP 37 调校指南"}]}</script>
 <script defer src="/js/analytics.js"></script>
   <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
@@ -35,7 +45,7 @@
 
 <p>Sian 是兰博基尼第一台混动超跑——准确说是第一台用超级电容（Supercapacitor）的量产车。不像 Revuelto 有真正的 PHEV 系统和三台电机，Sian 的混动很简单：V12 自然吸气 785hp + 48V 电机 34hp，用超级电容储存刹车回收的能量然后在加速时释放。总共 819hp。在 FH6 里超级电容系统被简化了——你感觉不到电容放电的节奏变化，电机辅助感觉就像永远在线。这掩盖了真车最大的争议点（超级电容的好处和坏处），但也让 Sian 在 FH6 里变成了一台纯粹、好开的 AWD 超级跑车。</p>
 
-<p>1,595kg 配合 AWD 和 819hp，这台车的推重比跟 Countach 差不多但底盘调校明显更运动——Sian 的悬挂比 Countach 硬，转向比 Countach 快。在 S2 级你会面对 P1、918、LaFerrari 这三大神车，Sian 的战术就是扬长避短：避高速弯（比不过 P1 的主动空力），打中低速出弯（AWD 牵引力碾压 RWD）。大多数 S2 赛道的中低速弯段比高速弯段多，Sian 在这些地方可以把出弯优势累积成可观的圈速差。</p>
+<p>1,595kg 配合 AWD 和 819hp，这台车的推重比跟 Countach 差不多但底盘调校明显更运动——Sian 的悬挂比 Countach 硬，转向比 Countach 快。在 S2 级你会面对 P1、918、<a href="/vehicles/ferrari-laferrari">LaFerrari</a> 这三大神车，Sian 的战术就是扬长避短：避高速弯（比不过 P1 的主动空力），打中低速出弯（AWD 牵引力碾压 RWD）。大多数 S2 赛道的中低速弯段比高速弯段多，Sian 在这些地方可以把出弯优势累积成可观的圈速差。</p>
 
 <p>调校上，Sian 最大的短板是前轴——819hp 听起来吓人，实际上电机只贡献了 34hp，前轴没有独立电机。所以入弯的时候前轮只能靠纯机械抓地力，没有扭矩分配来帮忙。推头依然是问题，只是没有 Countach 那么严重（因为 Sian 整体更运动）。解决推头是第一优先，其次是利用 AWD 优势最大化出弯加速。</p>
 
@@ -57,7 +67,7 @@
 <p>前: 31.5 PSI, 后: 30.5 PSI。胎压设定跟 Countach 接近——重量分布相近（约 43:57 偏后），但 Sian 的悬挂更硬所以胎压可以稍高一点。前轮 31.5 PSI 保证前轴在入弯时的转向响应，后轮 30.5 PSI 配合 AWD 让出弯时后轮接触面积大。</p>
 
 <h3>齿比</h3>
-<p>终传比: 3.65 (S2)。Sian 的 7 速 ISR 变速箱跟 Countach/Aventador 是一个系列的，换挡逻辑偏慢（单离合）。齿比要利用 V12 的高转速优势——8,000+ RPM 红线意味着你可以把齿比缩得比涡轮车更短来获得出弯加速优势，而不用担心断油。3.65 在 S2 级赛道上有最好的低速弯出弯表现，极速约 350 km/h。</p>
+<p>终传比: 3.65 (S2)。Sian 的 7 速 ISR 变速箱跟 Countach/<a href="/vehicles/lamborghini-aventador">Aventador</a> 是一个系列的，换挡逻辑偏慢（单离合）。齿比要利用 V12 的高转速优势——8,000+ RPM 红线意味着你可以把齿比缩得比涡轮车更短来获得出弯加速优势，而不用担心断油。3.65 在 S2 级赛道上有最好的低速弯出弯表现，极速约 350 km/h。</p>
 
 <h3>定位</h3>
 <p>外倾角: 前 -2.5, 后 -1.8。跟 Countach 的前轮设定一样激进，原因也一样——推头。后轮 -1.8 对 Sian 来说够了，因为它的后悬挂几何比 Countach 更先进（后轮转向帮了忙）。前束: 前 -0.1, 后 0.1。前轮微外八加速入弯，后轮正前束稳定。主销后倾角: 7.5。</p>

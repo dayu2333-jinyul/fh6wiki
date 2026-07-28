@@ -17,6 +17,16 @@
 <meta name="twitter:title" content="Tesla Model S Plaid Tuning Guide — Best Setup for FH6 | FH6 Wiki">
 <meta name="twitter:description" content="Tesla Model S Plaid tuning guide for FH6 — triple-motor EV AWD, 1020hp instant torque, S2 class electric sleeper build for drag strip dominance.">
 <link rel="canonical" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning">
+<link rel="alternate" hreflang="zh" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning?lang=ko">
+<link rel="alternate" hreflang="de" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning?lang=de">
+<link rel="alternate" hreflang="es" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning?lang=es">
+<link rel="alternate" hreflang="fr" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning?lang=fr">
+<link rel="alternate" hreflang="pt" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/tesla-model-s-plaid-tuning">
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Tesla Model S Plaid Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
 </head>
@@ -38,7 +48,7 @@
 
 <p>But here's the part nobody talks about: the Plaid weighs 2,162 kg. That's more than some pickup trucks, and all of it is carried by a suspension that was designed when the Model S had half the power. The chassis engineering is genuinely impressive — the battery pack sits under the floor, dropping the center of gravity below what any combustion car can achieve — but physics doesn't care about clever packaging. Two tons is two tons, and when you ask it to change direction at speed, the tires have to deal with forces that would make a lighter car flinch. Tesla's track mode with torque vectoring helps, but in the real world the Plaid is a one-trick pony: it accelerates so violently that you forget it can't brake or corner at the same level as dedicated sports cars.</p>
 
-<p>In Forza Horizon 6, the Plaid is one of the most polarizing cars in the game. On the drag strip it's absolutely devastating — AWD with instant torque and no gear shifts means you'll gap cars with 500 more horsepower if they can't put the power down. On road circuits, the weight becomes your enemy on every corner entry and the lack of engine braking from the EV drivetrain takes some getting used to. This tune is built for S2 class with a drag-strip bias: we're maximizing the Plaid's strengths (launch, straight-line speed, AWD traction) while doing what we can to manage the weight. If you want a well-rounded road racer, buy a Porsche. If you want to see the look on a Chiron owner's face when a silent sedan gaps them off the line, read on.</p>
+<p>In Forza Horizon 6, the Plaid is one of the most polarizing cars in the game. On the drag strip it's absolutely devastating — AWD with instant torque and no gear shifts means you'll gap cars with 500 more horsepower if they can't put the power down. On road circuits, the weight becomes your enemy on every corner entry and the lack of engine braking from the EV drivetrain takes some getting used to. This tune is built for <a href="/guides/s2-class">S2 class</a> with a drag-strip bias: we're maximizing the Plaid's strengths (launch, straight-line speed, AWD traction) while doing what we can to manage the weight. If you want a well-rounded road racer, buy a Porsche. If you want to see the look on a Chiron owner's face when a silent sedan gaps them off the line, read on.</p>
 
 <section id="tuning-setup" style="margin-top:40px;">
 <h2 style="font-size:24px;">Tuning Parameters</h2>
@@ -217,7 +227,7 @@
 <p style="color:#bbb;">Yes, the Plaid is heavy, and yes, weight reduction helps. But maxing it out is a PI trap — the Plaid will never be light, and the PI you spend chasing the last 50 kg of weight reduction could be spent on tires or suspension that make a bigger difference. Get the first two levels of weight reduction and stop. Beyond that the diminishing returns aren't worth it when you could be upgrading your tire compound instead.</p>
 
 <h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">3. Ignoring Center Diff Tuning</h3>
-<p style="color:#bbb;">The center differential is the most important tuning parameter on the Plaid and most people leave it at 50/50. At 50/50 the car understeers relentlessly on corner exit because the front tires are trying to steer and accelerate simultaneously. Shift the bias rearward (55-60%) and the car transforms — the front tires can focus on steering while the rear motors push you through the corner. This one change is worth half a second on most circuits.</p>
+<p style="color:#bbb;">The center differential is the most important <a href="/tuning-guide">tuning</a> parameter on the Plaid and most people leave it at 50/50. At 50/50 the car understeers relentlessly on corner exit because the front tires are trying to steer and accelerate simultaneously. Shift the bias rearward (55-60%) and the car transforms — the front tires can focus on steering while the rear motors push you through the corner. This one change is worth half a second on most circuits.</p>
 
 <h3 style="font-size:18px;color:#ff6b6b;margin-top:24px;">4. Running Drag Tires on the Street</h3>
 <p style="color:#bbb;">Drag radials make the Plaid a monster at the strip, but take them onto a road circuit and you'll regret it. The soft compound overheats after half a lap and the sidewall construction isn't designed for lateral loads — the car will feel like it's driving on marshmallows through corners. If you want a drag tune, build a separate setup with drag radials and save it; don't try to make one tune do everything.</p>

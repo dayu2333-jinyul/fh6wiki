@@ -15,6 +15,16 @@
 <meta name="twitter:title" content="Nissan 240SX S13 Tuning Guide — Best Setup for FH6 | FH6 Wiki">
 <meta name="twitter:description" content="Nissan 240SX S13 tuning guide for FH6 — SR20DET swap setup, lightweight RWD chassis, A class drift and street build for classic S-chassis fun.">
 <link rel="canonical" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning">
+<link rel="alternate" hreflang="zh" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning?lang=ko">
+<link rel="alternate" hreflang="de" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning?lang=de">
+<link rel="alternate" hreflang="es" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning?lang=es">
+<link rel="alternate" hreflang="fr" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning?lang=fr">
+<link rel="alternate" hreflang="pt" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/nissan-240sx-s13-tuning">
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Nissan 240SX S13 Tuning Guide"}]}</script>
 <script defer src="/js/analytics.js"></script>
   <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
@@ -36,11 +46,11 @@
 </header>
 
 <section class="intro">
-<p>Let me tell you why the S13 chassis earned its cult status. When Nissan rolled this thing out in 1988, they had no idea they were building the backbone of grassroots drifting for the next three decades. The magic is in the numbers: 1225kg curb weight, near-perfect 55/45 weight distribution, and a wheelbase that's long enough to be stable at triple-digit speeds but short enough to rotate on command. The KA24E that came in the US models was an honest truck motor — torquey, unkillable, and completely wrong for what the chassis could actually do. That's why the first thing every S-chassis owner Googles is "SR20DET swap cost."</p>
+<p>Let me tell you why the S13 chassis earned its cult status. When <a href="/brands/nissan">Nissan</a> rolled this thing out in 1988, they had no idea they were building the backbone of grassroots drifting for the next three decades. The magic is in the numbers: 1225kg curb weight, near-perfect 55/45 weight distribution, and a wheelbase that's long enough to be stable at triple-digit speeds but short enough to rotate on command. The KA24E that came in the US models was an honest truck motor — torquey, unkillable, and completely wrong for what the chassis could actually do. That's why the first thing every S-chassis owner Googles is "SR20DET swap cost."</p>
 
 <p>The SR20DET is what turns the S13 from a cool-looking coupe into something that hunts Porsches on touge roads. Factory rated at 205hp, but that's Nissan being conservative — the SR block handles 350hp on stock internals without breaking a sweat, and I've seen builds pushing 500hp with nothing more than head studs and a metal head gasket. The turbo response is what makes it special though. Unlike modern twin-scroll setups that spool like light switches, the SR's old-school T25 gives you that progressive build of boost that lets you meter out exactly how much angle you want mid-corner. It communicates. You can feel the rear tires loading up through the seat before they let go.</p>
 
-<p>In FH6, the S13 is one of those cars that punches so far above its PI rating it almost feels like the game is cheating in your favor. At B class with the stock SR swap it's already competitive against cars with 50 more horsepower because you're carrying 200kg less mass through every corner. Bump it to A class with a bigger turbo and some chassis bracing and suddenly you're gapping muscle cars that have twice the displacement. The catch — and there's always a catch with old Nissans — is that the stock suspension geometry wasn't designed for the grip levels we're running. Without the alignment and damping setup I'm about to walk you through, the rear end will snap on corner exit like it's personally offended by your throttle inputs.</p>
+<p>In FH6, the S13 is one of those cars that punches so far above its PI rating it almost feels like the game is cheating in your favor. At B class with the stock SR swap it's already competitive against cars with 50 more horsepower because you're carrying 200kg less mass through every corner. Bump it to <a href="/guides/a-class">A class</a> with a bigger turbo and some chassis bracing and suddenly you're gapping muscle cars that have twice the displacement. The catch — and there's always a catch with old Nissans — is that the stock suspension geometry wasn't designed for the grip levels we're running. Without the alignment and damping setup I'm about to walk you through, the rear end will snap on corner exit like it's personally offended by your throttle inputs.</p>
 </section>
 
 <section class="tuning-params" style="margin-top:40px;">
@@ -68,7 +78,7 @@
 <p>Shifting the brake balance rearward from the stock 60/40 split helps the S13 rotate under trail braking without a handbrake yank. The 54% front bias is about as far as you want to push it before the rear end starts trying to overtake you under hard straight-line braking. 105% pressure gives you enough clamping force for the first heavy braking zone of a race without fade, but on long circuits with multiple hard stops I'll drop it to 100% and rely on the brake ducts to handle heat management.</p>
 
 <h3 style="font-size:18px;margin-top:24px;">Differential — Accel 70% / Decel 40%</h3>
-<p>This is the single most important tuning parameter on the S13. The stock viscous LSD is lazy — it barely locks up until there's a significant speed difference between the rear wheels. Setting the diff to 70% accel lock means both rear tires hook up together on corner exit, which transforms how the car puts power down. The 40% decel lock adds stability under braking by keeping the rear tires tied together — it prevents the inside rear from locking up early when you trail brake deep into a corner. For pure drift builds I'll run 85/55, but for grip driving the 70/40 split keeps things predictable.</p>
+<p>This is the single most important <a href="/tuning-guide">tuning</a> parameter on the S13. The stock viscous LSD is lazy — it barely locks up until there's a significant speed difference between the rear wheels. Setting the diff to 70% accel lock means both rear tires hook up together on corner exit, which transforms how the car puts power down. The 40% decel lock adds stability under braking by keeping the rear tires tied together — it prevents the inside rear from locking up early when you trail brake deep into a corner. For pure drift builds I'll run 85/55, but for grip driving the 70/40 split keeps things predictable.</p>
 </section>
 
 <section class="class-comparison" style="margin-top:40px;">

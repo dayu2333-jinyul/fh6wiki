@@ -4,6 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://fh6wiki.com/tuning-calculator">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/tuning-calculator">
+<link rel="alternate" hreflang="zh" href="https://fh6wiki.com/tuning-calculator?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://fh6wiki.com/tuning-calculator?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://fh6wiki.com/tuning-calculator?lang=ko">
+<link rel="alternate" hreflang="de" href="https://fh6wiki.com/tuning-calculator?lang=de">
+<link rel="alternate" hreflang="es" href="https://fh6wiki.com/tuning-calculator?lang=es">
+<link rel="alternate" hreflang="fr" href="https://fh6wiki.com/tuning-calculator?lang=fr">
+<link rel="alternate" hreflang="pt" href="https://fh6wiki.com/tuning-calculator?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/tuning-calculator">
+
   <meta name="description" content="FH6 tuning calculator with 60 cars and 6 presets. Adjust gear ratios, tire pressure, suspension &amp; downforce. Live PI preview on radar chart.">
   <title>Tuning Calculator — Best Gear Ratios &amp; Suspension Set...</title>
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
@@ -117,7 +127,7 @@
     <h2 style="color:#fff;font-size:22px;border-bottom:2px solid #2a2a40;padding-bottom:8px;margin-bottom:20px;">How the tuning calculator works</h2>
     <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Pick a car from the dropdown, mess with the sliders, and the radar chart updates live. The PI number at the bottom is an estimate — it won't match the in-game PI exactly because Forza uses some black-box math, but it's usually within 5-10 points. Good enough to tell if your tune will bump you into the next class or not.</p>
     <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">The six presets are what I use as starting points. Balanced works for most stuff. Top Speed preset is basically what you want for the highway speed trap leaderboard grind. Drift setup is looser in the rear — you'll need to pair it with the right tires and diff settings in-game to really make it work. Drag Strip is new for FH6: short final drive, minimal downforce, and softer springs to squat on launch. Off-Road drops spring rates way down and runs low pressure for bite on loose surfaces.</p>
-    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Here's the thing about this calculator versus the in-game tuning menu: this gives you a bird's-eye view. You can see tradeoffs instantly without driving back and forth to the festival site. I use it to rough-in a tune before I even load into the game — saves me half an hour of trial and error. Once you've got a baseline from here, fine-tune the in-game alignment, damping, and differential settings on a test track. Think of this as your first draft engine.</p>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Here's the thing about this calculator versus the in-game <a href="/tuning-guide">tuning</a> menu: this gives you a bird's-eye view. You can see tradeoffs instantly without driving back and forth to the festival site. I use it to rough-in a tune before I even load into the game — saves me half an hour of trial and error. Once you've got a baseline from here, fine-tune the in-game alignment, damping, and differential settings on a test track. Think of this as your first draft engine.</p>
 
     <h2 style="color:#fff;font-size:22px;border-bottom:2px solid #2a2a40;padding-bottom:8px;margin:32px 0 20px;">What each slider actually does</h2>
 
@@ -138,7 +148,7 @@
     <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Here's what I've found after hundreds of tunes: ARB balance is more important than absolute stiffness. If the car understeers on corner entry, soften the front ARB relative to the rear — that lets the front end bite harder. If the rear steps out mid-corner, soften the rear ARB so the outside rear tire stays planted. Think of ARBs as a balance knob, not a stiffness knob. Most of my road tunes end up around 22 front / 20 rear as a starting point, then I adjust the gap based on how the car rotates. For drift builds I go much softer — 12-14 all around — because you <em>want</em> that weight to transfer and break traction.</p>
 
     <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Downforce (lbs)</h3>
-    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">More downforce = glued to the road in fast corners. Costs a ton of PI though. On B and A class cars I keep it under 150 — the PI is better spent on power and weight reduction. S2 cars can push 300+ because they have the speed to actually use it. For drag builds, strip it to 50 — you don't need cornering grip in a straight line.</p>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">More downforce = glued to the road in fast corners. Costs a ton of PI though. On B and <a href="/guides/a-class">A class</a> cars I keep it under 150 — the PI is better spent on power and weight reduction. S2 cars can push 300+ because they have the speed to actually use it. For drag builds, strip it to 50 — you don't need cornering grip in a straight line.</p>
     <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Downforce only works above about 80 mph. Below that speed, it's dead PI budget — the aero isn't generating meaningful grip yet. This is the killer mistake I see in B class: people slap on 250 lbs of downforce thinking it'll help on a tight technical track where they never break 90 mph. It doesn't. Check the track's top speed in the pre-race screen. If you're not cracking triple digits anywhere on the circuit, run under 100 lbs and invest that PI in tires or power instead. Rear downforce bias is another nuance — more rear aero plants the car on high-speed sweepers but the tradeoff is understeer. I run a 60/40 rear bias on most balanced builds, closer to 70/30 for twitchy S2 cars that want high-speed stability.</p>
 
     <h2 style="color:#fff;font-size:22px;border-bottom:2px solid #2a2a40;padding-bottom:8px;margin:32px 0 20px;">Common tuning mistakes</h2>
@@ -151,7 +161,7 @@
     <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">The sliders adjust around whatever parts are on your car. If you tune a stock car and then install race springs, your old tune is worthless — the spring rates are completely different. Upgrade path: buy all your parts first, get the car to the PI cap, <em>then</em> tune. Otherwise you're tuning a car that won't exist in five minutes.</p>
 
     <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Ignoring weight distribution</h3>
-    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">A mid-engine Ferrari and a front-engine muscle car need completely different spring and ARB setups even at the same PI. The weight distribution (shown in the car info strip above the selector) should guide your front-to-rear balance. Front-heavy cars need stiffer front springs and softer rear ARBs. Mid-engine cars can run closer to square setups. This single adjustment separates a good tune from a great one.</p>
+    <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">A mid-engine <a href="/brands/ferrari">Ferrari</a> and a front-engine muscle car need completely different spring and ARB setups even at the same PI. The weight distribution (shown in the car info strip above the selector) should guide your front-to-rear balance. Front-heavy cars need stiffer front springs and softer rear ARBs. Mid-engine cars can run closer to square setups. This single adjustment separates a good tune from a great one.</p>
 
     <h3 style="color:#ff6b35;font-size:17px;margin:20px 0 8px;">Copying tunes between cars</h3>
     <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">Your perfect A-class Supra tune will not work on an A-class Corvette. Different weight, different power curve, different drivetrain. The calculator makes it easy to load the presets and tweak from there, which is the right approach — start from a preset that matches the race type, then adjust for the specific car. Use the same <em>process</em>, not the same numbers.</p>
