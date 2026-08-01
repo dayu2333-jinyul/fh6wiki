@@ -110,41 +110,66 @@
     var opts = document.querySelectorAll('#langDropdown .lang-option');
     for (var i = 0; i < opts.length; i++) opts[i].classList.remove('active');
     el.classList.add('active');
-    try { localStorage.setItem('fh6wiki-lang', JSON.stringify({lang:lang, flag:flag, label:label})); } catch(e) {}
+    saveLangPref(lang, flag, label);
+    updateURL(lang);
     window.fh6SetLang(lang);
     var dd = document.getElementById('langDropdown');
     if (dd) dd.classList.remove('open');
   };
 
-  // Restore saved lang on load
+  // Read lang from URL param (?lang=xx), fallback to localStorage, fallback to DEFAULT
+  function getLangFromURL() {
+    var m = window.location.search.match(/[?&]lang=([a-z]{2})/);
+    return m && SUPPORTED.indexOf(m[1]) !== -1 ? m[1] : null;
+  }
+
+  function saveLangPref(lang, flag, label) {
+    try { localStorage.setItem('fh6wiki-lang', JSON.stringify({lang:lang, flag:flag, label:label})); } catch(e) {}
+  }
+
+  function updateURL(lang) {
+    var url = new URL(window.location);
+    url.searchParams.set('lang', lang);
+    window.history.replaceState(null, '', url.toString());
+  }
+
+  // Restore lang on load: URL param > localStorage > DEFAULT
   (function() {
+    var urlLang = getLangFromURL();
+    var lang = urlLang;
+    var flag, label;
     try {
       var saved = localStorage.getItem('fh6wiki-lang');
-      if (saved) {
+      if (!lang && saved) {
         var data;
         try { data = JSON.parse(saved); } catch(e) { data = { lang: saved }; }
-        var lang = typeof data === 'string' ? data : data.lang;
-        if (data.flag && data.label) {
-          var flagEl = document.getElementById('langFlag');
-          var labelEl = document.getElementById('langLabel');
-          if (flagEl) flagEl.textContent = data.flag;
-          if (labelEl) labelEl.textContent = data.label;
-        } else {
-          var opt = document.querySelector('.lang-option[data-lang="' + lang + '"]');
-          if (opt) {
-            var fe = document.getElementById('langFlag');
-            var le = document.getElementById('langLabel');
-            if (fe) fe.textContent = opt.getAttribute('data-flag');
-            if (le) le.textContent = opt.getAttribute('data-label');
-          }
-        }
-        window.fh6SetLang(lang);
-        var opts = document.querySelectorAll('#langDropdown .lang-option');
-        for (var i = 0; i < opts.length; i++) {
-          opts[i].classList.toggle('active', opts[i].getAttribute('data-lang') === lang);
-        }
+        lang = typeof data === 'string' ? data : data.lang;
+        flag = data.flag;
+        label = data.label;
       }
     } catch(e) {}
+    if (!lang) lang = DEFAULT;
+
+    // Resolve flag/label from DOM if not from localStorage
+    if (!flag) {
+      var opt = document.querySelector('.lang-option[data-lang="' + lang + '"]');
+      if (opt) { flag = opt.getAttribute('data-flag'); label = opt.getAttribute('data-label'); }
+    }
+    if (flag) {
+      var flagEl = document.getElementById('langFlag');
+      var labelEl = document.getElementById('langLabel');
+      if (flagEl) flagEl.textContent = flag;
+      if (labelEl) labelEl.textContent = label;
+    }
+
+    saveLangPref(lang, flag, label);
+    // Sync URL to match current lang so hreflang URLs resolve correctly
+    updateURL(lang);
+    window.fh6SetLang(lang);
+    var opts = document.querySelectorAll('#langDropdown .lang-option');
+    for (var i = 0; i < opts.length; i++) {
+      opts[i].classList.toggle('active', opts[i].getAttribute('data-lang') === lang);
+    }
   })();
 
   // Close dropdown on outside click

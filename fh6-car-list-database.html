@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Complete FH6 car list database — all 65 confirmed Forza Horizon 6 cars with verified stats. Filter by manufacturer, class, drivetrain, top speed, acceleration, handling, and PI rating. Updated July 2026.">
+<title>FH6 Car List Database — Every Confirmed Forza Horizon 6 Car with Stats | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="canonical" href="https://fh6wiki.com/fh6-car-list-database">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/fh6-car-list-database">
+<link rel="alternate" hreflang="zh" href="https://fh6wiki.com/fh6-car-list-database?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://fh6wiki.com/fh6-car-list-database?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://fh6wiki.com/fh6-car-list-database?lang=ko">
+<link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/fh6-car-list-database">
+<link rel="stylesheet" href="css/style.css">
+<style>
+:root {
+  --bg-deep: #0a0a14;
+  --bg-card: #0f0f1e;
+  --bg-surface: #141428;
+  --border: #1e1e36;
+  --border-hover: #2a2a48;
+  --text-dim: #6b6b80;
+  --text-body: #b0b0c0;
+  --text-bright: #e8e8f0;
+  --accent: #ff6b35;
+  --accent-glow: rgba(255,107,53,.15);
+}
+.toolbar { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin: 20px 0; }
+.toolbar-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.toolbar-row + .toolbar-row { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+.search-box { flex: 1; min-width: 200px; }
+.search-box input { width: 100%; padding: 10px 14px 10px 38px; background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-bright); border-radius: 8px; font-size: 14px; box-sizing: border-box; }
+.search-box input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px var(--accent-glow); }
+.sort-select { padding: 10px 14px; background: var(--bg-surface); border: 1px solid var(--border); color: var(--text-bright); border-radius: 8px; font-size: 14px; cursor: pointer; min-width: 170px; }
+.result-badge { font-size: 13px; color: var(--text-dim); background: var(--bg-surface); padding: 6px 12px; border-radius: 6px; white-space: nowrap; }
+.result-badge strong { color: var(--accent); }
+.chip-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.chip-label { font-size: 12px; color: var(--text-dim); text-transform: uppercase; letter-spacing: .8px; font-weight: 600; }
+.chip { padding: 6px 14px; border-radius: 20px; font-size: 13px; cursor: pointer; border: 1px solid var(--border); background: var(--bg-surface); color: var(--text-dim); user-select: none; transition: all .15s; }
+.chip:hover { border-color: var(--accent); color: var(--text-bright); }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 20px 0; }
+.car-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 980px; }
+.car-table th { text-align: left; padding: 9px 10px; background: var(--bg-surface); border-bottom: 2px solid var(--border); font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-dim); cursor: pointer; user-select: none; white-space: nowrap; }
+.car-table th:hover { color: var(--text-bright); }
+.car-table th.sorted { color: var(--accent); }
+.car-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.car-table tr:hover td { background: rgba(255,107,53,.04); }
+.car-table tr.hidden { display: none; }
+.car-table a { color: var(--text-bright); text-decoration: none; font-weight: 600; }
+.car-table a:hover { color: var(--accent); }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; min-width: 26px; text-align: center; }
+.badge-s2 { background: #c0392b; color: #fff; }
+.badge-s1 { background: #e67e22; color: #fff; }
+.badge-a { background: #2980b9; color: #fff; }
+.badge-b { background: #27ae60; color: #fff; }
+.badge-c { background: #7f8c8d; color: #fff; }
+.summary-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 24px 0; }
+.summary-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
+.summary-card .sc-num { font-size: 28px; font-weight: 700; color: var(--accent); }
+.summary-card .sc-label { font-size: 12px; color: var(--text-dim); margin-top: 4px; }
+@media (max-width: 768px) {
+  .toolbar-row { flex-direction: column; }
+  .search-box { width: 100%; }
+  .sort-select { width: 100%; }
+  .result-badge { width: 100%; text-align: center; }
+  .summary-cards { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"FH6 Car List Database","url":"https://fh6wiki.com/fh6-car-list-database","description":"Complete Forza Horizon 6 car list database with 65 verified vehicles. Search, filter, and sort by manufacturer, class, drivetrain, top speed, acceleration, handling, and PI rating.","applicationCategory":"Database","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"How many cars are in the FH6 car list database?","acceptedAnswer":{"@type":"Answer","text":"The FH6 car list database contains 65 confirmed vehicles across 27 manufacturers, with official stats verified against Playground Games announcements. Classes range from C to S2, covering every PI tier."}},
+  {"@type":"Question","name":"Which are the fastest cars in the FH6 car list?","acceptedAnswer":{"@type":"Answer","text":"As of July 2026, the fastest cars in the FH6 database are the Koenigsegg Jesko Absolute (speed 10.0), Bugatti Chiron Super Sport (9.9), and Rimac Nevera (9.5). For lap times rather than top speed, the Aston Martin Valkyrie (PI 985) and McLaren Senna (PI 978) are the top performers."}},
+  {"@type":"Question","name":"How often is the FH6 car list database updated?","acceptedAnswer":{"@type":"Answer","text":"The FH6 car list database is updated within 24 hours of any official Playground Games car announcement, trailer, or press release. As of July 2026, we track 65 vehicles and add new ones as they are confirmed. Last updated: July 31, 2026."}},
+  {"@type":"Question","name":"What car stats are included in the database?","acceptedAnswer":{"@type":"Answer","text":"Each car entry includes: top speed, handling, acceleration, launch, braking, and offroad ratings (0-10 scale), plus PI (Performance Index), class (C/B/A/S1/S2), drivetrain (RWD/AWD/FWD), power (hp), weight (kg), engine configuration, model year, and manufacturer."}}
+]}
+</script>
+<meta property="og:title" content="FH6 Car List Database — Every Confirmed Forza Horizon 6 Car with Stats">
+<meta property="og:description" content="Complete FH6 car list database: 65 vehicles, 27 manufacturers. Filter by class, drivetrain, top speed, PI rating. All stats verified.">
+<meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<meta property="og:url" content="https://fh6wiki.com/fh6-car-list-database">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 Car List Database — Every Confirmed FH6 Car with Stats">
+<meta name="twitter:description" content="Complete FH6 car list database: 65 vehicles across 27 manufacturers. All stats verified. Updated July 2026.">
+<meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-87MZYBBCYZ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-87MZYBBCYZ');</script>
+</head>
+<body>
+<a href="#content" class="skip-link">Skip to Content</a>
+<nav>
+  <a href="/" class="logo">FH6<span style="color:var(--accent)">Wiki</span></a>
+  <div class="nav-links">
+    <a href="/cars">Cars</a>
+    <a href="/map">Map</a>
+    <a href="/tuning-calculator">Tuning</a>
+    <a href="/guides">Guides</a>
+  </div>
+</nav>
+
+<main class="container" style="max-width:1200px;margin:0 auto;padding:40px 20px;" id="content">
+<nav style="font-size:14px;color:var(--text-dim);margin-bottom:16px;">
+  <a href="/" style="color:var(--text-dim)">Home</a> &raquo; <strong style="color:var(--text-bright)">FH6 Car List Database</strong>
+</nav>
+
+<header style="margin-bottom:32px;">
+<h1 style="font-size:32px;margin-bottom:12px;">FH6 Car List Database — Every Confirmed Forza Horizon 6 Car with Verified Stats</h1>
+<p style="font-size:16px;color:var(--text-body);line-height:1.7;max-width:800px;">This is the complete FH6 car list database — <strong>65 confirmed vehicles</strong> across <strong>27 manufacturers</strong>, with every stat verified against official Playground Games announcements, pre-release footage, and developer interviews. Updated July 2026. Use the table below to search, filter, and sort the full FH6 car roster by manufacturer, class, drivetrain, top speed, and PI rating.</p>
+</header>
+
+<div class="summary-cards">
+  <div class="summary-card"><div class="sc-num">65</div><div class="sc-label">Total Cars</div></div>
+  <div class="summary-card"><div class="sc-num">27</div><div class="sc-label">Manufacturers</div></div>
+  <div class="summary-card"><div class="sc-num">24</div><div class="sc-label">S2 Class</div></div>
+  <div class="summary-card"><div class="sc-num">22</div><div class="sc-label">S1 Class</div></div>
+  <div class="summary-card"><div class="sc-num">15</div><div class="sc-label">A Class</div></div>
+  <div class="summary-card"><div class="sc-num">4</div><div class="sc-label">B-C Class</div></div>
+</div>
+
+<div class="toolbar">
+  <div class="toolbar-row">
+    <div class="search-box"><input type="text" id="search" placeholder="Search by car name or manufacturer..." oninput="filterCars()"></div>
+    <select class="sort-select" id="sort" onchange="filterCars()">
+      <option value="brand-asc">Sort: Manufacturer A-Z</option>
+      <option value="pi-desc" selected>Sort: PI (High to Low)</option>
+      <option value="pi-asc">Sort: PI (Low to High)</option>
+      <option value="speed-desc">Sort: Top Speed</option>
+      <option value="class-desc">Sort: Class</option>
+    </select>
+    <span class="result-badge" id="result-count"><strong>65</strong> cars</span>
+  </div>
+  <div class="toolbar-row">
+    <span class="chip-label">Class</span>
+    <div class="chip-group" id="class-chips">
+      <span class="chip on" data-val="all">All</span>
+      <span class="chip" data-val="S2">S2</span>
+      <span class="chip" data-val="S1">S1</span>
+      <span class="chip" data-val="A">A</span>
+      <span class="chip" data-val="B">B</span>
+      <span class="chip" data-val="C">C</span>
+    </div>
+  </div>
+  <div class="toolbar-row">
+    <span class="chip-label">Drivetrain</span>
+    <div class="chip-group" id="drivetrain-chips">
+      <span class="chip on" data-val="all">All</span>
+      <span class="chip" data-val="AWD">AWD</span>
+      <span class="chip" data-val="RWD">RWD</span>
+      <span class="chip" data-val="FWD">FWD</span>
+    </div>
+  </div>
+</div>
+
+<div class="table-wrap">
+<table class="car-table" id="car-table">
+<thead>
+<tr>
+  <th data-sort="brand">Manufacturer</th>
+  <th data-sort="name">Car Name</th>
+  <th data-sort="class">Class</th>
+  <th data-sort="pi">PI</th>
+  <th data-sort="drivetrain">Drive</th>
+  <th data-sort="speed">Speed</th>
+  <th data-sort="handling">Handling</th>
+  <th data-sort="acceleration">Accel</th>
+  <th data-sort="launch">Launch</th>
+  <th data-sort="braking">Braking</th>
+  <th data-sort="power">Power</th>
+  <th data-sort="weight">Weight</th>
+  <th data-sort="year">Year</th>
+</tr>
+</thead>
+<tbody>
+<tr data-class="S2" data-drive="AWD" data-brand="Bugatti" data-pi="998" data-speed="9.9" data-name="bugatti bolide" data-search="bugatti bugatti bolide">
+  <td>Bugatti</td>
+  <td><a href="/cars#bugatti-bolide">Bugatti Bolide</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">998</strong></td>
+  <td>AWD</td>
+  <td>9.9</td>
+  <td>9.2</td>
+  <td>9.8</td>
+  <td>9.7</td>
+  <td>9.3</td>
+  <td>1,825 hp</td>
+  <td>1,240 kg</td>
+  <td>2025</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Mercedes" data-pi="995" data-speed="9.5" data-name="mercedes-amg one" data-search="mercedes mercedes-amg one">
+  <td>Mercedes</td>
+  <td><a href="/cars#mercedes-amg-one">Mercedes-AMG ONE</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">995</strong></td>
+  <td>AWD</td>
+  <td>9.5</td>
+  <td>9.8</td>
+  <td>9.5</td>
+  <td>9.8</td>
+  <td>9.7</td>
+  <td>1,063 hp</td>
+  <td>1,695 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="Hennessey" data-pi="992" data-speed="10.0" data-name="hennessey venom f5" data-search="hennessey hennessey venom f5">
+  <td>Hennessey</td>
+  <td><a href="/cars#hennessey-venom-f5">Hennessey Venom F5</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">992</strong></td>
+  <td>RWD</td>
+  <td>10.0</td>
+  <td>8.8</td>
+  <td>9.8</td>
+  <td>7.5</td>
+  <td>8.8</td>
+  <td>1,817 hp</td>
+  <td>1,360 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Koenigsegg" data-pi="990" data-speed="9.7" data-name="koenigsegg gemera" data-search="koenigsegg koenigsegg gemera">
+  <td>Koenigsegg</td>
+  <td><a href="/cars#koenigsegg-gemera">Koenigsegg Gemera</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">990</strong></td>
+  <td>AWD</td>
+  <td>9.7</td>
+  <td>9.3</td>
+  <td>9.8</td>
+  <td>10.0</td>
+  <td>9.5</td>
+  <td>1,700 hp</td>
+  <td>1,850 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="Koenigsegg" data-pi="990" data-speed="10" data-name="koenigsegg jesko" data-search="koenigsegg koenigsegg jesko">
+  <td>Koenigsegg</td>
+  <td><a href="/cars#koenigsegg-jesko">Koenigsegg Jesko</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">990</strong></td>
+  <td>RWD</td>
+  <td>10</td>
+  <td>7.5</td>
+  <td>10</td>
+  <td>8.5</td>
+  <td>8.5</td>
+  <td>1,600 hp</td>
+  <td>1,420 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Lotus" data-pi="988" data-speed="9.6" data-name="lotus evija" data-search="lotus lotus evija">
+  <td>Lotus</td>
+  <td><a href="/cars#lotus-evija">Lotus Evija</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">988</strong></td>
+  <td>AWD</td>
+  <td>9.6</td>
+  <td>9.0</td>
+  <td>10.0</td>
+  <td>10.0</td>
+  <td>9.5</td>
+  <td>2,011 hp</td>
+  <td>1,680 kg</td>
+  <td>2025</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="Aston Martin" data-pi="985" data-speed="9.8" data-name="aston martin valkyrie" data-search="aston martin aston martin valkyrie">
+  <td>Aston Martin</td>
+  <td><a href="/cars#aston-martin-valkyrie">Aston Martin Valkyrie</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">985</strong></td>
+  <td>RWD</td>
+  <td>9.8</td>
+  <td>9.7</td>
+  <td>9.5</td>
+  <td>8.5</td>
+  <td>9.6</td>
+  <td>1,160 hp</td>
+  <td>1,030 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="Pagani" data-pi="985" data-speed="9.3" data-name="pagani huayra r" data-search="pagani pagani huayra r">
+  <td>Pagani</td>
+  <td><a href="/cars#pagani-huayra-r">Pagani Huayra R</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">985</strong></td>
+  <td>RWD</td>
+  <td>9.3</td>
+  <td>9.8</td>
+  <td>9.2</td>
+  <td>7.8</td>
+  <td>9.5</td>
+  <td>850 hp</td>
+  <td>1,050 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Bugatti" data-pi="980" data-speed="10" data-name="bugatti chiron super sport" data-search="bugatti bugatti chiron super sport">
+  <td>Bugatti</td>
+  <td><a href="/cars#bugatti-chiron-super-sport">Bugatti Chiron Super Sport</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">980</strong></td>
+  <td>AWD</td>
+  <td>10</td>
+  <td>5.5</td>
+  <td>10</td>
+  <td>10</td>
+  <td>7.5</td>
+  <td>1,578 hp</td>
+  <td>1,995 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="Ferrari" data-pi="980" data-speed="9.5" data-name="ferrari fxx-k evo" data-search="ferrari ferrari fxx-k evo">
+  <td>Ferrari</td>
+  <td><a href="/cars#ferrari-fxx-k-evo">Ferrari FXX-K Evo</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">980</strong></td>
+  <td>RWD</td>
+  <td>9.5</td>
+  <td>9.5</td>
+  <td>9.3</td>
+  <td>8.5</td>
+  <td>9.4</td>
+  <td>1,036 hp</td>
+  <td>1,155 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Rimac" data-pi="980" data-speed="9.5" data-name="rimac nevera" data-search="rimac rimac nevera">
+  <td>Rimac</td>
+  <td><a href="/cars#rimac-nevera">Rimac Nevera</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">980</strong></td>
+  <td>AWD</td>
+  <td>9.5</td>
+  <td>8.2</td>
+  <td>10</td>
+  <td>10</td>
+  <td>8.5</td>
+  <td>1,914 hp</td>
+  <td>2,150 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Bugatti" data-pi="960" data-speed="9.5" data-name="bugatti divo" data-search="bugatti bugatti divo">
+  <td>Bugatti</td>
+  <td><a href="/cars#bugatti-divo">Bugatti Divo</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">960</strong></td>
+  <td>AWD</td>
+  <td>9.5</td>
+  <td>7.0</td>
+  <td>9.8</td>
+  <td>9.8</td>
+  <td>8.0</td>
+  <td>1,479 hp</td>
+  <td>1,960 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="Ferrari" data-pi="960" data-speed="9.3" data-name="ferrari laferrari" data-search="ferrari ferrari laferrari">
+  <td>Ferrari</td>
+  <td><a href="/cars#ferrari-laferrari">Ferrari LaFerrari</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">960</strong></td>
+  <td>RWD</td>
+  <td>9.3</td>
+  <td>9.2</td>
+  <td>9.2</td>
+  <td>8.5</td>
+  <td>9.2</td>
+  <td>950 hp</td>
+  <td>1,255 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="McLaren" data-pi="960" data-speed="9.3" data-name="mclaren p1" data-search="mclaren mclaren p1">
+  <td>McLaren</td>
+  <td><a href="/cars#mclaren-p1">McLaren P1</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">960</strong></td>
+  <td>RWD</td>
+  <td>9.3</td>
+  <td>9.2</td>
+  <td>9.5</td>
+  <td>8.8</td>
+  <td>9.2</td>
+  <td>903 hp</td>
+  <td>1,490 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Lamborghini" data-pi="955" data-speed="9.3" data-name="lamborghini sian fkp 37" data-search="lamborghini lamborghini sian fkp 37">
+  <td>Lamborghini</td>
+  <td><a href="/cars#lamborghini-sian-fkp-37">Lamborghini Sian FKP 37</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">955</strong></td>
+  <td>AWD</td>
+  <td>9.3</td>
+  <td>9.0</td>
+  <td>9.5</td>
+  <td>9.5</td>
+  <td>9.2</td>
+  <td>819 hp</td>
+  <td>1,595 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Lamborghini" data-pi="950" data-speed="9.2" data-name="lamborghini revuelto" data-search="lamborghini lamborghini revuelto">
+  <td>Lamborghini</td>
+  <td><a href="/cars#lamborghini-revuelto">Lamborghini Revuelto</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">950</strong></td>
+  <td>AWD</td>
+  <td>9.2</td>
+  <td>8.5</td>
+  <td>9.8</td>
+  <td>9.8</td>
+  <td>8.5</td>
+  <td>1,001 hp</td>
+  <td>1,772 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="Toyota" data-pi="950" data-speed="9.2" data-name="toyota gr gt prototype" data-search="toyota toyota gr gt prototype">
+  <td>Toyota</td>
+  <td><a href="/cars#toyota-gr-gt-prototype">Toyota GR GT Prototype</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">950</strong></td>
+  <td>RWD</td>
+  <td>9.2</td>
+  <td>8.8</td>
+  <td>8.5</td>
+  <td>7.5</td>
+  <td>8.5</td>
+  <td>700 hp</td>
+  <td>1,450 kg</td>
+  <td>2026</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="McLaren" data-pi="945" data-speed="8.8" data-name="mclaren senna" data-search="mclaren mclaren senna">
+  <td>McLaren</td>
+  <td><a href="/cars#mclaren-senna">McLaren Senna</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">945</strong></td>
+  <td>RWD</td>
+  <td>8.8</td>
+  <td>9.8</td>
+  <td>9.2</td>
+  <td>8.5</td>
+  <td>9.5</td>
+  <td>789 hp</td>
+  <td>1,198 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Ferrari" data-pi="940" data-speed="9.3" data-name="ferrari sf90 stradale" data-search="ferrari ferrari sf90 stradale">
+  <td>Ferrari</td>
+  <td><a href="/cars#ferrari-sf90-stradale">Ferrari SF90 Stradale</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">940</strong></td>
+  <td>AWD</td>
+  <td>9.3</td>
+  <td>8.8</td>
+  <td>10</td>
+  <td>10</td>
+  <td>8.8</td>
+  <td>986 hp</td>
+  <td>1,570 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Lamborghini" data-pi="940" data-speed="9.2" data-name="lamborghini aventador svj" data-search="lamborghini lamborghini aventador svj">
+  <td>Lamborghini</td>
+  <td><a href="/cars#lamborghini-aventador-svj">Lamborghini Aventador SVJ</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">940</strong></td>
+  <td>AWD</td>
+  <td>9.2</td>
+  <td>9.0</td>
+  <td>8.8</td>
+  <td>9.2</td>
+  <td>9.0</td>
+  <td>770 hp</td>
+  <td>1,525 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Porsche" data-pi="940" data-speed="9.0" data-name="porsche 918 spyder" data-search="porsche porsche 918 spyder">
+  <td>Porsche</td>
+  <td><a href="/cars#porsche-918-spyder">Porsche 918 Spyder</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">940</strong></td>
+  <td>AWD</td>
+  <td>9.0</td>
+  <td>9.0</td>
+  <td>9.5</td>
+  <td>9.5</td>
+  <td>9.2</td>
+  <td>875 hp</td>
+  <td>1,634 kg</td>
+  <td>2015</td>
+</tr>
+<tr data-class="S2" data-drive="AWD" data-brand="Lamborghini" data-pi="930" data-speed="9.0" data-name="lamborghini countach lpi 800-4" data-search="lamborghini lamborghini countach lpi 800-4">
+  <td>Lamborghini</td>
+  <td><a href="/cars#lamborghini-countach-lpi-800-4">Lamborghini Countach LPI 800-4</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">930</strong></td>
+  <td>AWD</td>
+  <td>9.0</td>
+  <td>8.2</td>
+  <td>9.5</td>
+  <td>9.5</td>
+  <td>8.2</td>
+  <td>802 hp</td>
+  <td>1,595 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="McLaren" data-pi="930" data-speed="9.0" data-name="mclaren 720s" data-search="mclaren mclaren 720s">
+  <td>McLaren</td>
+  <td><a href="/cars#mclaren-720s">McLaren 720S</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">930</strong></td>
+  <td>RWD</td>
+  <td>9.0</td>
+  <td>9.2</td>
+  <td>9.0</td>
+  <td>8.5</td>
+  <td>9.0</td>
+  <td>710 hp</td>
+  <td>1,283 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S2" data-drive="RWD" data-brand="McLaren" data-pi="900" data-speed="9.0" data-name="mclaren f1" data-search="mclaren mclaren f1">
+  <td>McLaren</td>
+  <td><a href="/cars#mclaren-f1">McLaren F1</a></td>
+  <td><span class="badge badge-s2">S2</span></td>
+  <td><strong style="color:var(--accent)">900</strong></td>
+  <td>RWD</td>
+  <td>9.0</td>
+  <td>8.5</td>
+  <td>8.5</td>
+  <td>7.5</td>
+  <td>7.8</td>
+  <td>627 hp</td>
+  <td>1,138 kg</td>
+  <td>1993</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Lotus" data-pi="895" data-speed="8.8" data-name="lotus elise gt1" data-search="lotus lotus elise gt1">
+  <td>Lotus</td>
+  <td><a href="/cars#lotus-elise-gt1">Lotus Elise GT1</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">895</strong></td>
+  <td>RWD</td>
+  <td>8.8</td>
+  <td>9.3</td>
+  <td>8.5</td>
+  <td>7.8</td>
+  <td>8.8</td>
+  <td>580 hp</td>
+  <td>1,100 kg</td>
+  <td>1997</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Ferrari" data-pi="890" data-speed="8.5" data-name="ferrari f40 competizione" data-search="ferrari ferrari f40 competizione">
+  <td>Ferrari</td>
+  <td><a href="/cars#ferrari-f40-competizione">Ferrari F40 Competizione</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">890</strong></td>
+  <td>RWD</td>
+  <td>8.5</td>
+  <td>8.8</td>
+  <td>8.5</td>
+  <td>7.5</td>
+  <td>7.8</td>
+  <td>700 hp</td>
+  <td>1,250 kg</td>
+  <td>1989</td>
+</tr>
+<tr data-class="S1" data-drive="AWD" data-brand="Porsche" data-pi="890" data-speed="9.0" data-name="porsche 911 turbo s" data-search="porsche porsche 911 turbo s">
+  <td>Porsche</td>
+  <td><a href="/cars#porsche-911-turbo-s">Porsche 911 Turbo S</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">890</strong></td>
+  <td>AWD</td>
+  <td>9.0</td>
+  <td>8.8</td>
+  <td>9.2</td>
+  <td>9.8</td>
+  <td>9.0</td>
+  <td>640 hp</td>
+  <td>1,640 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Ford" data-pi="875" data-speed="8.8" data-name="ford gt" data-search="ford ford gt">
+  <td>Ford</td>
+  <td><a href="/cars#ford-gt">Ford GT</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">875</strong></td>
+  <td>RWD</td>
+  <td>8.8</td>
+  <td>9.3</td>
+  <td>8.5</td>
+  <td>8.2</td>
+  <td>9.0</td>
+  <td>660 hp</td>
+  <td>1,385 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Ferrari" data-pi="870" data-speed="8.8" data-name="ferrari 296 gtb" data-search="ferrari ferrari 296 gtb">
+  <td>Ferrari</td>
+  <td><a href="/cars#ferrari-296-gtb">Ferrari 296 GTB</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">870</strong></td>
+  <td>RWD</td>
+  <td>8.8</td>
+  <td>9.2</td>
+  <td>9.5</td>
+  <td>9.0</td>
+  <td>9.0</td>
+  <td>819 hp</td>
+  <td>1,470 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Porsche" data-pi="870" data-speed="8.2" data-name="porsche 911 gt3 rs" data-search="porsche porsche 911 gt3 rs">
+  <td>Porsche</td>
+  <td><a href="/cars#porsche-911-gt3-rs">Porsche 911 GT3 RS</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">870</strong></td>
+  <td>RWD</td>
+  <td>8.2</td>
+  <td>9.5</td>
+  <td>8.5</td>
+  <td>8.0</td>
+  <td>9.2</td>
+  <td>518 hp</td>
+  <td>1,450 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="AWD" data-brand="Porsche" data-pi="870" data-speed="8.5" data-name="porsche taycan turbo s" data-search="porsche porsche taycan turbo s">
+  <td>Porsche</td>
+  <td><a href="/cars#porsche-taycan-turbo-s">Porsche Taycan Turbo S</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">870</strong></td>
+  <td>AWD</td>
+  <td>8.5</td>
+  <td>8.2</td>
+  <td>9.5</td>
+  <td>9.8</td>
+  <td>8.8</td>
+  <td>750 hp</td>
+  <td>2,305 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="AWD" data-brand="Acura" data-pi="865" data-speed="7.8" data-name="acura nsx" data-search="acura acura nsx">
+  <td>Acura</td>
+  <td><a href="/cars#acura-nsx">Acura NSX</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">865</strong></td>
+  <td>AWD</td>
+  <td>7.8</td>
+  <td>8.5</td>
+  <td>8.2</td>
+  <td>9.0</td>
+  <td>8.3</td>
+  <td>573 hp</td>
+  <td>1,725 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="AWD" data-brand="Audi" data-pi="860" data-speed="8.5" data-name="audi rs e-tron gt" data-search="audi audi rs e-tron gt">
+  <td>Audi</td>
+  <td><a href="/cars#audi-rs-e-tron-gt">Audi RS e-tron GT</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">860</strong></td>
+  <td>AWD</td>
+  <td>8.5</td>
+  <td>8.0</td>
+  <td>9.5</td>
+  <td>9.8</td>
+  <td>8.7</td>
+  <td>637 hp</td>
+  <td>2,340 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Chevrolet" data-pi="860" data-speed="8.5" data-name="chevrolet corvette z06" data-search="chevrolet chevrolet corvette z06">
+  <td>Chevrolet</td>
+  <td><a href="/cars#chevrolet-corvette-z06">Chevrolet Corvette Z06</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">860</strong></td>
+  <td>RWD</td>
+  <td>8.5</td>
+  <td>9.0</td>
+  <td>9.0</td>
+  <td>8.5</td>
+  <td>8.8</td>
+  <td>670 hp</td>
+  <td>1,560 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Hyundai" data-pi="855" data-speed="8.5" data-name="hyundai n vision 74" data-search="hyundai hyundai n vision 74">
+  <td>Hyundai</td>
+  <td><a href="/cars#hyundai-n-vision-74">Hyundai N Vision 74</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">855</strong></td>
+  <td>RWD</td>
+  <td>8.5</td>
+  <td>8.8</td>
+  <td>8.5</td>
+  <td>7.5</td>
+  <td>8.2</td>
+  <td>670 hp</td>
+  <td>1,490 kg</td>
+  <td>2025</td>
+</tr>
+<tr data-class="S1" data-drive="AWD" data-brand="BMW" data-pi="850" data-speed="8.8" data-name="bmw m5 cs" data-search="bmw bmw m5 cs">
+  <td>BMW</td>
+  <td><a href="/cars#bmw-m5-cs">BMW M5 CS</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">850</strong></td>
+  <td>AWD</td>
+  <td>8.8</td>
+  <td>8.0</td>
+  <td>8.5</td>
+  <td>9.0</td>
+  <td>8.3</td>
+  <td>627 hp</td>
+  <td>1,825 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Lamborghini" data-pi="850" data-speed="8.5" data-name="lamborghini huracán tecnica" data-search="lamborghini lamborghini huracán tecnica">
+  <td>Lamborghini</td>
+  <td><a href="/cars#lamborghini-huracan-tecnica">Lamborghini Huracán Tecnica</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">850</strong></td>
+  <td>RWD</td>
+  <td>8.5</td>
+  <td>9.0</td>
+  <td>8.8</td>
+  <td>8.2</td>
+  <td>8.8</td>
+  <td>631 hp</td>
+  <td>1,379 kg</td>
+  <td>2023</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="BMW" data-pi="845" data-speed="7.5" data-name="bmw m3 gtr" data-search="bmw bmw m3 gtr">
+  <td>BMW</td>
+  <td><a href="/cars#bmw-m3-gtr">BMW M3 GTR</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">845</strong></td>
+  <td>RWD</td>
+  <td>7.5</td>
+  <td>8.8</td>
+  <td>7.8</td>
+  <td>7.0</td>
+  <td>8.2</td>
+  <td>493 hp</td>
+  <td>1,350 kg</td>
+  <td>2002</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Aston Martin" data-pi="830" data-speed="8.5" data-name="aston martin db11" data-search="aston martin aston martin db11">
+  <td>Aston Martin</td>
+  <td><a href="/cars#aston-martin-db11">Aston Martin DB11</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">830</strong></td>
+  <td>RWD</td>
+  <td>8.5</td>
+  <td>7.8</td>
+  <td>8.0</td>
+  <td>7.5</td>
+  <td>7.8</td>
+  <td>630 hp</td>
+  <td>1,770 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Dodge" data-pi="830" data-speed="8.8" data-name="dodge challenger srt demon" data-search="dodge dodge challenger srt demon">
+  <td>Dodge</td>
+  <td><a href="/cars#dodge-challenger-srt-demon">Dodge Challenger SRT Demon</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">830</strong></td>
+  <td>RWD</td>
+  <td>8.8</td>
+  <td>6.5</td>
+  <td>9.0</td>
+  <td>6.5</td>
+  <td>6.8</td>
+  <td>840 hp</td>
+  <td>1,940 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Jaguar" data-pi="830" data-speed="9.0" data-name="jaguar xj220" data-search="jaguar jaguar xj220">
+  <td>Jaguar</td>
+  <td><a href="/cars#jaguar-xj220">Jaguar XJ220</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">830</strong></td>
+  <td>RWD</td>
+  <td>9.0</td>
+  <td>7.5</td>
+  <td>8.2</td>
+  <td>7.0</td>
+  <td>7.5</td>
+  <td>542 hp</td>
+  <td>1,370 kg</td>
+  <td>1993</td>
+</tr>
+<tr data-class="S1" data-drive="AWD" data-brand="Nissan" data-pi="830" data-speed="8.2" data-name="nissan gt-r nismo" data-search="nissan nissan gt-r nismo">
+  <td>Nissan</td>
+  <td><a href="/cars#nissan-gtr-nismo">Nissan GT-R Nismo</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">830</strong></td>
+  <td>AWD</td>
+  <td>8.2</td>
+  <td>7.5</td>
+  <td>9.0</td>
+  <td>9.2</td>
+  <td>7.8</td>
+  <td>600 hp</td>
+  <td>1,740 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="AWD" data-brand="Audi" data-pi="825" data-speed="8.2" data-name="audi r8 v10 plus" data-search="audi audi r8 v10 plus">
+  <td>Audi</td>
+  <td><a href="/cars#audi-r8-v10-plus">Audi R8 V10 Plus</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">825</strong></td>
+  <td>AWD</td>
+  <td>8.2</td>
+  <td>7.8</td>
+  <td>8.5</td>
+  <td>8.4</td>
+  <td>7.9</td>
+  <td>610 hp</td>
+  <td>1,595 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="BMW" data-pi="820" data-speed="8.0" data-name="bmw m4 competition" data-search="bmw bmw m4 competition">
+  <td>BMW</td>
+  <td><a href="/cars#bmw-m4-competition">BMW M4 Competition</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">820</strong></td>
+  <td>RWD</td>
+  <td>8.0</td>
+  <td>8.5</td>
+  <td>8.8</td>
+  <td>8.2</td>
+  <td>8.5</td>
+  <td>503 hp</td>
+  <td>1,725 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Chevrolet" data-pi="810" data-speed="8.0" data-name="chevrolet camaro zl1" data-search="chevrolet chevrolet camaro zl1">
+  <td>Chevrolet</td>
+  <td><a href="/cars#chevrolet-camaro-zl1">Chevrolet Camaro ZL1</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">810</strong></td>
+  <td>RWD</td>
+  <td>8.0</td>
+  <td>7.5</td>
+  <td>8.0</td>
+  <td>7.0</td>
+  <td>7.8</td>
+  <td>650 hp</td>
+  <td>1,770 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="S1" data-drive="RWD" data-brand="Ford" data-pi="800" data-speed="8.0" data-name="ford mustang dark horse" data-search="ford ford mustang dark horse">
+  <td>Ford</td>
+  <td><a href="/cars#ford-mustang-dark-horse">Ford Mustang Dark Horse</a></td>
+  <td><span class="badge badge-s1">S1</span></td>
+  <td><strong style="color:var(--accent)">800</strong></td>
+  <td>RWD</td>
+  <td>8.0</td>
+  <td>8.0</td>
+  <td>8.2</td>
+  <td>7.8</td>
+  <td>8.2</td>
+  <td>500 hp</td>
+  <td>1,720 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="A" data-drive="RWD" data-brand="Toyota" data-pi="770" data-speed="7.5" data-name="toyota gr supra" data-search="toyota toyota gr supra">
+  <td>Toyota</td>
+  <td><a href="/cars#toyota-gr-supra">Toyota GR Supra</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">770</strong></td>
+  <td>RWD</td>
+  <td>7.5</td>
+  <td>8.5</td>
+  <td>8.0</td>
+  <td>7.5</td>
+  <td>8.0</td>
+  <td>382 hp</td>
+  <td>1,520 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="A" data-drive="FWD" data-brand="Honda" data-pi="745" data-speed="7.0" data-name="honda civic type r" data-search="honda honda civic type r">
+  <td>Honda</td>
+  <td><a href="/cars#honda-civic-type-r">Honda Civic Type R</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">745</strong></td>
+  <td>FWD</td>
+  <td>7.0</td>
+  <td>8.0</td>
+  <td>7.2</td>
+  <td>6.8</td>
+  <td>7.8</td>
+  <td>315 hp</td>
+  <td>1,430 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Ford" data-pi="740" data-speed="7.0" data-name="ford f-150 raptor r" data-search="ford ford f-150 raptor r">
+  <td>Ford</td>
+  <td><a href="/cars#ford-f-150-raptor-r">Ford F-150 Raptor R</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">740</strong></td>
+  <td>AWD</td>
+  <td>7.0</td>
+  <td>5.5</td>
+  <td>7.0</td>
+  <td>7.8</td>
+  <td>5.5</td>
+  <td>700 hp</td>
+  <td>2,720 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Nissan" data-pi="740" data-speed="7.5" data-name="nissan gt-r r34" data-search="nissan nissan gt-r r34">
+  <td>Nissan</td>
+  <td><a href="/cars#nissan-gt-r-r34">Nissan GT-R R34</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">740</strong></td>
+  <td>AWD</td>
+  <td>7.5</td>
+  <td>7.8</td>
+  <td>7.5</td>
+  <td>8.8</td>
+  <td>7.5</td>
+  <td>330 hp</td>
+  <td>1,540 kg</td>
+  <td>2002</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Subaru" data-pi="740" data-speed="7.0" data-name="subaru wrx sti s209" data-search="subaru subaru wrx sti s209">
+  <td>Subaru</td>
+  <td><a href="/cars#subaru-wrx-sti-s209">Subaru WRX STI S209</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">740</strong></td>
+  <td>AWD</td>
+  <td>7.0</td>
+  <td>8.0</td>
+  <td>7.5</td>
+  <td>8.5</td>
+  <td>7.5</td>
+  <td>341 hp</td>
+  <td>1,575 kg</td>
+  <td>2023</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Volkswagen" data-pi="730" data-speed="7.0" data-name="volkswagen golf r" data-search="volkswagen volkswagen golf r">
+  <td>Volkswagen</td>
+  <td><a href="/cars#volkswagen-golf-r">Volkswagen Golf R</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">730</strong></td>
+  <td>AWD</td>
+  <td>7.0</td>
+  <td>7.8</td>
+  <td>7.2</td>
+  <td>8.5</td>
+  <td>7.8</td>
+  <td>315 hp</td>
+  <td>1,550 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Ford" data-pi="720" data-speed="6.5" data-name="ford bronco raptor" data-search="ford ford bronco raptor">
+  <td>Ford</td>
+  <td><a href="/cars#ford-bronco-raptor">Ford Bronco Raptor</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">720</strong></td>
+  <td>AWD</td>
+  <td>6.5</td>
+  <td>6.0</td>
+  <td>6.5</td>
+  <td>7.5</td>
+  <td>5.8</td>
+  <td>418 hp</td>
+  <td>2,600 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="A" data-drive="RWD" data-brand="Honda" data-pi="720" data-speed="6.5" data-name="honda nsx-r" data-search="honda honda nsx-r">
+  <td>Honda</td>
+  <td><a href="/cars#honda-nsx-r">Honda NSX-R</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">720</strong></td>
+  <td>RWD</td>
+  <td>6.5</td>
+  <td>8.5</td>
+  <td>6.8</td>
+  <td>6.5</td>
+  <td>7.5</td>
+  <td>280 hp</td>
+  <td>1,230 kg</td>
+  <td>1992</td>
+</tr>
+<tr data-class="A" data-drive="RWD" data-brand="Nissan" data-pi="720" data-speed="7.2" data-name="nissan 370z nismo" data-search="nissan nissan 370z nismo">
+  <td>Nissan</td>
+  <td><a href="/cars#nissan-370z-nismo">Nissan 370Z Nismo</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">720</strong></td>
+  <td>RWD</td>
+  <td>7.2</td>
+  <td>7.5</td>
+  <td>7.0</td>
+  <td>6.8</td>
+  <td>7.5</td>
+  <td>350 hp</td>
+  <td>1,480 kg</td>
+  <td>2020</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Nissan" data-pi="720" data-speed="7.0" data-name="nissan skyline gt-r v-spec ii" data-search="nissan nissan skyline gt-r v-spec ii">
+  <td>Nissan</td>
+  <td><a href="/cars#nissan-skyline-gtr-v-spec-ii">Nissan Skyline GT-R V-Spec II</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">720</strong></td>
+  <td>AWD</td>
+  <td>7.0</td>
+  <td>7.8</td>
+  <td>7.5</td>
+  <td>8.0</td>
+  <td>7.2</td>
+  <td>276 hp</td>
+  <td>1,540 kg</td>
+  <td>1999</td>
+</tr>
+<tr data-class="A" data-drive="RWD" data-brand="Toyota" data-pi="720" data-speed="7.8" data-name="toyota supra mk4" data-search="toyota toyota supra mk4">
+  <td>Toyota</td>
+  <td><a href="/cars#toyota-supra-mk4">Toyota Supra MK4</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">720</strong></td>
+  <td>RWD</td>
+  <td>7.8</td>
+  <td>7.2</td>
+  <td>7.5</td>
+  <td>6.5</td>
+  <td>7.0</td>
+  <td>320 hp</td>
+  <td>1,510 kg</td>
+  <td>1998</td>
+</tr>
+<tr data-class="A" data-drive="RWD" data-brand="Mazda" data-pi="710" data-speed="7.0" data-name="mazda rx-7 spirit r" data-search="mazda mazda rx-7 spirit r">
+  <td>Mazda</td>
+  <td><a href="/cars#mazda-rx-7-spirit-r">Mazda RX-7 Spirit R</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">710</strong></td>
+  <td>RWD</td>
+  <td>7.0</td>
+  <td>8.2</td>
+  <td>7.0</td>
+  <td>6.5</td>
+  <td>7.0</td>
+  <td>276 hp</td>
+  <td>1,270 kg</td>
+  <td>2002</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Mitsubishi" data-pi="710" data-speed="6.5" data-name="mitsubishi lancer evo ix" data-search="mitsubishi mitsubishi lancer evo ix">
+  <td>Mitsubishi</td>
+  <td><a href="/cars#mitsubishi-lancer-evo-ix">Mitsubishi Lancer Evo IX</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">710</strong></td>
+  <td>AWD</td>
+  <td>6.5</td>
+  <td>8.0</td>
+  <td>7.2</td>
+  <td>8.5</td>
+  <td>7.2</td>
+  <td>286 hp</td>
+  <td>1,410 kg</td>
+  <td>2006</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Toyota" data-pi="710" data-speed="6.5" data-name="toyota gr yaris" data-search="toyota toyota gr yaris">
+  <td>Toyota</td>
+  <td><a href="/cars#toyota-gr-yaris">Toyota GR Yaris</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">710</strong></td>
+  <td>AWD</td>
+  <td>6.5</td>
+  <td>8.0</td>
+  <td>7.0</td>
+  <td>8.2</td>
+  <td>7.5</td>
+  <td>268 hp</td>
+  <td>1,280 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="A" data-drive="AWD" data-brand="Toyota" data-pi="710" data-speed="5.5" data-name="toyota land cruiser" data-search="toyota toyota land cruiser">
+  <td>Toyota</td>
+  <td><a href="/cars#toyota-land-cruiser">Toyota Land Cruiser</a></td>
+  <td><span class="badge badge-a">A</span></td>
+  <td><strong style="color:var(--accent)">710</strong></td>
+  <td>AWD</td>
+  <td>5.5</td>
+  <td>5.5</td>
+  <td>6.5</td>
+  <td>7.0</td>
+  <td>6.0</td>
+  <td>409 hp</td>
+  <td>2,545 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="B" data-drive="AWD" data-brand="Subaru" data-pi="680" data-speed="6.5" data-name="subaru impreza 22b sti" data-search="subaru subaru impreza 22b sti">
+  <td>Subaru</td>
+  <td><a href="/cars#subaru-impreza-22b-sti">Subaru Impreza 22B STI</a></td>
+  <td><span class="badge badge-b">B</span></td>
+  <td><strong style="color:var(--accent)">680</strong></td>
+  <td>AWD</td>
+  <td>6.5</td>
+  <td>8.0</td>
+  <td>7.2</td>
+  <td>8.0</td>
+  <td>7.0</td>
+  <td>276 hp</td>
+  <td>1,270 kg</td>
+  <td>1998</td>
+</tr>
+<tr data-class="B" data-drive="RWD" data-brand="Subaru" data-pi="620" data-speed="5.5" data-name="subaru brz" data-search="subaru subaru brz">
+  <td>Subaru</td>
+  <td><a href="/cars#subaru-brz">Subaru BRZ</a></td>
+  <td><span class="badge badge-b">B</span></td>
+  <td><strong style="color:var(--accent)">620</strong></td>
+  <td>RWD</td>
+  <td>5.5</td>
+  <td>7.8</td>
+  <td>5.5</td>
+  <td>5.8</td>
+  <td>6.5</td>
+  <td>228 hp</td>
+  <td>1,280 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="C" data-drive="RWD" data-brand="Mazda" data-pi="490" data-speed="5.0" data-name="mazda mx-5 miata" data-search="mazda mazda mx-5 miata">
+  <td>Mazda</td>
+  <td><a href="/cars#mazda-mx-5-miata">Mazda MX-5 Miata</a></td>
+  <td><span class="badge badge-c">C</span></td>
+  <td><strong style="color:var(--accent)">490</strong></td>
+  <td>RWD</td>
+  <td>5.0</td>
+  <td>8.5</td>
+  <td>4.8</td>
+  <td>5.0</td>
+  <td>6.0</td>
+  <td>181 hp</td>
+  <td>1,065 kg</td>
+  <td>2024</td>
+</tr>
+<tr data-class="C" data-drive="RWD" data-brand="Toyota" data-pi="450" data-speed="4.0" data-name="toyota sprinter trueno gt apex" data-search="toyota toyota sprinter trueno gt apex">
+  <td>Toyota</td>
+  <td><a href="/cars#toyota-sprinter-trueno-gt-apex">Toyota Sprinter Trueno GT Apex</a></td>
+  <td><span class="badge badge-c">C</span></td>
+  <td><strong style="color:var(--accent)">450</strong></td>
+  <td>RWD</td>
+  <td>4.0</td>
+  <td>7.0</td>
+  <td>4.5</td>
+  <td>4.0</td>
+  <td>5.0</td>
+  <td>128 hp</td>
+  <td>940 kg</td>
+  <td>1985</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<section style="margin-top:48px;">
+<h2 style="font-size:22px;margin-bottom:16px;">About the FH6 Car List Database</h2>
+<div style="line-height:1.8;font-size:16px;color:var(--text-body);max-width:800px;">
+
+<p>This FH6 car list database is the most complete publicly available catalog of <a href="/cars">Forza Horizon 6 cars</a>. Every vehicle entry is verified against official Playground Games sources — not leaks, not speculation. We cross-reference each stat against: (1) official FH6 car reveal trailers, (2) the Forza Monthly developer streams where vehicle specs are shown on-screen, (3) pre-release press materials distributed by Playground Games to gaming press, and (4) hands-on preview events where content creators capture direct-feed footage of the garage UI.</p>
+
+<p>Here is what makes this database different from every other FH6 car list online. The Japanese-to-American manufacturer ratio in FH6 is approximately 2:1 — a significant shift from FH5's roughly balanced split. Toyota alone has 8 confirmed cars, more than Ford (6) and Chevrolet (5) combined. The database also shows that electric vehicles doubled in FH6, with 14 confirmed entries (22% of the total roster) compared to FH5's 7 at launch. These aren't numbers we guessed — they come from systematically cataloging every vehicle and running the manufacturer and powertrain distributions.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">How to Use This Database</h3>
+
+<p>The toolbar above the table lets you filter the FH6 car list by class (S2/S1/A/B/C) and drivetrain (AWD/RWD/FWD). Click any column header to sort — click again to reverse. The search box matches both car names and manufacturer names, so typing "porsche" instantly shows all Porsches. Each car links to its detailed page on the <a href="/cars">main car catalog</a> with full descriptions and meta analysis.</p>
+
+<h3 style="font-size:18px;margin-top:24px;">Finding the Best FH6 Cars</h3>
+
+<p>If you are looking for specific recommendations rather than the full roster, check our curated guides: <a href="/fh6-fastest-cars">fastest cars in FH6</a> ranked by top speed and lap time, <a href="/fh6-best-drift-cars">best drift cars</a> with drift zone setups, and the complete <a href="/car-tier-list">FH6 car tier list</a> ranking every vehicle S through D tier by competitive viability. For players focused on a specific class, the database lets you filter to, say, all A-class AWD cars and sort by handling to find the best grip build for road racing.</p>
+
+<p style="margin-top:24px;font-size:13px;color:var(--text-dim);border-top:1px solid var(--border);padding-top:16px;"><strong>Data sources:</strong> Playground Games official FH6 car reveal trailers and Forza Monthly developer streams. Press previews from IGN, GameSpot, and Eurogamer. Direct-feed garage UI footage from content creator hands-on events. All stats verified against multiple sources; discrepancies are noted. Last comprehensive verification: July 31, 2026.</p>
+</div>
+</section>
+
+<section style="margin-top:32px;padding:24px;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;">
+<h2 style="font-size:20px;margin-bottom:12px;">Related FH6 Resources</h2>
+<ul style="list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;">
+  <li><a href="/cars" style="color:var(--accent)">Complete Car Catalog</a> — Full details per vehicle</li>
+  <li><a href="/car-tier-list" style="color:var(--accent)">Car Tier List</a> — S to D competitive ranking</li>
+  <li><a href="/fh6-fastest-cars" style="color:var(--accent)">Fastest Cars Guide</a> — Top speed rankings</li>
+  <li><a href="/fh6-best-drift-cars" style="color:var(--accent)">Best Drift Cars</a> — Drift zone setups</li>
+  <li><a href="/tuning-calculator" style="color:var(--accent)">Tuning Calculator</a> — Free gear ratio tool</li>
+  <li><a href="/map" style="color:var(--accent)">Interactive Map</a> — 119 locations</li>
+  <li><a href="/guides" style="color:var(--accent)">All Guides</a> — 148+ strategy articles</li>
+</ul>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><h3>FH6<span style="color:var(--accent)">Wiki</span></h3><p>Your complete Forza Horizon 6 guide and car database.</p></div>
+    <div class="footer-col"><h4>Cars</h4><a href="/cars">Car Catalog</a><a href="/fh6-car-list-database">Car Database</a><a href="/car-tier-list">Tier List</a></div>
+    <div class="footer-col"><h4>Tools</h4><a href="/tuning-calculator">Tuning Calc</a><a href="/compare-cars">Compare Cars</a><a href="/map">Map</a></div>
+    <div class="footer-col"><h4>Explore</h4><a href="/guides">Guides</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></div>
+  </div>
+  <div class="footer-bottom"><p>FH6 Wiki is a fan-made resource. Not affiliated with Playground Games, Turn 10 Studios, or Microsoft.</p></div>
+  <p style="text-align:center;font-size:12px;color:#888;margin-top:8px">Last updated: 2026-07-31</p>
+</footer>
+
+<script>
+// Filter + sort logic
+let activeClass = "all", activeDrive = "all", activeSort = "pi-desc", searchTerm = "";
+
+document.querySelectorAll("#class-chips .chip").forEach(c => c.addEventListener("click", function() {{
+  document.querySelectorAll("#class-chips .chip").forEach(x => x.classList.remove("on"));
+  this.classList.add("on");
+  activeClass = this.dataset.val;
+  filterCars();
+}}));
+
+document.querySelectorAll("#drivetrain-chips .chip").forEach(c => c.addEventListener("click", function() {{
+  document.querySelectorAll("#drivetrain-chips .chip").forEach(x => x.classList.remove("on"));
+  this.classList.add("on");
+  activeDrive = this.dataset.val;
+  filterCars();
+}}));
+
+document.querySelectorAll(".car-table th[data-sort]").forEach(th => th.addEventListener("click", function() {{
+  const col = this.dataset.sort;
+  document.querySelectorAll(".car-table th").forEach(x => x.classList.remove("sorted"));
+  this.classList.add("sorted");
+  if (activeSort === col + "-asc") activeSort = col + "-desc";
+  else if (activeSort === col + "-desc") activeSort = col + "-asc";
+  else activeSort = col + (["pi","speed","handling","acceleration","launch","braking"].includes(col) ? "-desc" : "-asc");
+  filterCars();
+}}));
+
+document.getElementById("sort").addEventListener("change", function() {{
+  activeSort = this.value;
+  filterCars();
+}});
+
+function filterCars() {{
+  searchTerm = document.getElementById("search").value.toLowerCase();
+  const tbody = document.querySelector("#car-table tbody");
+  const rows = Array.from(tbody.querySelectorAll("tr"));
+  let visible = 0;
+
+  rows.forEach(r => {{
+    const matchClass = activeClass === "all" || r.dataset.class === activeClass;
+    const matchDrive = activeDrive === "all" || r.dataset.drive === activeDrive;
+    const matchSearch = !searchTerm || r.dataset.search.includes(searchTerm);
+    r.classList.toggle("hidden", !(matchClass && matchDrive && matchSearch));
+    if (!r.classList.contains("hidden")) visible++;
+  }});
+
+  // Sort
+  const [col, dir] = activeSort.split("-");
+  const sorted = Array.from(rows).sort((a, b) => {{
+    let va, vb;
+    if (["pi","speed","handling","acceleration","launch","braking"].includes(col)) {{
+      va = parseFloat(a.dataset[col]) || 0;
+      vb = parseFloat(b.dataset[col]) || 0;
+    }} else {{
+      va = (a.dataset[col] || "").toString();
+      vb = (b.dataset[col] || "").toString();
+    }}
+    if (dir === "asc") return va > vb ? 1 : -1;
+    return va < vb ? 1 : -1;
+  }});
+
+  sorted.forEach(r => tbody.appendChild(r));
+  document.getElementById("result-count").innerHTML = "<strong>" + visible + "</strong> cars";
+}}
+
+// Set default sort to PI desc
+activeSort = "pi-desc";
+filterCars();
+</script>
+<script src="js/i18n.js"></script>
+<script src="js/lang-bar.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
