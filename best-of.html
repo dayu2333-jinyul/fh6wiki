@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tier lists, best cars by class, and meta analysis for FH6.">
+<title>Best Of & Rankings — FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="canonical" href="https://fh6wiki.com/best-of">
+<script defer src="/js/analytics.js"></script>
+<script src="/js/wiki-manifest.js"></script>
+<style>
+.hub-header { text-align: center; padding: 32px 0 24px; }
+.hub-header h1 { font-size: 28px; margin-bottom: 8px; }
+.hub-header p { color: var(--color-text-muted); font-size: 14px; }
+.hub-search { max-width: 500px; margin: 0 auto 24px; }
+.hub-search input { width: 100%; padding: 10px 16px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; color: var(--color-text); font-size: 14px; }
+.hub-search input:focus { outline: none; border-color: var(--color-primary); }
+.hub-subcat { margin-bottom: 32px; }
+.hub-subcat h2 { font-size: 18px; color: var(--color-primary); margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--color-border); }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.hub-card { display: flex; flex-direction: column; padding: 14px 16px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; text-decoration: none; color: var(--color-text); transition: border-color 0.15s; }
+.hub-card:hover { border-color: var(--color-primary); }
+.hub-card h4 { font-size: 14px; font-weight: 600; color: var(--color-text-heading); margin-bottom: 4px; }
+.hub-card p { font-size: 12px; color: var(--color-text-muted); margin: 0; }
+.hub-empty { text-align: center; color: var(--color-text-muted); padding: 32px 0; }
+.hub-cat-nav { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 24px; }
+.hub-cat-nav a { padding: 6px 14px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 20px; text-decoration: none; color: var(--color-text-muted); font-size: 13px; transition: all 0.15s; }
+.hub-cat-nav a:hover, .hub-cat-nav a.active { border-color: var(--color-primary); color: var(--color-primary); }
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <a href="/cars">Car List</a>
+  <a href="/map">Map</a>
+  <a href="/guides">Guides</a>
+  <a href="/tuning">Tuning</a>
+  <a href="/compare">Compare</a>
+</nav>
+<main>
+  <div class="hub-header">
+    <h1 id="hubTitle">Browse Guides</h1>
+    <p id="hubDesc"></p>
+  </div>
+  <div class="hub-search">
+    <input type="search" id="hubSearch" placeholder="Filter pages...">
+  </div>
+  <div class="hub-cat-nav" id="hubCatNav"></div>
+  <div id="hubContent"></div>
+</main>
+<footer>
+  <p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p>
+  <p style="text-align:center;font-size:13px;margin-top:8px"><a href="/about">About</a> | <a href="/contact">Contact</a> | <a href="/privacy-policy">Privacy Policy</a> | <a href="/terms-of-service">Terms of Service</a></p>
+</footer>
+
+<script>
+(function() {
+  if (!window.WIKI_MANIFEST) return;
+
+  var manifest = window.WIKI_MANIFEST;
+  var pageCategory = document.body.getAttribute('data-category') || 'best-of';
+
+  // Category display config
+  var catConfig = {
+    'tuning':       { title: 'Tuning Guides',       desc: 'Every car tuning setup, technique, and calculator',       icon: '🔧' },
+    'vs-comparisons': { title: 'Car VS Comparisons', desc: 'Head-to-head car battles — stats, lap times, verdicts',   icon: '⚔️' },
+    'skills':       { title: 'Driving Skills',       desc: 'Racing lines, techniques, and track guides',              icon: '🏎️' },
+    'best-of':      { title: 'Best Of & Rankings',   desc: 'Tier lists, best cars by class, and meta analysis',       icon: '🏆' },
+    'beginner':     { title: 'Beginner Guides',      desc: 'Getting started, money making, and progression',          icon: '📗' },
+    'collectibles': { title: 'Collectibles',         desc: 'Barn finds, houses, treasure hunts, and PR stunts',       icon: '📦' },
+    'events':       { title: 'Seasonal Events',      desc: 'Festival playlists, seasonal challenges, and rewards',    icon: '📅' },
+    'game-modes':   { title: 'Game Modes',           desc: 'Eliminator, Rivals, Super7, EventLab, and multiplayer',   icon: '🎮' },
+    'cars':         { title: 'Car Database',         desc: 'Every car in FH6 — specs, tuning, and reviews',           icon: '🚗' },
+    'locations':    { title: 'Map & Locations',      desc: 'Track guides, fast travel, and region exploration',       icon: '🗺️' },
+    'brands':       { title: 'Car Brands',           desc: 'Every manufacturer and their FH6 lineup',                  icon: '🏭' },
+    'blog':         { title: 'Blog',                 desc: 'FH6 news, updates, and community articles',               icon: '📰' },
+    'tech':         { title: 'Tech & Settings',      desc: 'Graphics, controllers, wheels, and platform guides',      icon: '⚙️' },
+    'news':         { title: 'News & Updates',       desc: 'Patch notes, announcements, and game info',               icon: '📢' }
+  };
+
+  var config = catConfig[pageCategory] || { title: pageCategory, desc: 'Browse all ' + pageCategory + ' pages' };
+  document.getElementById('hubTitle').textContent = (config.icon || '') + ' ' + config.title;
+  document.getElementById('hubDesc').textContent = config.desc;
+  document.title = config.title + ' — FH6 Wiki';
+
+  // Category nav
+  var catNavMap = {"tuning": "/tuning", "vs-comparisons": "/vs", "skills": "/skills", "best-of": "/best-of", "beginner": "/beginner", "collectibles": "/collectibles", "events": "/events", "game-modes": "/game-modes", "cars": "/cars", "locations": "/locations", "brands": "/brands", "blog": "/blog", "tech": "/tech", "news": "/news"};
+  var navHtml = '';
+  for (var cat in catConfig) {
+    var active = cat === pageCategory ? ' class="active"' : '';
+    navHtml += '<a href="' + (catNavMap[cat] || '/' + cat) + '"' + active + '>' + catConfig[cat].title + '</a>';
+  }
+  document.getElementById('hubCatNav').innerHTML = navHtml;
+
+  // Filter pages in this category
+  var pages = manifest.filter(function(p) { return p.category === pageCategory; });
+
+  // Group by subcategory
+  var groups = {};
+  pages.forEach(function(p) {
+    var sub = p.subcategory || 'general';
+    if (!groups[sub]) groups[sub] = [];
+    groups[sub].push(p);
+  });
+
+  // Subcategory display names
+  var subNames = {
+    'car-tuning': 'Car Tuning Setups', 'tuning-techniques': 'Tuning Techniques & Theory',
+    'engine-upgrades': 'Engine & Upgrades', 'share-codes': 'Tuning Share Codes',
+    'tools': 'Tools & Calculators', 'car-vs-car': 'Car vs Car',
+    'driving-techniques': 'Driving Techniques', 'track-guides': 'Track Guides',
+    'racing': 'Racing Disciplines', 'drift': 'Drifting', 'drag-racing': 'Drag Racing',
+    'rankings': 'Rankings & Tier Lists', 'class-guides': 'Class Guides',
+    'getting-started': 'Getting Started', 'money-making': 'Money Making',
+    'progression': 'Progression & XP', 'auction-house': 'Auction House',
+    'hidden-cars': 'Hidden & Rare Cars', 'houses': 'Player Houses',
+    'pr-stunts': 'PR Stunts', 'treasure-hunts': 'Treasure Hunts',
+    'seasonal': 'Seasonal Events', 'eliminator': 'Eliminator',
+    'rivals': 'Rivals', 'super7': 'Super7', 'creative': 'Creative Tools',
+    'multiplayer': 'Multiplayer', 'achievements': 'Achievements',
+    'showcase': 'Showcase Events', 'vehicle-database': 'Vehicle Database',
+    'car-database': 'Car Lists', 'car-guides': 'Car Buying Guides',
+    'comparisons': 'Comparison Tools', 'map-locations': 'Locations',
+    'map-guides': 'Map & Navigation', 'manufacturers': 'Manufacturers',
+    'articles': 'Articles', 'graphics-settings': 'Graphics & Settings',
+    'platform-guides': 'Platform Guides', 'modding': 'Modding',
+    'game-info': 'Game Info', 'latest': 'Latest News', 'patch-notes': 'Patch Notes'
+  };
+
+  function renderGroups(filter) {
+    var html = '';
+    var totalShown = 0;
+    var groupKeys = Object.keys(groups).sort();
+
+    groupKeys.forEach(function(sub) {
+      var items = groups[sub];
+      if (filter) {
+        var q = filter.toLowerCase();
+        items = items.filter(function(p) {
+          return p.title.toLowerCase().indexOf(q) !== -1 ||
+                 (p.description && p.description.toLowerCase().indexOf(q) !== -1) ||
+                 (p.tags && p.tags.some(function(t) { return t.toLowerCase().indexOf(q) !== -1; }));
+        });
+      }
+      if (items.length === 0) return;
+      totalShown += items.length;
+
+      var subLabel = subNames[sub] || sub.replace(/-/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+      html += '<div class="hub-subcat"><h2>' + subLabel + ' <span style="font-weight:400;font-size:13px;color:var(--color-text-dim)">(' + items.length + ')</span></h2><div class="hub-grid">';
+      items.forEach(function(p) {
+        html += '<a href="' + p.path + '" class="hub-card"><h4>' + p.title + '</h4>';
+        if (p.description) html += '<p>' + p.description + '</p>';
+        html += '</a>';
+      });
+      html += '</div></div>';
+    });
+
+    if (totalShown === 0) {
+      html = '<div class="hub-empty">No pages found matching your search.</div>';
+    }
+    document.getElementById('hubContent').innerHTML = html;
+  }
+
+  renderGroups();
+  document.getElementById('hubSearch').addEventListener('input', function() {
+    renderGroups(this.value);
+  });
+})();
+</script>
+</body>
+</html>
