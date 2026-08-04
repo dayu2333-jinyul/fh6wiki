@@ -1,0 +1,102 @@
+# FH6 Wiki — Forza Horizon 6 Complete Guide
+
+> Complete Forza Horizon 6 wiki covering all cars in the base game and DLC, seasonal playlist guides, fastest cars per class, tuning calculator, barn find locations, XP/fast travel boards, story missions, and accolade completion guides. Updated with each Festival Playlist season.
+
+## Car Database
+
+### Car Classes
+- **D-Class (100-500 PI)**: Slowest class, classic cars, beginner vehicles
+- **C-Class (501-600 PI)**: Entry-level performance, vintage sports cars
+- **B-Class (601-700 PI)**: Balanced all-rounders, rally and off-road specialists
+- **A-Class (701-800 PI)**: Road performance cars, hot hatches, entry supercars
+- **S1-Class (801-900 PI)**: Supercars, hypercars, high-end performance
+- **S2-Class (901-998 PI)**: Hypercars, track weapons, extreme performance
+- **X-Class (999 PI)**: Maximum performance — fastest cars in the game
+
+### Fastest Cars by Class (Top Speed)
+| Class | Car | Top Speed (mph) |
+|-------|-----|-----------------|
+| S2 | Koenigsegg Jesko | 300+ |
+| S2 | Bugatti Chiron Super Sport | 290+ |
+| S1 | Ferrari FXX-K Evo | 250+ |
+| A | Nissan GT-R Nismo | 220+ |
+| B | Subaru WRX STI | 180+ |
+
+### Car Categories
+- Retro Supercars, Modern Supercars, Hypercars
+- Hot Hatches, Retro Hot Hatches
+- Classic Racers, Classic Muscle, Modern Muscle
+- Off-road, Off-road Buggies, Unlimited Off-road
+- Rally Monsters, Classic Rally
+- Trucks, Vans & Utility
+- Formula Drift (dedicated drift cars with drift suspension pre-installed)
+- Extreme Track Toys
+- Sports Utility Heroes (performance SUVs)
+
+## Festival Playlist
+
+Weekly seasonal content resetting every Thursday:
+- **Weekly Forzathon Challenge**: 4-chapter car-specific challenge (160 Forzathon Points total)
+- **Daily Forzathon Challenges**: 7 per week, each worth 10 FP, reset every 24 hours
+- **Seasonal Championships**: Themed 3-race championships with car restrictions (PI class, manufacturer, era)
+- **Seasonal PR Stunts**: Speed trap, danger sign, speed zone with specific target scores
+- **The Trial**: Co-op PvE, 6 players vs 6 drivatars, best-of-3 races, requires teamwork to beat unbeatable AI
+- **EventLab**: Community-created events with seasonal theme requirements
+
+### Season Rewards
+- 20 points: Exclusive car (Seasonal)
+- 40 points: Rare car (hard-to-find, backstage pass vehicles)
+- 80 points: Season reward car (new to game, exclusive to that season)
+
+## Tuning Calculator
+
+Key tuning parameters:
+- **Tire Pressure**: Lower = more grip, less top speed. Adjust by 1-2 PSI per track type
+- **Gearing (Final Drive)**: Higher = faster acceleration, lower top speed. Tune for track length
+- **Camber**: Negative front camber (-1.5 to -2.5) for cornering grip
+- **Toe**: Slight toe-in (0.1-0.2) rear for stability; slight toe-out (-0.1 to -0.2) front for turn-in
+- **Caster**: 5.5-7.0 degrees for better cornering feedback
+- **Anti-roll Bars**: Softer = more grip but more body roll; Stiffer = sharper turn-in
+- **Springs**: Softer = more grip on bumps; Stiffer = better on smooth surfaces
+- **Damping**: Rebound slightly higher than bump for controlled weight transfer
+- **Aero**: More downforce = more grip, less top speed (tune per track)
+- **Brakes**: Balance toward rear (55-65%) for rotation under braking
+- **Differential**: Higher accel lock = better traction out of corners; lower decel = more turn-in rotation
+
+### Build Types by Purpose
+- **Speed Build**: Max power upgrades, aero set for minimum downforce, tall gearing, stiff suspension
+- **Grip Build**: Tire compound upgrade first, weight reduction, aero with balance, shorter gearing
+- **Drift Build**: Drift suspension mandatory, drift tires, high horsepower, locked differential (100% accel/100% decel)
+- **Off-road Build**: Rally/off-road tires, rally suspension with raised ride height, softer springs and dampers
+- **Drag Build**: Drag tires, max power, anti-lag, drag suspension, wheelie bar
+
+## Barn Finds
+
+Scattered across the map, each unlocked at specific game progress points:
+- Restore time: Real-time countdown (can be sped up with credits)
+- Each barn find is a unique classic/restored vehicle
+- Some require specific season/weather conditions to trigger rumors
+
+## XP & Fast Travel Boards
+
+### XP Boards
+- 5,000 XP each
+- Total ~200 boards across the map
+- Bonus XP applies (skill point perks, clothing bonuses, VIP bonus)
+
+### Fast Travel Boards
+- Reduce fast travel cost by CR 200 each
+- Total 50 boards
+- All 50 destroyed → free fast travel to any road
+
+## Accolade System
+
+Points earned by completing challenges across categories:
+- Speed traps, danger signs, trailblazers
+- Story missions and chapters
+- Showcase events
+- Photo and discovery challenges
+- Online multiplayer achievements
+- Creative hub (tunes, liveries, photos shared/downloaded)
+
+Hall of Fame entry requires specific accolade point threshold to unlock full endgame content.
