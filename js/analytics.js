@@ -1,10 +1,18 @@
-// FH6Wiki — shared GA4 + AdSense + Cookie Consent (GDPR)
-// Enhanced: scroll depth, time on page, tool interactions (2026-06-28)
+// FH6Wiki — shared GA4 + AdSense + Cookie Consent (GDPR + Google CMP)
+// Enhanced: scroll depth, time on page, tool interactions (2026-08-10)
 (function() {
   'use strict';
   var GA4_ID = 'G-3FCJB1YWCD';
   var ADSENSE_ID = 'ca-pub-1316615621382189';
   var CONSENT_KEY = 'fh6wiki_cookie_consent';
+
+  // Google-certified CMP (required for personalized ads with EU/UK traffic)
+  window.googlefc = window.googlefc || [];
+  window.googlefc.push({__Consent_Management_Platform__: true});
+  var fc = document.createElement('script');
+  fc.async = true;
+  fc.src = 'https://fundingchoicesmessages.google.com/i/' + ADSENSE_ID + '?ers=1';
+  document.head.appendChild(fc);
 
   function loadGA4() {
     var gs = document.createElement('script');
