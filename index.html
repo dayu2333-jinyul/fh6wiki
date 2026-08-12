@@ -15,6 +15,7 @@
 <link rel="preload" as="style" href="css/style.css">
 <link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
 <link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"FH6 Wiki","url":"https://fh6wiki.com","description":"Forza Horizon 6 database: 85+ cars with specs and rankings, interactive Mexico map with 119 locations, free tuning calculator with live PI preview, and in-depth FH6 guides."}
 </script>
@@ -26,7 +27,7 @@
   "description": "Forza Horizon 6 database: 85+ cars with specs and rankings, interactive Mexico map with 119 locations, free tuning calculator with live PI preview, and in-depth FH6 guides.",
   "datePublished": "2025-09-01",
       "image": "https://fh6wiki.com/images/car-collection.webp",
-  "dateModified": "2026-08-04",
+  "dateModified": "2026-08-12",
   "author": {"@type": "Person", "name": "Alex Chen"},
   "publisher": {"@type": "Organization", "name": "FH6 Wiki", "url": "https://fh6wiki.com"},
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://fh6wiki.com/"}
@@ -81,7 +82,7 @@
 }
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"FH6 Wiki — Forza Horizon 6 Cars, Tuning Calculator & Map","description":"Forza Horizon 6 database: 85+ cars with specs, interactive Mexico map with 119 locations, free tuning calculator, car comparison tool, and 148+ in-depth guides.","datePublished":"2025-09-01","dateModified":"2026-08-04","image":"https://fh6wiki.com/images/car-collection.webp","author":{"@type":"Person","name":"Alex Chen","url":"https://fh6wiki.com/about"},"publisher":{"@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://fh6wiki.com/"},"about":{"@type":"Thing","name":"Forza Horizon 6","description":"Open-world racing game by Playground Games, releasing Late 2026 on Xbox Series X|S, PS5, and PC."}}
+{"@context":"https://schema.org","@type":"Article","headline":"FH6 Wiki — Forza Horizon 6 Cars, Tuning Calculator & Map","description":"Forza Horizon 6 database: 85+ cars with specs, interactive Mexico map with 119 locations, free tuning calculator, car comparison tool, and 148+ in-depth guides.","datePublished":"2025-09-01","dateModified":"2026-08-12","image":"https://fh6wiki.com/images/car-collection.webp","author":{"@type":"Person","name":"Alex Chen","url":"https://fh6wiki.com/about"},"publisher":{"@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://fh6wiki.com/"},"about":{"@type":"Thing","name":"Forza Horizon 6","description":"Open-world racing game by Playground Games, releasing Late 2026 on Xbox Series X|S, PS5, and PC."}}
 </script>
 
   <meta property="og:title" content="FH6 Wiki — Forza Horizon 6 Cars, Tuning Calculator &amp; Map">
@@ -112,7 +113,7 @@
   <div class="nav-menu" id="navMenu">
     <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
     <a href="cars" data-nav="cars" data-i18n="nav_car_list">Car List</a>
-	    <a href="car-tier-list" data-nav="tierlist"><i data-lucide="trophy"></i> Tier List</a>
+        <a href="car-tier-list" data-nav="tierlist"><i data-lucide="trophy"></i> Tier List</a>
     <a href="map" data-nav="map" data-i18n="nav_map">Map</a>
     <a href="beginner-guide" data-nav="beginner" data-i18n="nav_beginner_guide">Beginner Guide</a>
     <a href="guides" data-nav="guides" data-i18n="nav_guides">Guides</a>
@@ -121,8 +122,8 @@
     <a href="requirements" data-nav="requirements" data-i18n="nav_requirements">Requirements</a>
     <a href="tools" data-nav="tools" data-i18n="nav_tools">Tools</a>
     <a href="faq" data-nav="faq" data-i18n="nav_faq">FAQ</a>
-	    <a href="editions" data-nav="editions"><i data-lucide="disc"></i> Editions</a>
-	    <a href="patch-notes" data-nav="patchnotes"><i data-lucide="clipboard"></i> Patch Notes</a>
+        <a href="editions" data-nav="editions"><i data-lucide="disc"></i> Editions</a>
+        <a href="patch-notes" data-nav="patchnotes"><i data-lucide="clipboard"></i> Patch Notes</a>
     <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
     <div class="lang-switcher">
       <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();" aria-label="Switch language">
@@ -141,25 +142,74 @@
     </div>
   </div>
 </nav>
-<section class="hero" style="position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(11,11,20,0.92),rgba(20,20,42,0.85)),url('/images/unsplash/hero-bg.webp') center/cover no-repeat;">
-  <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(11,11,20,0.88),rgba(20,20,42,0.8));z-index:0;"></div>
-  <div style="position:relative;z-index:1;">
+
+<!-- === STEP 1: Content-first hero — intro text + 3 topic cards + stats + secondary CTAs === -->
+<section class="hero" style="background:#0d0d1a;padding:32px 0 16px 0">
+<div class="content">
   <div class="hero-badge">tbh we're counting the days — FH6 Late 2026</div>
 <h1>FH6 Wiki — Your Complete Forza Horizon 6 Reference</h1>
-	  <p style="max-width:680px;margin:12px auto;color:#ccc;font-size:16px;line-height:1.7">The most detailed FH6 database on the web. 85+ cars with verified specs, interactive Mexico map, free tuning calculator, and 148 guides — all updated as new Forza Horizon 6 info drops. No ads clutter, no 20-minute YouTube videos, just the data you need.</p>
-	  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:20px">
-	    <a href="cars" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">Browse Cars →</a>
-	    <a href="map" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">Open Map →</a>
-	    <a href="tools" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">Tuning Calculator →</a>
-	    <a href="guides" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">All Guides →</a>
-	  </div>
-  <div class="stats-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:20px 0 0;">
-    <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">85+</div><div style="color:#999;font-size:12px;margin-top:2px;">Cars &amp; Specs</div></div>
-    <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">119</div><div style="color:#999;font-size:12px;margin-top:2px;">Map Locations</div></div>
-    <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">60</div><div style="color:#999;font-size:12px;margin-top:2px;">Tuning Presets</div></div>
-    <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">148+</div><div style="color:#999;font-size:12px;margin-top:2px;">In-Depth Guides</div></div>
+
+<div style="max-width:800px;margin:0 auto;font-size:16px;line-height:1.8;color:#ccc">
+<p><strong>Forza Horizon 6</strong> is the latest installment in Playground Games' open-world racing series, and <strong>FH6 Wiki</strong> is the most complete fan-built resource for it — no ads, no fluff, just the data you need.</p>
+
+<p>We track every confirmed FH6 car across 27 manufacturers with verified speed, acceleration, handling, and class ratings. The interactive Mexico map covers all 119 locations — Speed Zones, Danger Signs, Drift Zones, Barn Finds, XP Boards, and player houses — each with exact coordinates and 3-star targets. The free <strong>FH6 tuning calculator</strong> supports 60 cars with 6 presets and live PI preview as you adjust gear ratios, tire pressure, camber, and differential settings.</p>
+
+<p>Whether you're looking for the <strong>fastest FH6 cars</strong>, hidden <strong>barn find locations</strong>, the <strong>best tuning setups</strong> for online racing, or just trying to figure out which starter car to pick — you'll find it here. 148+ in-depth guides cover everything from credit farming to drag racing to weekly Festival Playlist strategy.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;max-width:1000px;margin:28px auto 0">
+  <div style="background:#14142a;border:1px solid #2a2a3a;border-radius:10px;padding:22px">
+    <div style="font-size:28px;margin-bottom:8px">🏎️</div>
+    <h3 style="color:#fff;font-size:17px;margin:0 0 6px 0">Top 5 Fastest Cars in FH6</h3>
+    <ol style="color:#ccc;font-size:13px;line-height:1.8;margin:0 0 12px 0;padding-left:18px">
+      <li><strong>Koenigsegg Jesko</strong> — 483+ km/h, Speed 10</li>
+      <li><strong>Bugatti Chiron Super Sport</strong> — 420 km/h, S2 991</li>
+      <li><strong>Rimac Nevera</strong> — 412 km/h, 0-60 in 1.85s</li>
+      <li><strong>Hennessey Venom F5</strong> — 400+ km/h, S2 990</li>
+      <li><strong>Mosler MT900S</strong> — best handling-to-speed ratio</li>
+    </ol>
+    <a href="cars" style="color:#ff6b35;font-weight:600;font-size:13px">View all 85+ cars with full specs →</a>
   </div>
+  <div style="background:#14142a;border:1px solid #2a2a3a;border-radius:10px;padding:22px">
+    <div style="font-size:28px;margin-bottom:8px">📍</div>
+    <h3 style="color:#fff;font-size:17px;margin:0 0 6px 0">Barn Find Locations Map</h3>
+    <ol style="color:#ccc;font-size:13px;line-height:1.8;margin:0 0 12px 0;padding-left:18px">
+      <li><strong>1969 Dodge Charger</strong> — northwest jungle ruins</li>
+      <li><strong>1998 Toyota Supra</strong> — abandoned airstrip</li>
+      <li><strong>1970 Plymouth Barracuda</strong> — eastern canyon</li>
+      <li><strong>Ferrari F40 Competizione</strong> — church courtyard</li>
+      <li><strong>Ford Racing Escort MK1</strong> — sand dunes</li>
+    </ol>
+    <a href="guides/barn-finds-locations-guide" style="color:#ff6b35;font-weight:600;font-size:13px">View all 14 barn finds →</a>
   </div>
+  <div style="background:#14142a;border:1px solid #2a2a3a;border-radius:10px;padding:22px">
+    <div style="font-size:28px;margin-bottom:8px">🔧</div>
+    <h3 style="color:#fff;font-size:17px;margin:0 0 6px 0">Best Tuning Setups</h3>
+    <ol style="color:#ccc;font-size:13px;line-height:1.8;margin:0 0 12px 0;padding-left:18px">
+      <li><strong>S1-Class:</strong> Ferrari FXX-K Evo — max grip build</li>
+      <li><strong>A-Class:</strong> Nissan GT-R '17 — all-rounder</li>
+      <li><strong>B-Class:</strong> BMW M3 '05 — dirt specialist</li>
+      <li><strong>S2-Class:</strong> McLaren Senna — speed meta</li>
+      <li><strong>A-Class:</strong> Subaru WRX STI — rally king</li>
+    </ol>
+    <a href="tools" style="color:#ff6b35;font-weight:600;font-size:13px">Try the free tuning calculator →</a>
+  </div>
+</div>
+
+<div class="stats-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;max-width:800px;margin:24px auto 0">
+  <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">85+</div><div style="color:#999;font-size:12px;margin-top:2px;">Cars &amp; Specs</div></div>
+  <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">119</div><div style="color:#999;font-size:12px;margin-top:2px;">Map Locations</div></div>
+  <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">60</div><div style="color:#999;font-size:12px;margin-top:2px;">Tuning Presets</div></div>
+  <div style="background:#1a1a2a;border:1px solid #2a2a3a;border-radius:6px;padding:14px 16px;text-align:center;"><div style="font-size:26px;font-weight:700;color:#ff6b35;">148+</div><div style="color:#999;font-size:12px;margin-top:2px;">In-Depth Guides</div></div>
+</div>
+
+<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:24px">
+  <a href="cars" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">Browse Cars →</a>
+  <a href="map" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">Open Map →</a>
+  <a href="tools" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">Tuning Calculator →</a>
+  <a href="guides" style="padding:10px 22px;background:rgba(255,107,53,0.15);border:1px solid #ff6b35;color:#ff6b35;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px">All Guides →</a>
+</div>
+</div>
 </section>
 
 
@@ -175,6 +225,182 @@
 <p>New to the game? Start with the beginner guide, then check the best cars tier list to plan your garage. For tuning, the FH6 tuning calculator supports 60 cars with 6 presets — adjust gear ratios, tire pressure, camber, and differential settings with live PI previews. Bookmark this wiki — we update every page as new FH6 information arrives.</p>
 </div>
 </section>
+
+<!-- === STEP 2: Embedded Tuning Calculator — interactive, on-page, no page jump needed === -->
+<section style="background:#0d0d1a;padding:32px 0;margin:0">
+<div class="content">
+<h2 style="color:#ff6b35;margin-top:0;text-align:center"><i data-lucide="wrench"></i> FH6 Tuning Calculator — Try It Here</h2>
+<p style="text-align:center;color:#888;font-size:13px;margin-bottom:20px">Pick a car, tweak the sliders, see the PI change live. No page jump needed.</p>
+
+<style>
+  .home-tune-wrap { display:grid; grid-template-columns:1fr 1fr; gap:20px; max-width:960px; margin:0 auto; }
+  .home-tune-wrap select { width:100%; padding:10px 14px; border-radius:8px; border:1px solid #2a2a3a; background:#1a1a2a; color:#e0e0e0; font-size:14px; outline:none; }
+  .home-tune-wrap select:focus { border-color:#ff6b35; }
+  .home-tune-panel { background:#1a1a2a; border-radius:10px; padding:20px; border:1px solid #2a2a3a; }
+  .home-tune-panel .slider-group { margin-bottom:14px; }
+  .home-tune-panel .slider-group label { display:flex; justify-content:space-between; font-size:12px; color:#888; margin-bottom:2px; }
+  .home-tune-panel .slider-group label span { color:#ccc; font-weight:600; }
+  .home-tune-panel .slider-group input[type=range] { width:100%; accent-color:#ff6b35; }
+  .home-chart-wrap { background:#1a1a2a; border-radius:10px; padding:16px; border:1px solid #2a2a3a; display:flex; flex-direction:column; align-items:center; }
+  .home-chart-wrap canvas { max-height:280px; }
+  .home-pi-value { font-size:32px; font-weight:800; }
+  .home-pi-value.up { color:#2ecc71; } .home-pi-value.down { color:#e74c3c; } .home-pi-value.same { color:#fff; }
+  .home-pi-delta { font-size:13px; font-weight:600; margin-left:6px; }
+  .home-preset-btns { display:flex; gap:6px; flex-wrap:wrap; margin:12px 0 16px; justify-content:center; }
+  .home-preset-btn { padding:5px 12px; border-radius:6px; border:1px solid #2a2a3a; background:#1a1a2a; color:#888; cursor:pointer; font-size:11px; font-weight:500; }
+  .home-preset-btn:hover,.home-preset-btn.active { color:#fff; border-color:#ff6b35; }
+  .home-car-info { text-align:center; margin-bottom:10px; padding:8px 12px; background:#14142a; border-radius:8px; border:1px solid #252540; font-size:13px; color:#888; }
+  .home-car-info strong { color:#ccc; }
+  .home-ci-class { padding:2px 8px; border-radius:4px; font-size:11px; font-weight:700; }
+  .home-ci-class.S2 { background:rgba(231,76,60,0.2); color:#e74c3c; }
+  .home-ci-class.S1 { background:rgba(243,156,18,0.2); color:#f39c12; }
+  .home-ci-class.A { background:rgba(46,204,113,0.2); color:#2ecc71; }
+  .home-ci-class.B { background:rgba(52,152,219,0.2); color:#3498db; }
+  @media (max-width:700px) { .home-tune-wrap { grid-template-columns:1fr; } }
+</style>
+
+<div class="home-car-info" id="homeCarInfo">Loading cars…</div>
+<select id="homeCarSelect" onchange="homeSelectCar()"><option>Loading cars…</option></select>
+
+<div class="home-preset-btns">
+  <button class="home-preset-btn active" onclick="homeLoadPreset('balanced')">Balanced</button>
+  <button class="home-preset-btn" onclick="homeLoadPreset('speed')">Top Speed</button>
+  <button class="home-preset-btn" onclick="homeLoadPreset('grip')">Max Grip</button>
+  <button class="home-preset-btn" onclick="homeLoadPreset('drift')">Drift</button>
+  <button class="home-preset-btn" onclick="homeLoadPreset('offroad')">Off-Road</button>
+  <button class="home-preset-btn" onclick="homeLoadPreset('drag')">Drag</button>
+</div>
+
+<div class="home-tune-wrap">
+  <div class="home-tune-panel">
+    <div class="slider-group"><label>Tire Pressure (PSI) <span id="homeTireVal">32</span></label><input type="range" id="homeTirePressure" min="24" max="42" value="32" oninput="homeOnSlider()"></div>
+    <div class="slider-group"><label>Final Drive Ratio <span id="homeGearVal">3.50</span></label><input type="range" id="homeFinalDrive" min="2.5" max="5.5" value="3.5" step="0.1" oninput="homeOnSlider()"></div>
+    <div class="slider-group"><label>Spring Stiffness (kgf/mm) <span id="homeSpringVal">8.0</span></label><input type="range" id="homeSpringStiff" min="4" max="14" value="8" step="0.1" oninput="homeOnSlider()"></div>
+    <div class="slider-group"><label>Anti-Roll Bar <span id="homeArbVal">20</span></label><input type="range" id="homeAntiroll" min="8" max="32" value="20" oninput="homeOnSlider()"></div>
+    <div class="slider-group"><label>Downforce (lbs) <span id="homeAeroVal">150</span></label><input type="range" id="homeDownforce" min="50" max="400" value="150" step="10" oninput="homeOnSlider()"></div>
+  </div>
+  <div class="home-chart-wrap">
+    <canvas id="homeRadarChart"></canvas>
+    <div style="text-align:center;margin-top:10px">
+      <div style="font-size:11px;color:#666">Estimated PI</div>
+      <span class="home-pi-value same" id="homePiValue">--</span>
+      <span class="home-pi-delta" id="homePiDelta"></span>
+    </div>
+  </div>
+</div>
+
+<div style="text-align:center;margin-top:16px">
+  <a href="tuning-calculator" style="display:inline-block;background:#ff6b35;color:#fff;padding:10px 28px;border-radius:6px;text-decoration:none;font-weight:700;font-size:14px">Open Full Tuning Calculator →</a>
+</div>
+</div>
+</section>
+
+<script>
+(function(){
+const DIMS = ["Speed","Handling","Acceleration","Launch","Braking","Offroad"];
+const PRESETS = {
+  balanced:   {tirePressure:32,finalDrive:3.5,springStiff:8,antiroll:20,downforce:150},
+  speed:      {tirePressure:40,finalDrive:2.8,springStiff:9,antiroll:24,downforce:80},
+  grip:       {tirePressure:26,finalDrive:3.8,springStiff:12,antiroll:28,downforce:320},
+  drift:      {tirePressure:36,finalDrive:4.2,springStiff:6,antiroll:10,downforce:90},
+  offroad:    {tirePressure:24,finalDrive:4.8,springStiff:4.5,antiroll:10,downforce:60},
+  drag:       {tirePressure:28,finalDrive:2.5,springStiff:7,antiroll:10,downforce:70}
+};
+let hCars = [], hChart = null, hCurrentCar = null, hCurrentBase = {speed:0,handling:0,acceleration:0,launch:0,braking:0,offroad:0,pi:0};
+
+const ctx = document.getElementById("homeRadarChart").getContext("2d");
+hChart = new Chart(ctx, {
+  type: "radar",
+  data: {
+    labels: DIMS,
+    datasets: [{
+      label: "Stock", data: [5,5,5,5,5,5],
+      backgroundColor: "rgba(255,107,53,0.08)", borderColor: "rgba(255,107,53,0.5)", borderWidth: 2, pointRadius: 2, pointBackgroundColor: "#ff6b35",
+    },{
+      label: "Tuned", data: [5,5,5,5,5,5],
+      backgroundColor: "rgba(46,204,113,0.12)", borderColor: "rgba(46,204,113,0.8)", borderWidth: 2.5, pointRadius: 3, pointBackgroundColor: "#2ecc71",
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: true,
+    scales: { r: { min:0, max:10, ticks: { stepSize:2, color:"#555", backdropColor:"transparent" }, grid: { color:"rgba(255,255,255,0.06)" }, angleLines: { color:"rgba(255,255,255,0.06)" }, pointLabels: { color:"#999", font:{size:10} } } },
+    plugins: { legend: { labels: { color:"#888", font:{size:11}, usePointStyle:true, pointStyle:"circle" } } }
+  }
+});
+
+fetch("/js/car-summary.json").then(r => r.json()).then(data => {
+  hCars = data;
+  const sel = document.getElementById("homeCarSelect");
+  sel.innerHTML = "";
+  for (let i = 0; i < hCars.length; i++) {
+    sel.innerHTML += '<option value="'+i+'">'+hCars[i].name+' ('+hCars[i].class+' · '+hCars[i].power+')</option>';
+  }
+  homeSelectCar();
+});
+
+window.homeSelectCar = function() {
+  const i = +document.getElementById("homeCarSelect").value;
+  hCurrentCar = hCars[i];
+  const c = hCurrentCar;
+  hCurrentBase = {speed:+c.speed,handling:+c.handling,acceleration:+c.acceleration,launch:+c.launch,braking:+c.braking,offroad:+c.offroad,pi:+c.pi};
+  const cls = c.class || "";
+  document.getElementById("homeCarInfo").innerHTML = '<span class="home-ci-class '+cls+'">'+cls+'</span> <strong>'+c.power+'</strong> · '+c.weight+' · '+c.drivetrain+' · '+c.engine;
+  document.getElementById("homePiValue").textContent = hCurrentBase.pi;
+  document.getElementById("homePiValue").className = "home-pi-value same";
+  document.getElementById("homePiDelta").textContent = "";
+  hChart.data.datasets[0].data = [hCurrentBase.speed,hCurrentBase.handling,hCurrentBase.acceleration,hCurrentBase.launch,hCurrentBase.braking,hCurrentBase.offroad];
+  homeLoadPreset("balanced");
+};
+
+window.homeOnSlider = function() {
+  document.getElementById("homeTireVal").textContent = document.getElementById("homeTirePressure").value;
+  document.getElementById("homeGearVal").textContent = parseFloat(document.getElementById("homeFinalDrive").value).toFixed(2);
+  document.getElementById("homeSpringVal").textContent = parseFloat(document.getElementById("homeSpringStiff").value).toFixed(1);
+  document.getElementById("homeArbVal").textContent = document.getElementById("homeAntiroll").value;
+  document.getElementById("homeAeroVal").textContent = document.getElementById("homeDownforce").value;
+  if (!hCurrentCar) return;
+  const tire = +document.getElementById("homeTirePressure").value;
+  const gear = +document.getElementById("homeFinalDrive").value;
+  const spring = +document.getElementById("homeSpringStiff").value;
+  const arb = +document.getElementById("homeAntiroll").value;
+  const aero = +document.getElementById("homeDownforce").value;
+  const base = hCurrentBase;
+  const tireF = (tire - 32) * 0.015, gearF = (3.5 - gear) * 0.25, springF = (spring - 8) * 0.03, arbF = (arb - 20) * 0.01, aeroF = (aero - 150) * 0.008;
+  const clamp = v => Math.max(0.5, Math.min(10, v));
+  const tuned = [
+    clamp(base.speed - tireF*0.5 + gearF*0.8 - aeroF*0.6 + springF*0.2),
+    clamp(base.handling - tireF*0.3 - gearF*0.3 + springF*0.5 + arbF*0.6 + aeroF*0.4),
+    clamp(base.acceleration + gearF*0.6 - aeroF*0.3 - springF*0.1),
+    clamp(base.launch + gearF*0.7 + tireF*0.4),
+    clamp(base.braking + tireF*0.5 + aeroF*0.2),
+    clamp(base.offroad + springF*0.3 - aeroF*0.1 + tireF*0.2)
+  ];
+  hChart.data.datasets[0].data = [base.speed,base.handling,base.acceleration,base.launch,base.braking,base.offroad];
+  hChart.data.datasets[1].data = tuned;
+  hChart.update("none");
+  const baseAvg = (base.speed+base.handling+base.acceleration+base.launch+base.braking+base.offroad)/6;
+  const tunedAvg = tuned.reduce((a,b)=>a+b)/6;
+  const delta = (tunedAvg - baseAvg) * (hCurrentBase.pi / baseAvg);
+  const newPI = Math.round(hCurrentBase.pi + delta);
+  const piEl = document.getElementById("homePiValue"), dEl = document.getElementById("homePiDelta");
+  piEl.textContent = newPI;
+  if (newPI > hCurrentBase.pi) { piEl.className = "home-pi-value up"; dEl.innerHTML = '+'+Math.abs(newPI-hCurrentBase.pi)+' PI'; dEl.style.color="#2ecc71"; }
+  else if (newPI < hCurrentBase.pi) { piEl.className = "home-pi-value down"; dEl.innerHTML = '-'+Math.abs(newPI-hCurrentBase.pi)+' PI'; dEl.style.color="#e74c3c"; }
+  else { piEl.className = "home-pi-value same"; dEl.innerHTML = ""; }
+};
+
+window.homeLoadPreset = function(name) {
+  const p = PRESETS[name];
+  document.getElementById("homeTirePressure").value = p.tirePressure;
+  document.getElementById("homeFinalDrive").value = p.finalDrive;
+  document.getElementById("homeSpringStiff").value = p.springStiff;
+  document.getElementById("homeAntiroll").value = p.antiroll;
+  document.getElementById("homeDownforce").value = p.downforce;
+  document.querySelectorAll(".home-preset-btn").forEach(b => { b.classList.remove("active"); if (b.textContent.trim().toLowerCase().replace(/ /g,'') === name || (name==='balanced' && b.textContent.trim()==='Balanced') || (name==='speed' && b.textContent.trim()==='Top Speed') || (name==='grip' && b.textContent.trim()==='Max Grip') || (name==='drift' && b.textContent.trim()==='Drift') || (name==='offroad' && b.textContent.trim()==='Off-Road') || (name==='drag' && b.textContent.trim()==='Drag')) b.classList.add("active"); });
+  homeOnSlider();
+};
+})();
+</script>
 
 <div class="content">
 
@@ -203,12 +429,19 @@
 <a href="guides/best-cars-tier-list" style="color:#ff6b35;font-weight:600;font-size:13px">See the tier list <i data-lucide="arrow-right"></i></a>
 </div>
 
-</div>
-</div>
-	<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto;padding:30px 20px;">
-	  <img src="/images/unsplash/game-controller.webp" alt="FH6 compatible game controller and racing setup" style="width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover;" width="540" height="304">
-	  <img src="/images/unsplash/supercar.webp" alt="Orange and black supercar — what a top-tier FH6 ride looks like" style="width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover;" width="540" height="304">
+	<div style="background:#0d0d1a;border:1px solid #2a2a3a;border-radius:10px;padding:20px">
+	<div style="font-size:14px;color:#ff6b35;font-weight:700;margin-bottom:8px"><i data-lucide="search"></i> Hunting Hidden Cars?</div>
+	<h3 style="color:#fff;font-size:17px;margin:0 0 8px 0">Barn Finds — All 14 Locations &amp; Cars</h3>
+	<p style="color:#999;font-size:13px;line-height:1.6;margin:0 0 12px 0">Every barn find location mapped with coordinates, unlock conditions, and the car waiting inside. Plus restoration times and tips.</p>
+	<a href="guides/barn-finds-locations-guide" style="color:#ff6b35;font-weight:600;font-size:13px">Find all barns <i data-lucide="arrow-right"></i></a>
 	</div>
+
+</div>
+</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto;padding:30px 20px;">
+      <img src="/images/unsplash/game-controller.webp" alt="FH6 compatible game controller and racing setup" style="width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover;" width="540" height="304">
+      <img src="/images/unsplash/supercar.webp" alt="Orange and black supercar — what a top-tier FH6 ride looks like" style="width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover;" width="540" height="304">
+    </div>
 
 <h2>what you'll find on FH6 Wiki</h2>
 
@@ -248,23 +481,34 @@
 
 </div>
 
+<!-- === STEP 2: FAQ accordion — visible, interactive, uses FAQPage schema data === -->
 <div style="background:#0d0d1a;border:1px solid #2a2a3a;border-radius:12px;padding:28px;margin-bottom:28px">
-<h2 style="color:#ff6b35;margin-top:0">❓ FH6 FAQ</h2>
+<h2 style="color:#ff6b35;margin-top:0"><i data-lucide="help-circle"></i> FH6 Frequently Asked Questions</h2>
 
-<h3 style="color:#fff;font-size:15px">When does Forza Horizon 6 release?</h3>
-<p style="color:#ccc;font-size:13px">FH6 is scheduled for Late 2026 on Xbox Series X|S, PlayStation 5, and PC. FH6 launches day one on Xbox Game Pass. The exact FH6 release date is expected at a future Xbox showcase.</p>
+<details style="background:#14142a;border:1px solid #252540;border-radius:10px;padding:14px 18px;margin-bottom:10px;cursor:pointer;">
+<summary style="font-weight:600;font-size:15px;color:#ff6b4a;list-style:none;">When does Forza Horizon 6 release?</summary>
+<p style="margin-top:10px;color:#ccc;line-height:1.7;">FH6 is scheduled for <strong>Late 2026</strong> on Xbox Series X|S, PlayStation 5, and PC. FH6 launches day one on Xbox Game Pass. The exact FH6 release date is expected at a future Xbox showcase.</p>
+</details>
 
-<h3 style="color:#fff;font-size:15px;margin-top:16px">How many cars are confirmed?</h3>
-<p style="color:#ccc;font-size:13px">FH6 has 85+ confirmed vehicles across 27 manufacturers so far, with more FH6 reveals expected before launch. The FH6 car list includes returning favorites and new additions to the Forza franchise.</p>
+<details style="background:#14142a;border:1px solid #252540;border-radius:10px;padding:14px 18px;margin-bottom:10px;cursor:pointer;">
+<summary style="font-weight:600;font-size:15px;color:#ff6b4a;list-style:none;">How many cars are confirmed in FH6?</summary>
+<p style="margin-top:10px;color:#ccc;line-height:1.7;">FH6 has <strong>85+ confirmed vehicles</strong> across 27 manufacturers so far, with more FH6 reveals expected before launch. The FH6 car list includes returning favorites and new additions to the Forza franchise. Check the <a href="cars" style="color:#ff6b35;">full FH6 car database</a> for every confirmed vehicle with specs.</p>
+</details>
 
-<h3 style="color:#fff;font-size:15px;margin-top:16px">Is FH6 on PS5?</h3>
-<p style="color:#ccc;font-size:13px">Yes. FH6 is the first Forza game ever released on PlayStation. FH6 is confirmed for PS5 alongside Xbox Series X|S and PC.</p>
+<details style="background:#14142a;border:1px solid #252540;border-radius:10px;padding:14px 18px;margin-bottom:10px;cursor:pointer;">
+<summary style="font-weight:600;font-size:15px;color:#ff6b4a;list-style:none;">Is FH6 on PS5?</summary>
+<p style="margin-top:10px;color:#ccc;line-height:1.7;"><strong>Yes.</strong> FH6 is the first Forza game ever released on PlayStation. FH6 is confirmed for PS5 alongside Xbox Series X|S and PC.</p>
+</details>
 
-<h3 style="color:#fff;font-size:15px;margin-top:16px">What's the fastest car in FH6?</h3>
-<p style="color:#ccc;font-size:13px">The Koenigsegg Jesko is currently the fastest confirmed FH6 car with a Speed rating of 10, exceeding 480 km/h. The Bugatti Chiron Super Sport and Hennessey Venom F5 are close FH6 contenders.</p>
+<details style="background:#14142a;border:1px solid #252540;border-radius:10px;padding:14px 18px;margin-bottom:10px;cursor:pointer;">
+<summary style="font-weight:600;font-size:15px;color:#ff6b4a;list-style:none;">What's the fastest car in FH6?</summary>
+<p style="margin-top:10px;color:#ccc;line-height:1.7;">The <strong>Koenigsegg Jesko</strong> is currently the fastest confirmed FH6 car with a Speed rating of 10, exceeding 480 km/h. The <strong>Bugatti Chiron Super Sport</strong> and <strong>Hennessey Venom F5</strong> are close FH6 contenders. See the <a href="cars" style="color:#ff6b35;">top 5 fastest cars</a> for full comparison.</p>
+</details>
 
-<h3 style="color:#fff;font-size:15px;margin-top:16px">What are the system requirements?</h3>
-<p style="color:#ccc;font-size:13px">FH6 requires a DirectX 12 GPU with 8 GB VRAM, 16 GB RAM, and an SSD with 150 GB free. Check the FH6 requirements page for full minimum and recommended specs across PC, Steam Deck, and console.</p>
+<details style="background:#14142a;border:1px solid #252540;border-radius:10px;padding:14px 18px;margin-bottom:10px;cursor:pointer;">
+<summary style="font-weight:600;font-size:15px;color:#ff6b4a;list-style:none;">What are the FH6 system requirements?</summary>
+<p style="margin-top:10px;color:#ccc;line-height:1.7;">FH6 requires a DirectX 12 GPU with <strong>8 GB VRAM</strong>, <strong>16 GB RAM</strong>, and an <strong>SSD with 150 GB</strong> free space. Check the <a href="requirements" style="color:#ff6b35;">FH6 requirements page</a> for full minimum and recommended specs across PC, Steam Deck, and console.</p>
+</details>
 </div>
 
 <h2><i data-lucide="edit"></i> Latest FH6 Guides</h2>
@@ -316,6 +560,12 @@
 <h3 style="color:#fff;font-size:15px;margin:0 0 6px 0">Best Starter Cars</h3>
 <p style="color:#888;font-size:12px;line-height:1.5;margin:0">Top picks for every budget and race type — road, dirt, cross country.</p>
 <span style="color:#ff6b35;font-size:11px;display:inline-block;margin-top:8px">Read guide <i data-lucide="arrow-right"></i></span>
+</a>
+<a href="guides/barn-finds-locations-guide" style="background:#12122a;border:1px solid #252545;border-radius:10px;padding:18px;text-decoration:none;transition:border-color .2s" onmouseover="this.style.borderColor='#ff6b35'" onmouseout="this.style.borderColor='#252545'">
+<div style="font-size:24px;margin-bottom:8px"><i data-lucide="search"></i></div>
+<h3 style="color:#fff;font-size:15px;margin:0 0 6px 0">Barn Find Locations</h3>
+<p style="color:#888;font-size:12px;line-height:1.5;margin:0">All 14 barn finds with map coordinates, unlock conditions &amp; cars inside.</p>
+<span style="color:#ff6b35;font-size:11px;display:inline-block;margin-top:8px">Find all barns <i data-lucide="arrow-right"></i></span>
 </a>
 </div>
 
@@ -414,7 +664,7 @@
     <p data-i18n="footer_disclaimer">FH6Wiki is a fan-made resource. Forza Horizon is a trademark of Microsoft Corporation. Not affiliated with Playground Games or Microsoft.</p>
   </div>
 
-<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-08-04 · Author: FH6 Wiki Team</p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-08-12 · Author: FH6 Wiki Team</p>
 <section class="content" style="margin-top:48px;padding-bottom:32px;">
 <h2>FH6 Frequently Asked Questions</h2>
 <div class="geo-faq">
