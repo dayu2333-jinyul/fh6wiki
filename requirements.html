@@ -15,6 +15,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"FH6 System Requirements — PC, Xbox, PS5 Specs","description":"Full hardware requirements for Forza Horizon 6 on PC (minimum, recommended, ultra), Xbox Series X|S, and PS5.","about":{"@type":"Thing","name":"Forza Horizon 6"}}
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can my PC run Forza Horizon 6?","acceptedAnswer":{"@type":"Answer","text":"Check your specs against the tiers below. Minimum (GTX 1060 6GB / RX 580 8GB, i5-8400 / Ryzen 5 2600, 8GB RAM) runs 1080p at 30 FPS. Recommended (RTX 3070 / RX 6800, i7-10700K / Ryzen 7 5800X, 16GB RAM) runs 1440p at 60 FPS. If your GPU is between these, you can run FH6 but may need to lower resolution or graphics settings. The mandatory requirement is an SSD — FH6 uses DirectStorage and will not run on a traditional hard drive."}},{"@type":"Question","name":"Does FH6 need an SSD?","acceptedAnswer":{"@type":"Answer","text":"Yes, an SSD is mandatory. Forza Horizon 6 uses DirectStorage, which requires an SSD to stream the open world fast enough. On a traditional HDD, the game either refuses to launch or stutters severely during fast travel and event loading. An NVMe SSD is recommended for the best load times, but a SATA SSD meets the minimum. Plan for 120-150 GB of free space."}},{"@type":"Question","name":"What FPS does FH6 run at on console?","acceptedAnswer":{"@type":"Answer","text":"Xbox Series X and PS5 target 4K at 60 FPS with ray tracing in Quality mode. Xbox Series S targets 1440p at 60 FPS without ray tracing. PS5 Pro runs 4K at up to 120 FPS with enhanced ray tracing and PSSR upscaling. All consoles support VRR (Variable Refresh Rate) for smoother frame pacing. A 30 FPS full ray-tracing Quality mode is available on Series X and PS5."}},{"@type":"Question","name":"How much storage space does FH6 need?","acceptedAnswer":{"@type":"Answer","text":"The base install is around 120 GB. The Ultra tier and full ray tracing assets push it to 150 GB. With future DLC expansions and updates, expect the install to grow. On PC, a 150 GB NVMe SSD with PCIe 4.0 is recommended for the Ultra tier. Clear 150 GB of free space before installing to avoid mid-download failures."}},{"@type":"Question","name":"Is FH6 on Game Pass?","acceptedAnswer":{"@type":"Answer","text":"Yes. Forza Horizon 6 is available day one on Xbox Game Pass Ultimate, Game Pass for Console, and PC Game Pass. Game Pass subscribers can install it on both Xbox and PC at no extra cost, and progress syncs between them through Xbox Play Anywhere. PlayStation Plus is not required to play FH6 on PS5, and the game is available for purchase on PlayStation and Steam."}}]}</script>
 
   <meta property="og:title" content="FH6 System Requirements — PC, Xbox, PS5 Specs | FH6 Wiki">
   <meta property="og:description" content="Forza Horizon 6 system requirements for PC (minimum, recommended, ultra), Xbox Series X|S, and PS5. See if your rig can run FH6.">
@@ -139,6 +140,31 @@
     <li data-i18n-html="req_note4"><strong>Ray tracing</strong> available on PC (Ultra) and console (Quality mode &mdash; 30 FPS with full RT at 4K).</li>
     <li data-i18n-html="req_note5"><strong>Cross-platform play</strong> between Xbox, PS5 and PC (Steam).</li>
   </ul>
+
+  <h2>Can My PC Run FH6? A Practical Guide to the Spec Tiers</h2>
+  <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">The spec tables above are the official numbers, but they don't tell you what the game actually <em>feels</em> like at each tier. Here's the honest translation. If your rig lands at Minimum, you're playing FH6 at 1080p/30 FPS with low-to-medium settings — playable, but you're losing the visual identity of the game, and in a fast open-world racer, 30 FPS makes high-speed cornering noticeably harder. If you're at Recommended, you're at the sweet spot: 1440p/60 FPS with high settings, which is where the game looks and feels its best for most people. Ultra is for 4K displays and people who want ray-traced reflections in every puddle.</p>
+  <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">The single most important component is your <strong>GPU VRAM</strong>. FH6 streams a massive open world, and it eats VRAM. The minimum 6GB (GTX 1060) will run the game, but you'll see texture pop-in and stuttering in dense areas like the Horizon Festival site. 8GB (RTX 3070) is comfortable for 1440p. 12-16GB (RTX 4080, RX 7900 XTX) is where 4K and ray tracing become smooth. If you're upgrading for FH6, VRAM is where to spend first, then CPU.</p>
+
+  <h2>GPU Tier List — What Each Card Gets You</h2>
+  <table>
+    <tr><th>GPU Tier</th><th>Example Cards</th><th>Resolution</th><th>Settings</th><th>Expected FPS</th></tr>
+    <tr><td><strong>Minimum</strong></td><td>GTX 1060 6GB, RX 580 8GB</td><td>1080p</td><td>Low-Medium</td><td>30</td></tr>
+    <tr><td><strong>Entry 1080p</strong></td><td>RTX 2060, RX 5700 XT</td><td>1080p</td><td>High</td><td>60</td></tr>
+    <tr><td><strong>Recommended</strong></td><td>RTX 3070, RX 6800</td><td>1440p</td><td>High</td><td>60</td></tr>
+    <tr><td><strong>High 1440p</strong></td><td>RTX 4070, RX 7800 XT</td><td>1440p</td><td>Ultra + DLSS/FSR</td><td>90+</td></tr>
+    <tr><td><strong>Ultra 4K</strong></td><td>RTX 4080, RX 7900 XTX</td><td>4K</td><td>Ultra + Ray Tracing</td><td>60</td></tr>
+    <tr><td><strong>Extreme</strong></td><td>RTX 4090</td><td>4K</td><td>Ultra + Full RT</td><td>90+</td></tr>
+  </table>
+
+  <h2>Upgrade Advice — Where to Spend First</h2>
+  <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">If you're below spec and want to upgrade for FH6, here's the priority order based on what gives you the most performance per dollar for this specific game:</p>
+  <ol style="color:#b0b0b0;font-size:15px;line-height:1.9;margin:12px 0 20px 0;">
+    <li><strong>GPU (VRAM first).</strong> FH6 is GPU-bound in almost every scenario. A card with 8GB+ VRAM is the single biggest upgrade. If you're choosing between a faster CPU or a better GPU, pick the GPU every time.</li>
+    <li><strong>SSD.</strong> If you're somehow still on a hard drive, this isn't optional — FH6 won't run properly without an SSD. An NVMe drive costs very little and eliminates the stutter that plagues open-world racers.</li>
+    <li><strong>RAM.</strong> 16GB is the comfort zone. 8GB (the minimum) will cause hitches when the game background-loads the world while you're driving fast. 32GB is overkill unless you're also streaming.</li>
+    <li><strong>CPU.</strong> Last priority. The minimum i5-8400 / Ryzen 5 2600 is genuinely enough for 60 FPS, and modern CPUs rarely bottleneck FH6. Only upgrade CPU if you're targeting 120+ FPS on a high-refresh display.</li>
+  </ol>
+  <p style="color:#b0b0b0;font-size:15px;line-height:1.8;">If you're not sure where you land, check the <a href="/guides/fh6-pc-performance-settings">PC performance settings guide</a> for tuning FH6 to your exact hardware, and see <a href="/download">where to buy FH6</a> once you've confirmed your rig can handle it.</p>
 
 </div>
 
