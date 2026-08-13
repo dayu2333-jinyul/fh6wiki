@@ -1,30 +1,30 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Acura NSX FH6 调校指南，A级/S1级全路况公路赛调校参数、胎压变速箱悬挂完整方案，混动SH-AWD最强四驱操控调校。">
-<title>Acura NSX 调校指南 — FH6 最佳调校方案 | FH6 Wiki</title>
+<meta name="description" content="Acura NSX FH6 tuning guide with A/S1 class road racing setup, tire pressure, transmission, and suspension tuning. SH-AWD hybrid handling tune for maximum cornering grip.">
+<title>FH6 Acura NSX Tuning Guide — Best S1 Setup | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="Acura NSX 调校指南 — FH6 最佳调校方案">
-<meta property="og:description" content="Acura NSX FH6 调校指南，A级/S1级全路况公路赛调校参数、胎压变速箱悬挂完整方案，混动SH-AWD最强四驱操控调校。">
+<meta property="og:title" content="Acura NSX Tuning Guide — Best S1 Setup">
+<meta property="og:description" content="Acura NSX FH6 tuning guide with A/S1 class road racing setup, tire pressure, transmission, and suspension tuning. SH-AWD hybrid handling tune for maximum cornering grip.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Acura NSX 调校指南 — FH6 最佳调校方案">
-<meta name="twitter:description" content="Acura NSX FH6 调校指南，A级/S1级全路况公路赛调校参数、胎压变速箱悬挂完整方案，混动SH-AWD最强四驱操控调校。">
+<meta name="twitter:title" content="Acura NSX Tuning Guide — Best S1 Setup">
+<meta name="twitter:description" content="Acura NSX FH6 tuning guide with A/S1 class road racing setup, tire pressure, transmission, and suspension tuning. SH-AWD hybrid handling tune for maximum cornering grip.">
 <link rel="canonical" href="https://fh6wiki.com/guides/acura-nsx-tuning">
 <link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/acura-nsx-tuning"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/acura-nsx-tuning">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Acura NSX 调校指南 — FH6 最佳调校方案","description":"Acura NSX FH6 调校指南，A级/S1级全路况公路赛调校参数、胎压变速箱悬挂完整方案，混动SH-AWD最强四驱操控调校。","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Acura NSX Tuning Guide — Best S1 Setup","description":"Acura NSX FH6 tuning guide with A/S1 class road racing setup, tire pressure, transmission, and suspension tuning. SH-AWD hybrid handling tune for maximum cornering grip.","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
 <script defer src="/js/analytics.js"></script>
   <script src="/js/wiki-manifest.js"></script>
   <script src="/js/wiki-nav.js"></script>
   <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
   <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-08-10">
-<meta property="article:modified_time" content="2026-08-10">
+<meta property="article:modified_time" content="2026-08-13">
 <meta property="og:url" content="https://fh6wiki.com/guides/acura-nsx-tuning">
 </head>
 <body>
@@ -37,78 +37,78 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>Acura NSX 调校指南 — FH6 最佳调校方案</h1>
-<p><strong>级别范围:</strong> A800 - S1 900 | <strong>基础马力:</strong> 573 hp | <strong>驱动方式:</strong> SH-AWD 四驱 | <strong>车重:</strong> 1725 kg | <strong>最佳级别:</strong> S1 900</p>
+<h1>Acura NSX Tuning Guide — Best S1 Setup</h1>
+<p><strong>Class Range:</strong> A800 - S1 900 | <strong>Base Horsepower:</strong> 573 hp | <strong>Drivetrain:</strong> SH-AWD | <strong>Weight:</strong> 1725 kg | <strong>Best Class:</strong> S1 900</p>
 
-<p>NSX在FH6里是个很有意思的存在。说实话这车在A级原厂状态下就已经很好开了，混动电机在出弯时给的那一下推力真不夸张，比纯燃油车反应快半拍。三个电机加上V6双涡轮，低速弯的抓地力让你敢踩着油转向，这是大部分RWD超跑给不了的信心。</p>
-<p>但原厂调校也有明显的短板——前轴入弯推头，高速弯车身侧倾偏大。这跟1725kg的车重脱不了关系，SH-AWD虽好但物理定律没法无视。升到S1 900后这些问题可以通过调校基本解决，尤其是前悬几何和减震阻尼调对了以后，入弯指向性会有质的提升。</p>
-<p>我个人最推荐的方案是把NSX拉到S1 900做全能公路赛车。A级虽然稳但上限不够，S1级配合这套调校能跟不少纯种超跑掰手腕。下面直接上参数。</p>
+<p>The NSX is a genuinely interesting car in FH6. Honestly, it's already great to drive in A class straight out of the box — that shove the hybrid motors give you on corner exit is no joke, it reacts half a beat faster than a pure combustion car. Three electric motors plus the twin-turbo V6 give you low-speed corner grip that lets you steer on the throttle with confidence, something most RWD supercars can't offer.</p>
+<p>But the stock tune has obvious weak points — the front axle pushes on turn-in, and body roll in high-speed corners is excessive. That has everything to do with the 1725 kg weight; SH-AWD is great, but you can't ignore physics. Once you move up to S1 900, these problems can mostly be fixed through tuning — especially once you get the front suspension geometry and damper settings right, turn-in precision improves dramatically.</p>
+<p>My personal recommendation is to push the NSX to S1 900 and build it as an all-round road racer. A class is stable but the ceiling isn't high enough; at S1 with this tune it can go toe-to-toe with plenty of pure supercars. Here are the numbers.</p>
 
-<h2>S1 900 级最佳调校参数</h2>
+<h2>Best Tuning Setup for S1 900</h2>
 
 <table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<thead><tr><th>Class</th><th>Horsepower</th><th>Torque (Nm)</th><th>0-100 km/h</th><th>Top Speed</th><th>Handling Rating</th></tr></thead>
 <tbody>
-<tr><td><strong>A 800 (原厂+)</strong></td><td>573</td><td>645</td><td>3.0s</td><td>308 km/h</td><td>8.2</td></tr>
-<tr><td><strong>S1 900 (公路)</strong></td><td>712</td><td>780</td><td>2.6s</td><td>332 km/h</td><td>9.1</td></tr>
-<tr><td><strong>S1 900 (全能)</strong></td><td>680</td><td>755</td><td>2.8s</td><td>325 km/h</td><td>9.3</td></tr>
+<tr><td><strong>A 800 (Stock+)</strong></td><td>573</td><td>645</td><td>3.0s</td><td>308 km/h</td><td>8.2</td></tr>
+<tr><td><strong>S1 900 (Road)</strong></td><td>712</td><td>780</td><td>2.6s</td><td>332 km/h</td><td>9.1</td></tr>
+<tr><td><strong>S1 900 (All-Round)</strong></td><td>680</td><td>755</td><td>2.8s</td><td>325 km/h</td><td>9.3</td></tr>
 </tbody>
 </table>
 
-<p>公路版偏极速，适合有长直道的高速赛道。全能版牺牲了一点马力换来更好的操控和出弯牵引力，在技术型赛道上圈速反而更快。我个人跑线上排位都用全能版，高速弯稳太多了。</p>
+<p>The Road build leans toward top speed and suits high-speed tracks with long straights. The All-Round build sacrifices a bit of horsepower for better handling and corner-exit traction, and it's actually faster on technical circuits. I personally run the All-Round build for online ranked — it's so much more stable through fast corners.</p>
 
-<h2>详细调校参数</h2>
+<h2>Tuning Parameters — Every Setting Explained</h2>
 
-<h3>胎压</h3>
-<p>前2.0 bar / 后1.9 bar。比原厂低了0.2左右，目的是让轮胎升温后胎面接触更均匀。NSX前轴重，胎压略高一点能减少转向不足。跑超过5圈后轮胎温度会稳定在88-92度，这个胎压区间正好在最佳抓地力窗口。</p>
+<h3>Tire Pressure</h3>
+<p>Front 2.0 bar / Rear 1.9 bar. That's about 0.2 lower than stock, which helps the tread contact patch stay even once the tires heat up. The NSX is front-heavy, and a slightly higher front pressure reduces understeer. After more than 5 laps, tire temps settle around 88–92 degrees, and this pressure range sits right in the optimal grip window.</p>
 
-<h3>变速箱</h3>
-<p>最终传动比调到4.10，1-4档偏密，5-6档拉长。NSX的V6在高转区间的扭矩输出不算猛，密齿比能让你在弯道中始终保持在5500-7000rpm这个发力区。极速大概325km/h，在大多数赛道的直道上够用。</p>
+<h3>Transmission</h3>
+<p>Set the final drive ratio to 4.10, with gears 1–4 kept close and 5–6 stretched out. The NSX's V6 doesn't produce huge torque up top, so the close ratios keep you in the 5500–7000 rpm power band through the corners. Top speed works out to about 325 km/h, which is enough for the straights on most tracks.</p>
 
-<h3>悬挂几何</h3>
-<p>前束角 -0.2 / 后束角 -0.1，前外倾 -1.8 / 后外倾 -1.5。后倾角拉到5.8度。这套数据重点解决NSX入弯推头的问题——前轮多一点负外倾让外侧轮胎在过弯时能咬住地面，配合SH-AWD的扭矩矢量分配，出弯时车头指向非常精准。</p>
+<h3>Alignment</h3>
+<p>Front Toe -0.2 / Rear Toe -0.1, Front Camber -1.8 / Rear Camber -1.5, Caster 5.8 degrees. This setup specifically targets the NSX's turn-in understeer — the extra negative camber up front lets the outside tire bite into the ground mid-corner, and combined with SH-AWD's torque vectoring, the nose points exactly where you want it on exit.</p>
 
-<h3>防倾杆</h3>
-<p>前28.5 / 后32.0。后防倾杆明显加硬，这个很多人不理解——四驱车不是应该前后平衡吗？NSX不一样，它前轴本来就重，前防倾杆太硬只会加重推头。后面硬一点帮助车尾在松油入弯时更灵活地跟进。</p>
+<h3>Anti-Roll Bars</h3>
+<p>Front 28.5 / Rear 32.0. The rear anti-roll bar is noticeably stiffer, which a lot of people don't understand — shouldn't an AWD car be balanced front to rear? The NSX is different: its front axle is already heavy, and a stiffer front bar only makes the understeer worse. Stiffening the rear helps the tail follow more eagerly when you lift off into a corner.</p>
 
-<h3>弹簧</h3>
-<p>前620 / 后680 (lbs/in)。后弹簧偏硬配合加硬的后防倾杆，形成一个偏后驱的动态特性。虽然NSX是四驱，但SH-AWD在Sport+模式下会把70%扭矩送后轴，这样的弹簧配置正好匹配这个特性。</p>
+<h3>Springs</h3>
+<p>Front 620 / Rear 680 (lbs/in). The stiffer rear springs paired with the stiff rear anti-roll bar create a rear-biased dynamic. The NSX is AWD, but SH-AWD sends 70% of torque to the rear axle in Sport+ mode, and this spring setup matches that behavior perfectly.</p>
 
-<h3>减震</h3>
-<p>回弹前8.2 / 后9.0，压缩前5.5 / 后6.2。压缩阻尼偏软是为了在颠簸路面上维持轮胎贴地，回弹偏硬是控制过弯时的车身侧倾。这个设定在瓜纳华托的石板路上表现特别好。</p>
+<h3>Damping</h3>
+<p>Rebound Front 8.2 / Rear 9.0, Bump Front 5.5 / Rear 6.2. The bump damping is kept soft to maintain tire contact over rough surfaces, while the stiffer rebound controls body roll through corners. This setup performs especially well on Guanajuato's cobblestone roads.</p>
 
-<h3>空力</h3>
-<p>前下压力调到最大（原厂前唇已经够用），后尾翼角度调到中位偏上。NSX原厂空力底子不错，不需要大改。如果想在高速弯再多一点信心，后翼可以再加2格。</p>
+<h3>Aero</h3>
+<p>Set front downforce to maximum (the stock front lip is already enough), and set the rear wing to a middle-high angle. The NSX has a solid aero base from the factory, so it doesn't need big changes. If you want a bit more confidence in fast corners, you can add 2 more clicks to the rear wing.</p>
 
-<h3>刹车</h3>
-<p>刹车平衡偏后52%，压力115%。NSX的混动回收制动在前轴本来就有额外制动力，把液压刹车偏后分配能平衡整体制动效果，重刹时车尾不会发飘。</p>
+<h3>Brakes</h3>
+<p>Brake balance rear-biased at 52%, pressure 115%. The NSX's hybrid regenerative braking already adds extra stopping force at the front axle, so biasing the hydraulic brakes rearward balances the overall braking and keeps the tail planted under hard braking.</p>
 
-<h3>差速器</h3>
-<p>前差加速70% / 减速25%，后差加速80% / 减速35%，中央差速后偏65%。这组数据让NSX开起来更像后驱车，出弯时后轴能带一点滑动帮你转。别担心会失控，SH-AWD的电控系统介入很快，滑到一定程度会自动拉回来。</p>
+<h3>Differential</h3>
+<p>Front diff Accel 70% / Decel 25%, Rear diff Accel 80% / Decel 35%, center diff 65% rearward. This setup makes the NSX drive more like a RWD car — the rear axle can step out slightly on corner exit to help rotate the car. Don't worry about losing it; SH-AWD's electronic systems step in quickly and pull things back before the slide gets out of hand.</p>
 
-<h2>驾驶技巧</h2>
-<p>NSX最大的优点是出弯，最大的弱点是高速弯中段推头。记住一个原则：早给油、晚刹车。混动电机在出弯时瞬间输出扭矩的特性，让你可以比对手早半秒踩油门——这才是这辆车真正的优势。入弯时适当带一点拖刹进弯，利用重心前移帮助前轮转向，过了弯心立刻全油。高速弯不要硬撑，适当松一点油让车头收进来，反而比硬顶着油过弯快。电池电量低于30%的时候电机辅助会减弱，车会突然偏向前驱的感觉，跑长赛要注意电量管理。</p>
+<h2>Driving Tips</h2>
+<p>The NSX's biggest strength is corner exit, and its biggest weakness is mid-corner push in fast corners. Remember one principle: throttle on early, brake late. The hybrid motors dump torque instantly on exit, which lets you get on the throttle half a second earlier than your rivals — that's the car's real advantage. Trail-brake a little into the corner to shift weight forward and help the front tires turn in, then go full throttle the moment you pass the apex. Don't fight fast corners — ease off slightly to let the nose tuck in, which is actually faster than holding the throttle wide open. When the battery drops below 30%, the motor assist weakens and the car suddenly feels more front-wheel-drive, so manage your charge on long races.</p>
 
-<h2>最佳赛事类型</h2>
+<h2>Best Race Types</h2>
 <table>
-<tr><th>赛事类型</th><th>评级</th><th>说明</th></tr>
-<tr><td>公路赛</td><td>S</td><td>主场。高速弯和连续弯表现出色，出弯加速碾压同级</td></tr>
-<tr><td>街头赛</td><td>A</td><td>悬挂偏软在石板路够舒适，但窄路车身偏宽要注意</td></tr>
-<tr><td>拉力赛</td><td>C</td><td>别折腾了，这车不是干这个的</td></tr>
-<tr><td>直线加速</td><td>B</td><td>混动起步快但极速拉不过纯燃油超跑</td></tr>
-<tr><td>漂移区</td><td>C</td><td>SH-AWD太聪明了，想漂起来得关掉所有辅助</td></tr>
+<tr><th>Race Type</th><th>Rating</th><th>Notes</th></tr>
+<tr><td>Road Racing</td><td>S</td><td>Home turf. Excels in fast and flowing corners, corner-exit acceleration crushes the class.</td></tr>
+<tr><td>Street Racing</td><td>A</td><td>The soft-ish suspension is comfortable on cobbles, but mind the wide body in narrow streets.</td></tr>
+<tr><td>Rally</td><td>C</td><td>Don't bother — this car isn't built for it.</td></tr>
+<tr><td>Drag Racing</td><td>B</td><td>Hybrid launch is quick, but top speed can't match pure-combustion supercars.</td></tr>
+<tr><td>Drift Zones</td><td>C</td><td>SH-AWD is too clever — you'd have to turn off every assist to slide it.</td></tr>
 </table>
 
 </main>
 <footer class="site-footer">
-<p>FH6 Wiki 是玩家自制资源站。Forza Horizon 为 Xbox Game Studios 旗下商标。所有游戏资产归 Microsoft 所有。</p>
+<p>FH6 Wiki is a fan-made resource site. Forza Horizon is a trademark of Xbox Game Studios. All game assets belong to Microsoft.</p>
 <section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
 <h2 style="font-size:20px;">Related Guides</h2>
 <ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
 <li><a href="/guides/nissan-gtr-nismo-vs-acura-nsx.html">Nissan GT-R Nismo vs Acura NSX — Which S1 Class AWD vs AWD Is Better in FH6?</a></li>
 <li><a href="/vehicles/acura-nsx.html">Acura NSX</a></li>
-<li><a href="/guides/jaguar-f-type-r-tuning.html">捷豹F-Type R调校指南——FH6最佳S1四驱GT设定</a></li>
-<li><a href="/guides/lamborghini-murcielago-sv-tuning.html">Lamborghini Murcielago SV 调校指南 —— 670匹四驱V12怎么调到不推头</a></li>
+<li><a href="/guides/jaguar-f-type-r-tuning.html">Jaguar F-Type R Tuning Guide — Best S1 AWD GT Setup in FH6</a></li>
+<li><a href="/guides/lamborghini-murcielago-sv-tuning.html">Lamborghini Murcielago SV Tuning Guide — How to Tune the 670 hp AWD V12 to Kill Understeer</a></li>
 <li><a href="/blog/fh6-fastest-0-60-cars.html">FH6 Fastest 0-60 MPH Cars: Top 15 Ranked by Acceleration</a></li>
 <li><a href="/blog/fh6-online-racing-meta-guide-best-cars-builds.html">FH6 Online Racing Meta Guide — Best Cars & Builds for Every Class (July 2026)</a></li>
 </ul>

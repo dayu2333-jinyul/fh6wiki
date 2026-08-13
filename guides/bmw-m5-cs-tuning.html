@@ -1,30 +1,30 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="BMW M5 CS FH6 调校指南，S1级高性能四门轿车公路赛调校参数，V8双涡轮635hp四驱调校方案，胎压悬挂刹车完整攻略。">
-<title>BMW M5 CS 调校指南 — FH6 最佳调校方案 | FH6 Wiki</title>
+<meta name="description" content="BMW M5 CS FH6 tuning guide with S1 class high-performance sedan road racing setup, V8 twin-turbo 635 hp AWD tune with tire pressure, suspension, and brake settings.">
+<title>FH6 BMW M5 CS Tuning Guide — Best S1 Setup | FH6 Wiki</title>
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
 <link rel="stylesheet" href="/css/style.css">
-<meta property="og:title" content="BMW M5 CS 调校指南 — FH6 最佳调校方案">
-<meta property="og:description" content="BMW M5 CS FH6 调校指南，S1级高性能四门轿车公路赛调校参数，V8双涡轮635hp四驱调校方案，胎压悬挂刹车完整攻略。">
+<meta property="og:title" content="BMW M5 CS Tuning Guide — Best S1 Setup">
+<meta property="og:description" content="BMW M5 CS FH6 tuning guide with S1 class high-performance sedan road racing setup, V8 twin-turbo 635 hp AWD tune with tire pressure, suspension, and brake settings.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FH6 Wiki">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BMW M5 CS 调校指南 — FH6 最佳调校方案">
-<meta name="twitter:description" content="BMW M5 CS FH6 调校指南，S1级高性能四门轿车公路赛调校参数，V8双涡轮635hp四驱调校方案，胎压悬挂刹车完整攻略。">
+<meta name="twitter:title" content="BMW M5 CS Tuning Guide — Best S1 Setup">
+<meta name="twitter:description" content="BMW M5 CS FH6 tuning guide with S1 class high-performance sedan road racing setup, V8 twin-turbo 635 hp AWD tune with tire pressure, suspension, and brake settings.">
 <link rel="canonical" href="https://fh6wiki.com/guides/bmw-m5-cs-tuning">
 <link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/bmw-m5-cs-tuning"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/bmw-m5-cs-tuning">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"BMW M5 CS 调校指南 — FH6 最佳调校方案","description":"BMW M5 CS FH6 调校指南，S1级高性能四门轿车公路赛调校参数，V8双涡轮635hp四驱调校方案，胎压悬挂刹车完整攻略。","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"BMW M5 CS Tuning Guide — Best S1 Setup","description":"BMW M5 CS FH6 tuning guide with S1 class high-performance sedan road racing setup, V8 twin-turbo 635 hp AWD tune with tire pressure, suspension, and brake settings.","datePublished":"2026-07-09","author":{"@type":"Organization","name":"FH6 Wiki"}}</script>
 <script defer src="/js/analytics.js"></script>
   <script src="/js/wiki-manifest.js"></script>
   <script src="/js/wiki-nav.js"></script>
   <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
   <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-08-10">
-<meta property="article:modified_time" content="2026-08-10">
+<meta property="article:modified_time" content="2026-08-13">
 <meta property="og:url" content="https://fh6wiki.com/guides/bmw-m5-cs-tuning">
 </head>
 <body>
@@ -37,80 +37,80 @@
 <a href="/guides/tuning-guide-basics">Tuning</a>
 </nav>
 <main>
-<h1>BMW M5 CS 调校指南 — FH6 最佳调校方案</h1>
-<p><strong>级别范围:</strong> S1 900 | <strong>基础马力:</strong> 635 hp | <strong>驱动方式:</strong> M xDrive 四驱 | <strong>车重:</strong> 1825 kg | <strong>最佳级别:</strong> S1 900</p>
+<h1>BMW M5 CS Tuning Guide — Best S1 Setup</h1>
+<p><strong>Class Range:</strong> S1 900 | <strong>Base Horsepower:</strong> 635 hp | <strong>Drivetrain:</strong> M xDrive | <strong>Weight:</strong> 1825 kg | <strong>Best Class:</strong> S1 900</p>
 
-<p>说实话M5 CS在FH6里是个怪物级别的高性能轿车。1825kg听着很重对吧？但真驾驶起来完全感觉不到——M xDrive的调校让这辆近两吨的车在弯道里的灵活性比很多轻300kg的跑车还好。V8双涡轮的扭矩从1800转就开始推你，一路推到7200转都不带喘的。</p>
-<p>原厂状态下M5 CS最大的问题是入弯姿势——车身重惯性大，高速急弯很容易推过头。还有就是出弯时后桥偶尔会有轻微的后坐力弹跳，这是原厂减震回弹太快导致的。这两个问题调好了，这车在S1级里基本上是对标超跑的存在。</p>
-<p>我最喜欢M5 CS的一点是它的「双面性格」——日常巡航安静舒服，一脚下去又像一头被踹了屁股的犀牛。但在赛道上你必须忘掉它是一辆四门轿车，按超跑的标准来调。</p>
+<p>Honestly, the M5 CS is a monster of a performance sedan in FH6. 1825 kg sounds heavy, right? But you genuinely don't feel it behind the wheel — M xDrive's tuning makes this near-two-ton car more agile through corners than plenty of sports cars weighing 300 kg less. The twin-turbo V8's torque shoves you from 1800 rpm and doesn't let up all the way to 7200 rpm.</p>
+<p>In stock form, the M5 CS's biggest problem is its corner-entry attitude — heavy body, big inertia, so it's easy to push wide in fast, tight corners. There's also a slight rear-axle bounce on corner exit caused by the stock dampers' overly fast rebound. Fix both of these and the car basically runs with the supercars in S1 class.</p>
+<p>My favorite thing about the M5 CS is its split personality — quiet and comfortable when cruising, then like a rhino that got kicked in the rear when you step on it. But on track you have to forget it's a four-door sedan and tune it to supercar standards.</p>
 
-<h2>S1 900 级最佳调校参数</h2>
+<h2>Best Tuning Setup for S1 900</h2>
 
 <table>
-<thead><tr><th>级别</th><th>马力</th><th>扭矩 (Nm)</th><th>0-100 km/h</th><th>极速</th><th>操控评分</th></tr></thead>
+<thead><tr><th>Class</th><th>Horsepower</th><th>Torque (Nm)</th><th>0-100 km/h</th><th>Top Speed</th><th>Handling Rating</th></tr></thead>
 <tbody>
-<tr><td><strong>S1 900 (原厂+)</strong></td><td>635</td><td>750</td><td>3.0s</td><td>305 km/h</td><td>7.9</td></tr>
-<tr><td><strong>S1 900 (运动)</strong></td><td>758</td><td>890</td><td>2.6s</td><td>328 km/h</td><td>8.4</td></tr>
-<tr><td><strong>S1 900 (赛道)</strong></td><td>710</td><td>850</td><td>2.7s</td><td>320 km/h</td><td>8.8</td></tr>
+<tr><td><strong>S1 900 (Stock+)</strong></td><td>635</td><td>750</td><td>3.0s</td><td>305 km/h</td><td>7.9</td></tr>
+<tr><td><strong>S1 900 (Sport)</strong></td><td>758</td><td>890</td><td>2.6s</td><td>328 km/h</td><td>8.4</td></tr>
+<tr><td><strong>S1 900 (Track)</strong></td><td>710</td><td>850</td><td>2.7s</td><td>320 km/h</td><td>8.8</td></tr>
 </tbody>
 </table>
 
-<p>赛道版的思路是用操控换圈速。1825kg的车重你不能靠硬堆马力来赢——马力多那几十匹在弯道里根本不值，反而因为车重更难控制。赛道版710hp配合这套调校在瓜纳华托跑一圈比运动版能快1秒多。</p>
+<p>The Track build's philosophy is trading power for lap time. At 1825 kg you can't win by stacking horsepower — those extra few dozen horses are worthless in corners, and the weight makes them even harder to manage. With 710 hp and this tune, the Track build laps Guanajuato a full second faster than the Sport build.</p>
 
-<h2>详细调校参数</h2>
+<h2>Tuning Parameters — Every Setting Explained</h2>
 
-<h3>胎压</h3>
-<p>前2.2 bar / 后2.1 bar。车太重了胎压必须高一点，不然胎壁变形太大会影响转向精度。前轮胎压高是因为入弯时承重更大。跑热后稳定在2.4左右。</p>
+<h3>Tire Pressure</h3>
+<p>Front 2.2 bar / Rear 2.1 bar. The car is so heavy that pressures have to run high, otherwise the sidewalls flex too much and hurt steering precision. The front runs higher because it carries more load on turn-in. Pressures settle around 2.4 once warm.</p>
 
-<h3>变速箱</h3>
-<p>最终传动比3.55。M5 CS有8个前进档，6、7、8档在赛道上基本用不到。把1-5档收紧，让V8的扭矩平台在每个出弯点都能帮你推出去。极速320在99%的赛事里够了。</p>
+<h3>Transmission</h3>
+<p>Final drive ratio 3.55. The M5 CS has 8 forward gears, but 6, 7, and 8 are basically useless on track. Tighten gears 1–5 so the V8's torque plateau shoves you out of every corner. A top speed of 320 km/h is enough for 99% of events.</p>
 
-<h3>悬挂几何</h3>
-<p>前束角 0.0 / 后束角 +0.1，前外倾 -2.0 / 后外倾 -1.5，后倾角6.8度。负外倾比普通跑车都大因为车重——弯道中轮胎需要更多负外倾才能保持胎面平贴地面。</p>
+<h3>Alignment</h3>
+<p>Front Toe 0.0 / Rear Toe +0.1, Front Camber -2.0 / Rear Camber -1.5, Caster 6.8 degrees. The negative camber is more aggressive than on a normal sports car because of the weight — mid-corner the tires need more camber to keep the tread flat on the ground.</p>
 
-<h3>防倾杆</h3>
-<p>前35.0 / 后28.0。前杆加得很硬，为的是对抗1825kg在入弯时的侧倾和推头。后杆相对软是因为后轴在出弯时需要独立运动来维持牵引力。</p>
+<h3>Anti-Roll Bars</h3>
+<p>Front 35.0 / Rear 28.0. The front bar is cranked up stiff to fight the 1825 kg's corner-entry roll and understeer. The rear bar stays relatively soft because the rear axle needs independent movement to keep traction on exit.</p>
 
-<h3>弹簧</h3>
-<p>前720 / 后680 (lbs/in)。这是这批调校里最硬的弹簧数据，没办法，车重摆在那。不硬到这种程度，弯道里的侧倾会让你不敢踩油。</p>
+<h3>Springs</h3>
+<p>Front 720 / Rear 680 (lbs/in). These are the stiffest springs in this lineup — no way around it given the weight. Any softer and the cornering roll would make you afraid to get on the throttle.</p>
 
-<h3>减震</h3>
-<p>回弹前10.5 / 后9.8，压缩前7.0 / 后6.5。回弹比原厂慢了不少，专门解决后桥弹跳问题。原厂回弹太快，过路面接缝时后轮会轻微离地导致出弯牵引力断断续续。</p>
+<h3>Damping</h3>
+<p>Rebound Front 10.5 / Rear 9.8, Bump Front 7.0 / Rear 6.5. Rebound is slowed down a lot compared to stock, specifically to fix the rear-axle bounce. The stock rebound was too fast — over road joints the rear wheels would lift slightly and make corner-exit traction feel choppy.</p>
 
-<h3>空力</h3>
-<p>尾翼角度中高，前下压力中位。M5 CS的问题是高速弯车尾上浮，需要后下压力把尾巴压住。</p>
+<h3>Aero</h3>
+<p>Wing angle medium-high, front downforce at medium. The M5 CS's issue is rear-end lift in fast corners, so it needs rear downforce to pin the tail down.</p>
 
-<h3>刹车</h3>
-<p>刹车平衡偏前49%，压力130%。1825kg刹起来需要很大的制动力。这车的碳陶瓷刹车本身素质就很好，把压力调高就行。</p>
+<h3>Brakes</h3>
+<p>Brake balance front-biased at 49%, pressure 130%. Stopping 1825 kg takes serious braking force. The carbon-ceramic brakes are already excellent, so just turn the pressure up.</p>
 
-<h3>差速器</h3>
-<p>前差加速55% / 减速25%，后差加速75% / 减速35%，中央差速后偏55%。M xDrive本身偏后驱，后偏55%再加后加速锁定75%，出弯时后轴能给你一点转向过度的乐趣但又不失控。</p>
+<h3>Differential</h3>
+<p>Front diff Accel 55% / Decel 25%, Rear diff Accel 75% / Decel 35%, center diff 55% rearward. M xDrive is already rear-biased; adding a 55% rear bias plus 75% rear accel lock gives the rear axle a touch of playful oversteer on exit without ever getting out of control.</p>
 
-<h2>驾驶技巧</h2>
-<p>开M5 CS最关键的技巧是刹车点的选择。1825kg意味着你的刹车距离比同级超跑长大约10-15米，必须提前刹车。入弯时利用车重惯性——松油后车尾会自然往外带一点点，利用这个帮你转。弯心过了以后别急着全油，M5 CS的扭矩太猛，给油太早前轮一打滑，Quattro会立刻把动力送前轴然后疯狂推头。先给半油让车尾坐下去，感觉后轮咬住了再踩到底。这车在雨天反而有优势——四驱加车重，湿地比后驱超跑稳太多了。</p>
+<h2>Driving Tips</h2>
+<p>The most critical skill in the M5 CS is choosing your braking points. At 1825 kg, your stopping distance is about 10–15 meters longer than a supercar in the same class, so you have to brake early. Use the weight on corner entry — lift off and the tail naturally drifts out a touch, so use that to help rotate the car. Don't rush to full throttle after the apex; the M5 CS's torque is too brutal, and if you get on it too early the front wheels slip, Quattro shoves power forward, and you understeer like crazy. Give it half throttle first to let the rear squat, feel the rear tires bite, then floor it. The car actually gains an edge in the rain — AWD plus all that weight means it's far more planted in the wet than a RWD supercar.</p>
 
-<h2>最佳赛事类型</h2>
+<h2>Best Race Types</h2>
 <table>
-<tr><th>赛事类型</th><th>评级</th><th>说明</th></tr>
-<tr><td>公路赛</td><td>S</td><td>高性能轿车在公路赛里能打，尤其长直道多的赛道</td></tr>
-<tr><td>街头赛</td><td>A</td><td>四驱应对不同路面，但车身尺寸在窄路要注意</td></tr>
-<tr><td>拉力赛</td><td>C</td><td>能跑但没意义，1825kg跑拉力纯折磨</td></tr>
-<tr><td>直线加速</td><td>A</td><td>四驱起步+V8扭矩，0-200加速非常猛</td></tr>
-<tr><td>漂移区</td><td>C</td><td>太重了，漂起来姿态不好看</td></tr>
+<tr><th>Race Type</th><th>Rating</th><th>Notes</th></tr>
+<tr><td>Road Racing</td><td>S</td><td>A performance sedan that can fight in road racing, especially on tracks with long straights.</td></tr>
+<tr><td>Street Racing</td><td>A</td><td>AWD copes with varying surfaces, but mind the size in narrow streets.</td></tr>
+<tr><td>Rally</td><td>C</td><td>It can run, but there's no point — 1825 kg on a rally stage is pure torture.</td></tr>
+<tr><td>Drag Racing</td><td>A</td><td>AWD launch plus V8 torque — the 0-200 acceleration is ferocious.</td></tr>
+<tr><td>Drift Zones</td><td>C</td><td>Too heavy — the drift stance just doesn't look good.</td></tr>
 </table>
 
 </main>
 <footer class="site-footer">
-<p>FH6 Wiki 是玩家自制资源站。Forza Horizon 为 Xbox Game Studios 旗下商标。所有游戏资产归 Microsoft 所有。</p>
+<p>FH6 Wiki is a fan-made resource site. Forza Horizon is a trademark of Xbox Game Studios. All game assets belong to Microsoft.</p>
 <section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
 <h2 style="font-size:20px;">Related Guides</h2>
 <ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
 <li><a href="/vehicles/bmw-m5-cs.html">BMW M5 CS</a></li>
 <li><a href="/guides/cadillac-ct5-v-blackwing-vs-bmw-m5-cs.html">Cadillac CT5-V Blackwing vs BMW M5 CS — America's Last Manual vs Germany's Best in FH6</a></li>
-<li><a href="/guides/jaguar-f-type-r-tuning.html">捷豹F-Type R调校指南——FH6最佳S1四驱GT设定</a></li>
+<li><a href="/guides/jaguar-f-type-r-tuning.html">Jaguar F-Type R Tuning Guide — Best S1 AWD GT Setup in FH6</a></li>
 <li><a href="/guides/bmw-m5-cs-vs-ford-mustang-dark-horse.html">BMW M5 CS vs Ford Mustang Dark Horse, German Precision vs American Muscle</a></li>
-<li><a href="/guides/chevrolet-camaro-zl1-tuning.html">Chevrolet Camaro ZL1 调校指南 — FH6 最佳调校方案</a></li>
-<li><a href="/guides/ferrari-488-pista-tuning.html">法拉利488 Pista调校指南——FH6最佳S1后驱设定</a></li>
+<li><a href="/guides/chevrolet-camaro-zl1-tuning.html">Chevrolet Camaro ZL1 Tuning Guide — Best S1 Setup</a></li>
+<li><a href="/guides/ferrari-488-pista-tuning.html">Ferrari 488 Pista Tuning Guide — Best S1 RWD Setup in FH6</a></li>
 </ul>
 </section>
 
