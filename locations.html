@@ -45,13 +45,25 @@
 </nav>
 <main>
   <div class="hub-header">
-    <h1 id="hubTitle">Browse Guides</h1>
-    <p id="hubDesc"></p>
+    <h1>FH6 Map &amp; Locations — Tracks, PR Stunts &amp; Fast Travel Boards</h1>
+    <p style="max-width:820px;margin:14px auto 0;font-size:15px;line-height:1.85;color:var(--color-text-muted);">The FH6 map is packed with tracks, speed traps, danger signs, drift zones, XP boards, and fast travel boards — and knowing where they are is the difference between wandering and progressing. These guides list every location with exact coordinates, target scores, and the fastest route to each one. Whether you are hunting 3-star PR stunt scores or unlocking free fast travel, this is your map.</p>
   </div>
   <div class="hub-search">
     <input type="search" id="hubSearch" placeholder="Filter pages...">
   </div>
   <div class="hub-cat-nav" id="hubCatNav"></div>
+  <div class="hub-static-links" style="max-width:820px;margin:0 auto 28px;">
+    <h2 style="font-size:18px;color:var(--color-primary);margin-bottom:12px;border-bottom:1px solid var(--color-border);padding-bottom:8px;">Top Map &amp; Locations Guides</h2>
+    <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+      <li style="margin:0;"><a href="/guides/fast-travel" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Fast Travel — Get It Free & Never Pay Again</a></li>
+      <li style="margin:0;"><a href="/guides/fast-travel-boards-guide" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Fast Travel Boards Guide — All Locations & Strategy</a></li>
+      <li style="margin:0;"><a href="/locations/track-airfield-sprint" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">Airfield Sprint Track Guide — 3.4 km Road Racing</a></li>
+      <li style="margin:0;"><a href="/locations/danger-sign-alpine-leap" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">Alpine Leap Danger Sign — 380m Target Guide</a></li>
+      <li style="margin:0;"><a href="/locations/speed-trap-beachfront-radar" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">Beachfront Radar Speed Trap — 210 mph Target Guide</a></li>
+      <li style="margin:0;"><a href="/locations/drift-zone-coastal-drift" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">Coastal Drift Drift Zone — 95,000 Target Guide</a></li>
+      <li style="margin:0;"><a href="/locations/speed-zone-city-circuit" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">City Circuit Speed Zone — 120 mph Target Guide</a></li>
+    </ul>
+  </div>
   <div id="hubContent"></div>
 </main>
 <footer>
@@ -95,11 +107,6 @@
     'tech':         { title: 'Tech & Settings',      desc: 'Graphics, controllers, wheels, and platform guides',      icon: '⚙️' },
     'news':         { title: 'News & Updates',       desc: 'Patch notes, announcements, and game info',               icon: '📢' }
   };
-
-  var config = catConfig[pageCategory] || { title: pageCategory, desc: 'Browse all ' + pageCategory + ' pages' };
-  document.getElementById('hubTitle').textContent = (config.icon || '') + ' ' + config.title;
-  document.getElementById('hubDesc').textContent = config.desc;
-  document.title = config.title + ' — FH6 Wiki';
 
   // Category nav
   var catNavMap = {"tuning": "/tuning", "vs-comparisons": "/vs", "skills": "/skills", "best-of": "/best-of", "beginner": "/beginner", "collectibles": "/collectibles", "events": "/events", "game-modes": "/game-modes", "cars": "/cars", "locations": "/locations", "brands": "/brands", "blog": "/blog", "tech": "/tech", "news": "/news"};

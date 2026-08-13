@@ -45,13 +45,24 @@
 </nav>
 <main>
   <div class="hub-header">
-    <h1 id="hubTitle">Browse Guides</h1>
-    <p id="hubDesc"></p>
+    <h1>FH6 Collectibles — Barn Finds, Player Houses &amp; Hidden Cars</h1>
+    <p style="max-width:820px;margin:14px auto 0;font-size:15px;line-height:1.85;color:var(--color-text-muted);">FH6 hides its best cars behind barn finds, player houses, hidden vehicles, and rare unlocks that are easy to miss. These guides give you every location, every coordinate, and every requirement for collecting them all. From the 14 barn find restorations to the rarest wheelspin exclusives, this is your complete checklist for filling out the FH6 garage with cars you cannot simply buy.</p>
   </div>
   <div class="hub-search">
     <input type="search" id="hubSearch" placeholder="Filter pages...">
   </div>
   <div class="hub-cat-nav" id="hubCatNav"></div>
+  <div class="hub-static-links" style="max-width:820px;margin:0 auto 28px;">
+    <h2 style="font-size:18px;color:var(--color-primary);margin-bottom:12px;border-bottom:1px solid var(--color-border);padding-bottom:8px;">Top Collectibles Guides</h2>
+    <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+      <li style="margin:0;"><a href="/guides/barn-finds-locations-guide" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Barn Finds — All Locations & Cars (Complete Guide)</a></li>
+      <li style="margin:0;"><a href="/guides/houses" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Player Houses — Best Houses to Buy</a></li>
+      <li style="margin:0;"><a href="/guides/hidden-cars" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Hidden Cars — Barn Finds & Secret Vehicles Guide</a></li>
+      <li style="margin:0;"><a href="/guides/rare-cars-guide" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Rare Cars Guide — How to Get Every Exclusive Car</a></li>
+      <li style="margin:0;"><a href="/guides/legendary-cars" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Legendary Cars — The Rarest & Most Valuable Vehicles</a></li>
+      <li style="margin:0;"><a href="/guides/hidden-features-guide" style="display:block;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;text-decoration:none;color:var(--color-text);font-size:13px;line-height:1.5;">FH6 Hidden Features: 20 Things the Game Does Not Tell You</a></li>
+    </ul>
+  </div>
   <div id="hubContent"></div>
 </main>
 <footer>
@@ -95,11 +106,6 @@
     'tech':         { title: 'Tech & Settings',      desc: 'Graphics, controllers, wheels, and platform guides',      icon: '⚙️' },
     'news':         { title: 'News & Updates',       desc: 'Patch notes, announcements, and game info',               icon: '📢' }
   };
-
-  var config = catConfig[pageCategory] || { title: pageCategory, desc: 'Browse all ' + pageCategory + ' pages' };
-  document.getElementById('hubTitle').textContent = (config.icon || '') + ' ' + config.title;
-  document.getElementById('hubDesc').textContent = config.desc;
-  document.title = config.title + ' — FH6 Wiki';
 
   // Category nav
   var catNavMap = {"tuning": "/tuning", "vs-comparisons": "/vs", "skills": "/skills", "best-of": "/best-of", "beginner": "/beginner", "collectibles": "/collectibles", "events": "/events", "game-modes": "/game-modes", "cars": "/cars", "locations": "/locations", "brands": "/brands", "blog": "/blog", "tech": "/tech", "news": "/news"};
