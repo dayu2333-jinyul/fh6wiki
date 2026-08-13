@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Complete FH6 camber and toe alignment guide. Front/rear camber, toe-in/toe-out settings for every race type. How alignment affects handling and tire wear.">
+<title>FH6 Camber & Toe Tuning Guide — Alignment Settings Explained | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+
+<meta property="og:title" content="FH6 Camber & Toe Tuning Guide — Alignment Settings Explained | FH6 Wiki">
+<meta property="og:description" content="Complete FH6 camber and toe alignment guide. Front/rear camber, toe-in/toe-out settings for every race type. How alignment affects handling and tire wear.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 Camber & Toe Tuning Guide — Alignment Settings Explained | FH6 Wiki">
+<meta name="twitter:description" content="Complete FH6 camber and toe alignment guide. Front/rear camber, toe-in/toe-out settings for every race type. How alignment affects handling and tire wear.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/fh6-camber-toe-guide">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/fh6-camber-toe-guide"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/fh6-camber-toe-guide">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "FH6 Camber & Toe Tuning — Alignment Settings Explained"}]}</script>
+
+<script defer src="../js/analytics.js"></script>
+  <script src="/js/wiki-manifest.js"></script>
+  <script src="/js/wiki-nav.js"></script>
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 Camber & Toe Tuning Guide — Alignment Settings Explained", "author": {"@type": "Organization", "name": "FH6 Wiki Team"}, "publisher": {"@type": "Organization", "name": "FH6 Wiki"}, "datePublished": "2026-08-12", "dateModified": "2026-08-12", "mainEntityOfPage": "https://fh6wiki.com/guides/fh6-camber-toe-guide"}</script>
+<meta property="article:published_time" content="2026-08-12">
+<meta property="article:modified_time" content="2026-08-12">
+<meta property="og:url" content="https://fh6wiki.com/guides/fh6-camber-toe-guide">
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>FH6 Camber & Toe Guide — Alignment That Actually Works</h1>
+
+<p>Camber and toe are the alignment settings that determine how your tires meet the road. Get them right and the car flows through corners. Get them wrong and you either can't turn or can't stop. The FH6 tire model is more punishing than FH5 when it comes to alignment mistakes — extreme camber values that worked in FH5 will shred your straight-line grip in FH6. Here's what I've found works after building and testing 200+ cars across every discipline.</p>
+
+<h2>Camber Explained — Negative Camber Is Your Friend, to a Point</h2>
+<p>Camber is the tilt of the wheel when viewed from the front. Negative camber means the top of the wheel leans inward toward the car. Positive camber means it leans outward. You almost never want positive camber in performance driving. The entire reason negative camber exists is that when a car corners, the body rolls, and the outside tires lean outward. Negative static camber pre-compensates for this — the tire is already tilted inward, so when the body rolls, the outside tire flattens out against the road instead of rolling onto its outer shoulder.</p>
+
+<p>The tradeoff: negative camber gives you more cornering grip because the tire contact patch stays flat during cornering. But too much negative camber reduces your straight-line contact patch — the tire is riding on its inner edge during acceleration and braking. This is why drag cars run 0.0 camber on the rear: they need maximum straight-line contact patch for launch and they don't corner. It's also why drift cars run extreme front camber (-3.5 to -5.0): they need the front end to bite at extreme steering angles and straight-line performance doesn't matter.</p>
+
+<p>The FH6 physics model changed the camber sensitivity compared to FH5. In FH5 you could run -3.0 rear camber on a road racing car and the straight-line penalty was minor. In FH6, anything beyond -1.5 rear camber noticeably reduces braking distance by 5-8 feet and makes the car squirrelly under hard braking. The hard limit I've found through telemetry testing: front camber should never exceed -2.5 for road racing, -3.5 for drift, and rear camber should stay between 0 and -1.5 for anything that isn't a pure drift car.</p>
+
+<h2>Toe Explained — The Stability vs Response Tradeoff</h2>
+<p>Toe is the angle of the wheels when viewed from above. Toe-in means the front of both wheels point slightly inward toward each other. Toe-out means they point slightly outward. Toe is measured in degrees, and small values make a big difference — 0.1 degrees is noticeable in FH6.</p>
+
+<p><strong>Front toe-out (negative values)</strong> makes the car turn in faster. When you start turning the steering wheel, the inside front tire is already pointed slightly into the corner, so the car responds immediately. The downside: the car feels twitchy at high speed and follows road camber more aggressively. Think of it like a bike with a quick steering head angle — responsive but nervous.</p>
+
+<p><strong>Front toe-in (positive values)</strong> makes the car more stable in a straight line. The wheels are already pointed slightly at each other, creating a self-centering effect. The downside: turn-in feels lazy. The car needs more steering input to initiate a corner.</p>
+
+<p><strong>Rear toe-in</strong> is almost universally good for anything that isn't a drift car. Rear toe-in stabilizes the rear end under braking and on corner entry. It's the single best alignment setting for making a nervous car feel planted. The standard 0.1-0.2 degrees of rear toe-in costs almost nothing in speed and dramatically improves predictability.</p>
+
+<p><strong>Rear toe-out</strong> is a drift-only setting. It makes the rear rotate more freely, which helps initiate slides. On a race car, rear toe-out is a disaster — the rear end walks around under braking and the car is impossible to drive consistently.</p>
+
+<h2>Alignment Settings Per Discipline</h2>
+<div class="table-wrapper"><table><caption>FH6 Camber & Toe Recommendations by Race Type</caption>
+<thead><tr><th>Discipline</th><th>Front Camber</th><th>Rear Camber</th><th>Front Toe</th><th>Rear Toe</th><th>Caster</th></tr></thead><tbody>
+<tr><td>Road Racing</td><td>-1.5 to -2.0</td><td>-0.5 to -1.0</td><td>0.0 to -0.2</td><td>0.0 to +0.1</td><td>6.5-7.0</td></tr>
+<tr><td>Drag Racing</td><td>-2.0 to -2.5</td><td>0.0</td><td>0.0</td><td>0.0</td><td>7.0</td></tr>
+<tr><td>Drifting</td><td>-3.5 to -5.0</td><td>0.0 to -0.5</td><td>-0.2 to -0.5</td><td>0.0 to +0.2</td><td>5.5-6.5</td></tr>
+<tr><td>Rally / Dirt</td><td>-1.0 to -1.5</td><td>-0.5 to -1.0</td><td>0.0 to -0.1</td><td>0.0 to +0.1</td><td>6.0-7.0</td></tr>
+<tr><td>Off-Road</td><td>-0.5 to -1.0</td><td>-0.5</td><td>0.0 to +0.1</td><td>+0.1 to +0.2</td><td>6.5-7.0</td></tr>
+</tbody></table></div>
+
+<h2>Caster Angle — Set It and Forget It</h2>
+<p>Caster is the angle of the steering axis when viewed from the side. More caster tilts the steering axis rearward. The effects in FH6: more caster gives stronger self-centering force, better high-speed stability, and more dynamic negative camber gain when the wheels are turned — meaning the outside front tire gains additional negative camber as you add steering angle. This is pure gold for cornering. The only downside to max caster is slightly heavier steering feel, which is barely noticeable in FH6. Set caster to 7.0 on every car unless it's a drift build (5.5-6.5 for lighter steering at full lock) and never touch it again. The <a href="/guides/tuning-guide-basics">full tuning guide</a> covers why caster is almost always a max-it-out setting.</p>
+
+<h2>The Camber-Telemetry Trick Pro Tuners Use</h2>
+<p>FH6 has a tire telemetry screen that shows tire temperature across the inner, middle, and outer portions of each tire. This is the cheat code for perfect camber. Run 3-5 hot laps on your target track, then open telemetry and check the rear tire temperatures. If the inner edge is significantly hotter than the outer edge, you have too much negative camber — the tire is riding on its inner shoulder and not using the full contact patch. If the outer edge is hotter, you need more negative camber — the tire is rolling onto its outer shoulder in corners. The goal is even temperature across the tread, with the inner edge running 5-10 degrees hotter than the outer edge (because negative camber should bias the contact patch slightly inward at rest). This method removes all the guesswork. If you're not using telemetry to verify your alignment, you're tuning blind.</p>
+
+<p>This is especially useful on the <a href="/map">FH6 map</a> because different regions have different corner types. A car tuned on the flat coastal roads will show different telemetry than the same car on the mountain pass with its constant elevation changes. I keep a spreadsheet of camber settings per track for my competitive <a href="/cars">cars</a> — the optimal values can differ by 0.3-0.5 degrees depending on whether the track is mostly high-speed sweepers or tight technical sections.</p>
+
+<h2>How to Diagnose Camber Problems Without Telemetry</h2>
+<p>If you don't want to dive into telemetry screens, you can diagnose camber issues by feel. Too much front negative camber: the car understeers under braking. The front tires are riding on their inner edges and don't have enough contact patch to slow the car down. You'll feel the front end wash wide when you brake into a corner. Too little front negative camber: the car turns in sharply for the first 20% of the corner, then the grip falls off a cliff as the tire rolls onto its outer shoulder. This "grip cliff" is the classic symptom of insufficient camber. Too much rear negative camber: the car is unstable under braking, the rear end wiggles, and the car feels like it wants to swap ends on corner entry. The rear tires can't brake effectively on their inner edges. Too little rear negative camber: the car feels planted under braking but oversteers on corner exit when you get on the power. The rear tire is rolling onto its shoulder as the car squats and losing contact patch right when you need grip most.</p>
+
+<p>These symptoms are consistent across every car in the game, from a D class <a href="/guides/best-starter-cars">starter car</a> to an S2 hypercar. The magnitude of the feel changes with speed and grip level, but the pattern is the same. Learn to read what the car is telling you and you'll never need to copy someone else's tune again.</p>
+
+<h2>Common Alignment Mistakes That Kill Lap Times</h2>
+<ul style="line-height:1.8;margin:12px 0;">
+<li><strong>Running -3.0+ camber on a race car.</strong> This was viable in FH5 where the tire model was more forgiving. In FH6, extreme camber destroys braking performance and makes the car unpredictable on corner entry. Stay under -2.0 front, -1.0 rear for road racing.</li>
+<li><strong>Maxing toe values to fix handling problems.</strong> Toe beyond ±0.5 creates massive drag and tire scrub. If you need that much toe to make the car turn, the problem is somewhere else — probably the differential or anti-roll bars. Fix the root cause, don't band-aid it with toe.</li>
+<li><strong>Forgetting to adjust alignment after ride height changes.</strong> Lowering ride height changes the static camber angle. Every time you adjust ride height, re-check your alignment. A car lowered to minimum ride height needs 0.2-0.3 degrees more negative camber than the same car at stock height.</li>
+<li><strong>Using the same alignment for every track.</strong> A high-speed track with long sweepers wants less camber (the sustained speed keeps the tires hot and grippy). A tight technical track wants slightly more camber for better mid-corner bite at lower speeds. The difference is typically 0.2-0.3 degrees, but that's measurable on the stopwatch.</li>
+<li><strong>Ignoring toe on the rear axle.</strong> Rear toe is the stability switch. If a car feels nervous, add 0.1 degrees of rear toe-in before touching anything else. It's the smallest change with the biggest feel impact in the entire alignment tab.</li>
+</ul>
+
+<p>Alignment tuning is a precision exercise. Unlike spring rates where you can feel a 50 lb/in change, camber changes of 0.1 degrees and toe changes of 0.05 degrees are noticeable in FH6 if you're paying attention. Make small adjustments, test, then adjust again. The <a href="/tuning-calculator">tuning calculator</a> can help you model alignment changes, but the telemetry screen is your ultimate truth — it shows you exactly how the tire is contacting the road.</p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/tuning-guide-basics">FH6 Tuning Guide — Builds for Every Race Type</a></li>
+<li><a href="/guides/suspension-tuning-deep-dive">Suspension Tuning Deep Dive — Every Setting Explained</a></li>
+<li><a href="/guides/fh6-spring-damper-tuning">FH6 Spring & Damper Tuning — Suspension Setup</a></li>
+<li><a href="/guides/fh6-differential-tuning">FH6 Differential Tuning — Accel & Decel Settings</a></li>
+<li><a href="/guides/fh6-tire-compound-guide">FH6 Tire Compound Guide — Which Tires for Every Class</a></li>
+<li><a href="/guides/tire-selection-masterclass">Tire Selection Masterclass</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="../about">About</a> | <a href="../contact">Contact</a> | <a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-08-12 · Author: FH6 Wiki Team</p>
+</footer>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

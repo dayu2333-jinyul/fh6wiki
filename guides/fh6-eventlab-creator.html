@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Complete FH6 EventLab guide. Create custom races, blueprint events, and playground games. Prop placement, rule editing, checkpoint systems, and sharing tips.">
+<title>FH6 EventLab Creator Guide — Custom Races, Rules &amp; Props | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+
+<meta property="og:title" content="FH6 EventLab Creator Guide — Custom Races, Rules &amp; Props | FH6 Wiki">
+<meta property="og:description" content="Complete FH6 EventLab guide. Create custom races, blueprint events, and playground games. Prop placement, rule editing, checkpoint systems, and sharing tips.">
+<meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<meta property="og:url" content="https://fh6wiki.com/guides/fh6-eventlab-creator">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 EventLab Creator Guide — Custom Races, Rules &amp; Props | FH6 Wiki">
+<meta name="twitter:description" content="Complete EventLab guide. Create custom races, blueprint events, playground games, prop placement, checkpoint systems, and sharing tips.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/fh6-eventlab-creator">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/fh6-eventlab-creator"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/fh6-eventlab-creator">
+
+<meta name="twitter:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "FH6 EventLab Creator Guide — Custom Races, Rules &amp; Props"}]}</script>
+
+<script defer src="../js/analytics.js"></script>
+  <script src="/js/wiki-manifest.js"></script>
+  <script src="/js/wiki-nav.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 EventLab Creator Guide — Custom Races, Rules &amp; Props", "author": {"@type": "Organization", "name": "FH6 Wiki"}, "publisher": {"@type": "Organization", "name": "FH6 Wiki"}, "datePublished": "2026-08-12", "dateModified": "2026-08-12", "mainEntityOfPage": "https://fh6wiki.com/guides/fh6-eventlab-creator"}</script>
+<meta property="article:published_time" content="2026-08-12">
+<meta property="article:modified_time" content="2026-08-12">
+</head>
+<body>
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <a href="/">Home</a>
+  <a href="/cars">Car List</a>
+  <a href="/map">Map</a>
+  <a href="/guides/barn-finds">Barn Finds</a>
+  <a href="/guides/houses">Houses</a>
+  <a href="/guides/tuning-guide">Tuning</a>
+</nav>
+
+<div class="content">
+
+<div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides">Guides</a> &rsaquo; <span>EventLab Creator</span></div>
+
+<p style="color:#a0a0b0;margin-bottom:24px;">Published: August 12, 2026 · Last updated: August 12, 2026 · 10 min read</p>
+
+<h1>FH6 EventLab Guide — Build Custom Races &amp; Events</h1>
+
+<p>EventLab is FH6's custom event creator, and it's the single most underrated feature in the entire game. Most players drive past it, but the people who actually use EventLab are the ones still playing FH5 four years after launch. FH6's EventLab gets a major overhaul — <strong>rule editor 2.0</strong>, <strong>expanded prop library</strong>, and <strong>playground games support</strong> that wasn't in FH5 at launch. Whether you want to build a tight touge course on a mountain pass, a ridiculous stunt park made of ramps and boost pads, or a full game mode from scratch — here's exactly how to do it.</p>
+
+<div style="background:#1a1a2e;border:1px solid #333;border-radius:8px;padding:20px;margin:24px 0;">
+<h3 style="margin-top:0">Jump to:</h3>
+<ul style="margin-bottom:0">
+  <li><a href="#eventlab-vs-blueprint">EventLab vs Blueprint — What's the Difference?</a></li>
+  <li><a href="#custom-route">Creating a Custom Race Route</a></li>
+  <li><a href="#checkpoints">Checkpoint Placement Rules</a></li>
+  <li><a href="#props">Props — Types, Limits &amp; Creative Uses</a></li>
+  <li><a href="#rule-editor">Rule Editor — Triggers, Conditions &amp; Actions</a></li>
+  <li><a href="#playground">Playground Games Creation</a></li>
+  <li><a href="#publish">Testing, Publishing &amp; Getting Featured</a></li>
+  <li><a href="#pitfalls">Common Pitfalls to Avoid</a></li>
+</ul>
+</div>
+
+<h2 id="eventlab-vs-blueprint">EventLab vs Blueprint — What's the Difference?</h2>
+
+<p>This confuses a lot of new creators. <strong>Blueprint events</strong> are the simple version — you pick an existing race route and change the car class, season, time of day, and lap count. That's it. You're running the same roads with different settings. Useful for seasonal championships when you need a specific setup, but not creative.</p>
+
+<p><strong>EventLab</strong> is the full creator tool. You start with a blank section of the map — or overlay your route onto existing roads — and place every checkpoint, prop, barrier, and rule yourself. You control the start point, the finish line, what happens when a player enters a zone, what props spawn where, and even the win condition. EventLab is where the <strong>1.2 million user-created events in FH5</strong> came from, and FH6's version adds substantially more tools.</p>
+
+<p>Rule of thumb: if you're tweaking an existing race, use Blueprint. If you're building something from scratch, use EventLab. Blueprint takes 2 minutes. A good EventLab creation takes 2-10 hours depending on complexity.</p>
+
+<h2 id="custom-route">Creating a Custom Race Route</h2>
+
+<p>Open EventLab from the pause menu (Creative Hub > EventLab > Create New). You'll see the full <a href="/map">FH6 map</a> in an overhead view. Here's the workflow for a basic custom race:</p>
+
+<ol>
+  <li><strong>Place your start point.</strong> Click anywhere on the map. The starting grid auto-generates facing the direction you set. You can rotate the grid orientation — don't just leave it pointing north unless that's actually the first corner.</li>
+  <li><strong>Drive the route.</strong> Switch to driving view and physically drive the line you want racers to follow. The game records your path and auto-places suggested checkpoint locations. This is way more intuitive than checkpoint-by-checkpoint placement. You can adjust checkpoints individually after the drive.</li>
+  <li><strong>Set the finish line.</strong> You can make it a point-to-point (start and finish in different locations) or a circuit (finish at the start line after a lap). Circuits require you to drive a full loop back to the start point.</li>
+  <li><strong>Test drive before adding props.</strong> Do a full lap at race pace. Check that checkpoints are visible from corner exits, that the racing line flows naturally, and that there are no blind crests into 90-degree turns. Fix the layout before you spend 2 hours decorating it.</li>
+</ol>
+
+<p>Most good EventLab tracks take 3-5 test laps before the route feels right. Don't skip this — a beautiful track that's frustrating to drive will get negative ratings and buried by the algorithm.</p>
+
+<h2 id="checkpoints">Checkpoint Placement Rules</h2>
+
+<p>Bad checkpoint placement ruins more EventLab creations than anything else. Here are the rules that separate playable tracks from abandoned ones:</p>
+
+<ul>
+  <li><strong>Checkpoint width:</strong> Minimum 1.5 car widths at racing speed. A checkpoint you can hit comfortably at 60mph becomes impossible at 180mph. Test at the car class you intend for the event. For S2 and X class, make checkpoints at least 2 car widths wide.</li>
+  <li><strong>Visibility from corner exit:</strong> When a driver exits a corner, the next checkpoint should be visible <strong>within 0.5 seconds</strong>. If they have to search for it, you've placed it wrong. Use the drone camera in test mode to check sight lines.</li>
+  <li><strong>Checkpoint spacing:</strong> No more than 300 meters between checkpoints on straights, 150 meters in technical sections. Too far apart and players get lost. Too close together and they feel like a chore. On a tight touge course, you can go as close as 80 meters — just make sure the flow works.</li>
+  <li><strong>Don't put checkpoints mid-corner:</strong> The apex is the worst place for a checkpoint. Drivers are focused on their line, speed, and exit — making them also thread a gate is frustrating. Place checkpoints on corner entry or exit, not at the apex.</li>
+  <li><strong>Elevation changes:</strong> After a crest or drop, place the checkpoint far enough away that players can see it before they commit to a line. FH6's Japan map has significant elevation — blind crest checkpoints are the number one complaint in FH5 EventLab reviews.</li>
+</ul>
+
+<h2 id="props">Props — Types, Limits &amp; Creative Uses</h2>
+
+<p>FH6's prop library has over <strong>800 objects</strong>, roughly double what FH5 launched with. Props are divided into categories:</p>
+
+<h3>Structural Props</h3>
+<p>Ramps, platforms, walls, barriers, railings. Ramps now have adjustable launch angles (15 to 75 degrees) and can be stacked. Platforms can be tilted and rotated on all three axes — this is new for FH6 and opens up vertical track design that wasn't possible before. Wall props let you create canyon-style narrow sections, guardrail-lined highways, or arena boundaries.</p>
+
+<h3>Decorative Props</h3>
+<p>Buildings, trees, signs, lights, crowd barriers, inflatable arches. These don't affect gameplay but they sell the atmosphere. The best EventLab tracks use decorative props to create a sense of place — a neon-lit street racing scene, a construction site rally stage, a festival ground with fireworks. FH6 adds <strong>Japanese-themed props</strong>: torii gates, cherry blossom trees, vending machines, convenience store facades, and Shibuya-style crossing signs.</p>
+
+<h3>Functional Props</h3>
+<p>Boost pads, jump ramps (with scoring), bowling pins, soccer balls, goal zones, speed traps, danger signs. These interact with gameplay — boost pads give instant speed, jump ramps launch cars into the air, and trigger zones can activate rule sequences. The creative ceiling here is high: one FH5 creator built a functional pinball machine where you launch a car and it bounces between bumpers scoring points.</p>
+
+<h3>Prop Limits</h3>
+<p>FH6 increases the prop budget: <strong>500 props per event</strong> (up from 200 in FH5), with a dynamic budget that allows more props in simple areas and fewer in densely populated map zones. Performance-testing props give you a real-time "budget used" meter. Complex props (moving objects, lights, multi-part structures) cost more budget than simple static props. Plan your prop layout before you start placing — hitting the limit at 90% completion is heartbreaking.</p>
+
+<h2 id="rule-editor">Rule Editor — Triggers, Conditions &amp; Actions</h2>
+
+<p>The rule editor is what turns an EventLab creation from "custom race route" into "entirely new game mode." FH6 upgrades it significantly:</p>
+
+<h3>Trigger Types</h3>
+<ul>
+  <li><strong>On Enter Zone:</strong> Fires when any player drives through a defined zone. Use this for checkpoint effects, speed boosts, or scoring events.</li>
+  <li><strong>On Timer:</strong> Fires at specific time intervals. Use for spawning props, changing weather, or adding pressure (e.g., "every 30 seconds, remove one checkpoint").</li>
+  <li><strong>On Collision:</strong> Fires when a player hits a specific prop. Use for smashable targets, destructible barriers, or penalty triggers.</li>
+  <li><strong>On Score Threshold:</strong> Fires when a player or team hits a point total. Use for win conditions in playground games.</li>
+  <li><strong>On Race Start / Finish:</strong> Global triggers for initialization and end-of-event logic.</li>
+</ul>
+
+<h3>Conditions</h3>
+<p>Conditions filter when a rule actually executes. You can check: player position (1st, 2nd, etc.), car class, speed (above/below a threshold), player team, whether a specific prop exists, and whether another rule is currently active. Combine triggers and conditions for precise control: "When player enters Zone A AND is in 1st place AND speed is above 100mph, spawn a barrier in Zone B."</p>
+
+<h3>Actions</h3>
+<p>What the rule actually does: spawn/despawn props, teleport player, modify car stats (add/remove horsepower, change grip), award/punish points, change weather/time of day, play audio, show on-screen message, end event. The teleport action is particularly powerful — you can create checkpoint-to-checkpoint teleports for "shortcut" risks, or reset players who fall off elevated track sections.</p>
+
+<h2 id="playground">Playground Games Creation</h2>
+
+<p>FH6 adds native support for creating custom Playground Games — something that required complex workarounds in FH5. The template system gives you starting points for:</p>
+
+<ul>
+  <li><strong>Infected:</strong> One player starts as "infected." Tag other players to spread infection. Last survivor wins. Customize: tag range (5-20 meters), infection timer, survivor speed boost.</li>
+  <li><strong>King:</strong> Hold a designated zone (the "crown") to score points. Others try to knock you out. Customize: crown zone size, score rate (points per second), respawn delay after being knocked out.</li>
+  <li><strong>Flag Rush:</strong> Collect flags scattered across the arena and deliver them to a goal zone. Customize: flag count, flag respawn timer, score to win, whether carriers are slowed.</li>
+  <li><strong>Survival:</strong> Stay on a shrinking platform. Last car standing wins. Customize: shrink speed, initial platform size, whether contact is allowed.</li>
+  <li><strong>Custom Objective:</strong> Build your own win condition using the rule editor. Create CTF variants, destruction derbies, obstacle courses, or anything you can script with the trigger/condition/action system.</li>
+</ul>
+
+<p>The community has already built variants that go way beyond the defaults: "Zombie Survival" (increasingly fast infected cars), "Sumo Wrestling" (push opponents off a raised platform with shrinking boundaries every 30 seconds), and "Cops vs Racers" (one team tries to block the other from reaching a zone). Start with a template, play it a few times to understand the balance, then tweak with the rule editor.</p>
+
+<h2 id="publish">Testing, Publishing &amp; Getting Featured</h2>
+
+<h3>Before You Publish</h3>
+<ol>
+  <li><strong>Test with at least 3 different cars</strong> at different PI levels. A track that flows beautifully in an A-class grip build might be a nightmare in an S2 power build.</li>
+  <li><strong>Test with friends in a convoy.</strong> Solo testing doesn't reveal issues with checkpoint spacing when 6 cars are fighting for the same line, or prop collisions when multiple cars hit the same ramp simultaneously.</li>
+  <li><strong>Complete a full event end-to-end</strong> without using rewind, at race pace. If you can't finish your own track cleanly, players won't be able to either.</li>
+  <li><strong>Check your props in photo mode.</strong> Floating props, clipping through terrain, or visible seam lines between prop pieces look amateurish and tank your ratings.</li>
+</ol>
+
+<h3>Getting Featured by Playground Games</h3>
+<p>PG hand-picks EventLab creations for the weekly featured tab. Getting featured means <strong>millions of plays</strong> — the most-played FH5 EventLab track has over 8 million plays. The selection criteria, based on what PG's community managers have said publicly:</p>
+<ul>
+  <li><strong>Originality:</strong> Don't submit another "Goliath but with ramps." PG looks for creative concepts they haven't seen before. The pinball track got featured. The functional roller coaster got featured. The recreation of Initial D's Mount Akina — featured, but only the most polished version.</li>
+  <li><strong>Polish:</strong> Floating props, missing barriers, and visual glitches will disqualify you. Make sure everything looks intentional from every camera angle.</li>
+  <li><strong>Playability:</strong> The track must be completable by an average player on Highly Skilled drivatar difficulty. If your creation requires pixel-perfect inputs, it's too hard.</li>
+  <li><strong>Title &amp; description quality:</strong> Use a descriptive title and write a real description. "Cool track lol" doesn't get featured. Explain what the event is, what cars work best, and any special rules.</li>
+  <li><strong>Share code visibility:</strong> Post your creation on r/ForzaHorizon, the official Forza Discord, and the Forza forums. PG's community team monitors these spaces. A creation with 500 upvotes on Reddit gets noticed.</li>
+</ul>
+
+<h3>Best Community EventLab Codes (FH5 Examples)</h3>
+<p>These FH5 EventLab codes demonstrate what's possible and are worth studying before you build your own. The creators behind them are almost certainly building for FH6:</p>
+<ul>
+  <li><strong>Night City Highway (157 326 418)</strong> — Neon-lit expressway course with boost pads and vertical sections. 2.4M plays.</li>
+  <li><strong>Mount Akina Touge (129 843 672)</strong> — Faithful recreation of the Initial D downhill course. 1.8M plays.</li>
+  <li><strong>Stunt Park Megaplex (832 110 549)</strong> — Massive stunt arena with loops, corkscrews, and a giant halfpipe. 3.1M plays.</li>
+  <li><strong>Jurassic Rally (445 217 980)</strong> — Jungle rally stage with dinosaur props, collapsing bridges, and a volcano escape sequence. Featured 4 times.</li>
+</ul>
+
+<h2 id="pitfalls">Common Pitfalls to Avoid</h2>
+
+<ul>
+  <li><strong>Checkpoint too narrow:</strong> The single most common complaint. If a checkpoint is narrower than 1.5 car widths, widen it. Missed checkpoints that force a respawn are the fastest way to get a negative rating.</li>
+  <li><strong>Prop limit:</strong> You hit 500 props and can't add the finishing touches. Solution: combine props — one large platform is cheaper than four small ones. Delete props that aren't visible from the racing line. Simplify decorative elements in areas players pass at speed where they won't notice the detail.</li>
+  <li><strong>Unfinishable routes:</strong> Always test that the finish line triggers correctly. A common bug: the finish line triggers only if you cross it from a specific direction. Test driving through it from every possible angle. If you can find a way to skip it, players will too — and then they're stuck in an event that never ends.</li>
+  <li><strong>Poor start grid placement:</strong> Placing the start grid on a slope or uneven surface causes cars to slide or roll before the countdown even finishes. Always place the grid on flat ground. Use the terrain smoothing tool that's new in FH6 if needed.</li>
+  <li><strong>Car class mismatch:</strong> Building an S2 track with tight 90-degree corners and no runoff zones. Or building a D-class track with straight sections longer than 2km where slow cars spend 30 seconds flat out doing nothing. Match the track design to the car class, and specify the recommended class in your description.</li>
+</ul>
+
+<p style="margin-top:32px;padding:16px;background:#1a1a2e;border-left:3px solid #ff6b35;border-radius:4px"><strong>Pro tip:</strong> The best way to learn EventLab is to play the top-rated community creations first. See what works, what feels good to drive, and what creative ideas people have already explored. Then build something that doesn't exist yet. Good luck, and share your share codes — I want to play what you build.</p>
+
+</div>
+
+<footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><h3>FH6<span style="color:#ff6b35">Wiki</span></h3><p>Your #1 source for Forza Horizon 6 guides, car lists, maps, and tools.</p></div><div class="footer-col"><h4>Guides</h4><a href="/guides/beginners-guide">Beginner Guide</a><a href="/guides">All Guides</a><a href="/guides/engine-swaps-guide">Engine Swaps</a><a href="/guides/money-farming">Money Farming</a></div><div class="footer-col"><h4>Cars</h4><a href="/cars">Car List</a><a href="/compare">Compare Cars</a><a href="/guides/best-starter-cars">Best Starter Cars</a></div><div class="footer-col"><h4>Explore</h4><a href="/map">Map</a><a href="/requirements">Requirements</a><a href="/faq">FAQ</a></div></div><div class="footer-bottom"><p>FH6 Wiki is a fan-made resource. Not affiliated with Microsoft or Playground Games.</p></div>
+
+<p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="../about">About</a> | <a href="../contact">Contact</a> | <a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
+</footer>
+
+<script defer src="../js/i18n.js"></script>
+<script src="../js/lang-bar.js"></script>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/eventlab-guide">FH6 EventLab Guide — Complete Overview &amp; Getting Started</a></li>
+<li><a href="/guides/super7-guide">FH6 Super7 Guide — Card-Based Challenge Builder</a></li>
+<li><a href="/guides/tuning-guide">FH6 Tuning Guide: Master Suspension, Gears, Diffs &amp; More</a></li>
+<li><a href="/guides/fh6-livery-design-guide">FH6 Livery Design Guide: Create Custom Paint Jobs &amp; Share Codes</a></li>
+<li><a href="/guides/drifting-tips">FH6 Drifting Guide — Techniques, Tunes &amp; Best Cars</a></li>
+<li><a href="/guides/pr-stunts-guide">FH6 PR Stunts Complete Guide: Speed Traps, Danger Signs &amp; More</a></li>
+<li><a href="/map">FH6 Interactive Map — Explore Every Location</a></li>
+</ul>
+</section>
+
+</body>
+</html>

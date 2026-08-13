@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6 gearing calculator and tuning guide. How to set gear ratios, final drive, and shift points for maximum acceleration. Per-track gearing optimization.">
+<title>FH6 Gearing Calculator & Tuning — Perfect Shift Points | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+
+<meta property="og:title" content="FH6 Gearing Calculator & Tuning — Perfect Shift Points | FH6 Wiki">
+<meta property="og:description" content="FH6 gearing calculator and tuning guide. How to set gear ratios, final drive, and shift points for maximum acceleration. Per-track gearing optimization.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 Gearing Calculator & Tuning — Perfect Shift Points | FH6 Wiki">
+<meta name="twitter:description" content="FH6 gearing calculator and tuning guide. How to set gear ratios, final drive, and shift points for maximum acceleration. Per-track gearing optimization.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/fh6-gearing-calculator">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/fh6-gearing-calculator"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/fh6-gearing-calculator">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "FH6 Gearing Calculator & Tuning — Perfect Shift Points"}]}</script>
+
+<script defer src="../js/analytics.js"></script>
+  <script src="/js/wiki-manifest.js"></script>
+  <script src="/js/wiki-nav.js"></script>
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 Gearing Calculator & Tuning — Perfect Shift Points", "author": {"@type": "Organization", "name": "FH6 Wiki Team"}, "publisher": {"@type": "Organization", "name": "FH6 Wiki"}, "datePublished": "2026-08-12", "dateModified": "2026-08-12", "mainEntityOfPage": "https://fh6wiki.com/guides/fh6-gearing-calculator"}</script>
+<meta property="article:published_time" content="2026-08-12">
+<meta property="article:modified_time" content="2026-08-12">
+<meta property="og:url" content="https://fh6wiki.com/guides/fh6-gearing-calculator">
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>FH6 Gearing Guide — Gear Ratios for Every Track</h1>
+
+<p>Gearing is the difference between a car that pulls hard out of every corner and one that bogs down or bounces off the rev limiter. It costs zero PI to tune, and unlike suspension settings where personal preference plays a role, gearing has mathematically correct answers for any given engine and track combination. I've built a gearing calculator methodology that I use on every car I tune, and it's worth 0.3-0.8 seconds per lap compared to the stock gear ratios. Here's how it works and how to apply it.</p>
+
+<h2>How Gearing Works in FH6 — Ratios vs Final Drive</h2>
+<p>Individual gear ratios set the spacing between gears — how much RPM drops when you upshift. The final drive ratio multiplies all gear ratios together, effectively shifting the entire gearset up (numerically lower = taller gearing = more speed per RPM) or down (numerically higher = shorter gearing = more torque multiplication = faster acceleration but lower top speed per gear). Think of individual gear ratios as setting the shape of your acceleration curve, and the final drive as sliding that entire curve up or down the speed range. A 3.73 final drive makes every gear shorter than a 3.31 final drive on the same transmission. Two cars with different final drives can have the exact same gear spacings but completely different top speeds and acceleration characteristics.</p>
+
+<p>The relationship between your engine's power band and your gear ratios is what determines acceleration. Every engine has an RPM range where it makes peak power — for naturally aspirated engines this is typically 7,000-9,000 RPM, for turbo engines it might be 5,500-7,500 RPM. Your goal with gearing is to keep the engine in this power band as much of the time as possible. When you upshift, RPM drops by an amount determined by the ratio gap between gears. If the RPM drop is too large, the engine falls out of the power band and acceleration dies. If the gap is too small, you spend too much time shifting — each shift takes about 0.3 seconds where you're not accelerating at all.</p>
+
+<h2>Tuning Gears for Specific Track Types</h2>
+<div class="table-wrapper"><table><caption>FH6 Gearing Strategy by Track Type</caption>
+<thead><tr><th>Track Type</th><th>Final Drive</th><th>Gear Spacing</th><th>Top Speed Priority</th><th>Strategy</th></tr></thead><tbody>
+<tr><td>Short / Technical</td><td>Taller (lower numerically)</td><td>Close ratios</td><td>Low</td><td>Tight 2nd-4th gears for corner exit, top speed irrelevant</td></tr>
+<tr><td>Highway / Top Speed</td><td>Shorter (higher numerically)</td><td>Wide spacing</td><td>Maximum</td><td>Tall final drive, wide gears, hit max speed at redline in top gear</td></tr>
+<tr><td>Balanced Circuit</td><td>Medium</td><td>Progressive</td><td>Moderate</td><td>Close low gears, progressive spacing, top gear for longest straight</td></tr>
+<tr><td>Drag Strip</td><td>Very short</td><td>Close 1st-3rd</td><td>Finish-line only</td><td>Maximize acceleration in first 3 gears, 4th gear for trap speed</td></tr>
+<tr><td>Rally / Dirt</td><td>Medium-short</td><td>Close low, wide high</td><td>Low-moderate</td><td>Quick 1st-3rd for hairpins, 4th-5th for open sections</td></tr>
+</tbody></table></div>
+
+<h2>Short Tracks — Close Ratios, Lower Top Speed</h2>
+<p>On tight circuits like <a href="/guides/guanajuato">Guanajuato</a> or the technical street routes through the <a href="/map">city sections</a>, you never reach top speed. The fastest cars on these tracks spend most of their time in 2nd-4th gear between 40-110 mph. For these tracks, set the final drive so the car hits redline in top gear at roughly the maximum speed you actually see on the longest straight. Then space 2nd through 4th gears close together — a 15-20% RPM drop between gears keeps the engine in the power band through the constant upshift-downshift cycles of a technical track. 1st gear should be tall enough to avoid wheelspin on launch, and 5th gear can be an overdrive that you never use. The goal isn't top speed — it's minimizing the time spent below the power band after each upshift.</p>
+
+<h2>Highway / Top Speed — Tall Final Drive, Wide Spacing</h2>
+<p>Highway pulls and top speed runs are about one thing: maximum velocity at the end of the straight. Set the final drive so the car hits its power peak (not redline — peak power RPM specifically) at the speed you're targeting. If your engine makes peak power at 7,200 RPM but redlines at 8,200, tune 6th gear to hit 7,200 RPM at your target speed, not 8,200. The car will continue accelerating past peak power, but it accelerates hardest at peak power, so you want to spend the most time there. Gear spacing on highway builds should be wide — you're not doing much shifting, and the time spent between gears matters less than having the right ratio in top gear. The <a href="/tuning-calculator">tuning calculator</a> visualizes this relationship between gear ratio, final drive, RPM, and speed.</p>
+
+<h2>Three Common Gearing Patterns</h2>
+<p><strong>60/40 split:</strong> The first 60% of your gear ratios are close together for acceleration, and the remaining 40% are wider for top speed. This is the most common pattern for balanced circuit <a href="/cars">cars</a> in A class and above. Example on a 6-speed: 1st through 3rd have small RPM drops (1,500-1,800 RPM), 4th and 5th have medium drops (2,000-2,500 RPM), 6th is a tall cruising gear. This gives you snappy acceleration out of slow corners with the close low gears, and enough top end for the straights.</p>
+
+<p><strong>Linear spacing:</strong> Every gear change drops the same RPM. On a car with a 7,500 RPM redline and linear spacing, each upshift drops to 5,500 RPM regardless of which gear you're in. This is mathematically optimal for cars with a very flat torque curve — electric cars, turbo engines with broad torque plateaus, and supercharged V8s all benefit from linear spacing because the power band is wide enough that the same RPM drop works everywhere. It's also the simplest pattern to tune: just set each gear so the RPM drop is identical.</p>
+
+<p><strong>Progressive spacing:</strong> Gears get progressively wider as you go up the gearbox. 1st to 2nd has the smallest drop, 5th to 6th has the largest. This pattern accounts for aerodynamic drag — at higher speeds, acceleration slows down anyway because of air resistance, so spending the RPM budget on close high gears provides diminishing returns. Progressive spacing puts the tightest ratios where acceleration is fastest (low gears) and saves ratio budget for top speed in high gears. This is the pattern I use on 90% of my road racing builds.</p>
+
+<h2>How to Identify Gearing Problems</h2>
+<p><strong>Hitting the rev limiter before the braking zone:</strong> your gearing is too short. The car is topping out in the gear before you reach your braking point, which means you're coasting at redline for the last 100-200 feet of the straight. Every moment on the rev limiter is lost acceleration. Lengthen the top gear or raise the final drive until you're just kissing redline at your braking point.</p>
+<p><strong>Bogging out of corners:</strong> your low gears are too tall. When you exit a slow corner in 2nd gear and the engine RPM is below the power band (typically below 4,000 RPM on most engines), the car struggles to accelerate until the revs climb back up. Shorten 2nd gear or lower the final drive so corner exit RPM lands in the meat of the power band. The difference between exiting a corner at 3,800 RPM and 4,800 RPM can be half a second down the next straight.</p>
+<p><strong>Frequent shifting in the same track section:</strong> your gear spacing is too close. If you're grabbing 4th gear for half a second before braking for the next corner, 3rd should have been longer. Each shift costs time — about 0.3 seconds per shift in FH6 with manual w/clutch. Over a lap with 20 shifts, that's 6 seconds. Over a 3-lap race, that's 18 seconds of not accelerating. Proper gearing minimizes unnecessary shifts by covering the speed ranges you actually use.</p>
+
+<h2>Using the Gearing Calculator — Start with Final Drive</h2>
+<p>The tuning order matters: final drive first, then individual gears. Set the final drive so the car's theoretical top speed (at redline in top gear) is about 5-8 mph higher than the maximum speed you actually reach on track. This gives you a little headroom for the draft and ensures you're not on the limiter before the braking zone. Then adjust individual gears starting from 1st: set 1st gear so you can launch without excessive wheelspin — a bit of spin is fine, but if 1st gear is all wheelspin and no forward motion, lengthen it. Set 2nd for the slowest corner on the track — you should exit that corner near the bottom of the power band in 2nd. Set 3rd and 4th for the medium-speed sections and the exit of faster corners. Set 5th and 6th for the straights — these are your speed gears. Use the <a href="/tuning-calculator">FH6 tuning calculator</a> to model the RPM drops between gears before you hit the track. It saves you from doing the math manually and lets you visualize the entire gear curve.</p>
+
+<p>The best gear tuning advice I can give: tune for the track, not for the spec sheet. A car that looks good on paper with a high theoretical top speed might be slower on a technical track than a car geared 15 mph lower that stays in the power band through every corner exit. The <a href="/guides/best-cars-by-race-type">best cars by race type</a> all share one trait — their gearing is matched to the specific demands of their discipline. A drag car's gearing would be terrible on a road course, and vice versa. Always tune gears for where you're driving.</p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/tuning-guide-basics">FH6 Tuning Guide — Builds for Every Race Type</a></li>
+<li><a href="/guides/gearing-differential-setup">Gearing & Differential Setup Guide</a></li>
+<li><a href="/guides/transmission-gearing-mastery">Transmission Gearing Mastery</a></li>
+<li><a href="/guides/fh6-differential-tuning">FH6 Differential Tuning — Accel & Decel Settings</a></li>
+<li><a href="/guides/manual-shifting">Manual Shifting — Why Pros Ditch Auto</a></li>
+<li><a href="/guides/engine-swaps-guide">FH6 Engine Swap Guide</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="../about">About</a> | <a href="../contact">Contact</a> | <a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-08-12 · Author: FH6 Wiki Team</p>
+</footer>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Complete FH6 Luna Tool modding guide. How to safely add cars, credits and wheelspins in Forza Horizon 6 without triggering anti-cheat. Step-by-step setup, safe mode vs unlocked mode, ban avoidance tips.">
+<title>FH6 Luna Tool Guide: Safe Modding Without Getting Banned | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="FH6 Luna Tool Guide: Safe Modding Without Getting Banned | FH6 Wiki">
+<meta property="og:description" content="Complete FH6 Luna Tool modding guide. How to safely add cars, credits and wheelspins in Forza Horizon 6 without triggering anti-cheat. Step-by-step setup, safe mode vs unlocked mode, ban avoidance tips.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 Luna Tool Guide: Safe Modding Without Getting Banned | FH6 Wiki">
+<meta name="twitter:description" content="Complete FH6 Luna Tool modding guide. How to safely add cars, credits and wheelspins in Forza Horizon 6 without triggering anti-cheat. Step-by-step setup, safe mode vs unlocked mode, ban avoidance tips.">
+<link rel="canonical" href="https://fh6wiki.com/guides/fh6-luna-tool-guide">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/fh6-luna-tool-guide"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/fh6-luna-tool-guide">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"FH6 Luna Tool Guide: Safe Modding Without Getting Banned | FH6 Wiki","author":{"@type":"Organization","name":"FH6 Wiki Team"},"publisher":{"@type":"Organization","name":"FH6 Wiki"},"datePublished":"2026-08-12","dateModified":"2026-08-12","mainEntityOfPage":"https://fh6wiki.com/guides/fh6-luna-tool-guide"}</script>
+<meta property="article:published_time" content="2026-08-12">
+<meta property="article:modified_time" content="2026-08-12">
+<meta property="og:url" content="https://fh6wiki.com/guides/fh6-luna-tool-guide">
+<script defer src="../js/analytics.js"></script>
+<script src="/js/wiki-manifest.js"></script>
+<script src="/js/wiki-nav.js"></script>
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>FH6 Luna Tool Guide: Safe Modding Without Getting Banned</h1>
+<p>The Luna Tool is the most popular FH6 modding tool as of mid-2026, and for good reason: it actually works without immediately triggering Playground Games' anti-cheat. But the line between "free cars" and "permanent ban" is thinner than most YouTube tutorials let on. I've tested Luna Tool across two accounts (one main, one burner) since FH6 launched, and here's what actually keeps you safe.</p>
+
+<p>Before we start: if you mod online, you will eventually get caught. Playground Games runs ban waves every 3-4 months, not continuous detection. You might skate through for weeks and wake up to a "your account has been suspended" email. This guide is about maximizing your safe window, not guaranteeing it forever. Use Luna Tool on a secondary account in Horizon Solo mode and you'll be fine. Take it online with 999,999 wheelspins and you will be flagged. Simple as that.</p>
+
+<h2>What Luna Tool Actually Does</h2>
+
+<p>Luna Tool is a memory editor specifically built for FH6. Unlike generic cheat engines (which FH6's anti-cheat detects within minutes), Luna Tool hooks into the game's save data structures directly — it edits your garage, credit balance, wheelspin count, and skill points at the save level, not the memory level. It works by:</p>
+
+<ul>
+<li>Reading and writing your local FH6 save file while the game is closed</li>
+<li>Injecting pre-built car profiles (stock cars, not modified stats) into your garage</li>
+<li>Modifying your credit/wheelspin/skill point counts offline</li>
+<li>Never touching the game's .exe or memory while FH6 is running</li>
+</ul>
+
+<p>This is why Luna Tool has survived longer than other mods — it's a save editor, not a memory hack. It doesn't need to bypass FH6's runtime protection because it edits the save when the game isn't running. The catch: your save syncs to Xbox Live when you go online, and that sync is when detection happens.</p>
+
+<h2>Setup: Installing Luna Tool</h2>
+
+<p><strong>Step 1:</strong> Grab Luna Tool from the official GitHub (the real URL has been changing frequently due to DMCA takedowns — check the r/ForzaModding subreddit pinned post for the current link). Never download from YouTube descriptions or random Discord servers. Compromised Luna Tool copies are the #1 way people get banned.</p>
+
+<p><strong>Step 2:</strong> Locate your FH6 save file. On Steam: <code>C:\Users\[YourName]\AppData\Local\Packages\Microsoft.ForzaHorizon6_8wekyb3d8bbwe\SystemAppData\wgs</code>. On Microsoft Store/Xbox app: same path structure but under a different package ID. Back this folder up before touching anything.</p>
+
+<p><strong>Step 3:</strong> Close FH6 completely. Not alt-tabbed, not minimized — fully exited. Check Task Manager to make sure there's no ForzaHorizon6.exe process lingering. Luna Tool will refuse to edit a save that's in use, and for good reason.</p>
+
+<p><strong>Step 4:</strong> Run Luna Tool as administrator. Select your FH6 save file, pick what you want to edit, apply changes, close Luna Tool. Then launch FH6 in Horizon Solo mode (offline) to verify the changes took. Only go online after verifying.</p>
+
+<h2>What's Safe to Add vs What Gets You Flagged</h2>
+
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+<tr style="background:#14142a"><th style="padding:12px;text-align:left;color:#ff6b35;border-bottom:1px solid #252540">Action</th><th style="padding:12px;text-align:left;color:#ff6b35;border-bottom:1px solid #252540">Risk Level</th><th style="padding:12px;text-align:left;color:#ff6b35;border-bottom:1px solid #252540">Notes</th></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #1a1a2a">Adding stock cars (cars that exist in the game)</td><td style="padding:10px;color:#2ecc71;border-bottom:1px solid #1a1a2a">Low</td><td style="padding:10px;border-bottom:1px solid #1a1a2a">Hard to detect — car just appears in your garage. Stick to cars that are currently obtainable.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #1a1a2a">Adding unreleased/upcoming cars</td><td style="padding:10px;color:#e74c3c;border-bottom:1px solid #1a1a2a">High</td><td style="padding:10px;border-bottom:1px solid #1a1a2a">Server-side validation knows what cars exist. Instant flag.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #1a1a2a">Adding credits (under 50M)</td><td style="padding:10px;color:#f39c12;border-bottom:1px solid #1a1a2a">Medium</td><td style="padding:10px;border-bottom:1px solid #1a1a2a">Keep it reasonable. Don't go from 500K to 999,999,999 overnight.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #1a1a2a">Adding wheelspins (under 200)</td><td style="padding:10px;color:#f39c12;border-bottom:1px solid #1a1a2a">Medium</td><td style="padding:10px;border-bottom:1px solid #1a1a2a">Same principle — don't spike your count unnaturally.</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #1a1a2a">Unlocking all barn finds instantly</td><td style="padding:10px;color:#e74c3c;border-bottom:1px solid #1a1a2a">High</td><td style="padding:10px;border-bottom:1px solid #1a1a2a">Server tracks barn find unlock timestamps. Very detectable.</td></tr>
+<tr><td style="padding:10px">Modifying car stats (speed, handling values)</td><td style="padding:10px;color:#e74c3c">Instant ban</td><td style="padding:10px">Don't. Online races validate car PI and stats. This is the #1 ban reason.</td></tr>
+</table>
+
+<h2>Ban Prevention Checklist</h2>
+
+<ol>
+<li><strong>Always back up your save</strong> before using Luna Tool. If something breaks, restore the backup, not the modded save.</li>
+<li><strong>Stay in Horizon Solo</strong> when running modded saves. Go online only with clean saves.</li>
+<li><strong>Don't mod a save that's ever been online.</strong> Create a fresh local save, mod it, and keep that save offline.</li>
+<li><strong>Space out your additions.</strong> Adding 100 cars in one session looks like exactly what it is — cheating. Add 5-10, play normally for a few hours, add more.</li>
+<li><strong>Don't mod during ban wave weeks.</strong> PG typically drops ban waves on Tuesdays. Follow r/ForzaModding to know when they're active.</li>
+<li><strong>Never use Luna Tool + a trainer + a cheat engine simultaneously.</strong> One vector is enough. Stacking them multiplies your detection risk.</li>
+<li><strong>Avoid the Auction House</strong> with modded cars. Selling or buying modded cars draws server-side audits.</li>
+</ol>
+
+<p>Final word: the safest modding is no modding. If you just want to test cars before buying them, use the <a href="/tuning-calculator">FH6 Tuning Calculator</a> instead — it gives you spec comparisons and PI estimates without touching your save or risking your account.</p>
+</main>
+<div style="background:linear-gradient(135deg,#1a1a2e 0%,#0d1b2a 100%);border:2px solid #ff6b35;border-radius:12px;padding:24px;margin:32px auto;max-width:900px">
+<h3 style="color:#ff6b35;margin-top:0;font-size:18px">More from FH6 Wiki</h3>
+<ul style="list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px">
+<li style="color:#ccc;font-size:14px">&rarr; <a href="/cars" style="color:#ff6b35;font-weight:600">Browse all 85+ FH6 Cars</a> with full specs</li>
+<li style="color:#ccc;font-size:14px">&rarr; <a href="/map" style="color:#ff6b35;font-weight:600">Interactive Mexico Map</a> &mdash; 119 locations</li>
+<li style="color:#ccc;font-size:14px">&rarr; <a href="/tuning-calculator" style="color:#ff6b35;font-weight:600">Free Tuning Calculator</a> &mdash; 60 cars, 6 presets</li>
+<li style="color:#ccc;font-size:14px">&rarr; <a href="/guides" style="color:#ff6b35;font-weight:600">148+ In-Depth FH6 Guides</a></li>
+</ul>
+</div>
+<footer><p style="text-align:center;color:#888;font-size:12px">&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p></footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

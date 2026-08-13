@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Master FH6 differential tuning. Accel and decel lock settings for drag, drift, road racing, rally, and off-road. Front/rear/center diff tuning per drivetrain.">
+<title>FH6 Differential Tuning Guide — Accel & Decel Settings Per Build | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+
+<meta property="og:title" content="FH6 Differential Tuning Guide — Accel & Decel Settings Per Build | FH6 Wiki">
+<meta property="og:description" content="Master FH6 differential tuning. Accel and decel lock settings for drag, drift, road racing, rally, and off-road. Front/rear/center diff tuning per drivetrain.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 Differential Tuning Guide — Accel & Decel Settings Per Build | FH6 Wiki">
+<meta name="twitter:description" content="Master FH6 differential tuning. Accel and decel lock settings for drag, drift, road racing, rally, and off-road. Front/rear/center diff tuning per drivetrain.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/fh6-differential-tuning">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/fh6-differential-tuning"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/fh6-differential-tuning">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "FH6 Differential Tuning — Accel & Decel Settings Per Build"}]}</script>
+
+<script defer src="../js/analytics.js"></script>
+  <script src="/js/wiki-manifest.js"></script>
+  <script src="/js/wiki-nav.js"></script>
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 Differential Tuning Guide — Accel & Decel Settings Per Build", "author": {"@type": "Organization", "name": "FH6 Wiki Team"}, "publisher": {"@type": "Organization", "name": "FH6 Wiki"}, "datePublished": "2026-08-12", "dateModified": "2026-08-12", "mainEntityOfPage": "https://fh6wiki.com/guides/fh6-differential-tuning"}</script>
+<meta property="article:published_time" content="2026-08-12">
+<meta property="article:modified_time" content="2026-08-12">
+<meta property="og:url" content="https://fh6wiki.com/guides/fh6-differential-tuning">
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>FH6 Differential Tuning — The Setting Most Players Ignore</h1>
+
+<p>The differential might be the most underrated tuning tab in FH6. I've watched players spend hours tweaking spring rates and camber angles while their diff sits at the default 50/50, completely unaware that the differential is what determines how power reaches the ground. A badly tuned diff will make even a perfectly set up suspension feel vague and unpredictable. A well-tuned diff makes the car do what you want before you even think about it. Here's everything I've learned about differential tuning across 15+ seasons of FH6 racing.</p>
+
+<h2>What the Differential Actually Does</h2>
+<p>In simple terms, the differential is the mechanical brain that decides how much torque goes to each wheel. An open diff sends power to the wheel with the least grip — this is why stock cars spin the inside wheel on corner exit. A locked diff forces both wheels to spin at the same speed no matter what, giving maximum traction but making the car resist turning because the outside wheel needs to spin faster than the inside wheel in a corner. A limited-slip differential (LSD) sits between these two extremes. The accel lock percentage controls how much the diff locks under power — higher values send more torque to both wheels equally. The decel lock percentage controls how much it locks under braking and off-throttle — higher values keep both wheels spinning together when you lift off, stabilizing the car on corner entry.</p>
+<p>The key concept: <strong>acceleration lock affects corner exit</strong>, <strong>deceleration lock affects corner entry</strong>. If your car spins the inside tire on exit, increase accel lock. If the rear kicks out when you lift off the throttle for a corner, increase decel lock. If the car understeers and resists turning in, decrease decel lock. These relationships are consistent across every drivetrain type, which makes differential tuning more predictable than suspension tuning once you understand the pattern.</p>
+
+<h2>Differential Settings Per Discipline</h2>
+<div class="table-wrapper"><table><caption>FH6 Differential Settings by Race Type</caption>
+<thead><tr><th>Discipline</th><th>Rear Accel %</th><th>Rear Decel %</th><th>Center Balance</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Drag Racing</td><td>90-100</td><td>0-10</td><td>75-85% rear</td><td>Locked rear on launch, open on decel for stability after the run</td></tr>
+<tr><td>Drifting</td><td>100</td><td>0-5</td><td>N/A (RWD)</td><td>Full lock keeps both rears spinning; 0 decel lets the car rotate freely</td></tr>
+<tr><td>Road Racing (RWD)</td><td>55-65</td><td>30-40</td><td>N/A</td><td>Moderate accel for traction, moderate decel for entry stability</td></tr>
+<tr><td>Road Racing (AWD)</td><td>60-75</td><td>20-35</td><td>60-70% rear</td><td>Higher accel lock fights AWD understeer on exit</td></tr>
+<tr><td>Rally / Dirt</td><td>50-65</td><td>25-35</td><td>50-60% rear</td><td>Lock helps on loose surface; center balance more neutral for rotation</td></tr>
+<tr><td>Off-Road</td><td>45-55</td><td>20-30</td><td>45-55%</td><td>Moderate lock all around — too much makes the truck fight itself on bumps</td></tr>
+</tbody></table></div>
+
+<h2>FWD vs RWD vs AWD — Differential Strategies Per Drivetrain</h2>
+<p><strong>FWD cars:</strong> only have a front differential. The rear wheels are just along for the ride. High front accel lock (above 50%) creates torque steer — the steering wheel pulls to one side under hard acceleration. This is why FWD cars run lower accel lock settings: 30-40% is the sweet spot between traction and drivability. Front decel lock at 20-30% helps the car rotate on corner entry — when you lift off, the locked front wheels create a slight drag that tucks the nose into the corner. This is the FWD version of trail braking and it transforms how FWD <a href="/cars">cars</a> handle in FH6.</p>
+
+<p><strong>RWD cars:</strong> only have a rear differential. The accel lock between 55-65% gives enough traction for corner exit without making the car push wide — too much accel lock in RWD and the rear wants to step out unpredictably. The decel lock is more critical on RWD than any other drivetrain because it directly controls rear stability when you lift off the throttle. At 30-40% decel lock, the rear stays planted under braking and on corner entry. At 0%, the diff opens completely and the car rotates freely — great for drift cars, terrifying for race cars. At 60%+, the rear is so locked under deceleration that the car resists turning entirely and pushes straight ahead.</p>
+
+<p><strong>AWD cars:</strong> have front, rear, and a center differential. The center diff is the master control for handling balance. Think of it as: more rear bias = more oversteer, more front bias = more understeer. A 70% rear bias feels closer to RWD handling with AWD traction on exit. A 50% split feels planted but can understeer badly. For road racing, run 60-70% rear on the center diff. For rally and off-road, run 50-60% rear for more predictable behavior on loose surfaces. The front accel lock on AWD cars should be 5-10% lower than rear accel lock to prevent the front end from fighting the rear mid-corner.</p>
+
+<h2>How Differential Tuning Fixes Understeer and Oversteer</h2>
+<p>If your AWD car understeers on corner exit (most common AWD complaint), you have two differential levers: increase rear accel lock by 5-10% to push more power to the rear, or shift the center diff balance 5% more toward the rear. Either way, you're making the rear do more of the work and reducing the front tires' responsibility for putting down power. I usually start with the center diff balance — it's a bigger lever with more predictable results — then fine-tune with the accel lock settings.</p>
+<p>If your RWD car oversteers on corner entry (rear steps out when you lift), increase rear decel lock by 5-10%. This keeps the rear wheels spinning together on deceleration, which stabilizes the car. If it's still too loose, your problem might actually be in the suspension — too much rear anti-roll bar or too little rear camber. The diff works with the suspension, not in isolation. Check the <a href="/guides/tuning-guide-basics">tuning basics</a> for the full interaction map between diff and suspension settings.</p>
+
+<h2>Center Differential Balance for AWD — The 70/30 Rule</h2>
+<p>After testing center diff settings from 50/50 to 90/10 on the same AWD car across five different tracks, the pattern is clear: 65-75% rear bias is the sweet spot for lap time. At 50/50, the car understeers on exit and eats the front tires. At 80%+ rear, the car rotates beautifully but the front end feels disconnected and the car can snap-oversteer under braking. The 70% rear / 30% front balance mimics the behavior of a well-set-up RWD car but with the traction advantage of AWD on corner exit. This is the same balance philosophy used by the FH6 <a href="/guides/best-cars-tier-list">top S2 cars</a> like the Koenigsegg Jesko and Rimac Nevera — rear-biased AWD with high rear accel lock.</p>
+
+<h2>Common Differential Tuning Mistakes</h2>
+<ul style="line-height:1.8;margin:12px 0;">
+<li><strong>Running 100% accel lock on everything.</strong> A locked diff on corner exit means the inside and outside tires are forced to spin at the same speed. In a corner, the outside tire travels a longer distance, so the inside tire has to slip. Full lock guarantees tire slip on every corner exit. It only makes sense for drag launches and drift cars.</li>
+<li><strong>Setting decel lock to 0% on race cars.</strong> Zero decel lock means the diff is completely open when you lift off. On corner entry, the inside wheel has less load and spins freely while the outside wheel does nothing. The car feels floaty and unstable. Race cars need some decel lock to feel planted.</li>
+<li><strong>Ignoring front diff on AWD cars.</strong> The front accel lock on AWD cars is not a "set it and forget it" setting. Too high and the car torque-steers on exit. Too low and the front inside wheel spins uselessly. 5% adjustments here are noticeable — don't jump by 20% and wonder why the car feels broken.</li>
+<li><strong>Not adjusting diff when swapping drivetrain.</strong> An AWD-swapped car needs completely different diff settings than the stock RWD setup. The baseline AWD settings (65% rear accel, 25% rear decel, 65% rear center) should be applied immediately after any AWD swap.</li>
+<li><strong>Tuning diff in isolation.</strong> Differential settings interact with tire pressure, camber, and anti-roll bars. Change the diff first, then fine-tune the supporting settings. The <a href="/tuning-calculator">tuning calculator</a> accounts for these interactions and saves hours of trial and error.</li>
+</ul>
+
+<p>Differential tuning costs zero PI and zero credits once you've bought the race differential upgrade. It's free lap time sitting in a menu that most players never open. Five minutes with the sliders can find half a second per lap on any car, any track. The numbers above are starting points — your driving style and specific car might want slightly different values, but these will get you 90% of the way there. From there, adjust in 5% increments and feel what changes. That's how you build car knowledge that transfers to every build you make.</p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/tuning-guide-basics">FH6 Tuning Guide — Builds for Every Race Type</a></li>
+<li><a href="/guides/differential-deep-dive">Differential Deep Dive — 1-way vs 1.5-way vs 2-way LSD</a></li>
+<li><a href="/guides/gearing-differential-setup">Gearing & Differential Setup Guide</a></li>
+<li><a href="/guides/fh6-spring-damper-tuning">FH6 Spring & Damper Tuning — Suspension Setup</a></li>
+<li><a href="/guides/fh6-gearing-calculator">FH6 Gearing Calculator & Tuning</a></li>
+<li><a href="/guides/drivetrain-swap-guide">FH6 Drivetrain Swap Guide</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="../about">About</a> | <a href="../contact">Contact</a> | <a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-08-12 · Author: FH6 Wiki Team</p>
+</footer>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="How fuel consumption and tire wear work in FH6 with simulation damage enabled. Endurance race strategy, pit stop management, and how to make tires and fuel last.">
+<title>FH6 Fuel & Tire Wear Guide — Simulation Damage Explained | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+
+<meta property="og:title" content="FH6 Fuel & Tire Wear Guide — Simulation Damage Explained | FH6 Wiki">
+<meta property="og:description" content="How fuel consumption and tire wear work in FH6 with simulation damage enabled. Endurance race strategy, pit stop management, and how to make tires and fuel last.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 Fuel & Tire Wear Guide — Simulation Damage Explained | FH6 Wiki">
+<meta name="twitter:description" content="How fuel consumption and tire wear work in FH6 with simulation damage enabled. Endurance race strategy, pit stop management, and how to make tires and fuel last.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/fh6-fuel-efficiency-guide">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/fh6-fuel-efficiency-guide"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/fh6-fuel-efficiency-guide">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "FH6 Fuel & Tire Wear Guide — Simulation Damage Explained"}]}</script>
+
+<script defer src="../js/analytics.js"></script>
+<script src="/js/wiki-manifest.js"></script>
+<script src="/js/wiki-nav.js"></script>
+<meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 Fuel & Tire Wear Guide — Simulation Damage Explained | FH6 Wiki", "author": {"@type": "Organization", "name": "FH6 Wiki Team"}, "publisher": {"@type": "Organization", "name": "FH6 Wiki"}, "datePublished": "2026-08-12", "dateModified": "2026-08-12", "mainEntityOfPage": "https://fh6wiki.com/guides/fh6-fuel-efficiency-guide"}</script>
+<meta property="article:published_time" content="2026-08-12">
+<meta property="article:modified_time" content="2026-08-12">
+<meta property="og:url" content="https://fh6wiki.com/guides/fh6-fuel-efficiency-guide">
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>FH6 Fuel & Tire Wear Guide — Simulation Damage Explained</h1>
+
+<p>Most FH6 players turn simulation damage off and never think about it again. That's fine for sprint racing and free roam. But if you're running endurance events, custom Goliath sessions, or any race longer than about 20 minutes, fuel and tire wear become the whole game. Understanding the systems under the hood makes the difference between a clean finish and coasting across the line with three flat tires and an empty tank.</p>
+
+<p>Simulation damage has two modes in FH6: cosmetic (visual damage only, no performance impact) and simulation (full mechanical damage, tire wear, and fuel consumption). This guide assumes you're running simulation. If you're on cosmetic, none of this applies — but you're also missing out on what makes long races genuinely tense.</p>
+
+<h2>How Fuel Consumption Works</h2>
+
+<p>Fuel consumption in FH6 isn't a flat rate. It scales with throttle input, RPM, and the engine's displacement. A 6.5-liter V12 burns fuel about four times faster than a 2.0-liter inline-four at full throttle. The game models this per car, so your fuel strategy for a Bugatti Chiron is completely different from your strategy in a Honda S2000. Stock fuel tanks hold enough for roughly 25 to 40 minutes of hard driving on most cars, though hypercars with big engines can drain a tank in under 20 minutes on a track with long straights.</p>
+
+<p>You can monitor fuel level through the in-game telemetry HUD. Enable it in settings under HUD and Gameplay > Telemetry. The fuel gauge sits in the bottom-right panel. It reads as a percentage, and on most cars you'll start feeling power loss below 5%. The fuel warning light comes on around 10%, which is your signal to start thinking about strategy.</p>
+
+<p>Cars with turbochargers burn slightly more fuel at peak boost than their displacement would suggest. Naturally aspirated engines are more linear — what you see in displacement roughly matches consumption. Electric cars like the Rimac Nevera or Porsche Taycan don't consume fuel at all in the traditional sense, but their battery state of charge depletes on a similar curve. On very long races (over an hour), EVs will need to manage power output to avoid running dry.</p>
+
+<h2>Tire Wear Mechanics</h2>
+
+<p>Tire wear is the more important of the two systems for lap time consistency. FH6 models three wear factors: camber wear (inside vs. outside edge), temperature-induced degradation, and sliding abrasion. The last one matters most. Every time you slide, lock a wheel under braking, or spin the driven wheels on corner exit, you accelerate tire wear. A clean driver on racing slicks can get 10 to 12 laps of the Goliath before the tires fall off. A driver who's constantly drifting and locking up might be done in six.</p>
+
+<p>Tire compound multiplies the wear rate. Race tires grip harder but wear faster than street tires — about 30% faster on most cars. Semi-slicks sit in the middle. Drag slicks wear extremely fast and are essentially unusable for anything except dedicated drag racing with simulation damage on. Off-road tires on asphalt wear frighteningly quickly; keep them on the dirt.</p>
+
+<p>Front tires wear faster than rears on most cars because braking loads the front axle harder than acceleration loads the rear. The exception is high-horsepower RWD cars where wheelspin eats rear tires. AWD cars tend to have the most even wear pattern because power is distributed across all four contact patches.</p>
+
+<p>When tire wear hits around 30-40%, you lose roughly 5-8% grip. At 60%, the drop is closer to 15-20%. Below 25% remaining, the car becomes genuinely dangerous — braking distances extend, cornering grip becomes unpredictable, and the rear will step out under power with no warning. The tire indicator in the telemetry HUD shows each tire as a percentage. Green is above 75%. Yellow is 50-75%. Orange is 25-50%. Red is below 25% — if you see red, you're racing on borrowed time.</p>
+
+<h2>Pit Stop Strategy for Endurance Races</h2>
+
+<p>FH6's pit stop system activates automatically in races where the lap count or time limit makes fuel and tire wear relevant. When simulation damage is enabled and a race exceeds approximately 25 minutes of expected driving time, pit lanes become functional. You'll see an icon on your minimap indicating the pit entry as you approach.</p>
+
+<p>Entering the pits requires you to slow to pit lane speed (roughly 60 mph / 100 km/h). An on-screen indicator will flash if you enter too fast. Missing the speed limit results in a time penalty or automatic drive-through. Once stopped, you get options for tire compound change and fuel fill amount. Tire changes take roughly 4-5 seconds per wheel. Fuel filling takes about 1.5 seconds per 10% of tank capacity. A full service — four tires and a full tank — runs roughly 25-30 seconds of stationary time plus the pit lane transit.</p>
+
+<p>The strategic question is always: one stop or two? On a 50-minute race, most cars can stretch to a single stop around the 25-minute mark. On a 90-minute race, two stops are almost mandatory for anything above 3.0 liters displacement. The decision tree looks like this: if your tire wear is even and you can stretch the fuel, run one stop. If one axle is wearing significantly faster (common in RWD cars on circuits with long sweepers), you may need to pit early for a tire-only stop to avoid the grip cliff. Experienced endurance racers will often short-fill the fuel on the first stop to save 10-12 seconds and make up the time by driving more conservatively on the second stint.</p>
+
+<h2>Driving Techniques to Extend Tire and Fuel Life</h2>
+
+<p>Short-shifting is the single biggest fuel saver. Shift at 5,000-6,000 RPM instead of redline and you'll extend range by 15-20% with minimal lap time loss. This works because fuel consumption scales non-linearly with RPM — the top 2,000 RPM use disproportionately more fuel than the mid-range. On straights, a partial throttle lift-and-coast technique saves another 5-10% at the cost of maybe half a second per lap. Worth it on races where fuel is the limiting factor.</p>
+
+<p>For tires: smooth steering inputs. Every sharp correction scrubs rubber. Trail-braking gently loads the front tires progressively rather than asking them to handle a sudden spike. Avoid curb-hopping — the impact momentarily unloads the tire and then slams it back down, causing micro-tears that accelerate wear. On tracks with high-speed chicanes, prioritize a clean line through the middle over clipping the apex perfectly. The apex attack costs you tire life; the clean line costs you a tenth per corner and saves you a lap of grip at the end.</p>
+
+<p>Temperature management also matters. Tires that overheat degrade faster. If you see tire temps in the telemetry consistently above 210 degrees Fahrenheit (99 Celsius), you're either overdriving or running too much negative camber. Back off slightly and the temps — and wear rate — will come down.</p>
+
+<h2>Car Recommendations for Endurance</h2>
+
+<p>For pure endurance efficiency, smaller-displacement cars with good aerodynamics dominate. The BAC Mono is excellent — lightweight, modest engine, high downforce. The Porsche 911 GT3 RS balances pace and tire preservation better than most. For S2 class endurance, the Ferrari FXX-K Evo's hybrid system recovers energy under braking, effectively improving fuel economy. Avoid anything with more than 6.0 liters displacement unless you're comfortable pitting more often than the competition.</p>
+
+<p><a href="../map">&larr; Find Fast Circuits on Map</a> | <a href="fh6-best-s2-class-cars">Best S2 Endurance Cars &rarr;</a></p>
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/fh6-tire-compound-guide">FH6 Tire Compound Guide — Which Tires for Every Surface</a></li>
+<li><a href="/guides/tire-compound-guide">FH6 Tire Compound Guide — Race vs Street vs Off-Road</a></li>
+<li><a href="/guides/fh6-difficulty-settings-guide">FH6 Difficulty Settings Guide — Simulation vs Cosmetic Damage</a></li>
+<li><a href="/guides/racing-line">FH6 Racing Line Guide — Clean Driving for Consistency</a></li>
+<li><a href="/guides/fh6-drag-tune-setups">FH6 Drag Tune Setups — Tire Pressure & Gearing for Drag Racing</a></li>
+<li><a href="/guides/tuning-guide-basics">FH6 Tuning Guide — Getting Started</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="../about">About</a> | <a href="../contact">Contact</a> | <a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-08-12 · Author: FH6 Wiki Team</p>
+</footer>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>

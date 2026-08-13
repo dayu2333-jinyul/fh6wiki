@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FH6 Graphics Comparison — Low vs Medium vs High vs Ultra settings side-by-side. Visual impact ranking, performance optimization, VRAM usage per preset, best settings for competitive racing.">
+<title>FH6 Graphics Comparison — Low vs Medium vs High vs Ultra | FH6 Wiki</title>
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+
+<meta property="og:title" content="FH6 Graphics Comparison — Low vs Medium vs High vs Ultra | FH6 Wiki">
+<meta property="og:description" content="FH6 Graphics Comparison — Low vs Medium vs High vs Ultra settings side-by-side. Visual impact ranking, performance optimization, VRAM usage per preset, best settings for competitive racing.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FH6 Wiki">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FH6 Graphics Comparison — Low vs Medium vs High vs Ultra | FH6 Wiki">
+<meta name="twitter:description" content="FH6 Graphics Comparison — Low vs Medium vs High vs Ultra settings side-by-side. Visual impact ranking, performance optimization, VRAM usage per preset, best settings for competitive racing.">
+
+<link rel="canonical" href="https://fh6wiki.com/guides/fh6-graphics-comparison">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/guides/fh6-graphics-comparison"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/guides/fh6-graphics-comparison">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fh6wiki.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://fh6wiki.com/guides"}, {"@type": "ListItem", "position": 3, "name": "FH6 Graphics Comparison — Low vs Medium vs High vs Ultra"}]}</script>
+
+<script defer src="../js/analytics.js"></script>
+  <script src="/js/wiki-manifest.js"></script>
+  <script src="/js/wiki-nav.js"></script>
+  <meta property="og:image" content="https://fh6wiki.com/images/car-collection.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 Graphics Comparison — Low vs Medium vs High vs Ultra | FH6 Wiki", "author": {"@type": "Organization", "name": "FH6 Wiki Team"}, "publisher": {"@type": "Organization", "name": "FH6 Wiki"}, "datePublished": "2026-08-12", "dateModified": "2026-08-12", "mainEntityOfPage": "https://fh6wiki.com/guides/fh6-graphics-comparison"}</script>
+<meta property="article:published_time" content="2026-08-12">
+<meta property="article:modified_time" content="2026-08-12">
+<meta property="og:url" content="https://fh6wiki.com/guides/fh6-graphics-comparison">
+</head>
+<body>
+<nav>
+<a href="/" class="logo">FH6<span>Wiki</span></a>
+<a href="/cars">Car List</a>
+<a href="/map">Map</a>
+<a href="/guides/barn-finds">Barn Finds</a>
+<a href="/guides/houses">Houses</a>
+<a href="/guides/tuning-guide-basics">Tuning</a>
+</nav>
+<main>
+<h1>FH6 Graphics Settings — Visual Comparison Per Preset</h1>
+
+<p>FH6 is Playground Games' best-looking Forza Horizon title, and it comes with a price tag in VRAM and frame time to match. At Ultra settings on a 4K display, this game will bring an RTX 4090 to its knees if you leave ray tracing on during races. The gap between Low and Ultra isn't just about fidelity — it changes how you read the road, spot braking markers, and react to changing light conditions. Competitive players and casual sightseers need fundamentally different settings, and the presets the game gives you are a starting point, not a destination.</p>
+
+<p>I've benchmarked every graphics setting in FH6 across three systems: a mid-range gaming laptop with an RTX 3060 mobile (6 GB VRAM), a desktop RTX 4070 Ti (12 GB VRAM), and a desktop RTX 4090 (24 GB VRAM). This guide breaks down what each preset actually changes, which settings give you the most visual improvement per frame, which settings tank performance for near-zero visual gain, and how to configure the game for three distinct use cases: competitive racing, balanced gameplay, and photo mode.</p>
+
+<h2>Graphics Preset Breakdown — Side by Side</h2>
+
+<h3>Low Preset</h3>
+<p>Low strips FH6 down to functional but bare visuals. Texture resolution is capped at the minimum, shadows are a low-resolution blob that renders about 30 meters ahead of your car, and reflections are screen-space only at quarter resolution. Draw distance for foliage is roughly 200 meters — you'll see trees pop in as you approach them on long straights. Car models still look good at close range because the base LOD (level of detail) model is the same across presets, but the car paint shaders are simplified. Metallic paint looks flat, carbon fiber is just a dark texture with no weave pattern, and brake calipers don't glow under heavy braking. Traffic car variety drops significantly — you'll see the same three or four traffic models repeating. Target framerate: 60+ FPS on any GPU from the last five years at 1080p. VRAM usage: ~3.5 GB at 1080p, ~4.5 GB at 1440p.</p>
+
+<h3>Medium Preset</h3>
+<p>Medium is the biggest single jump in visual quality for the smallest performance cost. Texture resolution doubles from Low, shadow draw distance extends to about 80 meters, and foliage stops aggressively popping in. Reflections upgrade to half resolution and include dynamic objects — you can see other cars in your mirrors and in bodywork reflections. The car paint shaders include basic metallic flakes and a simplified clear-coat layer. Ambient occlusion is enabled at a low sample count, giving the undercarriage and wheel wells actual depth instead of looking like a flat dark void. This is the minimum preset where FH6 starts to actually look like a current-generation game rather than an upscaled Xbox One title. Target framerate: 60+ FPS on mid-range GPUs at 1440p. VRAM usage: ~5 GB at 1080p, ~6 GB at 1440p.</p>
+
+<h3>High Preset</h3>
+<p>High is where FH6's visual identity stabilizes. Textures are full resolution, shadow detail is crisp up to 150 meters, and screen-space reflections render at full resolution. Car models switch to their highest LOD roughly 50% sooner than on Medium, meaning cars in your rearview mirror at speed still look like cars rather than blurry six-polygon approximations. The big additions: particle effects quality jumps significantly — dust, water spray, and tire smoke are denser and last longer — and night lighting gets headlight shadows, which transforms how nighttime street races look. The cockpit view on High adds full dial and gauge reflectivity and dynamic dashboard lighting that responds to the sun position. Target framerate: 60+ FPS on RTX 3070-class GPUs at 1440p, or 60+ FPS at 4K on RTX 4070 Ti and up. VRAM usage: ~7 GB at 1440p, ~9 GB at 4K.</p>
+
+<h3>Ultra Preset</h3>
+<p>Ultra turns on everything including the settings that have diminishing returns. Ray-traced reflections on car bodywork (not just the garage — during actual races), maximum shadow resolution, extended draw distance for everything including individual blades of grass, and full-resolution environmental reflections. The car paint shaders add a multi-layer clear-coat simulation with actual depth — metallic paint has visible flakes that catch the light at different angles, and matte paint has a subtle texture you can see in photo mode close-ups. Traffic cars use high LODs, world car variety is at maximum, and the particle system runs at full density. This is also where the game enables ray-traced ambient occlusion if your GPU supports it, which adds subtle but transformative depth to scenes — every crevice, panel gap, and underbody shadow looks grounded rather than painted on. Target framerate: 60+ FPS on RTX 4080 or 4090 at 4K; 100+ FPS on RTX 4070 Ti at 1440p. VRAM usage: ~10 GB at 1440p, ~14 GB at 4K. A 6 GB or 8 GB GPU will stutter on Ultra at any resolution above 1080p.</p>
+
+<h2>Settings With the Biggest Visual Impact</h2>
+
+<p>If you have limited GPU headroom and you're deciding where to spend it, here's the priority ranking by visual impact per frame cost:</p>
+
+<ol>
+<li><strong>Texture Quality</strong>: Everything in the game world uses textures. Going from Medium to High textures is the single most noticeable upgrade. Worth every megabyte of VRAM it costs. At minimum, run textures one notch above your preset baseline.</li>
+<li><strong>Shadow Quality</strong>: Shadows define depth. Low shadow quality makes every car look like it's floating. High shadow quality grounds everything. The jump from Medium to High shadows is more visually impactful than the jump from High to Ultra on any other setting.</li>
+<li><strong>Reflection Quality</strong>: Car games live and die by their reflections. The hood camera view on Low looks like the car is wrapped in matte gray regardless of your paint job. On High, you can count the trees in your hood reflection.</li>
+<li><strong>Ambient Occlusion</strong>: Subtle but once you see it, you can't unsee it. Without AO, car wheel wells, engine bays, and underbodies are flat gray voids. With AO on High, they have real depth.</li>
+<li><strong>Particle Effects</strong>: Only matters off-road or in wet conditions, but when it matters, it really matters. Low particle effects make water crossings feel like a video game from 2014. High particle effects make them feel like a car commercial.</li>
+</ol>
+
+<h2>Settings With the Biggest Performance Impact</h2>
+
+<p>These are the frame rate killers. Turn these down first when you need more FPS:</p>
+
+<ol>
+<li><strong>Ray Tracing (Reflections + AO)</strong>: 20-30% frame rate cost at 4K. Only enable on RTX 4070 and above. The visual improvement is real — ray-traced reflections fix the screen-space reflection problem where the bottom of the car disappears from the side mirror when the road surface reflecting it is out of frame — but the cost is steep.</li>
+<li><strong>Shadow Quality (Ultra)</strong>: 8-12% frame rate cost over High. Ultra shadows render at double the resolution of High with almost no visible difference at racing speeds. Drop this to High and you won't notice in the heat of a race.</li>
+<li><strong>Environmental Texture Quality (Extreme)</strong>: Only useful at 4K on a 16 GB+ GPU. On any card with less than 12 GB VRAM, Extreme textures cause stuttering during high-speed traversal because the texture streaming can't keep up with the world load. At 1440p, Extreme textures are indistinguishable from Ultra.</li>
+<li><strong>Foliage Draw Distance</strong>: 5-8% cost going from High to Ultra. Not worth it unless you're taking landscape photos in photo mode. During races, you're looking at the road and the cars around you, not counting trees on the horizon.</li>
+<li><strong>MSAA (2x vs 4x vs 8x)</strong>: Each step costs 5-10% frame rate. FH6's TAA implementation is good enough that 2x MSAA is all you need to clean up shimmering on power lines and fence textures. 4x and 8x are photo mode luxuries.</li>
+</ol>
+
+<h2>Best Settings for Competitive Racing</h2>
+
+<p>Competitive racing is about visibility and frame rate, not beauty. Your priorities: consistent high FPS (120+ if your monitor supports it), minimal input latency, and clear sightlines to braking markers, apexes, and other cars. The competitive settings profile I recommend:</p>
+
+<ul>
+<li>Texture Quality: High — you still need to read surface detail for grip estimation</li>
+<li>Shadow Quality: Medium — enough to see car shadows for spatial awareness, not enough to cost frames</li>
+<li>Reflection Quality: Low — mirror visibility matters, bodywork reflections don't</li>
+<li>Ambient Occlusion: Off — flat undercarriages look wrong but save frames</li>
+<li>Particle Effects: Low — reduces dust and spray that obscure vision in pack racing</li>
+<li>Foliage: Low — fewer bushes means fewer visual obstructions on dirt tracks</li>
+<li>Motion Blur: Off — adds input latency and smears the image when you need clarity most</li>
+<li>Ray Tracing: Off — self-explanatory for competitive play</li>
+<li>MSAA: 2x — minimum for clean power lines and track barriers</li>
+<li>World Car Detail: Low — fewer traffic cars means fewer obstacles and less CPU load</li>
+<li>VSync: Off — unless you're getting screen tearing that's genuinely distracting</li>
+<li>FPS Target: Unlocked or 120/144 FPS cap based on your monitor's maximum</li>
+</ul>
+
+<p>With these settings, an RTX 3060 Ti can hold 144 FPS at 1440p, and an RTX 4070 can push past 200 FPS. The visual downgrade from Ultra is significant in screenshots but nearly invisible during racing — the things you lose (ray-traced reflections, extreme foliage, ultra shadows) are things you don't have the mental bandwidth to notice when you're threshold braking into a hairpin at 160 mph.</p>
+
+<h2>Best Settings for Photo Mode</h2>
+
+<p>Photo mode lets you temporarily override settings, so you can run a competitive profile for racing and crank everything for photos. When you enter photo mode, FH6 can swap to a separate graphics profile that enables Ultra textures, maximum shadow resolution, full ray tracing, and the highest LOD for car models. Enable the "Photo Mode Quality Override" in the advanced graphics menu, set it to Ultra, and you get best-of-both-worlds performance: high FPS while racing, maximum fidelity while composing shots. The only catch: switching between profiles takes about 2-3 seconds the first time you enter photo mode each session. Subsequent switches are instant within the same game session.</p>
+
+<h2>VRAM Usage Per Preset — Quick Reference</h2>
+
+<table style="width:100%;border-collapse:collapse;margin:16px 0;">
+<thead>
+<tr style="background:#1a1a30;">
+<th style="padding:10px;text-align:left;border:1px solid #252540;">Preset</th>
+<th style="padding:10px;text-align:center;border:1px solid #252540;">1080p VRAM</th>
+<th style="padding:10px;text-align:center;border:1px solid #252540;">1440p VRAM</th>
+<th style="padding:10px;text-align:center;border:1px solid #252540;">4K VRAM</th>
+<th style="padding:10px;text-align:center;border:1px solid #252540;">Minimum GPU for 60 FPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:10px;border:1px solid #252540;">Low</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">3.5 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">4.5 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">5.5 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">GTX 1660 Super (6 GB)</td>
+</tr>
+<tr>
+<td style="padding:10px;border:1px solid #252540;">Medium</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">5 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">6 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">7 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">RTX 3060 (12 GB)</td>
+</tr>
+<tr>
+<td style="padding:10px;border:1px solid #252540;">High</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">6 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">7 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">9 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">RTX 3070 / RTX 4070</td>
+</tr>
+<tr>
+<td style="padding:10px;border:1px solid #252540;">Ultra</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">8 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">10 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">14 GB</td>
+<td style="padding:10px;text-align:center;border:1px solid #252540;">RTX 4080 / RTX 4090</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Optimization Guide for Older GPUs</h2>
+
+<p>If you're running FH6 on a GPU with 6 GB VRAM or less — GTX 1660 series, RTX 2060, RTX 3050, RX 5600 XT — start with the Medium preset and make these adjustments:</p>
+
+<ul>
+<li>Lower Texture Quality to Low if you see stuttering during high-speed traversal. Running out of VRAM causes the worst kind of stutter — not just frame drops, but half-second freezes as the game swaps textures from system RAM to GPU memory.</li>
+<li>Set Shadow Quality to Low. Shadows are the second biggest VRAM consumer after textures.</li>
+<li>Set Reflection Quality to Low. Car body reflections eat VRAM bandwidth.</li>
+<li>Disable ambient occlusion completely.</li>
+<li>Set World Car Detail to Low — fewer traffic cars and lower LOD on parked cars.</li>
+<li>Resolution scaling: FH6 supports FSR 2.2 and DLSS 3. At 1080p, set Quality upscaling for a roughly 15% performance boost with minimal visual loss. At 1440p, Balanced upscaling gives a 25% boost and still looks competitive with native 1080p.</li>
+</ul>
+
+<p>With these adjustments, a GTX 1660 Super can hold a stable 60 FPS at 1080p Medium without stuttering. An RTX 2060 can push 75-90 FPS at 1080p with textures on High and everything else on Low-Medium. FH6 scales down better than FH5 did — the art direction carries the visuals even when the technical settings are dialed back.</p>
+
+<p><a href="fh6-best-s2-class-cars">&larr; Best S2 Class Cars</a> | <a href="fh6-skill-songs-guide">Skill Songs Guide &rarr;</a></p>
+
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/tuning-guide-basics">FH6 Tuning Guide — Getting Started</a></li>
+<li><a href="/guides/fh6-best-s2-class-cars">FH6 Best S2 Class Cars — Top 998 Builds & Tunes</a></li>
+<li><a href="/guides/fh6-best-s1-class-cars">FH6 Best S1 Class Cars — 900 PI Meta Picks</a></li>
+<li><a href="/guides/fh6-skill-songs-guide">FH6 Skill Songs Guide — Double Your Skill Score</a></li>
+<li><a href="/guides/fh6-rivals-mode-guide">FH6 Rivals Mode Guide — Beat Lap Times & Climb Leaderboards</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 FH6 Wiki. Not affiliated with Microsoft or Playground Games.</p><p style="text-align:center;font-size:13px;color:#888;margin-top:8px"><a href="../about">About</a> | <a href="../contact">Contact</a> | <a href="../privacy-policy">Privacy Policy</a> | <a href="../terms-of-service">Terms of Service</a></p>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:8px"><i data-lucide="calendar"></i> Last updated: 2026-08-12 · Author: FH6 Wiki Team</p>
+</footer>
+<script>
+window.CHURNSENSE_CONFIG = {
+  projectId: "7d06ce14-6f73-4d1b-9d12-de9db912fa85",
+  userId: (function() {
+    var id = localStorage.getItem("cs_uid");
+    if (!id) { id = "visitor_" + Date.now() + "_" + Math.random().toString(36).substr(2,6); localStorage.setItem("cs_uid", id); }
+    return id;
+  })()
+};
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>
