@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-page="tune-for-drift">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://fh6wiki.com/fh6-best-way-to-tune-for-drift">
+<link rel="alternate" hreflang="en" href="https://fh6wiki.com/fh6-best-way-to-tune-for-drift"><link rel="alternate" hreflang="x-default" href="https://fh6wiki.com/fh6-best-way-to-tune-for-drift">
+
+  <meta name="description" content="The best way to tune for drift in FH6: differential 90-100% lock, rear tire pressure low, front camber negative, caster maxed, TCS off. A step-by-step drift tune for RWD cars.">
+  <title>FH6 Best Way to Tune for Drift — Drift Tune Setup Guide (2026)</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preload" as="style" href="css/style.css">
+<link rel="preload" as="fetch" href="/lang/en.json" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"FH6 Best Way to Tune for Drift","url":"https://fh6wiki.com/fh6-best-way-to-tune-for-drift","description":"The best way to tune for drift in FH6 — differential, tire pressure, camber, caster, gearing and TCS settings for RWD drift builds."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is the best way to tune for drift in FH6?","acceptedAnswer":{"@type":"Answer","text":"Start with the differential: set acceleration lock to 90-100% so both rear wheels spin together. Lower rear tire pressure to 20-25 PSI, raise front to 35-40 PSI, set front camber to negative 3-5 degrees, max out caster to 7.0, and turn off traction control. That combination makes the rear break loose predictably and hold a slide."}},
+{"@type":"Question","name":"What differential settings are best for drifting?","acceptedAnswer":{"@type":"Answer","text":"Acceleration lock at 90-100% forces both rear wheels to spin at the same speed, so the rear end breaks loose predictably instead of one wheel spinning. Deceleration lock around 60-80% keeps the rear stable when you lift off the throttle mid-slide."}},
+{"@type":"Question","name":"Should I turn off traction control for drifting?","acceptedAnswer":{"@type":"Answer","text":"Yes. Traction control cuts power exactly when you need it most during a drift, so it has to be off. ABS can stay on since you barely use the brakes while drifting, but TCS off is the first thing to change on any drift build."}},
+{"@type":"Question","name":"What's the best drift tune for a Miata in FH6?","acceptedAnswer":{"@type":"Answer","text":"For the Mazda MX-5 Miata, use a RWD drift build with max acceleration lock, rear tire pressure around 22 PSI, front camber negative 4 degrees, caster at 7.0, and a shorter final drive for faster corner exit. The car is light and short, so it's twitchy — keep the tune conservative until you can hold the angle."}}
+]}
+</script>
+  <meta property="og:title" content="FH6 Best Way to Tune for Drift — Drift Tune Setup Guide (2026)">
+  <meta property="og:description" content="The best way to tune for drift in FH6: differential, tire pressure, camber, caster, gearing and TCS settings for RWD drift builds.">
+  <meta property="og:image" content="https://fh6wiki.com/images/garage.jpg">
+  <meta property="og:url" content="https://fh6wiki.com/fh6-best-way-to-tune-for-drift">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FH6 Wiki">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FH6 Best Way to Tune for Drift — Drift Tune Setup Guide">
+  <meta name="twitter:description" content="The best way to tune for drift in FH6, with exact differential, tire pressure, camber and gearing settings.">
+  <meta name="twitter:image" content="https://fh6wiki.com/images/garage.jpg">
+  <script defer src="js/analytics.js"></script>
+  <script src="/js/wiki-manifest.js"></script>
+  <script src="/js/wiki-nav.js"></script>
+
+  <style>
+    .guide-content { max-width: 820px; }
+    .guide-content h2 { color: #fff; font-size: 24px; margin-top: 40px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #2a2a40; }
+    .guide-content h3 { color: #e0e0e0; font-size: 18px; margin-top: 24px; }
+    .guide-content p, .guide-content li { color: #b0b0b0; font-size: 15px; line-height: 1.75; }
+    .guide-content ul { padding-left: 20px; }
+    .guide-content li { margin: 6px 0; }
+    .tune-card { background: #12122a; border: 1px solid #252545; border-radius: 10px; padding: 20px; margin-bottom: 14px; border-left: 4px solid #ff6b35; }
+    .tune-card h3 { margin: 0 0 4px; color: #ffa07a; }
+    .tune-table th { background: #1a1a30; color: #ffa07a; text-align: left; padding: 10px 12px; font-size: 13px; }
+    .tune-table td { padding: 10px 12px; font-size: 13px; color: #b0b0b0; border-bottom: 1px solid #252545; }
+    .stat-tag { color: #22c55e; font-weight: 700; }
+    @media (max-width: 768px) { .guide-content { max-width: 100%; } }
+  </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FH6 Wiki","url":"https://fh6wiki.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FH6 Best Way to Tune for Drift — Drift Tune Setup Guide (2026)", "author": {"@type": "Organization", "name": "FH6 Wiki"}, "publisher": {"@type": "Organization", "name": "FH6 Wiki"}, "datePublished": "2026-08-22", "dateModified": "2026-08-22", "mainEntityOfPage": "https://fh6wiki.com/fh6-best-way-to-tune-for-drift"}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav>
+  <a href="/" class="logo">FH6<span>Wiki</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="navMenu">
+    <a href="/" data-nav="home">Home</a>
+    <a href="cars" data-nav="cars">Car List</a>
+    <a href="map" data-nav="map">Map</a>
+    <a href="fh6-best-drift-cars" data-nav="drift">Drift Cars</a>
+    <a href="fh6-fastest-cars" data-nav="fastest">Fastest Cars</a>
+    <a href="beginner-guide" data-nav="beginner">Beginner</a>
+    <a href="guides" data-nav="guides">Guides</a>
+    <a href="tuning-setups-share-codes" data-nav="tunes">Tune Codes</a>
+    <a href="tuning-guide" data-nav="tuning">Tuning</a>
+    <a href="seasonal-guide" data-nav="seasonal">Seasonal</a>
+    <a href="search" data-nav="search" style="color:#ff6b35">&#x1F50D; Search</a>
+    <div class="lang-switcher">
+      <button class="lang-toggle" onclick="var d=document.getElementById('langDropdown');d.classList.toggle('open');event.stopPropagation();"><span id="langFlag"><i data-lucide="globe"></i></span> <span id="langLabel">English</span> <span class="arrow"><i data-lucide="chevron-down"></i></span></button>
+      <div class="lang-dropdown" id="langDropdown">
+        <span class="lang-option active" data-lang="en" data-flag="🇺🇸" data-label="English" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> English</span>
+        <span class="lang-option" data-lang="zh" data-flag="🇨🇳" data-label="简体中文" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 简体中文</span>
+        <span class="lang-option" data-lang="ja" data-flag="🇯🇵" data-label="日本語" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 日本語</span>
+        <span class="lang-option" data-lang="ko" data-flag="🇰🇷" data-label="한국어" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> 한국어</span>
+        <span class="lang-option" data-lang="de" data-flag="🇩🇪" data-label="Deutsch" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Deutsch</span>
+        <span class="lang-option" data-lang="es" data-flag="🇪🇸" data-label="Español" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Español</span>
+        <span class="lang-option" data-lang="fr" data-flag="🇫🇷" data-label="Français" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Français</span>
+        <span class="lang-option" data-lang="pt" data-flag="🇧🇷" data-label="Português" onclick="fh6SwitchLang(this)"><i data-lucide="globe"></i> Português</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-badge"><i data-lucide="sliders"></i> Drift Tuning</div>
+  <h1>FH6 Best Way to Tune for Drift — Drift Tune Setup Guide (2026)</h1>
+  <img src="/images/screenshots/fh6-gameplay.jpg" alt="FH6 best way to tune for drift - Forza Horizon 6 drift tuning screenshot" style="width:100%;max-width:820px;border-radius:10px;margin:12px 0 20px;aspect-ratio:16/9;object-fit:cover;" loading="lazy" width="820" height="461">
+  <p>The exact settings to make any RWD car slide predictably — differential, tire pressure, camber, caster, gearing, and the one driver aid you always turn off.</p>
+</section>
+
+<section class="content" id="content">
+  <div class="guide-content" style="max-width:820px;margin:0 auto;padding:40px 24px;">
+
+    <p>You can have the best drift car in the game and still spin out on every corner if the tune is wrong. Drift tuning isn't about maxing power — it's about making the rear end break loose <em>predictably</em> and hold the slide without fighting you. Here's the setup that works, explained in the order I adjust things.</p>
+
+    <h2>The Drift Tune Cheat Sheet</h2>
+
+    <table class="tune-table" style="width:100%;border-collapse:collapse;margin:16px 0 24px">
+      <thead><tr><th>Setting</th><th>Drift Value</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Differential accel lock</td><td class="stat-tag">90-100%</td><td>Both rear wheels spin together, break loose predictably</td></tr>
+        <tr><td>Differential decel lock</td><td class="stat-tag">60-80%</td><td>Keeps the rear stable when you lift off</td></tr>
+        <tr><td>Rear tire pressure</td><td class="stat-tag">20-25 PSI</td><td>Max contact patch for grip through the slide</td></tr>
+        <tr><td>Front tire pressure</td><td class="stat-tag">35-40 PSI</td><td>Front cuts through, less rolling resistance</td></tr>
+        <tr><td>Front camber</td><td class="stat-tag">-3 to -5°</td><td>Front tires keep grip at high steering angle</td></tr>
+        <tr><td>Caster</td><td class="stat-tag">7.0 (max)</td><td>More steering angle + better self-centering</td></tr>
+        <tr><td>Traction control</td><td class="stat-tag">OFF</td><td>TCS cuts power exactly when you need it</td></tr>
+      </tbody>
+    </table>
+
+    <h2>1. Differential — Do This First</h2>
+    <div class="tune-card">
+      <p>The differential is the single most important part of a drift tune. Set <span class="stat-tag">acceleration lock to 90-100%</span>. This locks both rear wheels to spin at the same speed, so when you get on the throttle the rear end kicks out as one unit instead of one wheel spinning and the other gripping. That's the difference between a clean, controllable slide and a car that just half-spins and straightens out.</p>
+      <p>Deceleration lock at <span class="stat-tag">60-80%</span> keeps the rear planted when you lift off mid-slide. If the rear feels like it's snapping back too hard when you ease off the gas, raise decel lock a touch.</p>
+    </div>
+
+    <h2>2. Tire Pressure — Low Rear, High Front</h2>
+    <div class="tune-card">
+      <p>Run the <span class="stat-tag">rear tires around 20-25 PSI</span> to flatten the contact patch and give the rear more mechanical grip as it slides. The <span class="stat-tag">fronts up at 35-40 PSI</span> to reduce rolling resistance. You want the front to cut into the turn and the rear to follow — this split does exactly that.</p>
+    </div>
+
+    <h2>3. Alignment — Camber and Caster</h2>
+    <div class="tune-card">
+      <p>Set <span class="stat-tag">front camber to negative 3 to 5 degrees</span>. At high steering angles the front tire rolls onto its outside shoulder, and negative camber keeps the contact patch working so the front stays pointed where you want it.</p>
+      <p>Rear camber close to zero or slightly positive actually <em>helps</em> here — it makes the rear break loose more easily. And <span class="stat-tag">max out caster at 7.0</span>. Caster gives you more steering angle and better self-centering return, which is why I run max caster on every drift build with no exceptions.</p>
+    </div>
+
+    <h2>4. Gearing — Match Your Redline to the Zone</h2>
+    <div class="tune-card">
+      <p>A shorter final drive means faster acceleration out of corners, which you need on tight touge sections. But too short and you'll bounce off the rev limiter mid-slide, which kills your momentum. Tune your top gear so it hits redline right around the fastest section of your favorite drift zone. It takes a couple of test runs, but it's worth it.</p>
+    </div>
+
+    <h2>5. Turn Off Traction Control</h2>
+    <div class="tune-card">
+      <p>This one is non-negotiable. <span class="stat-tag">Turn TCS off</span>. The system cuts power at the exact moment you need it most, so every time you try to hold a slide it fights you. ABS you can leave on — you're barely using the brakes while drifting. But TCS off is the first thing I change on every new car, before touching anything else.</p>
+    </div>
+
+    <h2>Best Cars to Apply a Drift Tune To</h2>
+    <p>The tune above assumes rear-wheel drive — AWD fights you by pulling the front straight, and FWD won't slide properly no matter what you do. These are the cars I'd start with:</p>
+    <ul>
+      <li><strong>Mazda MX-5 Miata (1994)</strong> — 15,000 credits, RWD, front-engine, featherweight. The short wheelbase is twitchy, but that makes it perfect for learning because you feel every mistake.</li>
+      <li><strong>Nissan 370Z Nismo</strong> — more power and a longer wheelbase, which makes long sweepers smoother.</li>
+      <li><strong>Toyota Supra Mk4</strong> — the 2JZ takes boost like nothing else, push it past 800 hp and it stays drivable.</li>
+      <li><strong>Ford Mustang Dark Horse</strong> — V8 torque lets you initiate slides with throttle alone, no handbrake.</li>
+    </ul>
+    <p>If you just want to drift without tuning, the Formula Drift cars come with drift tires, max steering angle and dialed-in suspension out of the box. Pick one and go — no setup required. For more on the cars themselves, see the <a href="fh6-best-drift-cars" style="color:#ff6b35;">FH6 best drift cars</a> ranking.</p>
+
+    <h2>Apply a Community Drift Tune Instead</h2>
+    <p>Before you spend credits building your own, check the <strong>Find Tuning Setups</strong> menu at any Horizon Festival site and filter by the <strong>Drift</strong> keyword. The community has already optimized setups for most popular RWD cars, and applying one takes seconds. It saves a ton of trial and error — I wasted a lot of credits on my own tunes before I realized other people had already solved this. You can also browse ready-made setups in the <a href="tuning-setups-share-codes" style="color:#ff6b35;">tune code library</a>.</p>
+
+    <h2>Putting It All Together</h2>
+    <p>If you only remember five things: lock the diff, drop the rear tire pressure, add front negative camber, max the caster, and turn off TCS. Do that on any RWD car and you'll go from spinning out to holding full-lock slides through entire drift zones. Once the car feels right, work on technique — the <a href="guides/drifting" style="color:#ff6b35;">full drifting guide</a> covers handbrake entries, the Scandinavian flick, and clutch kicking.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <ul>
+      <li><strong>What is the best way to tune for drift in FH6?</strong> Lock the differential to 90-100%, lower rear tire pressure, set front camber negative, max caster, and turn off TCS.</li>
+      <li><strong>What differential settings are best for drifting?</strong> Acceleration lock 90-100%, deceleration lock 60-80%.</li>
+      <li><strong>Should I turn off traction control?</strong> Yes — TCS off is mandatory for drifting. ABS can stay on.</li>
+      <li><strong>What's the best drift tune for a Miata?</strong> Max accel lock, rear ~22 PSI, front camber -4°, caster 7.0, shorter final drive.</li>
+    </ul>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>FH6<span style="color:#e0e0e0;">Wiki</span></h3>
+      <p>The complete Forza Horizon 6 reference — cars, maps, tuning, seasonal events, and community guides.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="cars">Car List</a>
+      <a href="map">Map</a>
+      <a href="guides">All Guides</a>
+    </div>
+    <div class="footer-col">
+      <h4>Guides</h4>
+      <a href="beginner-guide">Beginner Guide</a>
+      <a href="tuning-guide">Tuning Guide</a>
+      <a href="seasonal-guide">Seasonal Events</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="faq">FAQ</a>
+      <a href="about">About</a>
+      <a href="contact">Contact</a>
+      <a href="privacy-policy">Privacy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 FH6 Wiki. Unofficial fan site. Not affiliated with Xbox Game Studios or Playground Games.</div>
+<section class="related-articles" style="margin-top:48px;padding-top:32px;border-top:1px solid #252540;">
+<h2 style="font-size:20px;">Related Guides</h2>
+<ul style="list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;">
+<li><a href="/guides/drifting.html">Drifting Guide — Best Cars, Tunes &amp; 3-Star Tips</a></li>
+<li><a href="/fh6-best-drift-cars.html">FH6 Best Drift Cars — Ranked &amp; Tuned</a></li>
+<li><a href="/tuning-guide">FH6 Tuning Guide</a></li>
+<li><a href="/tuning-setups-share-codes">FH6 Tuning Setups &amp; Share Codes</a></li>
+<li><a href="/fh6-best-clean-lap-car.html">FH6 Best Clean Lap Car — Fastest Rivals Builds</a></li>
+<li><a href="/guides/fh6-drag-tune-setups.html">FH6 Drag Racing Tune Setups</a></li>
+</ul>
+</section>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i data-lucide="arrow-up"></i></button>
+<script>
+  window.addEventListener('scroll', function() { document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400); });
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</body>
+</html>
